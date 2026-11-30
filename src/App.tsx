@@ -22,6 +22,7 @@ import Recommendation from './pages/Recommendation';
 import RecommendationCategory from './pages/RecommendationCategory';
 import PretripChallenge from './pages/PretripChallenge';
 import Support from './pages/Support';
+import Disclosure from './pages/Disclosure';
 import NotFound from './pages/NotFound';
 import { WorkflowProgressProvider } from './lib/WorkflowProgressContext';
 
@@ -60,6 +61,7 @@ export default function App() {
                 <Route path="/pretrip-challenge" element={<PretripChallenge />} />
                 <Route path="/privacy" element={<Privacy />} />
                 <Route path="/support" element={<Support />} />
+                <Route path="/disclosure" element={<Disclosure />} />
                 <Route path="/my-profile" element={<MyProfile />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>

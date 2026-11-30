@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import {
   RECOMMENDATION_CATEGORIES, HOUSING_FEE_STATUS_LABEL, HOUSING_TERM_LABEL, HOUSING_TARGET_LABEL,
 } from '../lib/recommendation';
-import type { Recommendation, HousingFeeStatus, HousingTerm, HousingTarget } from '../lib/recommendation';
+import type { HousingFeeStatus, HousingTerm, HousingTarget } from '../lib/recommendation';
 import { RecommendationCategoryIcon } from '../assets/icons/recommendation';
 import UserSubmissionsList from '../components/UserSubmissionsList';
 import ImmigrationGuide from '../components/ImmigrationGuide';
@@ -11,31 +11,8 @@ import GermanLearningBoard from '../components/GermanLearningBoard';
 import CareerBoard from '../components/CareerBoard';
 import CardRating from '../components/CardRating';
 import { useCardRatingsMap } from '../lib/useCardRatings';
-import financeData from '../data/recommendations/finance.json';
-import transportData from '../data/recommendations/transport.json';
-import telecomData from '../data/recommendations/telecom.json';
-import housingData from '../data/recommendations/housing.json';
-import lookupData from '../data/recommendations/lookup.json';
-import scholarshipData from '../data/recommendations/scholarship.json';
-import expenseData from '../data/recommendations/expense.json';
-import immigrationData from '../data/recommendations/immigration.json';
-import generalData from '../data/recommendations/general.json';
-import germanLearningData from '../data/recommendations/german_learning.json';
-import careerData from '../data/recommendations/career.json';
+import { DATA_MAP } from '../lib/recommendationIndex';
 
-const DATA_MAP: Record<string, Recommendation[]> = {
-  finance: financeData as Recommendation[],
-  transport: transportData as Recommendation[],
-  telecom: telecomData as Recommendation[],
-  housing: housingData as Recommendation[],
-  lookup: lookupData as Recommendation[],
-  scholarship: scholarshipData as Recommendation[],
-  expense: expenseData as Recommendation[],
-  immigration: immigrationData as Recommendation[],
-  general: generalData as Recommendation[],
-  german_learning: germanLearningData as Recommendation[],
-  career: careerData as Recommendation[],
-};
 
 type FeeStatusFilter = 'all' | HousingFeeStatus;
 type TermFilter = 'all' | HousingTerm;
@@ -234,11 +211,16 @@ export default function RecommendationCategory() {
             <div className="flex items-start justify-between gap-3">
               <h3 className="text-sm font-semibold text-content-primary leading-snug">
                 {item.title}
+                {item.affiliate && (
+                  <Link to="/disclosure" className="ml-2 text-xs font-normal text-content-muted">
+                    聯盟連結
+                  </Link>
+                )}
               </h3>
               <a
                 href={item.url}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel={item.affiliate ? 'sponsored noopener noreferrer' : 'noopener noreferrer'}
                 className="text-xs text-brand-burgundy no-underline hover:text-brand-burgundy-hover shrink-0"
               >
                 官網 ↗
@@ -275,7 +257,7 @@ export default function RecommendationCategory() {
                 </span>
               ))}
               {item.updated_at && (
-                <span className="text-xs text-content-muted ml-auto">更新於 {item.updated_at}</span>
+                <span className="text-xs text-content-muted ml-auto">最後核對 {item.updated_at}</span>
               )}
             </div>
 

@@ -95,7 +95,7 @@ export const visaWorkflow: WorkflowTopic = {
             items: [
               'Fintiba',
               'Expatrio',
-              'Coracle',
+              'Coracle（2025-08 起停收新戶）',
             ],
           },
           {
@@ -118,7 +118,7 @@ export const visaWorkflow: WorkflowTopic = {
         official_sources: [
           { name: 'Fintiba', url: 'https://www.fintiba.com/' },
           { name: 'Expatrio', url: 'https://www.expatrio.com/' },
-          { name: 'Coracle', url: 'https://www.coracle.de/' },
+          { name: 'Coracle（2025-08 起停收新戶）', url: 'https://www.coracle.de/' },
         ],
       },
       references: [

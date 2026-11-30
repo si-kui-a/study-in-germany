@@ -11,7 +11,6 @@ import {
 } from '@tabler/icons-react';
 import HeroSection from '../components/HeroSection';
 import HotSchoolsCarousel from '../components/HotSchoolsCarousel';
-import HotBoardCarousel from '../components/HotBoardCarousel';
 import OnboardingModal from '../components/OnboardingModal';
 import {
   getLocalPersonaStage, setLocalPersonaStage, PERSONA_STAGE_LABELS,
@@ -63,10 +62,6 @@ const PORTAL_ITEMS = [
     Icon: IconBuildingArch,
   },
   {
-    to: '/board', title: '討論區', description: '出租、求租、二手交易',
-    Icon: IconSpeakerphone,
-  },
-  {
     to: '/edu', title: '赴德指南', description: '簽證、落地、延簽、獎學金、政策',
     Icon: IconNotebook,
   },
@@ -77,6 +72,10 @@ const PORTAL_ITEMS = [
   {
     to: '/faq', title: '常見問答', description: '簽證、健保、限制提領帳戶、生活疑問',
     Icon: IconMessageQuestion,
+  },
+  {
+    to: '/board', title: '佈告欄', description: '租房、二手交易、台灣社群連結',
+    Icon: IconSpeakerphone,
   },
   {
     to: '/board?view=mine&sub=posts', title: '我的資料', description: '管理自己的評價與貼文',
@@ -114,8 +113,10 @@ const PORTAL_ITEMS = [
  *   見 PAT-162）；全站文案語氣治理同步進行，此頁的填詞式贅語一併簡化
  * Phase BI：停用「最新公告」區塊渲染（DEPRECATE_MARK，非刪除，見
  *   Announcements.tsx／data/announcements.json 檔頭標註與 PAT-170）
- * 結構：Hero 天際線 → 下一步提示（條件式）→ Portal (6 卡) → 熱門語校 →
- *   熱門討論區
+ * 2026-11-30：佈告欄降級——註冊人數少、貼文量撐不起首頁主打位置，移除
+ *   「熱門討論區」區塊，Portal 的佈告欄卡片排到指南/資源/問答之後
+ *   （HotBoardCarousel 標 DEPRECATE_MARK 保留，見該檔檔頭）
+ * 結構：Hero 天際線 → 下一步提示（條件式）→ Portal → 熱門語校
  */
 export default function Home() {
   const [onboardingOpen, setOnboardingOpen] = useState(false);
@@ -257,17 +258,6 @@ export default function Home() {
           </Link>
         </div>
         <HotSchoolsCarousel />
-      </section>
-
-      {/* Hot Board */}
-      <section>
-        <div className="flex items-baseline justify-between mb-4">
-          <h2 className="text-lg font-medium">熱門討論區</h2>
-          <Link to="/board" className="text-xs no-underline">
-            全部討論 →
-          </Link>
-        </div>
-        <HotBoardCarousel />
       </section>
 
       <OnboardingModal

@@ -1,3 +1,7 @@
+/**
+ * [DEPRECATE_MARK] 2026-11-30 起不再於 Home.tsx 渲染（佈告欄降級，首頁熱門討論區）。
+ * 保留不刪，供佈告欄流量回升時恢復；徹底移除屬另一個決定。
+ */
 import { Link } from 'react-router-dom';
 import { useHotListings } from '../lib/useHotListings';
 import { boardTypeOf, isDiscussionType } from '../lib/board';
