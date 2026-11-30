@@ -3,6 +3,16 @@
 /* DS v4.0 · Tailwind v4 CSS-first（spec A-1/A-2 之 v3 config 等價翻譯，token 1:1） */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Self-hosted subset of the site's own text (scripts/subset-font.py); characters
+   outside it (user posts) fall back to the system serif in --font-serif. */
+@font-face {
+  font-family: 'Noto Serif TC Subset';
+  src: url('./assets/fonts/noto-serif-tc-subset.woff2') format('woff2');
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   /* DS v4.1 Morandi Light */
   --surface-canvas: 248 246 242;
@@ -115,7 +125,7 @@
   --container-content: 1320px;
   --spacing-section: 96px;
   --spacing-section-sm: 72px;
-  --font-sans: Inter, 'Noto Sans TC', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Noto Serif TC Subset', 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif;
   --default-transition-duration: 150ms;
 }
 
@@ -126,8 +136,18 @@
     height: 100%;
   }
   body {
-    @apply bg-surface-canvas text-content-primary font-sans antialiased;
+    @apply bg-surface-canvas text-content-primary font-serif antialiased;
     color-scheme: light dark;
+    /* Keeps fallback glyphs the same visual size while the subset loads. */
+    font-size-adjust: from-font;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
   }
   a {
     color: rgb(var(--brand-burgundy));

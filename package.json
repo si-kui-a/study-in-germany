@@ -15,9 +15,10 @@
     "check:content": "node scripts/check-content-freshness.mjs",
     "check:style": "node scripts/check-content-style.mjs",
     "check:knowledge": "node scripts/check-dev-knowledge.mjs",
+    "check:font": "node scripts/font-chars.mjs --check",
     "check:links": "node scripts/check-external-links.mjs",
     "check:audit": "node scripts/audit-production.mjs",
-    "check": "npm run typecheck && npm run lint && npm run test && npm run check:data && npm run check:scope && npm run check:style && npm run check:audit && npm run build"
+    "check": "npm run typecheck && npm run lint && npm run test && npm run check:data && npm run check:scope && npm run check:style && npm run check:font && npm run check:audit && npm run build"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.110.2",
