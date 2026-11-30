@@ -1,3 +1,7 @@
+/**
+ * [DEPRECATE_MARK] 2026-11-30 起不再於 Home.tsx 渲染（佈告欄降級，HotBoardCarousel 的資料來源）。
+ * 保留不刪，供佈告欄流量回升時恢復；徹底移除屬另一個決定。
+ */
 import { useEffect, useState } from 'react';
 import { supabase } from './supabase';
 import { fetchWithRetry } from './fetchWithRetry';

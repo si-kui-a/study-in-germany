@@ -29,7 +29,11 @@ export default function Recommendation() {
         <p className="text-sm text-content-secondary mt-3 max-w-2xl leading-relaxed">
           給留德新手與在德華人的實用工具、方案、平台清單。
           內容以可查證的官方連結為主，不寫時效性資訊（價格、優惠碼）。
-          正式使用前請至各平台查詢最新細節。
+          正式使用前請至各平台查詢最新細節。每項標示「最後核對」月份。
+        </p>
+        <p className="text-xs text-content-muted mt-2 max-w-2xl leading-relaxed">
+          標「聯盟連結」的項目，透過連結申辦本站可能獲得回饋，不影響你的費用與收錄標準。
+          <Link to="/disclosure">合作揭露</Link>
         </p>
       </div>
 

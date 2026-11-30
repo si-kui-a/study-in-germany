@@ -37,15 +37,15 @@ export default function HeroSection() {
           <span className="text-brand-burgundy">.</span>
         </h1>
         <p className="text-content-secondary max-w-xl mx-auto leading-relaxed">
-          給留德台灣人的一站式基地：語校真實評價、赴德指南逐步指引、討論區、資源庫與外事局應對指南、常見問答。
-          瀏覽內容無需登入，登入僅用於留言與追蹤等寫入功能，並確保問責。
+          給留德台灣人的一站式基地：語校真實評價、赴德指南逐步指引、資源庫與外事局應對指南、常見問答。
+          瀏覽內容無需登入，登入僅用於評價、留言與發文等寫入功能，並確保問責。
         </p>
         <div className="pt-2 flex flex-wrap justify-center gap-3">
           <Link to="/schools" className="btn-primary no-underline">
             瀏覽語校評價
           </Link>
-          <Link to="/board" className="btn-ghost no-underline">
-            進入討論區
+          <Link to="/edu" className="btn-ghost no-underline">
+            看赴德指南
           </Link>
         </div>
       </div>

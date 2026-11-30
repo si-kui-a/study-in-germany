@@ -18,7 +18,7 @@ Deploy: `npm run build` → `gh-pages` branch → auto-deploy
 - 資源 resource library
 - Visa selector (14-card, multi-step quiz)
 - 5-star card rating system (15-min edit window via RLS)
-- Badge / avatar / follow system
+- Badge / avatar / follow system — **凍結（2026-11-30）**：不擴充、不再推廣；使用範圍由 `tests/board-support-freeze.test.ts` 鎖住
 - Account soft-delete with grace period
 
 ## DB Rules

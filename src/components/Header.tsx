@@ -68,8 +68,8 @@ export default function Header() {
           </Link>
 
           <nav className="hidden sm:flex items-center gap-1">
-            <NavLink to="/board" className={navClass}>討論區</NavLink>
             <NavLink to="/faq" className={navClass}>常見問答</NavLink>
+            <NavLink to="/board" className={navClass}>佈告欄</NavLink>
 
             {/* Phase AY：「探索」dropdown（資源 + 語校 + 作戰手冊 收合，PAT-159）
                 原本「資源」dropdown 標籤（PAT-141）與 Phase AW 把「加油站」
@@ -203,7 +203,7 @@ export default function Header() {
                 className="px-3 py-2.5 rounded-lg hover:bg-surface-hover
                            text-content-primary no-underline"
               >
-                討論區
+                佈告欄
               </NavLink>
               <NavLink
                 to="/faq"

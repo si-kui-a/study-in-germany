@@ -17,6 +17,7 @@ import { MOCK_MODE, mockLog } from '../lib/mockMode';
 import { MOCK_LISTINGS } from '../lib/mockData';
 import { boardTypeOf, isDiscussion, isRentalType, BOARD_TYPE_LABEL } from '../lib/board';
 import { fetchBadgesMap } from '../lib/badges';
+import CommunityLinks from '../components/CommunityLinks';
 import type { BadgeId } from '../lib/badges';
 
 type ViewMode = 'all' | 'following' | 'mine';
@@ -210,12 +211,14 @@ export default function Board() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-semibold">討論區</h1>
+        <h1 className="text-2xl font-semibold">佈告欄</h1>
         <p className="text-sm text-content-secondary mt-1">
           二手交易、租房（出租／求租）、討論（一般／學習／長居／美食／台灣餐廳）。
           二手交易／租房 90 天後自動下架（可續期），討論類永久保留。
         </p>
       </div>
+
+      <CommunityLinks />
 
       {/* 檢視模式（用誰的角度看）· 與下方分類 filter（內容屬於什麼類型）為不同維度，見 PAT-123
           Phase AK：「我的貼文」「我的評價」重組為單一「我的」頂層分頁 + 子分類（見 PAT-130） */}

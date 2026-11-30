@@ -101,6 +101,8 @@ export interface Recommendation {
   tags: string[];
   url: string;
   note?: string; // 額外註記，例如「需 GitHub 帳號」
+  // 2026-11-30：聯盟連結必須標示（見 /disclosure）；check-content-data 檢查型別
+  affiliate?: boolean;
 
   // Phase BD：找房分類篩選欄位（僅 category === 'housing' 使用，其餘分類留空）
   fee_status?: HousingFeeStatus;

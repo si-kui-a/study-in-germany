@@ -63,7 +63,21 @@ for (const [file, items] of parsed.entries()) {
     if (!Array.isArray(item.tags) || item.tags.some((tag) => typeof tag !== 'string')) errors.push(`${label}.tags 必須是文字陣列`);
     validUrl(item.url, `${label}.url`);
     if (!/^\d{4}-\d{2}(?:-\d{2})?$/.test(item.updated_at ?? '')) errors.push(`${label}.updated_at 格式錯誤`);
+    if (item.affiliate !== undefined && typeof item.affiliate !== 'boolean') errors.push(`${label}.affiliate 必須是 true/false（聯盟連結要能被標示，見 /disclosure）`);
   }
+}
+
+// Board community list may only point at already-verified resource entries.
+const community = parsed.get(join(dataRoot, 'community-links.json'));
+for (const id of community?.recommendation_ids ?? []) {
+  if (!recommendationIds.has(id)) errors.push(`community-links.json 引用不存在的資源 ID：${id}`);
+}
+
+const support = parsed.get(join(dataRoot, 'support.json'));
+if (!Array.isArray(support?.channels)) errors.push('support.json.channels 必須是陣列');
+for (const [index, channel] of (support?.channels ?? []).entries()) {
+  for (const field of ['id', 'label', 'url']) requiredString(channel[field], `support.json.channels[${index}].${field}`);
+  validUrl(channel.url, `support.json.channels[${index}].url`);
 }
 
 if (errors.length) {
