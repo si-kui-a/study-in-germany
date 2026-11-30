@@ -1,4 +1,4 @@
-import { HashRouter, Route, Routes } from 'react-router-dom';
+import { Route, Routes } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import ErrorBoundary from './components/ErrorBoundary';
@@ -14,6 +14,7 @@ import Privacy from './pages/Privacy';
 import MyProfile from './pages/MyProfile';
 import DeletionRestoreBanner from './components/DeletionRestoreBanner';
 import Faq from './pages/Faq';
+import FaqQuestion from './pages/FaqQuestion';
 import Edu from './pages/Edu';
 import EduTopic from './pages/EduTopic';
 import VisaSelector from './pages/VisaSelector';
@@ -26,9 +27,10 @@ import Disclosure from './pages/Disclosure';
 import NotFound from './pages/NotFound';
 import { WorkflowProgressProvider } from './lib/WorkflowProgressContext';
 
+// The router is supplied by the caller: BrowserRouter in main.tsx, StaticRouter in
+// entry-server.tsx for build-time prerendering.
 export default function App() {
   return (
-    <HashRouter>
       <WorkflowProgressProvider>
         <div className="min-h-screen flex flex-col">
           <a
@@ -52,6 +54,7 @@ export default function App() {
                 <Route path="/schools/:id" element={<SchoolDetail />} />
                 <Route path="/board" element={<Board />} />
                 <Route path="/faq" element={<Faq />} />
+                <Route path="/faq/:id" element={<FaqQuestion />} />
                 <Route path="/edu" element={<Edu />} />
                 <Route path="/edu/visa-selector" element={<VisaSelector />} />
                 <Route path="/edu/visa-matcher" element={<VisaMatcher />} />
@@ -71,6 +74,5 @@ export default function App() {
           <DevBadge />
         </div>
       </WorkflowProgressProvider>
-    </HashRouter>
   );
 }

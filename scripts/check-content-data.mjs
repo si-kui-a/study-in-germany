@@ -80,6 +80,16 @@ for (const [index, channel] of (support?.channels ?? []).entries()) {
   validUrl(channel.url, `support.json.channels[${index}].url`);
 }
 
+// Each FAQ question has its own page at /faq/<id>; ids are URLs, so keep them
+// unique, lowercase-ascii and stable (renaming one breaks shared links).
+const faqIds = new Set();
+for (const [index, item] of (parsed.get(join(dataRoot, 'faq.json')) ?? []).entries()) {
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.id ?? '')) errors.push(`faq.json[${index}].id 必須是小寫英數與連字號（作為 /faq/<id> 網址）`);
+  if (faqIds.has(item.id)) errors.push(`faq.json[${index}] ID 重複：${item.id}`);
+  faqIds.add(item.id);
+  requiredString(item.q, `faq.json[${index}].q`);
+}
+
 if (errors.length) {
   console.error(`內容資料檢查失敗（${errors.length} 項）：\n- ${errors.join('\n- ')}`);
   process.exit(1);

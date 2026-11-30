@@ -1,29 +1,12 @@
 import { Link, useParams } from 'react-router-dom';
 import { useEffect, useState } from 'react';
 import { EduTopicIcon } from '../assets/icons/edu';
-import { visaWorkflow } from '../data/edu/visa';
-import { arrivalWorkflow } from '../data/edu/arrival';
-import { renewalWorkflow } from '../data/edu/renewal';
-import { applicationWorkflow } from '../data/edu/application';
-import { scholarshipWorkflow } from '../data/edu/scholarship';
-import { policyWorkflow } from '../data/edu/policy';
-import { exitWorkflow } from '../data/edu/exit';
-import type { WorkflowTopic } from '../data/edu/workflow';
+import { EDU_TOPICS } from '../lib/eduTopics';
 import WorkflowTimeline from '../components/edu/WorkflowTimeline';
 import WorkflowCard from '../components/edu/WorkflowCard';
 import GuideResourceShortcuts from '../components/edu/GuideResourceShortcuts';
 import { useWorkflowProgressContext } from '../lib/WorkflowProgressContext';
 import { getStepStatus } from '../lib/workflowProgress';
-
-const TOPIC_MAP: Record<string, WorkflowTopic> = {
-  visa: visaWorkflow,
-  arrival: arrivalWorkflow,
-  renewal: renewalWorkflow,
-  application: applicationWorkflow,
-  scholarship: scholarshipWorkflow,
-  policy: policyWorkflow,
-  exit: exitWorkflow,
-};
 
 const OTHER_TOPICS = [
   { slug: 'visa', title: '簽證' },
@@ -42,7 +25,7 @@ const OTHER_TOPICS = [
  */
 export default function EduTopic() {
   const { slug } = useParams<{ slug: string }>();
-  const topic = slug ? TOPIC_MAP[slug] : null;
+  const topic = slug ? EDU_TOPICS[slug] : null;
   const [currentStep, setCurrentStep] = useState<number | undefined>(undefined);
   const { progress, toggleStep, clearStep } = useWorkflowProgressContext();
 

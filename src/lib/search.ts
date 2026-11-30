@@ -57,17 +57,16 @@ export function searchAll(query: string): SearchHit[] {
     }
   }
 
-  for (let i = 0; i < (faqData as FaqEntry[]).length; i++) {
-    const f = (faqData as FaqEntry[])[i];
+  for (const f of faqData as FaqEntry[]) {
     const hay = `${f.q} ${faqSearchableText(f)}`.toLowerCase();
     if (hay.includes(q)) {
       const preview = faqPreviewText(f);
       hits.push({
         kind: 'faq',
-        id: String(i),
+        id: f.id,
         title: f.q,
         subtitle: preview.slice(0, 60) + (preview.length > 60 ? '…' : ''),
-        url: `/faq`,
+        url: `/faq/${f.id}`,
       });
     }
   }
