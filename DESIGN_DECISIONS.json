@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "created": "2026-11-30",
+  "slots": {
+    "typeface": {
+      "mode": "preset",
+      "basis": "擁有者 2026-11-15 明說偏好襯線",
+      "status": "preset",
+      "value": "襯線字型"
+    },
+    "palette": {
+      "mode": "preset",
+      "basis": "設計偏好與決策邏輯.md 一",
+      "status": "preset",
+      "value": "無彩色為主；輔助色同一畫面最多一處"
+    },
+    "contrast": {
+      "mode": "preset",
+      "basis": "介面通用原則.md 一.6；check_ui_scale.py",
+      "status": "preset",
+      "value": "文字對比至少 4.5:1，大字與焦點框至少 3:1；先算再選"
+    },
+    "scale": {
+      "mode": "preset",
+      "basis": "介面通用原則.md 一.3～一.7；check_ui_scale.py",
+      "status": "preset",
+      "value": "字級、間距、字重用有限階梯；數值只在樣式檔變數區定義"
+    },
+    "devices": {
+      "mode": "preset",
+      "basis": "介面通用原則.md 二.6；check_ui_scale.py U7／U8；check_viewports.py V1～V3",
+      "status": "preset",
+      "value": "各裝置尺寸都要能用：不鎖縮放、斷點不重疊、不橫向捲動、觸控目標至少 44px、手機輸入欄至少 16px；斷點數值由專案自訂"
+    },
+    "primary-action": {
+      "mode": "preset",
+      "basis": "介面通用原則.md 一.2",
+      "status": "preset",
+      "value": "每個畫面只有一個主要按鈕"
+    },
+    "motion": {
+      "mode": "preset",
+      "basis": "介面通用原則.md 二.1；check_ui_scale.py U1",
+      "status": "preset",
+      "value": "安靜；尊重系統的減少動態效果與慢速螢幕"
+    },
+    "copy": {
+      "mode": "preset",
+      "basis": "介面通用原則.md 三；check_ui_scale.py U2、U3",
+      "status": "preset",
+      "value": "第二人稱、結論先行、數字寫具體、不用催促語"
+    },
+    "data": {
+      "mode": "preset",
+      "basis": "設計偏好與決策邏輯.md 二.7",
+      "status": "preset",
+      "value": "預設收最少資料，可撤回，到期刪除"
+    },
+    "external": {
+      "mode": "preset",
+      "basis": "判斷邏輯.md 三",
+      "status": "preset",
+      "value": "外部資源只借做法；零 npm 專案不裝需連網或全域安裝的工具"
+    },
+    "iteration": {
+      "mode": "preset",
+      "basis": "設計偏好與決策邏輯.md 二.3",
+      "status": "preset",
+      "value": "一次改一處並記進執行紀錄；不做 A/B，用 4～5 人可用性測試找卡點"
+    },
+    "existing-style": {
+      "mode": "detect",
+      "basis": "設計偏好與決策邏輯.md 二.4：先剖析既有設計語言",
+      "status": "detected",
+      "value": "延續既有設計語言，先剖析：src/index.css"
+    },
+    "zero-npm": {
+      "mode": "detect",
+      "basis": "判斷邏輯.md 三",
+      "status": "detected",
+      "value": "有 package.json：可用 npm 依賴，仍先讀碼再裝"
+    },
+    "design-md": {
+      "mode": "detect",
+      "basis": "範本/設計說明範本.md",
+      "status": "detected",
+      "value": "尚無 DESIGN.md：用 範本/設計說明範本.md 建立"
+    },
+    "purpose": {
+      "mode": "owner",
+      "basis": "商業事實只由本人提供，不草擬",
+      "status": "answered",
+      "value": "A 給要去德國唸書、或剛到德國的你：選語校、辦簽證和入境手續時，照著步驟和過來人的評價做決定。",
+      "answered": "2026-11-30"
+    },
+    "brand-facts": {
+      "mode": "owner",
+      "basis": "品牌事實只由本人提供，留白不虛構",
+      "status": "answered",
+      "value": "A src/index.css 的 DS v4.1 Morandi token；使用者 2026-11-30 決定保留酒紅＋金雙輔助色（本專案例外於同畫面一個輔助色），文字用色須過對比",
+      "answered": "2026-11-30"
+    },
+    "real-assets": {
+      "mode": "owner",
+      "basis": "設計偏好與決策邏輯.md 二.2：用真實素材決定",
+      "status": "answered",
+      "value": "A 既有線上內容 src/data/*、src/assets/*",
+      "answered": "2026-11-30"
+    },
+    "cjk-font": {
+      "mode": "owner",
+      "basis": "低成本與授權優先；襯線偏好見 typeface",
+      "status": "answered",
+      "value": "B Noto Serif TC（SIL OFL 1.1，允許轉成網頁字型）；建置時依站上實際用字子集化並自架，不連 Google Fonts（GDPR、CSP）",
+      "answered": "2026-11-30"
+    },
+    "accent-color": {
+      "mode": "defer",
+      "basis": "設計偏好與決策邏輯.md 二.1、二.2",
+      "status": "deferred",
+      "condition": "預覽頁用真實素材並排比較，候選色號先算對比；由最終審核選定",
+      "final_review": true
+    },
+    "type-detail": {
+      "mode": "defer",
+      "basis": "設計偏好列為尚未表態",
+      "status": "deferred",
+      "condition": "第一版畫面出來後，由最終審核決定標題與內文是否都用襯線、字重與字距",
+      "final_review": true
+    }
+  },
+  "pulled": [
+    {
+      "subject": "x.com/i/status/2121060480714469728",
+      "todo": "觸發：下次改 sig 前端時，先 clone googlechrome/modern-web-guidance 讀 skill 檔、關遙測，只取內容放進 sig 專案說明；不用 npx 安裝"
+    }
+  ],
+  "lock": {
+    "date": "2026-11-30",
+    "hash": "e0da08277d2f8bfb"
+  },
+  "history": []
+}
