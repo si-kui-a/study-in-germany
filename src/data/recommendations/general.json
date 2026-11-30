@@ -72,5 +72,18 @@
     "tags": ["官方", "台灣", "領事"],
     "url": "https://www.roc-taiwan.org/de/",
     "updated_at": "2026-07"
+  },
+  {
+    "id": "tw-student-association-de-facebook",
+    "category": "general",
+    "title": "德國台灣同學會（Facebook 社團）",
+    "summary": "在德台灣學生的 Facebook 社團",
+    "points": [
+      "需登入 Facebook 瀏覽",
+      "成員分享的經驗請再對照官方來源"
+    ],
+    "tags": ["社群", "台灣", "Facebook"],
+    "url": "https://www.facebook.com/groups/178218261881/",
+    "updated_at": "2026-11"
   }
 ]
