@@ -57,7 +57,7 @@ const SUB_FILTERS_DISCUSSION: { key: SubFilter; label: string }[] = [
 ];
 
 export default function Board() {
-  const { user } = useAuth();
+  const { user, signInWithGoogle } = useAuth();
   const [searchParams] = useSearchParams();
   const { followingIds, loading: followingLoading } = useFollowingList(user?.id ?? null);
   const [listings, setListings] = useState<Listing[]>([]);
@@ -232,25 +232,21 @@ export default function Board() {
         </button>
         <button
           onClick={() => setViewMode('following')}
-          disabled={!user}
-          className={`px-4 py-2 text-sm font-medium border-b-2 transition-colors whitespace-nowrap disabled:opacity-50 disabled:cursor-not-allowed ${
+          className={`px-4 py-2 text-sm font-medium border-b-2 transition-colors whitespace-nowrap ${
             viewMode === 'following'
               ? 'border-brand-burgundy text-brand-burgundy'
               : 'border-transparent text-content-muted hover:text-content-secondary'
           }`}
-          title={!user ? '請先登入' : undefined}
         >
           追蹤動態
         </button>
         <button
           onClick={() => setViewMode('mine')}
-          disabled={!user}
-          className={`px-4 py-2 text-sm font-medium border-b-2 transition-colors whitespace-nowrap disabled:opacity-50 disabled:cursor-not-allowed ${
+          className={`px-4 py-2 text-sm font-medium border-b-2 transition-colors whitespace-nowrap ${
             viewMode === 'mine'
               ? 'border-brand-burgundy text-brand-burgundy'
               : 'border-transparent text-content-muted hover:text-content-secondary'
           }`}
-          title={!user ? '請先登入' : undefined}
         >
           我的
         </button>
@@ -341,8 +337,9 @@ export default function Board() {
           ) : !user ? (
             <EmptyState
               icon={<BoardIcon className="w-full h-full" />}
-              title="請先登入"
-              description="登入後即可查看你發表過的所有評價。"
+              title="這裡需要登入"
+              description="瀏覽全站不需要註冊；想留下或管理自己的評價時再登入即可。"
+              action={<GuestLoginButton onClick={signInWithGoogle} />}
             />
           ) : myReviews.length === 0 ? (
             <EmptyState
@@ -369,14 +366,16 @@ export default function Board() {
         ) : viewMode === 'following' && !user ? (
           <EmptyState
             icon={<BoardIcon className="w-full h-full" />}
-            title="請先登入"
-            description="登入後即可查看你追蹤的人最新發布的貼文。"
+            title="這裡需要登入"
+            description="瀏覽全站不需要註冊；想追蹤其他使用者時再登入即可。"
+            action={<GuestLoginButton onClick={signInWithGoogle} />}
           />
         ) : viewMode === 'mine' && !user ? (
           <EmptyState
             icon={<BoardIcon className="w-full h-full" />}
-            title="請先登入"
-            description="登入後即可管理你發布過的貼文。"
+            title="這裡需要登入"
+            description="瀏覽全站不需要註冊；想發文或管理自己的貼文時再登入即可。"
+            action={<GuestLoginButton onClick={signInWithGoogle} />}
           />
         ) : viewMode === 'following' && followingIds.length === 0 ? (
           <EmptyState
@@ -421,5 +420,14 @@ export default function Board() {
         onSubmitted={load}
       />
     </div>
+  );
+}
+
+/** Guests can browse everything; login is only offered where it is actually needed. */
+function GuestLoginButton({ onClick }: { onClick: () => unknown }) {
+  return (
+    <button type="button" onClick={() => onClick()} className="btn-ghost inline-flex text-xs">
+      Google 登入（選用）
+    </button>
   );
 }

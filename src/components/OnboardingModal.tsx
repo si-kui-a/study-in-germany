@@ -6,7 +6,6 @@ import {
   PERSONA_STAGE_LABELS,
   PERSONA_MODULE_MAP,
   markOnboardingCompleted,
-  markSkippedOnboardingBefore,
   setLocalPersonaStage,
 } from '../lib/onboarding';
 import type { PersonaStage } from '../lib/onboarding';
@@ -14,8 +13,6 @@ import type { PersonaStage } from '../lib/onboarding';
 interface Props {
   open: boolean;
   onClose: () => void;
-  /** Phase AX：僅在使用者「選定階段」完成導覽時觸發，略過導覽（skip）不觸發 */
-  onStageSelected?: () => void;
 }
 
 type Step = 'stage' | 'closing';
@@ -24,18 +21,16 @@ type Step = 'stage' | 'closing';
  * DS v4.2 · 新手導覽（精簡版）
  * Step 1 階段判斷 → Step 5 收尾，中間跳過期限/推播（功能本體未建）
  */
-export default function OnboardingModal({ open, onClose, onStageSelected }: Props) {
+export default function OnboardingModal({ open, onClose }: Props) {
   const { user } = useAuth();
   const navigate = useNavigate();
   const [step, setStep] = useState<Step>('stage');
   const [selectedStage, setSelectedStage] = useState<PersonaStage | null>(null);
 
-  /** Phase BA：略過導覽的統一出口——略過按鈕／ESC／背景點擊／關閉 X 皆走這裡，
-   * 一律寫入 has_skipped_onboarding_before 永久旗標（見 PAT-161）。與
-   * handleFinish（選定階段完成）路徑完全分開，不影響 AX 既有 Path A 邏輯 */
+  /** 略過導覽的統一出口（略過按鈕／ESC／背景點擊／關閉 X）。與選定階段一樣標記
+   * 完成；首頁只在首次造訪顯示導覽（2026-11-30 撤回 PAT-159/161 的每次提示） */
   const handleSkipClose = () => {
     markOnboardingCompleted();
-    markSkippedOnboardingBefore();
     onClose();
   };
 
@@ -73,16 +68,13 @@ export default function OnboardingModal({ open, onClose, onStageSelected }: Prop
     markOnboardingCompleted();
     onClose();
     if (selectedStage) {
-      onStageSelected?.();
       navigate(`/edu/${PERSONA_MODULE_MAP[selectedStage]}`);
     }
   };
 
   /**
    * Phase BT.b：「還不清楚，先看看適合的簽證」——視為 Path A 的一種
-   * （積極參與,非略過)：呼叫 markOnboardingCompleted（非
-   * markSkippedOnboardingBefore)+ onStageSelected（觸發既有
-   * PostOnboardingLoginPrompt 一次性提示,與選定階段完全同一組訊號),
+   * （積極參與,非略過)：呼叫 markOnboardingCompleted,
    * 但沒有對應的 PersonaStage 可設定,故不呼叫 setLocalPersonaStage／
    * 不寫入 profiles.persona_stage,直接導向簽證配對問卷（獨立元件,
    * 見 VisaMatcherQuiz.tsx),不經過既有「closing」步驟的階段確認畫面
@@ -92,7 +84,6 @@ export default function OnboardingModal({ open, onClose, onStageSelected }: Prop
   const handleStartQuiz = () => {
     markOnboardingCompleted();
     onClose();
-    onStageSelected?.();
     navigate('/edu/visa-matcher');
   };
 
