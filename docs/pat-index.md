@@ -159,7 +159,7 @@
 | PAT-158 | CORE_IMMUTABLE | schema.sql 校正唯一合法依據是 audit.sql 對正式 DB 的真實查詢結果，程式碼推論只能當線索不能當校正依據（起因：AV 用程式碼推論校正 user_id 外鍵，猜錯目標） |
 | PAT-159 | CORE_IMMUTABLE | 導覽完成後續彈窗須掛 App 根層級：OnboardingModal 完成時 navigate() 會卸載 Home，狀態需用 window CustomEvent 廣播而非 props/state 耦合 |
 | PAT-160 | CORE_IMMUTABLE | 多重觸發路徑功能規則：每條獨立使用者路徑須各自瀏覽器實測，程式碼審閱不可替代任一路徑的實機驗證（起因：略過導覽路徑未實測即宣稱不觸發） |
-| PAT-161 | CORE_IMMUTABLE | Phase BA 推翻 AX Path B「略過→永久不再彈」設計：每次造訪皆彈導覽視窗+登入同意提示，直到登入為止；Lily 三輪確認的產品方向調整，非工程失誤，與低摩擦原則有意張力 |
+| PAT-161 | CORE_IMMUTABLE | Phase BA 推翻 AX Path B「略過→永久不再彈」設計：每次造訪皆彈導覽視窗+登入同意提示，直到登入為止；Lily 三輪確認的產品方向調整，非工程失誤，與低摩擦原則有意張力。**2026-11-30 已撤回**：使用者同意改回「瀏覽免註冊、導覽只首次彈一次、無登入提示」（SEO 進站訪客優先），登入改在需要處以按鈕說明 |
 | PAT-162 | CORE_IMMUTABLE | 全站文案準則（Phase BB 建立）+ 判斷框架：「使用者」作內容標籤/第三方署名可留，取代「你」對讀者說話則違規；導覽短詞彙不套用散文結構要求 |
 | PAT-163 | CORE_IMMUTABLE | 貼文卡片共用元件（ListingCardBody，line-clamp+展開）+ fetchWithRetry 讀取重試工具（3 次/500ms→1000ms，需 `.retry(false)` 關閉 postgrest-js 內建重試避免疊加）；讀可重試、寫不可重試 |
 | PAT-164 | CORE_IMMUTABLE | user_submissions.status 4 值語意（approved≠終態，僅 rejected/archived 才從清單消失）；跨分類共用型別的分類專屬欄位優先選填擴充；篩選元件單選/複選依資料結構決定，非統一套用同一互動 |

@@ -1,12 +1,42 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+import type { Plugin } from 'vite'
+
+// GitHub Pages cannot send response headers, so CSP and referrer policy ship as
+// <meta> tags. Build-only: Vite's dev server injects inline scripts a strict CSP
+// would block. frame-ancestors is ignored inside <meta>, so it is not listed.
+const CSP = [
+  "default-src 'self'",
+  "script-src 'self' https://static.cloudflareinsights.com",
+  "style-src 'self' 'unsafe-inline'",
+  // Avatars come from Google; listing photos from Supabase Storage.
+  "img-src 'self' data: blob: https://*.supabase.co https://*.googleusercontent.com",
+  "connect-src 'self' https://*.supabase.co wss://*.supabase.co https://cloudflareinsights.com",
+  "font-src 'self'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+].join('; ')
+
+function securityMeta(): Plugin {
+  return {
+    name: 'security-meta',
+    apply: 'build',
+    transformIndexHtml() {
+      return [
+        { tag: 'meta', attrs: { 'http-equiv': 'Content-Security-Policy', content: CSP }, injectTo: 'head-prepend' },
+        { tag: 'meta', attrs: { name: 'referrer', content: 'strict-origin-when-cross-origin' }, injectTo: 'head-prepend' },
+      ]
+    },
+  }
+}
 
 // base './' 讓資產以相對路徑載入，配合 HashRouter 可直接部署於
 // GitHub Pages 子路徑（https://<user>.github.io/study-in-germany/）
 export default defineConfig({
   base: './',
-  plugins: [react(), tailwindcss()],
+  plugins: [react(), tailwindcss(), securityMeta()],
   define: {
     __APP_VERSION__: JSON.stringify(
       new Date().toISOString().slice(0, 10) + '-' +

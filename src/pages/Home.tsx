@@ -13,10 +13,9 @@ import HeroSection from '../components/HeroSection';
 import HotSchoolsCarousel from '../components/HotSchoolsCarousel';
 import HotBoardCarousel from '../components/HotBoardCarousel';
 import OnboardingModal from '../components/OnboardingModal';
-import { notifyOnboardingStageSelected } from '../components/PostOnboardingLoginPrompt';
-import { notifyOnboardingModalClosed } from '../components/SkipLoginConsentPrompt';
 import {
   getLocalPersonaStage, setLocalPersonaStage, PERSONA_STAGE_LABELS,
+  isOnboardingCompleted,
 } from '../lib/onboarding';
 import type { PersonaStage } from '../lib/onboarding';
 import { getNextStepSuggestion } from '../lib/nextStep';
@@ -144,13 +143,12 @@ export default function Home() {
     }
   }
 
-  // Phase BA：導覽視窗顯示與否改綁定登入狀態，不再綁定 onboarding_completed
-  // 旗標——未登入者每次造訪都顯示（推翻 AX 的「只在首次造訪跳一次」設計，
-  // 見 PAT-159）；等 authLoading 結束才判斷，避免已登入者在 session 判定
-  // 完成前短暫閃現導覽視窗
+  // 2026-11-30：撤回 Phase BA 的「未登入者每次造訪都顯示」（PAT-159），回到
+  // 只在首次造訪顯示一次——瀏覽免註冊，反覆彈窗會趕走搜尋進站的訪客。
+  // 等 authLoading 結束才判斷，避免已登入者在 session 判定完成前閃現視窗。
   useEffect(() => {
     if (!authLoading) {
-      setOnboardingOpen(!user);
+      setOnboardingOpen(!user && !isOnboardingCompleted());
     }
   }, [authLoading, user]);
 
@@ -274,11 +272,7 @@ export default function Home() {
 
       <OnboardingModal
         open={onboardingOpen}
-        onClose={() => {
-          setOnboardingOpen(false);
-          notifyOnboardingModalClosed();
-        }}
-        onStageSelected={notifyOnboardingStageSelected}
+        onClose={() => setOnboardingOpen(false)}
       />
     </div>
   );
