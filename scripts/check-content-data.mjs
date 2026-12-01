@@ -80,8 +80,30 @@ for (const [index, channel] of (support?.channels ?? []).entries()) {
   validUrl(channel.url, `support.json.channels[${index}].url`);
 }
 
+// Each FAQ question has its own page at /faq/<id>; ids are URLs, so keep them
+// unique, lowercase-ascii and stable (renaming one breaks shared links).
+const faqIds = new Set();
+const faqWithoutSources = [];
+for (const [index, item] of (parsed.get(join(dataRoot, 'faq.json')) ?? []).entries()) {
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.id ?? '')) errors.push(`faq.json[${index}].id 必須是小寫英數與連字號（作為 /faq/<id> 網址）`);
+  if (faqIds.has(item.id)) errors.push(`faq.json[${index}] ID 重複：${item.id}`);
+  faqIds.add(item.id);
+  requiredString(item.q, `faq.json[${index}].q`);
+  // Optional provenance: shown on the page and used as sitemap lastmod only when present.
+  if (item.updated_at !== undefined && !/^\d{4}-\d{2}(?:-\d{2})?$/.test(item.updated_at)) {
+    errors.push(`faq.json[${index}].updated_at 必須是 YYYY-MM 或 YYYY-MM-DD`);
+  }
+  for (const [i, s] of (item.sources ?? []).entries()) {
+    requiredString(s.name, `faq.json[${index}].sources[${i}].name`);
+    validUrl(s.url, `faq.json[${index}].sources[${i}].url`);
+  }
+  if (!item.sources?.length) faqWithoutSources.push(item.id);
+}
+
 if (errors.length) {
   console.error(`內容資料檢查失敗（${errors.length} 項）：\n- ${errors.join('\n- ')}`);
   process.exit(1);
 }
 console.log(`內容資料檢查通過：${schools.length} 所語校、${announcements.length} 則公告、${recommendationIds.size} 筆推薦。`);
+// Not a failure: the SEO plan's PR4 fills these in from official pages.
+if (faqWithoutSources.length) console.log(`常見問答缺官方來源（${faqWithoutSources.length} 題，待 PR4 補）：${faqWithoutSources.join('、')}`);

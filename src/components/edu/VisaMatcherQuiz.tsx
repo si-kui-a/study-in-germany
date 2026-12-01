@@ -47,10 +47,10 @@ export default function VisaMatcherQuiz() {
 
   const goToVisaSelector = () => {
     if (result.cardIds.length === 0) {
-      navigate('/edu/visa-selector');
+      navigate('/edu/visa-selector/');
       return;
     }
-    navigate(`/edu/visa-selector?recommend=${result.cardIds.join(',')}`);
+    navigate(`/edu/visa-selector/?recommend=${result.cardIds.join(',')}`);
   };
 
   const restart = () => {

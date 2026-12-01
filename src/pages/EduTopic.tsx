@@ -1,29 +1,12 @@
 import { Link, useParams } from 'react-router-dom';
 import { useEffect, useState } from 'react';
 import { EduTopicIcon } from '../assets/icons/edu';
-import { visaWorkflow } from '../data/edu/visa';
-import { arrivalWorkflow } from '../data/edu/arrival';
-import { renewalWorkflow } from '../data/edu/renewal';
-import { applicationWorkflow } from '../data/edu/application';
-import { scholarshipWorkflow } from '../data/edu/scholarship';
-import { policyWorkflow } from '../data/edu/policy';
-import { exitWorkflow } from '../data/edu/exit';
-import type { WorkflowTopic } from '../data/edu/workflow';
+import { EDU_TOPICS } from '../lib/eduTopics';
 import WorkflowTimeline from '../components/edu/WorkflowTimeline';
 import WorkflowCard from '../components/edu/WorkflowCard';
 import GuideResourceShortcuts from '../components/edu/GuideResourceShortcuts';
 import { useWorkflowProgressContext } from '../lib/WorkflowProgressContext';
 import { getStepStatus } from '../lib/workflowProgress';
-
-const TOPIC_MAP: Record<string, WorkflowTopic> = {
-  visa: visaWorkflow,
-  arrival: arrivalWorkflow,
-  renewal: renewalWorkflow,
-  application: applicationWorkflow,
-  scholarship: scholarshipWorkflow,
-  policy: policyWorkflow,
-  exit: exitWorkflow,
-};
 
 const OTHER_TOPICS = [
   { slug: 'visa', title: '簽證' },
@@ -42,7 +25,7 @@ const OTHER_TOPICS = [
  */
 export default function EduTopic() {
   const { slug } = useParams<{ slug: string }>();
-  const topic = slug ? TOPIC_MAP[slug] : null;
+  const topic = slug ? EDU_TOPICS[slug] : null;
   const [currentStep, setCurrentStep] = useState<number | undefined>(undefined);
   const { progress, toggleStep, clearStep } = useWorkflowProgressContext();
 
@@ -54,7 +37,7 @@ export default function EduTopic() {
     return (
       <div className="py-16 text-center text-content-secondary">
         找不到這個主題。
-        <Link to="/edu" className="ml-2">回赴德指南</Link>
+        <Link to="/edu/" className="ml-2">回赴德指南</Link>
       </div>
     );
   }
@@ -71,7 +54,7 @@ export default function EduTopic() {
     <div className="space-y-8">
       {/* Breadcrumb */}
       <div>
-        <Link to="/edu" className="text-xs no-underline">
+        <Link to="/edu/" className="text-xs no-underline">
           ← 回赴德指南
         </Link>
       </div>
@@ -146,7 +129,7 @@ export default function EduTopic() {
           {OTHER_TOPICS.filter((t) => t.slug !== slug).map((t) => (
             <Link
               key={t.slug}
-              to={`/edu/${t.slug}`}
+              to={`/edu/${t.slug}/`}
               className="text-xs px-3 py-1.5 rounded-lg border border-border-subtle
                          hover:border-brand-gold hover:text-brand-burgundy
                          no-underline transition-colors"

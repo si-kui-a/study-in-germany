@@ -18,7 +18,7 @@ export default function GuideResourceShortcuts({ guideSlug }: { guideSlug: strin
       <span className="text-xs text-content-muted shrink-0">資源捷徑：</span>
       {links.map((link) => {
         const meta = RECOMMENDATION_CATEGORIES.find((c) => c.key === link.category);
-        const to = `/recommendation/${link.category}${link.subboard ? `?sub=${link.subboard}` : ''}`;
+        const to = `/recommendation/${link.category}/${link.subboard ? `?sub=${link.subboard}` : ''}`;
         return (
           <Link
             key={`${link.category}-${link.subboard ?? ''}`}

@@ -58,31 +58,31 @@ const EDU_TOPICS_MAP: Record<string, WorkflowTopic> = {
  */
 const PORTAL_ITEMS = [
   {
-    to: '/schools', title: '語言學校', description: '查看語校資料、學生評價、學費資訊',
+    to: '/schools/', title: '語言學校', description: '查看語校資料、學生評價、學費資訊',
     Icon: IconBuildingArch,
   },
   {
-    to: '/edu', title: '赴德指南', description: '簽證、落地、延簽、獎學金、政策',
+    to: '/edu/', title: '赴德指南', description: '簽證、落地、延簽、獎學金、政策',
     Icon: IconNotebook,
   },
   {
-    to: '/recommendation', title: '資源', description: '德國好物、方案、優惠',
+    to: '/recommendation/', title: '資源', description: '德國好物、方案、優惠',
     Icon: IconStar,
   },
   {
-    to: '/faq', title: '常見問答', description: '簽證、健保、限制提領帳戶、生活疑問',
+    to: '/faq/', title: '常見問答', description: '簽證、健保、限制提領帳戶、生活疑問',
     Icon: IconMessageQuestion,
   },
   {
-    to: '/board', title: '佈告欄', description: '租房、二手交易、台灣社群連結',
+    to: '/board/', title: '佈告欄', description: '租房、二手交易、台灣社群連結',
     Icon: IconSpeakerphone,
   },
   {
-    to: '/board?view=mine&sub=posts', title: '我的資料', description: '管理自己的評價與貼文',
+    to: '/board/?view=mine&sub=posts', title: '我的資料', description: '管理自己的評價與貼文',
     Icon: IconUserCircle,
   },
   {
-    to: '/pretrip-challenge', title: '行前生存挑戰',
+    to: '/pretrip-challenge/', title: '行前生存挑戰',
     description: '行前互動小遊戲',
     Icon: IconDeviceGamepad2,
   },
@@ -200,7 +200,7 @@ export default function Home() {
 
       {nudge && (
         <Link
-          to={`/edu/${nudge.moduleSlug}`}
+          to={`/edu/${nudge.moduleSlug}/`}
           className="block card bg-brand-gold-soft border-brand-gold/30
                      hover:border-brand-gold transition-colors no-underline"
         >
@@ -253,7 +253,7 @@ export default function Home() {
       <section>
         <div className="flex items-baseline justify-between mb-4">
           <h2 className="text-lg font-medium">熱門語校</h2>
-          <Link to="/schools" className="text-xs no-underline">
+          <Link to="/schools/" className="text-xs no-underline">
             全部語校 →
           </Link>
         </div>

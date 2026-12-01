@@ -35,7 +35,7 @@ export default function HotSchoolsCarousel() {
       {hot.map((s) => (
         <Link
           key={s.id}
-          to={`/schools/${s.id}`}
+          to={`/schools/${s.id}/`}
           className="group snap-start no-underline shrink-0
                      basis-[80%] sm:basis-[45%] lg:basis-[23%]
                      card-interactive p-0 overflow-hidden"

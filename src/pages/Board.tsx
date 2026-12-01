@@ -82,7 +82,7 @@ export default function Board() {
   );
 
   // Phase AJ：新增 2 個深連結入口（Header「我的貼文」、Home Portal「我的資料」）後，
-  // 若使用者已在 /board 上又點另一個 ?view= 深連結，HashRouter 不會重新掛載此元件，
+  // 若使用者已在 /board 上又點另一個 ?view= 深連結，React Router 不會重新掛載此元件，
   // 上面的 useState 初始值只在首次掛載時生效——故另加 effect 讓後續的 query 變化也能生效
   // Phase AK：一併支援 sub 參數（?view=mine&sub=reviews|posts），見 PAT-130
   useEffect(() => {
@@ -350,7 +350,7 @@ export default function Board() {
               title="尚未發表評價"
               description="於語校詳情頁留下你的第一則心得。"
               action={
-                <Link to="/schools" className="btn-ghost no-underline inline-flex text-xs">
+                <Link to="/schools/" className="btn-ghost no-underline inline-flex text-xs">
                   去看看學校列表
                 </Link>
               }

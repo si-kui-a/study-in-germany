@@ -37,7 +37,7 @@ export default function Support() {
       </section>
 
       <p className="text-xs text-content-muted leading-relaxed">
-        資源庫裡部分項目未來可能是聯盟連結，規則見 <Link to="/disclosure">合作揭露</Link>。
+        資源庫裡部分項目未來可能是聯盟連結，規則見 <Link to="/disclosure/">合作揭露</Link>。
       </p>
 
       <div className="grid grid-cols-2 gap-3 pt-4 text-center">

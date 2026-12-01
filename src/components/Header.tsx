@@ -68,8 +68,8 @@ export default function Header() {
           </Link>
 
           <nav className="hidden sm:flex items-center gap-1">
-            <NavLink to="/faq" className={navClass}>常見問答</NavLink>
-            <NavLink to="/board" className={navClass}>佈告欄</NavLink>
+            <NavLink to="/faq/" className={navClass}>常見問答</NavLink>
+            <NavLink to="/board/" className={navClass}>佈告欄</NavLink>
 
             {/* Phase AY：「探索」dropdown（資源 + 語校 + 作戰手冊 收合，PAT-159）
                 原本「資源」dropdown 標籤（PAT-141）與 Phase AW 把「加油站」
@@ -82,9 +82,9 @@ export default function Header() {
               <div className="absolute right-0 top-full pt-1 hidden group-hover:block group-focus-within:block z-50">
                 <div className="min-w-[10rem] rounded-lg border border-border-subtle
                                 bg-surface-card shadow-lg p-1.5">
-                  <NavLink to="/recommendation" className={dropdownLinkClass}>資源</NavLink>
-                  <NavLink to="/schools" className={dropdownLinkClass}>語校</NavLink>
-                  <NavLink to="/edu" className={dropdownLinkClass}>赴德指南</NavLink>
+                  <NavLink to="/recommendation/" className={dropdownLinkClass}>資源</NavLink>
+                  <NavLink to="/schools/" className={dropdownLinkClass}>語校</NavLink>
+                  <NavLink to="/edu/" className={dropdownLinkClass}>赴德指南</NavLink>
                 </div>
               </div>
             </div>
@@ -98,8 +98,8 @@ export default function Header() {
               <div className="absolute right-0 top-full pt-1 hidden group-hover:block group-focus-within:block z-50">
                 <div className="min-w-[10rem] rounded-lg border border-border-subtle
                                 bg-surface-card shadow-lg p-1.5">
-                  <NavLink to="/privacy" className={dropdownLinkClass}>隱私政策</NavLink>
-                  <NavLink to="/support" className={dropdownLinkClass}>支持本站</NavLink>
+                  <NavLink to="/privacy/" className={dropdownLinkClass}>隱私政策</NavLink>
+                  <NavLink to="/support/" className={dropdownLinkClass}>支持本站</NavLink>
                 </div>
               </div>
             </div>
@@ -113,8 +113,8 @@ export default function Header() {
                 <div className="absolute right-0 top-full pt-1 hidden group-hover:block group-focus-within:block z-50">
                   <div className="min-w-[10rem] rounded-lg border border-border-subtle
                                   bg-surface-card shadow-lg p-1.5">
-                    <NavLink to="/board?view=mine&sub=posts" className={dropdownLinkClass}>我的貼文</NavLink>
-                    <NavLink to="/my-profile" className={dropdownLinkClass}>編輯個人資料</NavLink>
+                    <NavLink to="/board/?view=mine&sub=posts" className={dropdownLinkClass}>我的貼文</NavLink>
+                    <NavLink to="/my-profile/" className={dropdownLinkClass}>編輯個人資料</NavLink>
                   </div>
                 </div>
               </div>
@@ -199,14 +199,14 @@ export default function Header() {
                           shadow-lg z-50">
             <nav className="flex flex-col p-4 gap-1">
               <NavLink
-                to="/board"
+                to="/board/"
                 className="px-3 py-2.5 rounded-lg hover:bg-surface-hover
                            text-content-primary no-underline"
               >
                 佈告欄
               </NavLink>
               <NavLink
-                to="/faq"
+                to="/faq/"
                 className="px-3 py-2.5 rounded-lg hover:bg-surface-hover
                            text-content-primary no-underline"
               >
@@ -217,21 +217,21 @@ export default function Header() {
 
               {/* Phase AY：「探索」分組（資源 + 語校 + 作戰手冊 收合，PAT-159） */}
               <NavLink
-                to="/recommendation"
+                to="/recommendation/"
                 className="px-3 py-2.5 rounded-lg hover:bg-surface-hover
                            text-content-primary no-underline"
               >
                 資源
               </NavLink>
               <NavLink
-                to="/schools"
+                to="/schools/"
                 className="px-3 py-2.5 rounded-lg hover:bg-surface-hover
                            text-content-primary no-underline"
               >
                 語校
               </NavLink>
               <NavLink
-                to="/edu"
+                to="/edu/"
                 className="px-3 py-2.5 rounded-lg hover:bg-surface-hover
                            text-content-primary no-underline"
               >
@@ -241,14 +241,14 @@ export default function Header() {
               <div className="my-2 border-t border-border-subtle" />
 
               <NavLink
-                to="/privacy"
+                to="/privacy/"
                 className="px-3 py-2.5 rounded-lg hover:bg-surface-hover
                            text-content-secondary text-sm no-underline"
               >
                 隱私政策
               </NavLink>
               <NavLink
-                to="/support"
+                to="/support/"
                 className="px-3 py-2.5 rounded-lg hover:bg-surface-hover
                            text-content-secondary text-sm no-underline"
               >
@@ -259,14 +259,14 @@ export default function Header() {
                 <>
                   <div className="my-2 border-t border-border-subtle" />
                   <NavLink
-                    to="/board?view=mine&sub=posts"
+                    to="/board/?view=mine&sub=posts"
                     className="px-3 py-2.5 rounded-lg hover:bg-surface-hover
                                text-content-secondary text-sm no-underline"
                   >
                     我的貼文
                   </NavLink>
                   <NavLink
-                    to="/my-profile"
+                    to="/my-profile/"
                     className="px-3 py-2.5 rounded-lg hover:bg-surface-hover
                                text-content-secondary text-sm no-underline"
                   >

@@ -49,7 +49,7 @@ export default function HotBoardCarousel() {
         return (
           <Link
             key={l.id}
-            to="/board"
+            to="/board/"
             className={`group snap-start no-underline shrink-0
                        basis-[80%] sm:basis-[45%] lg:basis-[23%]
                        card-interactive p-0 overflow-hidden

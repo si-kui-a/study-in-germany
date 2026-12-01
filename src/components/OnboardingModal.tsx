@@ -68,7 +68,7 @@ export default function OnboardingModal({ open, onClose }: Props) {
     markOnboardingCompleted();
     onClose();
     if (selectedStage) {
-      navigate(`/edu/${PERSONA_MODULE_MAP[selectedStage]}`);
+      navigate(`/edu/${PERSONA_MODULE_MAP[selectedStage]}/`);
     }
   };
 
@@ -84,7 +84,7 @@ export default function OnboardingModal({ open, onClose }: Props) {
   const handleStartQuiz = () => {
     markOnboardingCompleted();
     onClose();
-    navigate('/edu/visa-matcher');
+    navigate('/edu/visa-matcher/');
   };
 
   return (

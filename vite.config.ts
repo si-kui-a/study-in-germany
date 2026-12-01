@@ -2,6 +2,7 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import type { Plugin } from 'vite'
+import { BASE_PATH } from './site.config.mjs'
 
 // GitHub Pages cannot send response headers, so CSP and referrer policy ship as
 // <meta> tags. Build-only: Vite's dev server injects inline scripts a strict CSP
@@ -32,10 +33,10 @@ function securityMeta(): Plugin {
   }
 }
 
-// base './' 讓資產以相對路徑載入，配合 HashRouter 可直接部署於
-// GitHub Pages 子路徑（https://<user>.github.io/study-in-germany/）
+// Absolute base (from site.config.mjs) because BrowserRouter serves nested paths
+// such as /faq/<id>/, where a relative './' asset path would break.
 export default defineConfig({
-  base: './',
+  base: BASE_PATH,
   plugins: [react(), tailwindcss(), securityMeta()],
   define: {
     __APP_VERSION__: JSON.stringify(

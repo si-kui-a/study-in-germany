@@ -47,7 +47,7 @@ export default function ReviewList({ reviews, onDeleted, showSchoolLink }: Props
         還沒有評價。第一個留下心得吧。
         <p className="text-xs text-content-muted mt-2">
           或
-          <Link to="/schools" className="text-brand-burgundy mx-1">
+          <Link to="/schools/" className="text-brand-burgundy mx-1">
             查看其他學校的評價
           </Link>
           參考看看
@@ -75,7 +75,7 @@ export default function ReviewList({ reviews, onDeleted, showSchoolLink }: Props
         <div key={r.id} className="card">
           {showSchoolLink && (
             <Link
-              to={`/schools/${r.school_id}`}
+              to={`/schools/${r.school_id}/`}
               className="text-xs font-medium text-brand-burgundy mb-2 inline-block"
             >
               {schoolName(r.school_id)} →

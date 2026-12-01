@@ -221,7 +221,7 @@ export default function MyProfile() {
             type="button"
             onClick={() => {
               resetOnboarding();
-              window.location.href = `${window.location.origin}${window.location.pathname}#/`;
+              window.location.href = import.meta.env.BASE_URL;
             }}
             className="shrink-0 px-4 py-2 rounded-lg border border-brand-burgundy
                        text-sm font-medium text-brand-burgundy
@@ -507,7 +507,7 @@ export default function MyProfile() {
 
             setTimeout(async () => {
               await signOut();
-              window.location.href = `${window.location.origin}${window.location.pathname}#/`;
+              window.location.href = import.meta.env.BASE_URL;
             }, 1500);
           }}
           className="text-sm px-4 py-2 rounded-lg border border-state-danger
@@ -520,7 +520,7 @@ export default function MyProfile() {
       <div className="card">
         <div className="flex items-center justify-between">
           <h2 className="text-lg font-semibold text-content-primary">追蹤動態</h2>
-          <Link to="/board?view=following" className="text-sm text-brand-burgundy">
+          <Link to="/board/?view=following" className="text-sm text-brand-burgundy">
             查看全部 →
           </Link>
         </div>
