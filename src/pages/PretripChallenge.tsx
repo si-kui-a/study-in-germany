@@ -77,6 +77,8 @@ export default function PretripChallenge() {
       </header>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        {/* sr-only h2 keeps the outline h1 > h2 > h3 without changing the look */}
+        <h2 className="sr-only">工具清單</h2>
         {PRETRIP_TOOLS.map((tool) => (
           <div key={tool.id} className="card space-y-2">
             <div className="flex items-start justify-between gap-3">

@@ -79,7 +79,7 @@ export default function Edu() {
             >
               {t.slug === recommendedSlug && (
                 <span className="absolute top-1.5 right-1.5 sm:top-2 sm:right-2 z-10
-                                 text-[10px] leading-none px-1.5 py-1 rounded
+                                 text-xs leading-none px-1.5 py-1 rounded
                                  bg-brand-gold text-white font-medium">
                   為你推薦
                 </span>

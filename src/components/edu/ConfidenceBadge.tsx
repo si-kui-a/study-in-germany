@@ -23,7 +23,7 @@ export const CONFIDENCE_ICON: Record<Confidence, string> = {
 export function ConfidenceBadge({ confidence }: { confidence: Confidence }) {
   return (
     <span
-      className={`inline-flex items-center gap-1 text-[11px] font-medium px-1.5 py-0.5
+      className={`inline-flex items-center gap-1 text-xs font-medium px-1.5 py-0.5
                   rounded border shrink-0 ${CONFIDENCE_STYLE[confidence]}`}
     >
       <span aria-hidden>{CONFIDENCE_ICON[confidence]}</span>
@@ -35,7 +35,7 @@ export function ConfidenceBadge({ confidence }: { confidence: Confidence }) {
 export function SummaryConfidenceBadge({ confidence }: { confidence: Confidence }) {
   return (
     <span
-      className={`inline-flex items-center gap-0.5 text-[10px] font-medium px-1 py-0.5
+      className={`inline-flex items-center gap-0.5 text-xs font-medium px-1 py-0.5
                   rounded border shrink-0 whitespace-nowrap ${CONFIDENCE_STYLE[confidence]}`}
     >
       <span aria-hidden>{CONFIDENCE_ICON[confidence]}</span>

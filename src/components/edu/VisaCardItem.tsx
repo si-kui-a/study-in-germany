@@ -108,13 +108,13 @@ export default function VisaCardItem({
             {card.title}
           </span>
           {recommended && (
-            <span className="shrink-0 text-[10px] px-1.5 py-0.5 rounded
+            <span className="shrink-0 text-xs px-1.5 py-0.5 rounded
                              bg-brand-gold text-white font-medium">
               推薦
             </span>
           )}
           {card.notUpdatedThisRound && (
-            <span className="shrink-0 text-[10px] px-1.5 py-0.5 rounded
+            <span className="shrink-0 text-xs px-1.5 py-0.5 rounded
                              bg-surface-hover text-content-muted">
               本次未更新
             </span>
