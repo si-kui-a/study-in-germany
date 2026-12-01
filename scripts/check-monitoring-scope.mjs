@@ -1,7 +1,9 @@
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
-const configPath = fileURLToPath(new URL('../config/source-monitoring.json', import.meta.url));
+// Override exists for tests that feed a deliberately broken config.
+const configPath = process.env.SOURCE_MONITORING_CONFIG
+  ?? fileURLToPath(new URL('../config/source-monitoring.json', import.meta.url));
 const config = JSON.parse(await readFile(configPath, 'utf8'));
 const errors = [];
 const allowedActions = new Set([
@@ -43,6 +45,30 @@ for (const [index, authority] of (config.authorities ?? []).entries()) {
   if (!['primary', 'regional_primary', 'supporting'].includes(authority.tier)) errors.push(`${label}.tier 無效`);
   if (!Array.isArray(authority.topics) || !authority.topics.length) errors.push(`${label}.topics 不可為空`);
   for (const topic of authority.topics ?? []) if (!included.has(topic)) errors.push(`${label} 使用未納入主題 ${topic}`);
+}
+
+const ids = new Set();
+for (const [index, source] of (config.sources ?? []).entries()) {
+  const label = `sources[${index}]`;
+  if (!source.id || ids.has(source.id)) errors.push(`${label}.id 缺少或重複`);
+  ids.add(source.id);
+  let host = '';
+  try {
+    host = new URL(source.url).hostname;
+  } catch {
+    errors.push(`${label}.url 格式錯誤`);
+  }
+  const authority = (config.authorities ?? []).find((a) => host === a.domain || host.endsWith(`.${a.domain}`));
+  if (!authority) errors.push(`${label} 網域 ${host} 未登錄於 authorities`);
+  else if (!authority.topics.includes(source.topic)) errors.push(`${label} 主題 ${source.topic} 不在該網域可監測主題內`);
+  if (!config.automation_levels?.[source.level]) errors.push(`${label}.level 無效`);
+  try {
+    if (new RegExp(`${source.pattern}|`).exec('').length !== 2) errors.push(`${label}.pattern 必須剛好一個擷取群組`);
+  } catch {
+    errors.push(`${label}.pattern 不是合法正規表示式`);
+  }
+  if (typeof source.expected !== 'string' || !source.expected) errors.push(`${label}.expected 必須是人工核對過的值`);
+  if (!Array.isArray(source.used_in) || !source.used_in.length) errors.push(`${label}.used_in 必須指出引用處`);
 }
 
 if (errors.length) {

@@ -61,7 +61,7 @@
   },
   "authorities": [
     { "domain": "auswaertiges-amt.de", "tier": "primary", "topics": ["visa_residence"] },
-    { "domain": "taipei.diplo.de", "tier": "primary", "topics": ["visa_residence"] },
+    { "domain": "taipei.diplo.de", "tier": "primary", "topics": ["visa_residence", "proof_of_funds_and_official_fees"] },
     { "domain": "make-it-in-germany.com", "tier": "primary", "topics": ["visa_residence", "admission_requirements"] },
     { "domain": "daad.de", "tier": "primary", "topics": ["admission_requirements", "scholarship_deadlines"] },
     { "domain": "www2.daad.de", "tier": "primary", "topics": ["scholarship_deadlines"] },
@@ -69,6 +69,56 @@
     { "domain": "bundesgesundheitsministerium.de", "tier": "primary", "topics": ["health_insurance"] },
     { "domain": "gesetze-im-internet.de", "tier": "primary", "topics": ["visa_residence", "health_insurance"] },
     { "domain": "service.berlin.de", "tier": "regional_primary", "topics": ["visa_residence", "official_links"] },
-    { "domain": "stadt.muenchen.de", "tier": "regional_primary", "topics": ["visa_residence", "official_links"] }
+    { "domain": "stadt.muenchen.de", "tier": "regional_primary", "topics": ["visa_residence", "official_links"] },
+    { "domain": "rundfunkbeitrag.de", "tier": "primary", "topics": ["proof_of_funds_and_official_fees"] },
+    { "domain": "minijob-zentrale.de", "tier": "primary", "topics": ["visa_residence"] },
+    { "domain": "boca.gov.tw", "tier": "primary", "topics": ["official_links"] }
+  ],
+  "sources": [
+    {
+      "id": "sperrkonto-amount",
+      "url": "https://taipei.diplo.de/tw-zh-tw/service/visa-einreise/2453292-2453292",
+      "topic": "proof_of_funds_and_official_fees",
+      "level": "L2",
+      "pattern": "限制提領帳戶\\(Sperrkonto\\) ，存款金額至少 ([\\d,.]+) 歐元",
+      "expected": "11904",
+      "used_in": ["faq:blocked-account-before-applying"]
+    },
+    {
+      "id": "rundfunkbeitrag-monthly",
+      "url": "https://www.rundfunkbeitrag.de/",
+      "topic": "proof_of_funds_and_official_fees",
+      "level": "L2",
+      "pattern": "monatlich ein Rundfunkbeitrag von ([\\d,.]+) €",
+      "expected": "18,36",
+      "used_in": ["faq:broadcasting-fee"]
+    },
+    {
+      "id": "minijob-monthly-limit",
+      "url": "https://www.minijob-zentrale.de/DE/die-minijobs/minijob-mit-verdienstgrenze",
+      "topic": "visa_residence",
+      "level": "L2",
+      "pattern": "nicht mehr als ([\\d\\s.,]+) Euro verdienen",
+      "expected": "603",
+      "used_in": ["faq:part-time-work"]
+    },
+    {
+      "id": "student-work-days",
+      "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html",
+      "topic": "visa_residence",
+      "level": "L2",
+      "pattern": "bis zu (\\d+) Arbeitstage im Jahr",
+      "expected": "140",
+      "used_in": ["faq:part-time-work"]
+    },
+    {
+      "id": "boca-germany-level",
+      "url": "https://www.boca.gov.tw/sp-trwa-list-1.html",
+      "topic": "official_links",
+      "level": "L2",
+      "pattern": "德國 Germany 德國 Germany (第[一二三四]級：\\S+)",
+      "expected": "第一級：灰色提醒",
+      "used_in": ["faq:safety"]
+    }
   ]
 }

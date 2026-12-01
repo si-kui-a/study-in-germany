@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 
 // Site-wide sans-serif (owner, 2026-12-01; reverts the S1 serif subset #92).
@@ -23,7 +24,8 @@ describe('sans-serif font', () => {
   });
 
   it('uses no serif class or serif font variable anywhere in src', () => {
-    const src = new URL('src/', root).pathname.replace(/^\/([A-Za-z]:)/, '$1');
+    // fileURLToPath, not .pathname: pathname stays percent-encoded, so a CJK checkout path never exists.
+    const src = fileURLToPath(new URL('src/', root));
     const hits = sources(src).filter((f) => /\bfont-serif\b|--font-serif/.test(readFileSync(f, 'utf8')));
     expect(hits).toEqual([]);
   });

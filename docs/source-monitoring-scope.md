@@ -49,3 +49,13 @@
 ## 新增來源
 
 每個新來源必須先在設定檔登錄網域、權威等級與可監測主題。新增主題時也必須同步定義風險等級、允許動作、異常門檻與人工審核責任；否則 CI 會拒絕設定。
+
+## 監看值（第一階段已上線）
+
+`config/source-monitoring.json` 的 `sources` 列出每個被網站引用的官方數值：來源網址、一個擷取群組的比對文字、人工核對過的 `expected` 值，以及引用處 `used_in`。`content-health.yml` 每週一由 `scripts/monitor-sources.mjs` 擷取比對（非 AI）：
+
+- 值改變：立即列入維護 Issue，附舊值、新值與原文上下文；網站內容與 `expected` 一起經 PR 人工核對後才改。
+- 找不到比對文字或擷取失敗：累計到 `fetch_policy.consecutive_failures_before_issue` 次才列入（計數存在 Actions cache）。
+- 會擋機器人的網站（例如 make-it-in-germany.com 的 Radware 驗證頁）不列入監看，依禁止繞過驗證的規則改由人工複查。
+
+本機試跑：`npm run check:sources`（會實際連線各官方網站）。
