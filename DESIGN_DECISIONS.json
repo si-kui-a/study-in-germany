@@ -4,9 +4,9 @@
   "slots": {
     "typeface": {
       "mode": "preset",
-      "basis": "擁有者 2026-11-15 明說偏好襯線",
+      "basis": "擁有者 2026-12-01 明說本站改非襯線，撤回 S1；通用偏好仍為襯線",
       "status": "preset",
-      "value": "襯線字型"
+      "value": "非襯線字型（本站例外）"
     },
     "palette": {
       "mode": "preset",
@@ -111,8 +111,8 @@
       "mode": "owner",
       "basis": "低成本與授權優先；襯線偏好見 typeface",
       "status": "answered",
-      "value": "B Noto Serif TC（SIL OFL 1.1，允許轉成網頁字型）；建置時依站上實際用字子集化並自架，不連 Google Fonts（GDPR、CSP）",
-      "answered": "2026-11-30"
+      "value": "系統無襯線字型堆疊（Inter、Noto Sans TC、system-ui）；不自架、不連 Google Fonts",
+      "answered": "2026-12-01"
     },
     "accent-color": {
       "mode": "defer",
@@ -136,8 +136,13 @@
     }
   ],
   "lock": {
-    "date": "2026-11-30",
-    "hash": "e0da08277d2f8bfb"
+    "date": "2026-12-01",
+    "hash": "b6888104c699fa10"
   },
-  "history": []
+  "history": [
+    {
+      "date": "2026-12-01",
+      "reason": "2026-12-01 擁有者決定本站改回非襯線（撤回 S1 #92）"
+    }
+  ]
 }
