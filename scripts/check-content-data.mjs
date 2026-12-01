@@ -106,4 +106,4 @@ if (errors.length) {
 }
 console.log(`內容資料檢查通過：${schools.length} 所語校、${announcements.length} 則公告、${recommendationIds.size} 筆推薦。`);
 // Not a failure: the SEO plan's PR4 fills these in from official pages.
-if (faqWithoutSources.length) console.log(`常見問答缺官方來源（${faqWithoutSources.length} 題，待 PR4 補）：${faqWithoutSources.join('、')}`);
+if (faqWithoutSources.length) console.log(`常見問答缺官方來源（${faqWithoutSources.length} 題，找到官方原文前不顯示來源、也不更新 updated_at）：${faqWithoutSources.join('、')}`);

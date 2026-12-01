@@ -21,16 +21,37 @@ jobs:
       - run: npm ci
       - name: Validate content structure
         run: npm run check:data
+      # `shell: bash` turns on pipefail; the default `bash -e` let `| tee` hide every failure,
+      # so the outcomes below were always success and no issue was ever opened.
       - name: Check review deadlines
         id: freshness
         continue-on-error: true
+        shell: bash
         run: node scripts/check-content-freshness.mjs --strict 2>&1 | tee content-health.txt
       - name: Check external links
         id: links
         continue-on-error: true
+        shell: bash
         run: node scripts/check-external-links.mjs --strict 2>&1 | tee -a content-health.txt
+      # Failure counters survive between runs so one flaky fetch does not open an issue
+      # (fetch_policy.consecutive_failures_before_issue).
+      - uses: actions/cache/restore@5a3ec84eff668545956fd18022155c47e93e2684 # v4
+        with:
+          path: .cache/source-monitor-state.json
+          key: source-monitor-${{ github.run_id }}
+          restore-keys: source-monitor-
+      - name: Check official source values
+        id: sources
+        continue-on-error: true
+        shell: bash
+        run: node scripts/monitor-sources.mjs 2>&1 | tee -a content-health.txt
+      - uses: actions/cache/save@5a3ec84eff668545956fd18022155c47e93e2684 # v4
+        if: always()
+        with:
+          path: .cache/source-monitor-state.json
+          key: source-monitor-${{ github.run_id }}
       - name: Create or update maintenance issue
-        if: steps.freshness.outcome == 'failure' || steps.links.outcome == 'failure'
+        if: steps.freshness.outcome == 'failure' || steps.links.outcome == 'failure' || steps.sources.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -43,5 +64,5 @@ jobs:
             gh issue create --title "$TITLE" --body "排程檢查發現以下內容需要人工核對官方來源：\n\n\`\`\`\n${BODY}\n\`\`\`"
           fi
       - name: Fail after issue is recorded
-        if: steps.freshness.outcome == 'failure' || steps.links.outcome == 'failure'
+        if: steps.freshness.outcome == 'failure' || steps.links.outcome == 'failure' || steps.sources.outcome == 'failure'
         run: exit 1
