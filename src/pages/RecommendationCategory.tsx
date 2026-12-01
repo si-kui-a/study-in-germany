@@ -206,6 +206,8 @@ export default function RecommendationCategory() {
         </div>
       ) : (
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        {/* sr-only h2 keeps the outline h1 > h2 > h3 without changing the look */}
+        <h2 className="sr-only">平台清單</h2>
         {visibleItems.map((item) => (
           <div key={item.id} className="card space-y-2">
             <div className="flex items-start justify-between gap-3">
