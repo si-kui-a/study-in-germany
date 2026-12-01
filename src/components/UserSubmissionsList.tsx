@@ -16,9 +16,9 @@ interface SubmitterProfile {
 
 /** 空狀態次要引導連結（依提交類型給對應的相關頁面，非強迫貢獻） */
 const EMPTY_STATE_SECONDARY_LINK: Record<SubmissionType, { to: string; label: string } | null> = {
-  school_edit: { to: '/schools', label: '看看其他學校' },
-  new_school: { to: '/schools', label: '看看其他學校' },
-  new_recommendation: { to: '/recommendation', label: '看看資源其他分類' },
+  school_edit: { to: '/schools/', label: '看看其他學校' },
+  new_school: { to: '/schools/', label: '看看其他學校' },
+  new_recommendation: { to: '/recommendation/', label: '看看資源其他分類' },
   general_feedback: null,
 };
 

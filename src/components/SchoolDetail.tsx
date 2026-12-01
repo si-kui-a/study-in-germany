@@ -72,7 +72,7 @@ export default function SchoolDetail() {
     return (
       <div className="py-16 text-center text-content-secondary">
         找不到這所語校。
-        <Link to="/schools" className="ml-2">回列表</Link>
+        <Link to="/schools/" className="ml-2">回列表</Link>
       </div>
     );
   }
@@ -103,7 +103,7 @@ export default function SchoolDetail() {
       {/* Banner 區塊 · 城市 SVG 全寬大版 */}
       <section className="relative">
         <Link
-          to="/schools"
+          to="/schools/"
           className="absolute top-4 left-4 z-10 text-xs
                      text-content-secondary hover:text-content-primary
                      bg-surface-card/85 backdrop-blur-sm

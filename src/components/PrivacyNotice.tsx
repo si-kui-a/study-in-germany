@@ -31,7 +31,7 @@ export default function PrivacyNotice({ checked, onChange, variant }: Props) {
       <span>
         {MESSAGE[variant]}
         我已閱讀並同意
-        <Link to="/privacy" target="_blank" className="mx-1 underline">
+        <Link to="/privacy/" target="_blank" className="mx-1 underline">
           隱私政策
         </Link>
         。

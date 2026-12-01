@@ -1,6 +1,6 @@
 import { spawnSync } from 'node:child_process';
 
-// 本站只使用 HashRouter SPA，沒有 React Router RSC、server action 或 action endpoint。
+// 本站是 BrowserRouter SPA（建置時預渲染成靜態 HTML），沒有 React Router RSC、server action 或 action endpoint。
 // 這一則 RSC-only 公告目前沒有不受影響的 7.x 版本；精確允許 advisory ID，
 // 任何其他 high/critical 公告仍會讓品質檢查失敗。
 const acceptedAdvisories = new Set([1124282]);
@@ -29,7 +29,7 @@ for (const vulnerability of Object.values(report.vulnerabilities ?? {})) {
   }
 }
 
-if (accepted.length) console.warn(`已評估且限縮接受（HashRouter SPA 不使用 RSC）：\n- ${[...new Set(accepted)].join('\n- ')}`);
+if (accepted.length) console.warn(`已評估且限縮接受（SPA 不使用 RSC）：\n- ${[...new Set(accepted)].join('\n- ')}`);
 if (unaccepted.length) {
   console.error(`發現未接受的正式環境 high/critical 公告：\n- ${[...new Set(unaccepted)].join('\n- ')}`);
   process.exit(1);

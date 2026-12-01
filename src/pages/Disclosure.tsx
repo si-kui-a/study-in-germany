@@ -28,7 +28,7 @@ export default function Disclosure() {
       </section>
 
       <p className="text-xs text-content-muted">
-        想支持本站，見 <Link to="/support">支持本站</Link>。
+        想支持本站，見 <Link to="/support/">支持本站</Link>。
       </p>
     </div>
   );

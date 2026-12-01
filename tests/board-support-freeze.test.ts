@@ -54,7 +54,7 @@ describe('PR2: board demotion, support, disclosure, freeze', () => {
 
   it('disclosure page is routed and linked from the footer', () => {
     expect(read('src/App.tsx')).toMatch(/path="\/disclosure" element=\{<Disclosure \/>\}/);
-    expect(read('src/components/Footer.tsx')).toMatch(/to="\/disclosure"/);
+    expect(read('src/components/Footer.tsx')).toMatch(/to="\/disclosure\/"/);
   });
 
   it('affiliate links are labelled and marked rel=sponsored', () => {
@@ -75,11 +75,12 @@ describe('PR2: board demotion, support, disclosure, freeze', () => {
   it('header names the board 佈告欄 and lists it after FAQ', () => {
     const header = read('src/components/Header.tsx');
     expect(header).not.toMatch(/>\s*討論區\s*</);
-    expect(header.indexOf('to="/faq"')).toBeLessThan(header.indexOf('to="/board"'));
+    expect(header.indexOf('to="/faq/"')).toBeGreaterThan(-1);
+    expect(header.indexOf('to="/faq/"')).toBeLessThan(header.indexOf('to="/board/"'));
   });
 
   it('resource hub links the disclosure page', () => {
-    expect(read('src/pages/Recommendation.tsx')).toMatch(/<Link to="\/disclosure">/);
+    expect(read('src/pages/Recommendation.tsx')).toMatch(/<Link to="\/disclosure\/">/);
   });
 
   it('disclosure count and community links come from the resource data', () => {

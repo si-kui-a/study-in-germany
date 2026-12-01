@@ -3,7 +3,7 @@ import faqData from '../data/faq.json';
 import announcementsData from '../data/announcements.json';
 import type { School } from './types';
 import type { FaqEntry } from './faq';
-import { faqSearchableText, faqPreviewText } from './faq';
+import { faqPath, faqSearchableText, faqPreviewText } from './faq';
 import { visaWorkflow } from '../data/edu/visa';
 import { arrivalWorkflow } from '../data/edu/arrival';
 import { renewalWorkflow } from '../data/edu/renewal';
@@ -52,22 +52,21 @@ export function searchAll(query: string): SearchHit[] {
         id: s.id,
         title: s.name_zh,
         subtitle: `${s.city} · ${s.level}`,
-        url: `/schools/${s.id}`,
+        url: `/schools/${s.id}/`,
       });
     }
   }
 
-  for (let i = 0; i < (faqData as FaqEntry[]).length; i++) {
-    const f = (faqData as FaqEntry[])[i];
+  for (const f of faqData as FaqEntry[]) {
     const hay = `${f.q} ${faqSearchableText(f)}`.toLowerCase();
     if (hay.includes(q)) {
       const preview = faqPreviewText(f);
       hits.push({
         kind: 'faq',
-        id: String(i),
+        id: f.id,
         title: f.q,
         subtitle: preview.slice(0, 60) + (preview.length > 60 ? '…' : ''),
-        url: `/faq`,
+        url: faqPath(f),
       });
     }
   }
@@ -98,7 +97,7 @@ export function searchAll(query: string): SearchHit[] {
         id: w.slug,
         title: `${w.title} · ${w.subtitle}`,
         subtitle: w.description.slice(0, 80) + '…',
-        url: `/edu/${w.slug}`,
+        url: `/edu/${w.slug}/`,
       });
     }
 
@@ -128,7 +127,7 @@ export function searchAll(query: string): SearchHit[] {
           id: `${w.slug}-${s.step}`,
           title: `${w.title} STEP ${s.step} · ${s.title_zh}`,
           subtitle: snippet.slice(0, 80) + (snippet.length > 80 ? '…' : ''),
-          url: `/edu/${w.slug}#step-${s.step}`,
+          url: `/edu/${w.slug}/#step-${s.step}`,
         });
       }
     }
