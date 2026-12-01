@@ -33,7 +33,7 @@ export default function Recommendation() {
         </p>
         <p className="text-xs text-content-muted mt-2 max-w-2xl leading-relaxed">
           標「聯盟連結」的項目，透過連結申辦本站可能獲得回饋，不影響你的費用與收錄標準。
-          <Link to="/disclosure">合作揭露</Link>
+          <Link to="/disclosure/">合作揭露</Link>
         </p>
       </div>
 
@@ -41,7 +41,7 @@ export default function Recommendation() {
         {RECOMMENDATION_CATEGORIES.map((c) => (
           <Link
             key={c.key}
-            to={`/recommendation/${c.key}`}
+            to={`/recommendation/${c.key}/`}
             className="flex items-center gap-3 p-3 rounded-lg border border-border-subtle
                        bg-surface-card hover:border-border-strong transition-all duration-150
                        no-underline

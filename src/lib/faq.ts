@@ -11,6 +11,27 @@ export interface FaqEntry {
   summary?: string;
   points?: string[];
   detail?: string;
+  /** Last date the answer was checked against its sources ('YYYY-MM' or 'YYYY-MM-DD'). Shown only when present. */
+  updated_at?: string;
+  /** Official sources for the answer. Shown only when present; never invented. */
+  sources?: { name: string; url: string }[];
+}
+
+/**
+ * A question gets its own indexable page (/faq/<id>/) only when the answer is
+ * long enough to stand alone; shorter ones would be thin pages, so they live
+ * only as anchors on /faq/. Measured on the full text including `detail`
+ * (2026-12-01: short answers are 61–79 chars, long ones 640–740).
+ */
+export const FAQ_PAGE_MIN_CHARS = 300;
+
+export function faqHasOwnPage(f: FaqEntry): boolean {
+  return faqSearchableText(f).length >= FAQ_PAGE_MIN_CHARS;
+}
+
+/** The one place that decides where a question links to. */
+export function faqPath(f: FaqEntry): string {
+  return faqHasOwnPage(f) ? `/faq/${f.id}/` : `/faq/#${f.id}`;
 }
 
 /** 供搜尋索引/預覽使用的可搜尋文字，兩種格式皆適用 */

@@ -69,7 +69,7 @@ export default function Edu() {
           {TOPICS.map((t) => (
             <Link
               key={t.slug}
-              to={`/edu/${t.slug}`}
+              to={`/edu/${t.slug}/`}
               className={`relative flex items-center gap-3 p-3 rounded-lg border border-border-subtle
                          bg-surface-card hover:border-border-strong transition-all duration-150
                          no-underline
@@ -101,11 +101,15 @@ export default function Edu() {
             </Link>
           ))}
         </div>
+        {/* Crawlable entry for the quiz; otherwise only reachable via navigate() (check-seo orphan). */}
+        <p className="mt-4 text-sm text-content-secondary">
+          不確定該辦哪種簽證？先做<Link to="/edu/visa-matcher/">簽證快速配對</Link>，比對自身條件與各類簽證的要求。
+        </p>
       </section>
 
       <div className="pt-4 text-center">
         <Link
-          to="/recommendation"
+          to="/recommendation/"
           className="text-sm text-brand-burgundy hover:text-brand-burgundy-hover"
         >
           需要更多實用工具與推薦？前往資源 →
@@ -127,7 +131,7 @@ export default function Edu() {
         <p className="text-sm text-content-secondary leading-relaxed">
           內容以官方公開資料為基礎，仍持續補充中。
           若你走過某段流程有實用細節，請於
-          <Link to="/board" className="mx-1">討論區</Link>
+          <Link to="/board/" className="mx-1">討論區</Link>
           留言分享，或直接開 GitHub issue。
         </p>
       </section>

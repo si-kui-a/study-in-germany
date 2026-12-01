@@ -350,7 +350,7 @@ export default function Board() {
               title="尚未發表評價"
               description="於語校詳情頁留下你的第一則心得。"
               action={
-                <Link to="/schools" className="btn-ghost no-underline inline-flex text-xs">
+                <Link to="/schools/" className="btn-ghost no-underline inline-flex text-xs">
                   去看看學校列表
                 </Link>
               }

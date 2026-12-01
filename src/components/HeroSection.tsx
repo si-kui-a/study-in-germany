@@ -41,10 +41,10 @@ export default function HeroSection() {
           瀏覽內容無需登入，登入僅用於評價、留言與發文等寫入功能，並確保問責。
         </p>
         <div className="pt-2 flex flex-wrap justify-center gap-3">
-          <Link to="/schools" className="btn-primary no-underline">
+          <Link to="/schools/" className="btn-primary no-underline">
             瀏覽語校評價
           </Link>
-          <Link to="/edu" className="btn-ghost no-underline">
+          <Link to="/edu/" className="btn-ghost no-underline">
             看赴德指南
           </Link>
         </div>

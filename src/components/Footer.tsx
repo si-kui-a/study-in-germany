@@ -11,9 +11,9 @@ export default function Footer() {
           </span>
         </p>
         <nav className="flex gap-4">
-          <Link to="/privacy">隱私政策</Link>
-          <Link to="/disclosure">合作揭露</Link>
-          <Link to="/support">支持本站</Link>
+          <Link to="/privacy/">隱私政策</Link>
+          <Link to="/disclosure/">合作揭露</Link>
+          <Link to="/support/">支持本站</Link>
           <a
             href="https://github.com/si-kui-a/study-in-germany"
             target="_blank"

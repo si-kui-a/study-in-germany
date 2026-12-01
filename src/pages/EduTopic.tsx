@@ -37,7 +37,7 @@ export default function EduTopic() {
     return (
       <div className="py-16 text-center text-content-secondary">
         找不到這個主題。
-        <Link to="/edu" className="ml-2">回赴德指南</Link>
+        <Link to="/edu/" className="ml-2">回赴德指南</Link>
       </div>
     );
   }
@@ -54,7 +54,7 @@ export default function EduTopic() {
     <div className="space-y-8">
       {/* Breadcrumb */}
       <div>
-        <Link to="/edu" className="text-xs no-underline">
+        <Link to="/edu/" className="text-xs no-underline">
           ← 回赴德指南
         </Link>
       </div>
@@ -129,7 +129,7 @@ export default function EduTopic() {
           {OTHER_TOPICS.filter((t) => t.slug !== slug).map((t) => (
             <Link
               key={t.slug}
-              to={`/edu/${t.slug}`}
+              to={`/edu/${t.slug}/`}
               className="text-xs px-3 py-1.5 rounded-lg border border-border-subtle
                          hover:border-brand-gold hover:text-brand-burgundy
                          no-underline transition-colors"

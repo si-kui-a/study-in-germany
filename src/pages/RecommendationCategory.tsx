@@ -85,7 +85,7 @@ export default function RecommendationCategory() {
     return (
       <div className="py-16 text-center text-content-secondary">
         找不到這個分類。
-        <Link to="/recommendation" className="ml-2">回資源</Link>
+        <Link to="/recommendation/" className="ml-2">回資源</Link>
       </div>
     );
   }
@@ -93,7 +93,7 @@ export default function RecommendationCategory() {
   return (
     <div className="space-y-6">
       <div>
-        <Link to="/recommendation" className="text-xs no-underline">
+        <Link to="/recommendation/" className="text-xs no-underline">
           ← 回資源
         </Link>
       </div>
@@ -212,7 +212,7 @@ export default function RecommendationCategory() {
               <h3 className="text-sm font-semibold text-content-primary leading-snug">
                 {item.title}
                 {item.affiliate && (
-                  <Link to="/disclosure" className="ml-2 text-xs font-normal text-content-muted">
+                  <Link to="/disclosure/" className="ml-2 text-xs font-normal text-content-muted">
                     聯盟連結
                   </Link>
                 )}
@@ -290,7 +290,7 @@ export default function RecommendationCategory() {
           {RECOMMENDATION_CATEGORIES.filter((c) => c.key !== slug).map((c) => (
             <Link
               key={c.key}
-              to={`/recommendation/${c.key}`}
+              to={`/recommendation/${c.key}/`}
               className="inline-flex items-center gap-1.5 text-xs px-3 py-1.5 rounded-lg border border-border-subtle
                          hover:border-brand-gold hover:text-brand-burgundy
                          no-underline transition-colors"

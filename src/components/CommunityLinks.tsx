@@ -29,7 +29,7 @@ export default function CommunityLinks() {
         ))}
       </ul>
       <p className="text-xs text-content-muted">
-        知道其他活躍的台灣社群？到 <Link to="/recommendation/general">資源 · 通用</Link> 推薦給我們。
+        知道其他活躍的台灣社群？到 <Link to="/recommendation/general/">資源 · 通用</Link> 推薦給我們。
       </p>
     </section>
   );

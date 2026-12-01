@@ -8,7 +8,7 @@ export default function Faq() {
         <h1 className="text-2xl font-semibold">常見問答</h1>
         <p className="text-sm text-content-secondary mt-1 max-w-2xl">
           留德新手最常先問的問題。深入的簽證、落地、申請、獎學金流程請至
-          {' '}<Link to="/edu">赴德指南</Link>。
+          {' '}<Link to="/edu/">赴德指南</Link>。
         </p>
       </div>
       <FAQ />
@@ -31,7 +31,7 @@ export default function Faq() {
           ].map((t) => (
             <Link
               key={t.slug}
-              to={`/edu/${t.slug}`}
+              to={`/edu/${t.slug}/`}
               className="text-xs px-3 py-1.5 rounded-lg border border-border-subtle
                          hover:border-brand-gold hover:text-brand-burgundy
                          no-underline transition-colors"

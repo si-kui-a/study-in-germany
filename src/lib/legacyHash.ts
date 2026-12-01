@@ -5,5 +5,11 @@
  */
 export function legacyHashTarget(base: string, hash: string): string | null {
   if (!hash.startsWith('#/')) return null;
-  return base.replace(/\/$/, '') + hash.slice(1);
+  // Land on the canonical trailing-slash form (/faq/), not /faq.
+  const target = hash.slice(1);
+  const cut = target.search(/[?#]/);
+  const path = cut < 0 ? target : target.slice(0, cut);
+  const rest = cut < 0 ? '' : target.slice(cut);
+  const slashed = path.endsWith('/') ? path : `${path}/`;
+  return base.replace(/\/$/, '') + slashed + rest;
 }

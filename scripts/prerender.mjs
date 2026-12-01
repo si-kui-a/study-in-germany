@@ -71,7 +71,7 @@ if (failures.length) {
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${routes.map((r) => `  <url><loc>${esc(pageUrl(r.path))}</loc></url>`).join('\n')}
+${routes.map((r) => `  <url><loc>${esc(pageUrl(r.path))}</loc>${r.lastmod ? `<lastmod>${esc(r.lastmod)}</lastmod>` : ''}</url>`).join('\n')}
 </urlset>
 `;
 writeFileSync(join(dist, 'sitemap.xml'), sitemap);
