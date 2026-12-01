@@ -120,6 +120,7 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
       <button
         onClick={() => setOpen(!open)}
         aria-expanded={open}
+        aria-controls={`step-${step.step}-detail`}
         className="w-full flex items-center justify-between pt-2 border-t border-border-subtle
                    text-sm text-brand-burgundy hover:text-brand-burgundy-hover
                    transition-colors"
@@ -128,9 +129,10 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
         <span aria-hidden className={`transition-transform ${open ? 'rotate-180' : ''}`}>▾</span>
       </button>
 
-      {/* Accordion content */}
-      {open && (
-        <div className="pt-3 space-y-4">
+      {/* Accordion content: always in the DOM (hidden while collapsed) so the
+          prerendered HTML carries documents, mistakes and official sources for
+          crawlers and AI answer engines; only visibility toggles. */}
+      <div id={`step-${step.step}-detail`} hidden={!open} className="pt-3 space-y-4">
           {/* 準備文件 */}
           {step.detail.documents.length > 0 && (
             <section>
@@ -211,8 +213,7 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
               )}
             </section>
           )}
-        </div>
-      )}
+      </div>
     </article>
   );
 }

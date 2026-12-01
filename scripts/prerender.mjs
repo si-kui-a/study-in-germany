@@ -41,6 +41,19 @@ for (const marker of ['<div id="root"></div>', '<title>', '<meta name="descripti
 writeFileSync(join(dist, '404.html'), template);
 
 const routes = routeMeta(SITE_URL);
+// BreadcrumbList from the URL hierarchy: every ancestor path that is itself a
+// prerendered route becomes a crumb (/edu/visa -> 首頁 > 赴德指南 > 簽證).
+// The "｜section" suffix in a child's name is dropped; the parent crumb already says it.
+const nameOf = new Map(routes.map((r) => [r.path, r.name.split('｜')[0]]));
+function breadcrumbLd(path) {
+  const segs = path.split('/').filter(Boolean);
+  const trail = ['/', ...segs.map((_, i) => `/${segs.slice(0, i + 1).join('/')}`)].filter((p) => nameOf.has(p));
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: trail.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: nameOf.get(p), item: pageUrl(p) })),
+  };
+}
 const failures = [];
 for (const r of routes) {
   const body = render(r.path, BASE_PATH);
@@ -52,6 +65,7 @@ for (const r of routes) {
     `<link rel="canonical" href="${esc(pageUrl(r.path))}" />`,
     `<meta property="og:url" content="${esc(pageUrl(r.path))}" />`,
     r.jsonLd ? `<script type="application/ld+json">${jsonLd(r.jsonLd)}</script>` : '',
+    r.path === '/' ? '' : `<script type="application/ld+json">${jsonLd(breadcrumbLd(r.path))}</script>`,
   ].filter(Boolean).join('\n    ');
   const html = template
     .replace('<div id="root"></div>', `<div id="root">${body}</div>`)

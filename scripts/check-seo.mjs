@@ -15,6 +15,14 @@ import { BASE_PATH, SITE_URL } from '../site.config.mjs';
 const dist = process.argv[2] ?? fileURLToPath(new URL('../dist/', import.meta.url));
 // Below this many visible characters a page is effectively empty without JS (m17).
 const MIN_TEXT_CHARS = 80;
+// Google shows about 40-50 full-width characters of a zh snippet; under 35 it says too little to earn the click.
+const MIN_DESCRIPTION_CHARS = 35;
+// Guide topics are YMYL (visa, money, residence): the static HTML must carry the official sources,
+// not only after a click (WorkflowCard once rendered them only when expanded).
+const YMYL_PREFIX = '/edu/';
+const YMYL_EXEMPT = new Set(['/edu/', '/edu/visa-selector/', '/edu/visa-matcher/']);
+// Hosts linked from the site chrome (footer repo link) on every page; they are not a source.
+const SOURCE_LINK = /<a\b[^>]*\bhref="https?:\/\/(?!(?:si-kui-a\.github\.io|github\.com)[/"])[^"]+"/;
 // Every indexed page must be reachable from the home page within this many clicks.
 const MAX_CLICK_DEPTH = 3;
 const ASSET_EXT = /\.(?:js|mjs|css|png|jpe?g|gif|svg|webp|avif|ico|woff2?|ttf|txt|xml|json|pdf|webmanifest)$/i;
@@ -83,6 +91,7 @@ for (const file of walkHtml(dist)) {
   if (titles.length !== 1 || !titles[0]) fail(`${where}：<title> 應恰好一個且非空（目前 ${titles.length} 個）`);
   const description = decode(html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? '').trim();
   if (!description) fail(`${where}：缺 meta description`);
+  else if ([...description].length < MIN_DESCRIPTION_CHARS) fail(`${where}：meta description 只有 ${[...description].length} 字（門檻 ${MIN_DESCRIPTION_CHARS}）`);
   const canonical = decode(html.match(/<link rel="canonical" href="([^"]*)"/)?.[1] ?? '');
   if (canonical !== url) fail(`${where}：canonical 應為 ${url}，實際為 ${canonical || '（無）'}`);
   const ogUrl = decode(html.match(/<meta property="og:url" content="([^"]*)"/)?.[1] ?? '');
@@ -95,8 +104,18 @@ for (const file of walkHtml(dist)) {
   if (h1 !== 1) fail(`${where}：<h1> 應恰好一個（目前 ${h1} 個）`);
   const textLen = visibleText(body).length;
   if (textLen < MIN_TEXT_CHARS) fail(`${where}：不跑 JS 時正文只有 ${textLen} 字（門檻 ${MIN_TEXT_CHARS}）`);
+  const ldTypes = [];
   for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
-    try { JSON.parse(m[1]); } catch { fail(`${where}：JSON-LD 不是合法 JSON`); }
+    try { ldTypes.push(JSON.parse(m[1])['@type']); } catch { fail(`${where}：JSON-LD 不是合法 JSON`); }
+  }
+  if (sitePath !== '/' && !ldTypes.includes('BreadcrumbList')) fail(`${where}：缺 BreadcrumbList 結構化資料`);
+  if (sitePath.startsWith(YMYL_PREFIX) && !YMYL_EXEMPT.has(sitePath)
+      && !SOURCE_LINK.test(body)) {
+    fail(`${where}：指南頁不跑 JS 時沒有任何官方／外部來源連結`);
+  }
+  // A school page must lead on to the visa flow (the next step after picking a school), not end there.
+  if (/^\/schools\/[^/]+\/$/.test(sitePath) && !/href="[^"]*\/edu\/visa-selector\/"/.test(body)) {
+    fail(`${where}：語校頁沒有連到下一步（簽證選擇）`);
   }
 
   const links = new Set();
@@ -113,6 +132,14 @@ for (const file of walkHtml(dist)) {
 
 for (const loc of locs) {
   if (!pages.has(sitePathOfUrl(loc))) fail(`sitemap 列了不存在的頁面（404）：${loc}`);
+}
+
+// ---- llms.txt: AI crawlers follow these links verbatim, so they must hit a page without a redirect ----
+const llms = existsSync(join(dist, 'llms.txt')) ? read(join(dist, 'llms.txt')) : '';
+for (const [, url] of llms.matchAll(/\]\((https?:\/\/[^)\s]+)\)/g)) {
+  if (!url.startsWith(SITE_URL)) continue;
+  if (!url.endsWith('/')) fail(`llms.txt 連結沒有結尾斜線（會被 301 轉址）：${url}`);
+  else if (!pages.has(sitePathOfUrl(url))) fail(`llms.txt 連結指向不存在的頁面：${url}`);
 }
 
 // ---- duplicates across pages ----

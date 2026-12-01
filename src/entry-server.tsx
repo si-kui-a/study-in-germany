@@ -21,6 +21,8 @@ import schools from './data/schools.json';
 
 export interface RouteMeta {
   path: string;
+  /** Short page name used as the BreadcrumbList item name (prerender.mjs). */
+  name: string;
   title: string;
   description: string;
   jsonLd?: Record<string, unknown>;
@@ -42,37 +44,47 @@ function faqQuestion(q: string, answer: string) {
 
 export function routeMeta(siteUrl: string): RouteMeta[] {
   const page = (path: string, title: string, description: string, jsonLd?: Record<string, unknown>, lastmod?: string) =>
-    ({ path, title: `${title} | ${SITE_NAME}`, description, jsonLd, lastmod });
+    ({ path, name: title, title: `${title} | ${SITE_NAME}`, description, jsonLd, lastmod });
   const faqPages = FAQ_ENTRIES.filter(faqHasOwnPage);
   const topicDate = (t: (typeof EDU_TOPICS)[string]) => newest(t.steps.map((s) => s.updated_at));
+  // Descriptions are built from the page's own data (step titles, item names, counts) so they stay
+  // specific and above check-seo's minimum length without hand-written filler.
+  const topicDescription = (t: (typeof EDU_TOPICS)[string]) =>
+    clip(`${t.description} 共 ${t.steps.length} 步：${t.steps.map((s) => s.title_zh).join('、')}。`);
+  const categoryDescription = (c: (typeof RECOMMENDATION_CATEGORIES)[number]) => {
+    const items = DATA_MAP[c.key];
+    return clip(`${c.title}：${c.subtitle}。共 ${items.length} 項，例如 ${items.slice(0, 3).map((r) => r.title).join('、')}；每項標示最後核對月份。`);
+  };
+  const cityCount = new Set(schools.map((s) => s.city)).size;
 
   return [
     {
       path: '/',
+      name: '首頁',
       title: `${SITE_NAME} | Study in Germany`,
-      description: '留德華：德國語言學校評價、赴德指南（簽證、落地、延簽）、留學資源與常見問答。',
+      description: `留德華：${schools.length} 所德國語言學校評價、赴德指南（簽證、限制提領帳戶、落地、延簽、離境）、留學資源與常見問答，給台灣留德學生的繁體中文整理。`,
       jsonLd: { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: siteUrl, inLanguage: 'zh-Hant' },
     },
-    page('/schools', '德國語言學校評價', `${schools.length} 所德國語言學校，含城市、等級、住宿與使用者六維評分。`, undefined,
+    page('/schools', '德國語言學校評價', `${schools.length} 所德國語言學校、分布 ${cityCount} 個城市，列出城市、課程等級、住宿與使用者六維評分，每校標示資料更新月份。`, undefined,
       newest(schools.map((s) => s.updated_at))),
-    page('/board', '佈告欄', '在德租房、二手交易，以及台灣社群與官方窗口連結。'),
-    page('/faq', '常見問答', '留德常見問題：簽證、限制提領帳戶、保險、打工與生活安全。', {
+    page('/board', '佈告欄', '在德國二手交易、租房（出租／求租）與生活討論的佈告欄；貼文到期自動下架，並整理駐德國台北代表處與台灣、華人社群連結。'),
+    page('/faq', '常見問答', `${FAQ_ENTRIES.length} 題留德常見問題：學生簽證、限制提領帳戶、保險、打工時數與生活安全，每題附官方來源。`, {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
       mainEntity: FAQ_ENTRIES.map((f) => faqQuestion(f.q, faqAnswerText(f))),
     }, newest(FAQ_ENTRIES.map((f) => f.updated_at))),
-    page('/edu', '赴德指南', '簽證、落地、延簽、學程申請、獎學金、政策與離境，分步驟整理的赴德流程。', undefined,
+    page('/edu', '赴德指南', `${Object.keys(EDU_TOPICS).length} 個主題的赴德流程：簽證、落地、延簽、學程申請、獎學金、政策與離境，每步列出文件、辦理流程、常見錯誤與官方來源。`, undefined,
       newest(Object.values(EDU_TOPICS).map(topicDate))),
-    page('/edu/visa-selector', VISA_SELECTOR_TITLE, '依問答挑選適合的德國簽證類型。'),
-    page('/edu/visa-matcher', '簽證快速配對', '比對自身條件與德國各類簽證的要求。'),
-    page('/recommendation', '留德資源', '金融、交通、電信、找房等留德資源，每項標示最後核對月份。', undefined,
+    page('/edu/visa-selector', VISA_SELECTOR_TITLE, '用比較卡並列德國各類簽證的適用對象、財力要求信心分級與常見錯誤，挑出適合自己申請的簽證類型。'),
+    page('/edu/visa-matcher', '簽證快速配對', '回答赴德目的等幾個問題（工作、已獲大學入學許可、純學語言、依親、打工度假、Au-Pair 等），快速篩出可能適用的德國簽證類型。'),
+    page('/recommendation', '留德資源', `${ALL_RECOMMENDATIONS.length} 項留德資源，分金融、交通、電信、找房與獎學金等類別，每項標示最後核對月份與是否為聯盟連結。`, undefined,
       newest(ALL_RECOMMENDATIONS.map((r) => r.updated_at))),
-    page('/pretrip-challenge', '行前生存挑戰', '出發前檢查自己是否準備好在德國生活。'),
-    page('/privacy', '隱私政策', '留德華蒐集哪些資料、如何使用與刪除。'),
-    page('/support', '支持本站', '留德華免費、不放廣告；可用的支持方式。'),
-    page('/disclosure', '合作揭露', '留德華資源庫的聯盟連結規則與目前筆數。'),
+    page('/pretrip-challenge', '行前生存挑戰', '出發去德國前的行前生存挑戰：用「留德生存牌局」情境模擬，檢查自己是否準備好在德國生活，免登入即可玩。'),
+    page('/privacy', '隱私政策', '留德華的隱私政策：Google 登入時經 Supabase 取得哪些資料、蒐集哪些類別與用途，以及怎麼申請查詢與刪除。'),
+    page('/support', '支持本站', '留德華免費、免註冊即可瀏覽、不放廣告；說明主機網域與資料核對等營運成本由站長自付，以及目前的支持方式。'),
+    page('/disclosure', '合作揭露', '留德華資源庫的聯盟連結規則：合作連結如何標示、收錄與排序只看實用不因回饋增減、每項標示最後核對月份，且不放廣告。'),
     ...schools.map((s) =>
-      page(`/schools/${s.id}`, `${s.name_zh}（${s.city}）`, clip(`${s.name_zh}（${s.name_de}），位於${s.city}。${s.note ?? ''}`), {
+      page(`/schools/${s.id}`, `${s.name_zh}（${s.city}）`, clip(`${s.name_zh}（${s.name_de}），位於${s.city}，課程等級 ${s.level}。${s.note ?? ''}`), {
         '@context': 'https://schema.org',
         '@type': 'EducationalOrganization',
         name: s.name_de,
@@ -82,9 +94,9 @@ export function routeMeta(siteUrl: string): RouteMeta[] {
       }, s.updated_at),
     ),
     ...Object.entries(EDU_TOPICS).map(([slug, t]) =>
-      page(`/edu/${slug}`, `${t.title}｜赴德指南`, clip(t.description), undefined, topicDate(t))),
+      page(`/edu/${slug}`, `${t.title}｜赴德指南`, topicDescription(t), undefined, topicDate(t))),
     ...RECOMMENDATION_CATEGORIES.filter((c) => DATA_MAP[c.key]).map((c) =>
-      page(`/recommendation/${c.key}`, `${c.title}｜留德資源`, c.subtitle, undefined,
+      page(`/recommendation/${c.key}`, `${c.title}｜留德資源`, categoryDescription(c), undefined,
         newest(DATA_MAP[c.key].map((r) => r.updated_at))),
     ),
     // Only answers long enough to stand alone get a page (faqHasOwnPage); the rest stay on /faq/.

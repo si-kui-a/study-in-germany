@@ -77,6 +77,8 @@ export default function SchoolDetail() {
     );
   }
 
+  const sameCity = list.filter((s) => s.city_key === school.city_key && s.id !== school.id).slice(0, 8);
+
   const avgOverall =
     reviews.length > 0
       ? Math.round(
@@ -210,6 +212,28 @@ export default function SchoolDetail() {
           </a>
         )}
       </div>
+
+      {/* Next steps: same-city alternatives and the visa flow, so a school page is not a dead end
+          (also gives crawlers a path between schools in one city). */}
+      <nav aria-label="延伸閱讀" className="pt-3 border-t border-border-subtle space-y-2 text-sm">
+        {sameCity.length > 0 && (
+          <div>
+            <h2 className="text-xs font-medium text-content-muted mb-1">{school.city}的其他語校</h2>
+            <ul className="flex flex-wrap gap-x-4 gap-y-1">
+              {sameCity.map((s) => (
+                <li key={s.id}><Link to={`/schools/${s.id}/`}>{s.name_zh}</Link></li>
+              ))}
+            </ul>
+          </div>
+        )}
+        <div>
+          <h2 className="text-xs font-medium text-content-muted mb-1">選好語校之後</h2>
+          <ul className="flex flex-wrap gap-x-4 gap-y-1">
+            <li><Link to="/edu/visa-selector/">挑選簽證類型</Link></li>
+            <li><Link to="/edu/visa/">簽證申請步驟</Link></li>
+          </ul>
+        </div>
+      </nav>
 
       <section className="space-y-3">
         <h2 className="text-lg font-medium">學員評價</h2>
