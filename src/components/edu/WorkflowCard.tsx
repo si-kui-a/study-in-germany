@@ -33,9 +33,9 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
           <div className="text-xs font-medium text-content-muted uppercase tracking-wider mb-1">
             STEP {String(step.step).padStart(2, '0')}
           </div>
-          <h3 className="text-lg font-semibold text-content-primary leading-tight">
+          <h2 className="text-lg font-semibold text-content-primary leading-tight">
             {step.title_zh}
-          </h3>
+          </h2>
           {step.title_de && (
             <div className="text-sm text-content-secondary mt-0.5 italic">
               {step.title_de}
@@ -134,7 +134,7 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
           {/* 準備文件 */}
           {step.detail.documents.length > 0 && (
             <section>
-              <h4 className="text-sm font-semibold text-content-primary mb-2">準備文件</h4>
+              <h3 className="text-sm font-semibold text-content-primary mb-2">準備文件</h3>
               <ul className="space-y-1 pl-4 list-disc text-sm text-content-secondary">
                 {step.detail.documents.map((d, i) => (
                   <li key={i}>{d}</li>
@@ -146,7 +146,7 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
           {/* 辦理流程 */}
           {step.detail.procedure.length > 0 && (
             <section>
-              <h4 className="text-sm font-semibold text-content-primary mb-2">辦理流程</h4>
+              <h3 className="text-sm font-semibold text-content-primary mb-2">辦理流程</h3>
               <ol className="space-y-2 pl-5 list-decimal text-sm text-content-secondary marker:text-content-muted">
                 {step.detail.procedure.map((p, i) => {
                   if (typeof p === 'string') {
@@ -174,7 +174,7 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
           {/* 常見錯誤 */}
           {step.detail.common_mistakes.length > 0 && (
             <section>
-              <h4 className="text-sm font-semibold text-content-primary mb-2">常見錯誤</h4>
+              <h3 className="text-sm font-semibold text-content-primary mb-2">常見錯誤</h3>
               <ul className="space-y-1 pl-4 list-disc text-sm text-content-secondary">
                 {step.detail.common_mistakes.map((m, i) => (
                   <li key={i}>{m}</li>
@@ -186,9 +186,9 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
           {/* 主要資料來源 */}
           {step.detail.official_sources && step.detail.official_sources.length > 0 && (
             <section className="pt-3 border-t border-border-subtle">
-              <h4 className="text-sm font-semibold text-content-primary mb-2">
+              <h3 className="text-sm font-semibold text-content-primary mb-2">
                 主要資料來源
-              </h4>
+              </h3>
               <ul className="space-y-1">
                 {step.detail.official_sources.map((s, i) => (
                   <li key={i}>

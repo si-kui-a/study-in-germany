@@ -22,11 +22,11 @@
   --brand-burgundy-surface: 244 236 235;
 
   --brand-gold: 184 162 122;
-  --brand-gold-hover: 169 148 111;
+  --brand-gold-hover: 123 108 81;
   --brand-gold-soft: 245 241 231;
 
-  --state-danger: 166 94 94;
-  --state-success: 112 128 105;
+  --state-danger: 143 81 81;
+  --state-success: 90 102 84;
 
   /* 功能模組識別色 · 僅圖示與識別，不作主品牌色 */
   /* Phase AB [DEPRECATED for Portal use]：module-schools/board/faq/myposts 這 4 個
@@ -70,7 +70,7 @@
   --brand-gold-hover: 215 197 165;
   --brand-gold-soft: 62 55 42;
 
-  --state-danger: 196 139 139;
+  --state-danger: 196 149 149;
   --state-success: 154 174 148;
 
   --module-schools: 196 139 139;
@@ -169,7 +169,7 @@
       disabled:opacity-40 disabled:cursor-not-allowed;
   }
   .btn-primary {
-    @apply bg-brand-burgundy text-white hover:bg-brand-burgundy-hover;
+    @apply bg-brand-burgundy text-white hover:bg-brand-burgundy-hover hover:text-white;
   }
   .btn-ghost {
     @apply border border-border-strong bg-surface-card text-content-primary hover:bg-surface-hover;
