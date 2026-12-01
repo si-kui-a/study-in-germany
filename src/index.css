@@ -100,6 +100,8 @@
   --color-brand-gold: rgb(var(--brand-gold));
   --color-brand-gold-hover: rgb(var(--brand-gold-hover));
   --color-brand-gold-soft: rgb(var(--brand-gold-soft));
+  /* Selection highlight needs alpha, so it gets its own token instead of a literal in the base layer. */
+  --color-selection: rgb(var(--brand-gold) / 0.35);
   --color-state-danger: rgb(var(--state-danger));
   --color-state-success: rgb(var(--state-success));
   --color-module-schools: rgb(var(--module-schools));
@@ -130,17 +132,17 @@
     color-scheme: light dark;
   }
   a {
-    color: rgb(var(--brand-burgundy));
+    color: var(--color-brand-burgundy);
     transition: color 150ms;
   }
   a:hover {
-    color: rgb(var(--brand-burgundy-hover));
+    color: var(--color-brand-burgundy-hover);
   }
   ::selection {
-    background: rgb(var(--brand-gold) / 0.35);
+    background: var(--color-selection);
   }
   :focus-visible {
-    outline: 2px solid rgb(var(--brand-burgundy));
+    outline: 2px solid var(--color-brand-burgundy);
     outline-offset: 2px;
     border-radius: 4px;
   }
@@ -233,7 +235,7 @@
 
   /* 卡片扁平化 */
   .card, .card-interactive {
-    border: 1px solid rgb(200 200 200) !important;
+    border: 1px solid var(--color-border-subtle) !important;
     break-inside: avoid;
     page-break-inside: avoid;
     margin-bottom: 12pt;
@@ -242,8 +244,8 @@
   /* 保留連結 URL（頁尾自動附上）*/
   a[href^="http"]::after {
     content: " (" attr(href) ")";
-    font-size: 0.8em;
-    color: rgb(80 80 80);
+    font-size: 12px;
+    color: var(--color-content-secondary);
   }
   /* 站內連結不附路徑 */
   a[href^="#"]::after,
