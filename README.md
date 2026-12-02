@@ -71,6 +71,7 @@ VITE_MOCK_MODE=1
 - [15 分鐘上手](docs/onboarding-15min.md) — 新開發者最短路徑
 - [本地開發指南](docs/local-dev.md) — 環境設定、疑難排解
 - [PAT 快速索引](docs/pat-index.md) — 50 條架構決策速查表
+- [視覺規範](docs/視覺規範.md) — 規則、檢查方法、對比實算與待修清單
 - [Meta_Dev_Knowledge.md](Meta_Dev_Knowledge.md) — PAT 完整明細
 - [Meta_User_Feedback.md](Meta_User_Feedback.md) — 需求方回饋累積
 
