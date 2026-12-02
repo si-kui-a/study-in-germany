@@ -57,7 +57,7 @@ export default function Universities() {
         <h1 className="text-2xl font-semibold text-content-primary">德國大學</h1>
         <p className="mt-1 text-sm text-content-secondary">
           收錄德國各類高校 {universities.length} 所（綜合大學、應用科學大學、藝術音樂學院、師範、神學等），可依邦、類型與辦學性質篩選。
-          資料整理自維基百科高校列表與 Wikidata，各校實際招生條件請以學校官網為準。
+          資料整理自維基百科高校列表與 Wikidata，中文校名取自 Wikidata，查無者由本站自譯（標「自譯」，非官方譯名，請以德文校名為準）。各校實際招生條件請以學校官網為準。
         </p>
       </div>
 
@@ -139,7 +139,9 @@ export default function Universities() {
             return (
               <div key={u.id} className="card">
                 <div className="text-sm text-content-muted mb-1">{[u.city, u.land].filter(Boolean).join('・')}</div>
-                <div className="font-semibold text-content-primary">{u.name_zh ?? u.name_de}</div>
+                <div className="font-semibold text-content-primary">{u.name_zh ?? u.name_de}
+                  {u.name_zh_src === 'self' && <span className="ml-1.5 text-xs font-normal text-content-muted">自譯</span>}
+                </div>
                 {u.name_zh && <div className="text-xs text-content-secondary mt-0.5">{u.name_de}</div>}
                 <div className="mt-2 text-xs text-brand-gold">
                   {KIND_LABEL[d.kind]}・{CARRIER_LABEL[d.carrier]}

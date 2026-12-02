@@ -1,7 +1,8 @@
 [
   {
     "id": "akad-bildungsgesellschaft",
-    "name_zh": null,
+    "name_zh": "AKAD 斯圖加特應用科學大學",
+    "name_zh_src": "self",
     "name_de": "AKAD Hochschule Stuttgart",
     "name_en": null,
     "city": "Stuttgart",
@@ -19,6 +20,7 @@
   {
     "id": "albert-ludwigs-universitaet-freiburg-im-breisgau",
     "name_zh": "弗萊堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Albert-Ludwigs-Universität Freiburg im Breisgau",
     "name_en": "University of Freiburg",
     "city": "Freiburg im Breisgau",
@@ -35,7 +37,8 @@
   },
   {
     "id": "allensbach-hochschule",
-    "name_zh": null,
+    "name_zh": "阿倫斯巴赫大學",
+    "name_zh_src": "self",
     "name_de": "Allensbach Hochschule",
     "name_en": "Allensbach Hochschule",
     "city": "Konstanz",
@@ -53,6 +56,7 @@
   {
     "id": "duale-hochschule-baden-wuerttemberg",
     "name_zh": "巴登-符腾堡州立雙元制職業教育大學",
+    "name_zh_src": "wikidata",
     "name_de": "Duale Hochschule Baden-Württemberg",
     "name_en": "Baden-Württemberg Cooperative State University",
     "city": "Baden-Württemberg",
@@ -70,6 +74,7 @@
   {
     "id": "eberhard-karls-universitaet-tuebingen",
     "name_zh": "杜賓根大學",
+    "name_zh_src": "wikidata",
     "name_de": "Eberhard Karls Universität Tübingen",
     "name_en": "University of Tübingen",
     "city": "Tübingen",
@@ -86,7 +91,8 @@
   },
   {
     "id": "europaeische-hochschule-fuer-innovation-und-perspektive",
-    "name_zh": null,
+    "name_zh": "歐洲創新與前瞻大學（EHiP）",
+    "name_zh_src": "self",
     "name_de": "Europäische Hochschule für Innovation und Perspektive (EHiP)",
     "name_en": null,
     "city": "Backnang",
@@ -104,6 +110,7 @@
   {
     "id": "evangelische-hochschule-freiburg",
     "name_zh": "弗赖堡新教大学",
+    "name_zh_src": "wikidata",
     "name_de": "Evangelische Hochschule Freiburg",
     "name_en": "Protestant University for Applied Sciences Freiburg",
     "city": "Freiburg im Breisgau",
@@ -120,7 +127,8 @@
   },
   {
     "id": "evangelische-hochschule-ludwigsburg",
-    "name_zh": null,
+    "name_zh": "路德維希堡新教應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Evangelische Hochschule Ludwigsburg",
     "name_en": "Protestant University Ludwigsburg",
     "city": "Ludwigsburg",
@@ -137,7 +145,8 @@
   },
   {
     "id": "freie-hochschule-stuttgart",
-    "name_zh": null,
+    "name_zh": "斯圖加特自由學院（華德福教育研討班）",
+    "name_zh_src": "self",
     "name_de": "Freie Hochschule Stuttgart – Seminar für Waldorfpädagogik",
     "name_en": null,
     "city": "Stuttgart",
@@ -154,7 +163,8 @@
   },
   {
     "id": "hochschule-aalen-technik-wirtschaft-und-gesundheit",
-    "name_zh": null,
+    "name_zh": "亞倫應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Aalen – Technik, Wirtschaft und Gesundheit",
     "name_en": "Aalen University of Applied Sciences",
     "city": null,
@@ -171,7 +181,8 @@
   },
   {
     "id": "hochschule-albstadt-sigmaringen",
-    "name_zh": null,
+    "name_zh": "阿爾布施塔特—西格馬林根應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Albstadt-Sigmaringen",
     "name_en": "Albstadt-Sigmaringen University",
     "city": "Albstadt",
@@ -188,7 +199,8 @@
   },
   {
     "id": "hochschule-biberach",
-    "name_zh": null,
+    "name_zh": "比伯拉赫應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Biberach",
     "name_en": "University of Applied Sciences Biberach",
     "city": "Biberach an der Riß",
@@ -206,6 +218,7 @@
   {
     "id": "hochschule-esslingen",
     "name_zh": "埃斯林根應用技術大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Esslingen",
     "name_en": "Esslingen University of Applied Sciences",
     "city": "Esslingen am Neckar",
@@ -222,7 +235,8 @@
   },
   {
     "id": "hochschule-fresenius-heidelberg",
-    "name_zh": null,
+    "name_zh": "海德堡弗雷澤尼烏斯應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Fresenius Heidelberg",
     "name_en": "University of applied science for international management",
     "city": "Heidelberg",
@@ -240,6 +254,7 @@
   {
     "id": "hochschule-furtwangen",
     "name_zh": "富特旺根應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Furtwangen – Informatik, Technik, Wirtschaft, Medien, Gesundheit",
     "name_en": "Furtwangen University",
     "city": "Furtwangen im Schwarzwald",
@@ -257,6 +272,7 @@
   {
     "id": "hochschule-heilbronn-technik-wirtschaft-informatik",
     "name_zh": "海尔布隆大学",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Heilbronn, Technik, Wirtschaft, Informatik",
     "name_en": "Heilbronn University of Applied Sciences",
     "city": "Heilbronn",
@@ -273,7 +289,8 @@
   },
   {
     "id": "hochschule-karlsruhe-technik-und-wirtschaft",
-    "name_zh": null,
+    "name_zh": "卡爾斯魯厄技術與經濟應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Karlsruhe – Technik und Wirtschaft",
     "name_en": "Karlsruhe University of Applied Sciences",
     "city": "Karlsruhe",
@@ -291,6 +308,7 @@
   {
     "id": "hochschule-konstanz-technik-wirtschaft-und-gestaltung",
     "name_zh": "康斯坦茨应用技术大学",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Konstanz Technik, Wirtschaft und Gestaltung",
     "name_en": "Constance University of Applied Sciences",
     "city": "Konstanz",
@@ -308,6 +326,7 @@
   {
     "id": "hochschule-macromedia",
     "name_zh": "宏媒体大学",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Macromedia",
     "name_en": "Macromedia University for Media and Communication",
     "city": "München",
@@ -324,7 +343,8 @@
   },
   {
     "id": "hochschule-pforzheim-gestaltung-technik-wirtschaft-und-recht",
-    "name_zh": null,
+    "name_zh": "普福爾茨海姆設計、技術、經濟與法律應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Pforzheim – Gestaltung, Technik, Wirtschaft und Recht",
     "name_en": "Pforzheim Academy",
     "city": "Pforzheim",
@@ -341,7 +361,8 @@
   },
   {
     "id": "hochschule-ravensburg-weingarten",
-    "name_zh": null,
+    "name_zh": "拉芬斯堡—魏恩加滕應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Ravensburg-Weingarten",
     "name_en": "Ravensburg-Weingarten University of Applied Sciences",
     "city": "Weingarten",
@@ -358,7 +379,8 @@
   },
   {
     "id": "hochschule-reutlingen",
-    "name_zh": null,
+    "name_zh": "羅伊特林根應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Reutlingen",
     "name_en": "Reutlingen University",
     "city": "Reutlingen",
@@ -375,7 +397,8 @@
   },
   {
     "id": "hochschule-der-bundesagentur-fuer-arbeit",
-    "name_zh": null,
+    "name_zh": "聯邦勞動署應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule der Bundesagentur für Arbeit",
     "name_en": "German University of Applied Labour Studies",
     "city": "Mannheim",
@@ -393,6 +416,7 @@
   {
     "id": "hochschule-der-medien-stuttgart",
     "name_zh": "斯图加特媒体学院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule der Medien Stuttgart",
     "name_en": "Stuttgart Media University",
     "city": "Stuttgart",
@@ -409,7 +433,8 @@
   },
   {
     "id": "hochschule-der-wirtschaft-fuer-management",
-    "name_zh": null,
+    "name_zh": "曼海姆經濟管理應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule der Wirtschaft für Management",
     "name_en": "College of Economics for Management",
     "city": "Mannheim",
@@ -426,7 +451,8 @@
   },
   {
     "id": "hochschule-fuer-forstwirtschaft-rottenburg",
-    "name_zh": null,
+    "name_zh": "羅滕堡林業應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Forstwirtschaft Rottenburg",
     "name_en": "Rottenburg University of Applied Forest Sciences",
     "city": "Rottenburg am Neckar",
@@ -443,7 +469,8 @@
   },
   {
     "id": "hochschule-fuer-gestaltung-schwaebisch-gmuend",
-    "name_zh": null,
+    "name_zh": "施瓦本格明德設計學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Gestaltung Schwäbisch Gmünd",
     "name_en": "Hochschule für Gestaltung Schwäbisch Gmünd",
     "city": "Schwäbisch Gmünd",
@@ -461,6 +488,7 @@
   {
     "id": "hochschule-fuer-juedische-studien-heidelberg",
     "name_zh": "猶太研究高校",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Jüdische Studien Heidelberg",
     "name_en": "Center for Jewish Studies Heidelberg",
     "city": "Heidelberg",
@@ -477,7 +505,8 @@
   },
   {
     "id": "hochschule-fuer-kirchenmusik-der-dioezese-rottenburg-stuttga",
-    "name_zh": null,
+    "name_zh": "羅滕堡—斯圖加特教區教會音樂學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Kirchenmusik der Diözese Rottenburg-Stuttgart",
     "name_en": null,
     "city": "Rottenburg am Neckar",
@@ -494,7 +523,8 @@
   },
   {
     "id": "hochschule-fuer-kirchenmusik-der-evangelischen-landeskirche-",
-    "name_zh": null,
+    "name_zh": "巴登邦新教教會音樂學院（海德堡）",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Kirchenmusik der Evangelischen Landeskirche in Baden",
     "name_en": "Hochschule für Kirchenmusik Heidelberg",
     "city": "Heidelberg",
@@ -511,7 +541,8 @@
   },
   {
     "id": "hochschule-fuer-kommunikation-und-gestaltung",
-    "name_zh": null,
+    "name_zh": "斯圖加特傳播與設計學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Kommunikation und Gestaltung",
     "name_en": null,
     "city": "Stuttgart",
@@ -529,6 +560,7 @@
   {
     "id": "hochschule-fuer-musik-freiburg-im-breisgau",
     "name_zh": "弗萊堡音樂學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik Freiburg im Breisgau",
     "name_en": "Hochschule für Musik Freiburg",
     "city": "Freiburg im Breisgau",
@@ -546,6 +578,7 @@
   {
     "id": "hochschule-fuer-musik-karlsruhe",
     "name_zh": "卡爾斯魯厄音樂大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik Karlsruhe",
     "name_en": "Hochschule für Musik Karlsruhe",
     "city": "Karlsruhe",
@@ -562,7 +595,8 @@
   },
   {
     "id": "hochschule-fuer-polizei-baden-wuerttemberg",
-    "name_zh": null,
+    "name_zh": "巴登—符騰堡警察學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Polizei Baden-Württemberg",
     "name_en": "University of Applied Sciences for Police Baden-Württemberg",
     "city": "Baden-Württemberg",
@@ -579,7 +613,8 @@
   },
   {
     "id": "hochschule-fuer-rechtspflege-schwetzingen",
-    "name_zh": null,
+    "name_zh": "施韋青根司法事務學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Rechtspflege Schwetzingen",
     "name_en": "Schwetzingen Technical Institute & Graduate Court Registrars' College",
     "city": "Schwetzingen",
@@ -597,6 +632,7 @@
   {
     "id": "hochschule-fuer-technik-stuttgart",
     "name_zh": "斯圖加特應用科技大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Technik Stuttgart",
     "name_en": "University of Applied Sciences Stuttgart",
     "city": "Stuttgart",
@@ -614,6 +650,7 @@
   {
     "id": "hochschule-fuer-technik-wirtschaft-und-medien-offenburg",
     "name_zh": "奧芬堡高等專科學校",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Technik, Wirtschaft und Medien Offenburg",
     "name_en": "University of Applied Sciences Offenburg",
     "city": "Offenburg",
@@ -630,7 +667,8 @@
   },
   {
     "id": "hochschule-fuer-wirtschaft-und-umwelt-nuertingen-geislingen",
-    "name_zh": null,
+    "name_zh": "內爾廷根—蓋斯林根經濟與環境應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Wirtschaft und Umwelt Nürtingen-Geislingen",
     "name_en": "Nürtingen-Geislingen University of Applied Science",
     "city": "Nürtingen",
@@ -647,7 +685,8 @@
   },
   {
     "id": "hochschule-fuer-oeffentliche-verwaltung-kehl",
-    "name_zh": null,
+    "name_zh": "凱爾公共行政應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für öffentliche Verwaltung Kehl",
     "name_en": "University of Applied Sciences Kehl",
     "city": "Kehl",
@@ -664,7 +703,8 @@
   },
   {
     "id": "hochschule-fuer-oeffentliche-verwaltung-und-finanzen-ludwigs",
-    "name_zh": null,
+    "name_zh": "路德維希堡公共行政與財政應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für öffentliche Verwaltung und Finanzen Ludwigsburg",
     "name_en": "University of Applied Sciences Ludwigsburg",
     "city": "Ludwigsburg",
@@ -681,7 +721,8 @@
   },
   {
     "id": "internationale-hochschule-liebenzell-ihl",
-    "name_zh": null,
+    "name_zh": "利本采爾國際大學（IHL）",
+    "name_zh_src": "self",
     "name_de": "Internationale Hochschule Liebenzell (IHL)",
     "name_en": null,
     "city": "Bad Liebenzell",
@@ -698,7 +739,8 @@
   },
   {
     "id": "karlshochschule-international-university",
-    "name_zh": null,
+    "name_zh": "卡爾斯學院國際大學",
+    "name_zh_src": "self",
     "name_de": "Karlshochschule International University",
     "name_en": "Karlshochschule International University",
     "city": "Karlsruhe",
@@ -716,6 +758,7 @@
   {
     "id": "karlsruher-institut-fuer-technologie",
     "name_zh": "卡爾斯魯厄理工學院",
+    "name_zh_src": "wikidata",
     "name_de": "Karlsruher Institut für Technologie",
     "name_en": "Karlsruhe Institute of Technology",
     "city": "Karlsruhe",
@@ -733,6 +776,7 @@
   {
     "id": "katholische-hochschule-freiburg",
     "name_zh": "弗赖堡天主教大学",
+    "name_zh_src": "wikidata",
     "name_de": "Katholische Hochschule Freiburg",
     "name_en": "Catholic University of Applied Sciences Freiburg",
     "city": "Freiburg im Breisgau",
@@ -749,7 +793,8 @@
   },
   {
     "id": "merz-akademie",
-    "name_zh": null,
+    "name_zh": "斯圖加特梅爾茨藝術設計與媒體學院",
+    "name_zh_src": "self",
     "name_de": "Merz Akademie Hochschule für Gestaltung, Kunst und Medien, Stuttgart",
     "name_en": "Merz Akademie",
     "city": "Stuttgart",
@@ -767,6 +812,7 @@
   {
     "id": "paedagogische-hochschule-freiburg",
     "name_zh": "弗赖堡教育大学",
+    "name_zh_src": "wikidata",
     "name_de": "Pädagogische Hochschule Freiburg",
     "name_en": "University of Education Freiburg",
     "city": "Freiburg im Breisgau",
@@ -783,7 +829,8 @@
   },
   {
     "id": "paedagogische-hochschule-heidelberg",
-    "name_zh": null,
+    "name_zh": "海德堡師範大學",
+    "name_zh_src": "self",
     "name_de": "Pädagogische Hochschule Heidelberg",
     "name_en": "Heidelberg University of Education",
     "city": "Heidelberg",
@@ -801,6 +848,7 @@
   {
     "id": "paedagogische-hochschule-karlsruhe",
     "name_zh": "卡爾斯魯厄教育大學",
+    "name_zh_src": "wikidata",
     "name_de": "Pädagogische Hochschule Karlsruhe",
     "name_en": "Karlsruhe University of Education",
     "city": "Karlsruhe",
@@ -817,7 +865,8 @@
   },
   {
     "id": "paedagogische-hochschule-ludwigsburg",
-    "name_zh": null,
+    "name_zh": "路德維希堡師範大學",
+    "name_zh_src": "self",
     "name_de": "Pädagogische Hochschule Ludwigsburg",
     "name_en": "Ludwigsburg University of Education",
     "city": "Ludwigsburg",
@@ -834,7 +883,8 @@
   },
   {
     "id": "paedagogische-hochschule-schwaebisch-gmuend",
-    "name_zh": null,
+    "name_zh": "施瓦本格明德師範大學",
+    "name_zh_src": "self",
     "name_de": "Pädagogische Hochschule Schwäbisch Gmünd",
     "name_en": "University of Education Schwaebisch Gmuend",
     "city": "Schwäbisch Gmünd",
@@ -851,7 +901,8 @@
   },
   {
     "id": "paedagogische-hochschule-weingarten",
-    "name_zh": null,
+    "name_zh": "魏恩加滕師範大學",
+    "name_zh_src": "self",
     "name_de": "Pädagogische Hochschule Weingarten",
     "name_en": "Weingarten University of Education",
     "city": "Weingarten",
@@ -869,6 +920,7 @@
   {
     "id": "ruprecht-karls-universitaet-heidelberg",
     "name_zh": "海德堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Ruprecht-Karls-Universität Heidelberg",
     "name_en": "Heidelberg University",
     "city": "Heidelberg",
@@ -885,7 +937,8 @@
   },
   {
     "id": "srh-fernhochschule",
-    "name_zh": null,
+    "name_zh": "SRH 遠距大學（行動大學）",
+    "name_zh_src": "self",
     "name_de": "SRH Fernhochschule – The Mobile University",
     "name_en": "SRH Fernhochschule",
     "city": "Riedlingen",
@@ -903,6 +956,7 @@
   {
     "id": "srh-hochschule-heidelberg",
     "name_zh": "海德堡應用科技大學",
+    "name_zh_src": "wikidata",
     "name_de": "SRH Hochschule Heidelberg",
     "name_en": "SRH Hochschule Heidelberg",
     "city": "Heidelberg",
@@ -920,6 +974,7 @@
   {
     "id": "staatliche-akademie-der-bildenden-kuenste-karlsruhe",
     "name_zh": "卡爾斯魯爾美術學院",
+    "name_zh_src": "wikidata",
     "name_de": "Staatliche Akademie der Bildenden Künste Karlsruhe",
     "name_en": "Academy of Fine Arts, Karlsruhe",
     "city": "Karlsruhe",
@@ -937,6 +992,7 @@
   {
     "id": "staatliche-akademie-der-bildenden-kuenste-stuttgart",
     "name_zh": "斯图加特州立美术学院",
+    "name_zh_src": "wikidata",
     "name_de": "Staatliche Akademie der Bildenden Künste Stuttgart",
     "name_en": "State Academy of Fine Arts Stuttgart",
     "city": "Stuttgart",
@@ -953,7 +1009,8 @@
   },
   {
     "id": "staatliche-hochschule-fuer-gestaltung-karlsruhe",
-    "name_zh": null,
+    "name_zh": "卡爾斯魯厄國立設計學院",
+    "name_zh_src": "self",
     "name_de": "Staatliche Hochschule für Gestaltung Karlsruhe",
     "name_en": "Karlsruhe University of Arts and Design",
     "city": "Karlsruhe",
@@ -970,7 +1027,8 @@
   },
   {
     "id": "staatliche-hochschule-fuer-musik-trossingen",
-    "name_zh": null,
+    "name_zh": "特羅辛根國立音樂學院",
+    "name_zh_src": "self",
     "name_de": "Staatliche Hochschule für Musik Trossingen",
     "name_en": "Trossingen University of Music",
     "city": "Trossingen",
@@ -988,6 +1046,7 @@
   {
     "id": "staatliche-hochschule-fuer-musik-und-darstellende-kunst-mann",
     "name_zh": "曼海姆音乐及表演艺术大学",
+    "name_zh_src": "wikidata",
     "name_de": "Staatliche Hochschule für Musik und Darstellende Kunst Mannheim",
     "name_en": "Mannheim University of Music and Performing Arts",
     "city": "Mannheim",
@@ -1005,6 +1064,7 @@
   {
     "id": "staatliche-hochschule-fuer-musik-und-darstellende-kunst-stut",
     "name_zh": "斯圖加特國立音樂與表演藝術學院",
+    "name_zh_src": "wikidata",
     "name_de": "Staatliche Hochschule für Musik und Darstellende Kunst Stuttgart",
     "name_en": "State University of Music and Performing Arts Stuttgart",
     "city": "Stuttgart",
@@ -1021,7 +1081,8 @@
   },
   {
     "id": "technische-hochschule-mannheim",
-    "name_zh": null,
+    "name_zh": "曼海姆應用科學大學（技術學院）",
+    "name_zh_src": "self",
     "name_de": "Technische Hochschule Mannheim",
     "name_en": "Mannheim Technical University of Applied Sciences",
     "city": "Mannheim",
@@ -1038,7 +1099,8 @@
   },
   {
     "id": "technische-hochschule-ulm",
-    "name_zh": null,
+    "name_zh": "烏爾姆應用科學大學（技術學院）",
+    "name_zh_src": "self",
     "name_de": "Technische Hochschule Ulm",
     "name_en": "Ulm University of Applied Sciences",
     "city": "Ulm",
@@ -1055,7 +1117,8 @@
   },
   {
     "id": "theologische-hochschule-reutlingen",
-    "name_zh": null,
+    "name_zh": "羅伊特林根神學院",
+    "name_zh_src": "self",
     "name_de": "Theologische Hochschule Reutlingen",
     "name_en": "Reutlingen School of Theology",
     "city": "Reutlingen",
@@ -1073,6 +1136,7 @@
   {
     "id": "universitaet-hohenheim",
     "name_zh": "霍恩海姆大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Hohenheim",
     "name_en": "University of Hohenheim",
     "city": "Stuttgart",
@@ -1090,6 +1154,7 @@
   {
     "id": "universitaet-konstanz",
     "name_zh": "康斯坦茨大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Konstanz",
     "name_en": "University of Konstanz",
     "city": "Konstanz",
@@ -1107,6 +1172,7 @@
   {
     "id": "universitaet-mannheim",
     "name_zh": "曼海姆大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Mannheim",
     "name_en": "University of Mannheim",
     "city": "Mannheim",
@@ -1124,6 +1190,7 @@
   {
     "id": "universitaet-stuttgart",
     "name_zh": "斯圖加特大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Stuttgart",
     "name_en": "University of Stuttgart",
     "city": "Stuttgart",
@@ -1141,6 +1208,7 @@
   {
     "id": "universitaet-ulm",
     "name_zh": "烏爾姆大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Ulm",
     "name_en": "Ulm University",
     "city": "Ulm",
@@ -1157,7 +1225,8 @@
   },
   {
     "id": "vwa-hochschule-fuer-berufsbegleitendes-studium",
-    "name_zh": null,
+    "name_zh": "VWA 在職進修大學",
+    "name_zh_src": "self",
     "name_de": "VWA-Hochschule für berufsbegleitendes Studium",
     "name_en": "VWA Hochschule",
     "city": "Stuttgart",
@@ -1174,7 +1243,8 @@
   },
   {
     "id": "zeppelin-universitaet",
-    "name_zh": null,
+    "name_zh": "齊柏林大學",
+    "name_zh_src": "self",
     "name_de": "Zeppelin Universität – Hochschule zwischen Wirtschaft, Kultur und Politik",
     "name_en": "Zeppelin University",
     "city": "Friedrichshafen",
@@ -1191,7 +1261,8 @@
   },
   {
     "id": "media-akademie-hochschule-stuttgart",
-    "name_zh": null,
+    "name_zh": "斯圖加特 media 學院大學",
+    "name_zh_src": "self",
     "name_de": "media Akademie – Hochschule Stuttgart",
     "name_en": null,
     "city": "Stuttgart",
@@ -1209,6 +1280,7 @@
   {
     "id": "akademie-der-bildenden-kuenste-muenchen",
     "name_zh": "慕尼黑美術學院",
+    "name_zh_src": "wikidata",
     "name_de": "Akademie der Bildenden Künste München",
     "name_en": "Academy of Fine Arts, Munich",
     "city": "München",
@@ -1226,6 +1298,7 @@
   {
     "id": "akademie-der-bildenden-kuenste-nuernberg",
     "name_zh": "纽伦堡美术学院",
+    "name_zh_src": "wikidata",
     "name_de": "Akademie der Bildenden Künste Nürnberg",
     "name_en": "Academy of Fine Arts, Nuremberg",
     "city": "Nürnberg",
@@ -1242,7 +1315,8 @@
   },
   {
     "id": "augustana-hochschule-neuendettelsau",
-    "name_zh": null,
+    "name_zh": "諾伊恩德特爾紹奧古斯塔納神學院",
+    "name_zh_src": "self",
     "name_de": "Augustana-Hochschule Neuendettelsau",
     "name_en": "Augustana Divinity School",
     "city": "Neuendettelsau",
@@ -1259,7 +1333,8 @@
   },
   {
     "id": "evangelische-hochschule-nuernberg",
-    "name_zh": null,
+    "name_zh": "紐倫堡新教應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Evangelische Hochschule für angewandte Wissenschaften – Evangelische Fachhochschule Nürnberg",
     "name_en": "Lutheran University of Applied Sciences Nuremberg",
     "city": "Nürnberg",
@@ -1277,6 +1352,7 @@
   {
     "id": "friedrich-alexander-universitaet-erlangen-nuernberg",
     "name_zh": "愛爾朗根-紐倫堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
     "name_en": "University of Erlangen–Nuremberg",
     "city": "Erlangen",
@@ -1293,7 +1369,8 @@
   },
   {
     "id": "hochschule-der-bayerischen-wirtschaft",
-    "name_zh": null,
+    "name_zh": "巴伐利亞經濟應用科學大學（HDBW）",
+    "name_zh_src": "self",
     "name_de": "Hochschule der Bayerischen Wirtschaft für angewandte Wissenschaften – HDBW",
     "name_en": "Bavarian University of Applied Sciences and Management",
     "city": "Bayern",
@@ -1311,6 +1388,7 @@
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-hof",
     "name_zh": "霍夫應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Angewandte Wissenschaften Hof",
     "name_en": "University of Applied Sciences Hof",
     "city": "Hof",
@@ -1328,6 +1406,7 @@
   {
     "id": "hochschule-fuer-fernsehen-und-film-muenchen",
     "name_zh": "慕尼黑電視與電影大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Fernsehen und Film München",
     "name_en": "University of Television and Film Munich",
     "city": "Maxvorstadt",
@@ -1344,7 +1423,8 @@
   },
   {
     "id": "hochschule-fuer-katholische-kirchenmusik-und-musikpaedagogik",
-    "name_zh": null,
+    "name_zh": "天主教教會音樂與音樂教育學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Katholische Kirchenmusik und Musikpädagogik",
     "name_en": "Hochschule für Katholische Kirchenmusik und Musikpädagogik Regensburg",
     "city": "Regensburg",
@@ -1362,6 +1442,7 @@
   {
     "id": "hochschule-fuer-musik-nuernberg",
     "name_zh": "纽伦堡音乐学院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik Nürnberg",
     "name_en": "Nuremberg University of Music",
     "city": "Nürnberg",
@@ -1379,6 +1460,7 @@
   {
     "id": "hochschule-fuer-musik-wuerzburg",
     "name_zh": "符茲堡音樂學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik Würzburg",
     "name_en": "Hochschule für Musik Würzburg",
     "city": "Würzburg",
@@ -1396,6 +1478,7 @@
   {
     "id": "hochschule-fuer-musik-und-theater-muenchen",
     "name_zh": "慕尼黑音樂戲劇學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik und Theater München",
     "name_en": "University of Music and Theatre Munich",
     "city": "Führerbau",
@@ -1413,6 +1496,7 @@
   {
     "id": "hochschule-fuer-philosophie-muenchen",
     "name_zh": "慕尼黑哲學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Philosophie München",
     "name_en": "Munich School of Philosophy",
     "city": "Maxvorstadt",
@@ -1429,7 +1513,8 @@
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-ansbach",
-    "name_zh": null,
+    "name_zh": "安斯巴赫應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für angewandte Wissenschaften Ansbach",
     "name_en": "Ansbach University of Applied Sciences",
     "city": "Ansbach",
@@ -1447,6 +1532,7 @@
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-coburg",
     "name_zh": "科堡应用技术大学",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für angewandte Wissenschaften Coburg",
     "name_en": "Coburg University of Applied Sciences",
     "city": "Coburg",
@@ -1463,7 +1549,8 @@
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-kempten",
-    "name_zh": null,
+    "name_zh": "肯普滕應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für angewandte Wissenschaften Kempten",
     "name_en": "Kempten University of Applied Sciences",
     "city": "Kempten",
@@ -1480,7 +1567,8 @@
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-landshut",
-    "name_zh": null,
+    "name_zh": "蘭茲胡特應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für angewandte Wissenschaften Landshut",
     "name_en": "University of Applied Sciences Landshut",
     "city": "Landshut",
@@ -1498,6 +1586,7 @@
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-muenchen",
     "name_zh": "慕尼黑應用技術大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für angewandte Wissenschaften München",
     "name_en": "Munich University of Applied Sciences",
     "city": "München",
@@ -1514,7 +1603,8 @@
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-neu-ulm",
-    "name_zh": null,
+    "name_zh": "新烏爾姆應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für angewandte Wissenschaften Neu-Ulm",
     "name_en": "University of Applied Sciences Neu-Ulm",
     "city": "Neu-Ulm",
@@ -1531,7 +1621,8 @@
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-weihenstephan-trie",
-    "name_zh": null,
+    "name_zh": "魏恩施蒂芬—特里斯多夫應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für angewandte Wissenschaften Weihenstephan-Triesdorf",
     "name_en": "Weihenstephan-Triesdorf University of Applied Science",
     "city": "Freising",
@@ -1548,7 +1639,8 @@
   },
   {
     "id": "hochschule-fuer-angewandtes-management",
-    "name_zh": null,
+    "name_zh": "應用管理大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für angewandtes Management",
     "name_en": "University of Applied Management",
     "city": "Ismaning",
@@ -1565,7 +1657,8 @@
   },
   {
     "id": "hochschule-fuer-den-oeffentlichen-dienst-in-bayern",
-    "name_zh": null,
+    "name_zh": "巴伐利亞公共服務大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für den öffentlichen Dienst in Bayern",
     "name_en": "University of Public Administration in Bavaria",
     "city": "München",
@@ -1582,7 +1675,8 @@
   },
   {
     "id": "hochschule-fuer-evangelische-kirchenmusik-der-evangelisch-lu",
-    "name_zh": null,
+    "name_zh": "拜羅伊特新教教會音樂學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für evangelische Kirchenmusik der Evangelisch-Lutherischen Kirche in Bayern",
     "name_en": "Hochschule für evangelische Kirchenmusik Bayreuth",
     "city": "Bayreuth",
@@ -1599,7 +1693,8 @@
   },
   {
     "id": "sprachen-dolmetscher-institut-muenchen",
-    "name_zh": null,
+    "name_zh": "慕尼黑 SDI 國際大學（語言與口譯學院）",
+    "name_zh_src": "self",
     "name_de": "Internationale Hochschule SDI München – Hochschule für angewandte Wissenschaften",
     "name_en": "Sprachen & Dolmetscher Institut München",
     "city": "München",
@@ -1617,6 +1712,7 @@
   {
     "id": "julius-maximilians-universitaet-wuerzburg",
     "name_zh": "符茲堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Julius-Maximilians-Universität Würzburg",
     "name_en": "University of Würzburg",
     "city": "Würzburg",
@@ -1633,7 +1729,8 @@
   },
   {
     "id": "katholische-stiftungshochschule-muenchen",
-    "name_zh": null,
+    "name_zh": "慕尼黑天主教基金會應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Katholische Stiftungshochschule München",
     "name_en": "Katholische Stiftungshochschule München",
     "city": "München",
@@ -1651,6 +1748,7 @@
   {
     "id": "katholische-universitaet-eichstaett-ingolstadt",
     "name_zh": "艾希施泰特天主教大學",
+    "name_zh_src": "wikidata",
     "name_de": "Katholische Universität Eichstätt-Ingolstadt",
     "name_en": "Catholic University of Eichstätt-Ingolstadt",
     "city": "Eichstätt",
@@ -1668,6 +1766,7 @@
   {
     "id": "ludwig-maximilians-universitaet-muenchen",
     "name_zh": "慕尼黑大學",
+    "name_zh_src": "wikidata",
     "name_de": "Ludwig-Maximilians-Universität München",
     "name_en": "LMU Munich",
     "city": "Hauptgebäude der Ludwig-Maximilians-Universität München",
@@ -1685,6 +1784,7 @@
   {
     "id": "munich-business-school",
     "name_zh": "慕尼黑商學院",
+    "name_zh_src": "wikidata",
     "name_de": "Munich Business School",
     "name_en": "Munich Business School",
     "city": "Laim",
@@ -1701,7 +1801,8 @@
   },
   {
     "id": "ostbayerische-technische-hochschule-amberg-weiden",
-    "name_zh": null,
+    "name_zh": "東巴伐利亞技術大學安貝格—魏登",
+    "name_zh_src": "self",
     "name_de": "Ostbayerische Technische Hochschule Amberg-Weiden",
     "name_en": "Ostbayerische Technische Hochschule Amberg-Weiden",
     "city": "Amberg",
@@ -1719,6 +1820,7 @@
   {
     "id": "ostbayerische-technische-hochschule-regensburg",
     "name_zh": "東巴伐利亞雷根斯堡應用技術大學",
+    "name_zh_src": "wikidata",
     "name_de": "Ostbayerische Technische Hochschule Regensburg",
     "name_en": "Regensburg University of Applied Sciences",
     "city": "Regensburg",
@@ -1736,6 +1838,7 @@
   {
     "id": "otto-friedrich-universitaet-bamberg",
     "name_zh": "班貝格大學",
+    "name_zh_src": "wikidata",
     "name_de": "Otto-Friedrich-Universität Bamberg",
     "name_en": "University of Bamberg",
     "city": "Bamberg",
@@ -1752,7 +1855,8 @@
   },
   {
     "id": "srh-wilhelm-loehe-hochschule",
-    "name_zh": null,
+    "name_zh": "SRH 威廉·洛厄大學",
+    "name_zh_src": "self",
     "name_de": "SRH Wilhelm Löhe Hochschule",
     "name_en": "SRH University Campus Fürth",
     "city": "Fürth",
@@ -1769,7 +1873,8 @@
   },
   {
     "id": "technische-hochschule-aschaffenburg",
-    "name_zh": null,
+    "name_zh": "阿沙芬堡應用科學大學（技術學院）",
+    "name_zh_src": "self",
     "name_de": "Technische Hochschule Aschaffenburg",
     "name_en": "Aschaffenburg University of Applied Sciences",
     "city": "Aschaffenburg",
@@ -1787,6 +1892,7 @@
   {
     "id": "technische-hochschule-augsburg",
     "name_zh": "奧格斯堡應用技術大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Hochschule Augsburg",
     "name_en": "Augsburg Technical University of Applied Sciences",
     "city": "Augsburg",
@@ -1803,7 +1909,8 @@
   },
   {
     "id": "technische-hochschule-deggendorf",
-    "name_zh": null,
+    "name_zh": "德根多夫應用科學大學（技術學院）",
+    "name_zh_src": "self",
     "name_de": "Technische Hochschule Deggendorf",
     "name_en": "Deggendorf Institute of Technology",
     "city": "Deggendorf",
@@ -1821,6 +1928,7 @@
   {
     "id": "technische-hochschule-ingolstadt",
     "name_zh": "英戈爾施塔特工業技術大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Hochschule Ingolstadt",
     "name_en": "THI - Technical University of Applied Sciences in Ingolstadt",
     "city": "Ingolstadt",
@@ -1838,6 +1946,7 @@
   {
     "id": "technische-hochschule-nuernberg-georg-simon-ohm",
     "name_zh": "纽伦堡乔治·西蒙·欧姆应用技术大学",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Hochschule Nürnberg Georg Simon Ohm",
     "name_en": "Technische Hochschule Nuremberg Georg Simon Ohm",
     "city": "Nürnberg",
@@ -1855,6 +1964,7 @@
   {
     "id": "technische-hochschule-rosenheim",
     "name_zh": "罗森海姆工程技术大学",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Hochschule Rosenheim",
     "name_en": "University of Applied Sciences Rosenheim",
     "city": "Rosenheim",
@@ -1872,6 +1982,7 @@
   {
     "id": "technische-hochschule-wuerzburg-schweinfurt",
     "name_zh": "维尔茨堡-施韦因富特科技大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Hochschule Würzburg-Schweinfurt",
     "name_en": "Technical University of Applied Sciences Würzburg-Schweinfurt",
     "city": "Würzburg",
@@ -1889,6 +2000,7 @@
   {
     "id": "technische-universitaet-muenchen",
     "name_zh": "慕尼黑工業大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Universität München",
     "name_en": "Technical University of Munich",
     "city": "München",
@@ -1905,7 +2017,8 @@
   },
   {
     "id": "technische-universitaet-nuernberg",
-    "name_zh": null,
+    "name_zh": "紐倫堡科技大學",
+    "name_zh_src": "self",
     "name_de": "Technische Universität Nürnberg",
     "name_en": "University of Technology Nuremberg",
     "city": "Nürnberg",
@@ -1923,6 +2036,7 @@
   {
     "id": "ukrainische-freie-universitaet",
     "name_zh": "慕尼黑烏克蘭自由大學",
+    "name_zh_src": "wikidata",
     "name_de": "Ukrainische Freie Universität",
     "name_en": "Ukrainian Free University",
     "city": "Prag",
@@ -1940,6 +2054,7 @@
   {
     "id": "universitaet-augsburg",
     "name_zh": "奧格斯堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Augsburg",
     "name_en": "University of Augsburg",
     "city": "Augsburg",
@@ -1957,6 +2072,7 @@
   {
     "id": "universitaet-bayreuth",
     "name_zh": "拜羅伊特大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Bayreuth",
     "name_en": "University of Bayreuth",
     "city": "Bayreuth",
@@ -1974,6 +2090,7 @@
   {
     "id": "universitaet-passau",
     "name_zh": "帕紹大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Passau",
     "name_en": "University of Passau",
     "city": "Passau",
@@ -1991,6 +2108,7 @@
   {
     "id": "universitaet-regensburg",
     "name_zh": "雷根斯堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Regensburg",
     "name_en": "University of Regensburg",
     "city": "Regensburg",
@@ -2008,6 +2126,7 @@
   {
     "id": "universitaet-der-bundeswehr-muenchen",
     "name_zh": "慕尼黑聯邦國防軍大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität der Bundeswehr München",
     "name_en": "University of the Bundeswehr Munich",
     "city": "München",
@@ -2024,7 +2143,8 @@
   },
   {
     "id": "akkon-hochschule-fuer-humanwissenschaften",
-    "name_zh": null,
+    "name_zh": "阿康人文科學大學",
+    "name_zh_src": "self",
     "name_de": "Akkon-Hochschule für Humanwissenschaften",
     "name_en": "Akkon University for Human Sciences",
     "city": "Berlin",
@@ -2042,6 +2162,7 @@
   {
     "id": "alice-salomon-hochschule-berlin",
     "name_zh": "Alive Salomon大學",
+    "name_zh_src": "wikidata",
     "name_de": "Alice Salomon Hochschule Berlin",
     "name_en": "Alice Salomon University",
     "city": "Berlin",
@@ -2058,7 +2179,8 @@
   },
   {
     "id": "bsp-business-law-school-berlin",
-    "name_zh": null,
+    "name_zh": "BSP 商業與法律學院（管理與法律大學）",
+    "name_zh_src": "self",
     "name_de": "BSP Business and Law School – Hochschule für Management und Recht",
     "name_en": "BSP Business & Law School",
     "city": "Berlin",
@@ -2076,6 +2198,7 @@
   {
     "id": "bard-college-berlin-a-liberal-arts-university",
     "name_zh": "歐洲文理學院",
+    "name_zh_src": "wikidata",
     "name_de": "Bard College Berlin, A Liberal Arts University",
     "name_en": "Bard College Berlin",
     "city": "Berlin",
@@ -2093,6 +2216,7 @@
   {
     "id": "barenboim-said-akademie",
     "name_zh": "巴伦博伊姆-萨义德学院",
+    "name_zh_src": "wikidata",
     "name_de": "Barenboim-Said Akademie",
     "name_en": "Barenboim–Said Akademie",
     "city": "Berlin",
@@ -2109,7 +2233,8 @@
   },
   {
     "id": "berlin-international-university-of-applied-sciences",
-    "name_zh": null,
+    "name_zh": "柏林國際應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Berlin International University of Applied Sciences",
     "name_en": "Whitecliffe University of Applied Sciences",
     "city": "Berlin",
@@ -2127,6 +2252,7 @@
   {
     "id": "berliner-hochschule-fuer-technik",
     "name_zh": "柏林Beuth應用科技大學",
+    "name_zh_src": "wikidata",
     "name_de": "Berliner Hochschule für Technik",
     "name_en": "University of Applied Sciences Berlin",
     "city": "Bezirk Mitte",
@@ -2143,7 +2269,8 @@
   },
   {
     "id": "code-university-of-applied-sciences",
-    "name_zh": null,
+    "name_zh": "CODE 應用科學大學",
+    "name_zh_src": "self",
     "name_de": "CODE University of Applied Sciences",
     "name_en": "CODE University of Applied Sciences",
     "city": "Berlin",
@@ -2160,7 +2287,8 @@
   },
   {
     "id": "dhgs-deutsche-hochschule-fuer-gesundheit-und-sport",
-    "name_zh": null,
+    "name_zh": "DHGS 德國健康與運動大學",
+    "name_zh_src": "self",
     "name_de": "DHGS Deutsche Hochschule für Gesundheit und Sport",
     "name_en": "Deutsche Hochschule für Gesundheit und Sport",
     "city": "Berlin",
@@ -2177,7 +2305,8 @@
   },
   {
     "id": "digital-business-university-of-applied-sciences",
-    "name_zh": null,
+    "name_zh": "數位商務應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Digital Business University of Applied Sciences",
     "name_en": "DBU Digital Business University of Applied Sciences",
     "city": "Berlin",
@@ -2195,6 +2324,7 @@
   {
     "id": "esmt-european-school-of-management-and-technology",
     "name_zh": "歐洲管理與技術學院",
+    "name_zh_src": "wikidata",
     "name_de": "ESMT European School of Management and Technology",
     "name_en": "European School of Management and Technology",
     "city": "Berlin",
@@ -2211,7 +2341,8 @@
   },
   {
     "id": "evangelische-hochschule-berlin",
-    "name_zh": null,
+    "name_zh": "柏林新教應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Evangelische Hochschule Berlin",
     "name_en": "Protestant University of Applied Sciences Berlin",
     "city": "Berlin",
@@ -2229,6 +2360,7 @@
   {
     "id": "freie-universitaet-berlin",
     "name_zh": "柏林自由大學",
+    "name_zh_src": "wikidata",
     "name_de": "Freie Universität Berlin",
     "name_en": "Freie Universität Berlin",
     "city": "Berlin",
@@ -2245,7 +2377,8 @@
   },
   {
     "id": "health-innovation-university-of-applied-sciences",
-    "name_zh": null,
+    "name_zh": "健康創新應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Health Innovation University of Applied Sciences",
     "name_en": "IB-Hochschule Berlin",
     "city": "Berlin",
@@ -2263,6 +2396,7 @@
   {
     "id": "hertie-school",
     "name_zh": "海爾蒂管理學校",
+    "name_zh_src": "wikidata",
     "name_de": "Hertie School",
     "name_en": "Hertie School",
     "city": "Berlin",
@@ -2280,6 +2414,7 @@
   {
     "id": "hochschule-fuer-musik-hanns-eisler-berlin",
     "name_zh": "漢斯·艾斯勒音樂學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik Hanns Eisler Berlin",
     "name_en": "Hanns Eisler Music School Berlin",
     "city": "Berlin",
@@ -2297,6 +2432,7 @@
   {
     "id": "hochschule-fuer-schauspielkunst-ernst-busch",
     "name_zh": "恩斯特·布什戲劇學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Schauspielkunst Ernst Busch",
     "name_en": "Ernst Busch Academy of Dramatic Arts",
     "city": "Berlin",
@@ -2314,6 +2450,7 @@
   {
     "id": "hochschule-fuer-technik-und-wirtschaft-berlin",
     "name_zh": "柏林技術與經濟應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Technik und Wirtschaft Berlin",
     "name_en": "HTW Berlin",
     "city": "Berlin",
@@ -2331,6 +2468,7 @@
   {
     "id": "hochschule-fuer-wirtschaft-und-recht-berlin",
     "name_zh": "柏林經濟與法律應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Wirtschaft und Recht Berlin",
     "name_en": "Berlin School of Economics and Law",
     "city": "Berlin",
@@ -2347,7 +2485,8 @@
   },
   {
     "id": "hochschule-fuer-soziale-arbeit-und-paedagogik",
-    "name_zh": null,
+    "name_zh": "社會工作與教育學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für soziale Arbeit und Pädagogik",
     "name_en": "Hochschule für angewandte Pädagogik",
     "city": "Berlin",
@@ -2365,6 +2504,7 @@
   {
     "id": "humboldt-universitaet-zu-berlin",
     "name_zh": "柏林洪堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Humboldt-Universität zu Berlin",
     "name_en": "Humboldt-Universität zu Berlin",
     "city": "Berlin",
@@ -2381,7 +2521,8 @@
   },
   {
     "id": "international-psychoanalytic-university-berlin",
-    "name_zh": null,
+    "name_zh": "柏林國際精神分析大學",
+    "name_zh_src": "self",
     "name_de": "International Psychoanalytic University Berlin",
     "name_en": "International Psychoanalytic University Berlin",
     "city": "Berlin",
@@ -2398,7 +2539,8 @@
   },
   {
     "id": "katholische-hochschule-fuer-sozialwesen-berlin",
-    "name_zh": null,
+    "name_zh": "柏林天主教社會工作應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Katholische Hochschule für Sozialwesen Berlin",
     "name_en": "Catholic University of Applied Social Sciences",
     "city": "Berlin",
@@ -2416,6 +2558,7 @@
   {
     "id": "kunsthochschule-berlin-weissensee",
     "name_zh": "柏林－魏森塞藝術學院",
+    "name_zh_src": "wikidata",
     "name_de": "Kunsthochschule Berlin-Weißensee",
     "name_en": "Weißensee Academy of Art Berlin",
     "city": "Berlin",
@@ -2432,7 +2575,8 @@
   },
   {
     "id": "media-university-of-applied-sciences",
-    "name_zh": null,
+    "name_zh": "媒體應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Media University of Applied Sciences",
     "name_en": "University of Applied Sciences for Media Communication and Business",
     "city": "Berlin",
@@ -2449,7 +2593,8 @@
   },
   {
     "id": "mediadesign-hochschule-fuer-design-und-informatik",
-    "name_zh": null,
+    "name_zh": "Mediadesign 設計與資訊學院",
+    "name_zh_src": "self",
     "name_de": "Mediadesign Hochschule für Design und Informatik",
     "name_en": "Mediadesign Hochschule",
     "city": "Berlin",
@@ -2466,7 +2611,8 @@
   },
   {
     "id": "msb-medical-school-berlin",
-    "name_zh": null,
+    "name_zh": "柏林醫學院（MSB）",
+    "name_zh_src": "self",
     "name_de": "Medical School Berlin – Hochschule für Gesundheit und Medizin (MSB)",
     "name_en": "MSB Medical School Berlin",
     "city": "Berlin",
@@ -2483,7 +2629,8 @@
   },
   {
     "id": "psychologische-hochschule-berlin-phb",
-    "name_zh": null,
+    "name_zh": "柏林心理學院（PHB）",
+    "name_zh_src": "self",
     "name_de": "Psychologische Hochschule Berlin (PHB)",
     "name_en": "Psychologische Hochschule Berlin",
     "city": "Berlin",
@@ -2500,7 +2647,8 @@
   },
   {
     "id": "quadriga-hochschule-berlin",
-    "name_zh": null,
+    "name_zh": "Quadriga 柏林學院",
+    "name_zh_src": "self",
     "name_de": "Quadriga Hochschule Berlin",
     "name_en": "Quadriga Hochschule Berlin",
     "city": "Berlin",
@@ -2518,6 +2666,7 @@
   {
     "id": "srh-berlin-university-of-applied-sciences",
     "name_zh": "SRH柏林應用科技大學",
+    "name_zh_src": "wikidata",
     "name_de": "SRH Berlin University of Applied Sciences",
     "name_en": "SRH Berlin University of Applied Sciences",
     "city": "Berlin",
@@ -2535,6 +2684,7 @@
   {
     "id": "technische-universitaet-berlin",
     "name_zh": "柏林工业大学",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Universität Berlin",
     "name_en": "Technische Universität Berlin",
     "city": "Hauptgebäude der Technischen Universität Berlin",
@@ -2551,7 +2701,8 @@
   },
   {
     "id": "touro-university-berlin",
-    "name_zh": null,
+    "name_zh": "柏林圖羅大學",
+    "name_zh_src": "self",
     "name_de": "Touro University Berlin",
     "name_en": "Touro College Berlin",
     "city": "Berlin",
@@ -2569,6 +2720,7 @@
   {
     "id": "universitaet-der-kuenste-berlin",
     "name_zh": "柏林藝術大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität der Künste Berlin",
     "name_en": "Berlin University of the Arts",
     "city": "Berlin",
@@ -2585,7 +2737,8 @@
   },
   {
     "id": "victoria-internationale-hochschule",
-    "name_zh": null,
+    "name_zh": "維多利亞國際大學",
+    "name_zh_src": "self",
     "name_de": "Victoria – Internationale Hochschule",
     "name_en": "VICTORIA | International University of Applied Sciences",
     "city": "Berlin",
@@ -2602,7 +2755,8 @@
   },
   {
     "id": "bbw-hochschule",
-    "name_zh": null,
+    "name_zh": "bbw 應用科學大學",
+    "name_zh_src": "self",
     "name_de": "bbw Hochschule",
     "name_en": "BBW University of Applied Sciences",
     "city": "Charlottenburg-Wilmersdorf",
@@ -2620,6 +2774,7 @@
   {
     "id": "cole-sup-rieure-de-commerce-de-paris",
     "name_zh": "ESCP欧洲商学院",
+    "name_zh_src": "wikidata",
     "name_de": "École supérieure de commerce de Paris",
     "name_en": "ESCP Business School",
     "city": "11. Arrondissement von Paris",
@@ -2637,6 +2792,7 @@
   {
     "id": "brandenburgische-technische-universitaet-cottbus-senftenberg",
     "name_zh": "科特布斯布蘭登堡工業大學",
+    "name_zh_src": "wikidata",
     "name_de": "Brandenburgische Technische Universität Cottbus-Senftenberg",
     "name_en": "Brandenburg University of Technology Cottbus-Senftenberg",
     "city": "Cottbus",
@@ -2653,7 +2809,8 @@
   },
   {
     "id": "deutsche-hochschule-fuer-angewandte-wissenschaften",
-    "name_zh": null,
+    "name_zh": "德國應用科學大學（波茨坦）",
+    "name_zh_src": "self",
     "name_de": "Deutsche Hochschule für Angewandte Wissenschaften",
     "name_en": null,
     "city": "Potsdam",
@@ -2671,6 +2828,7 @@
   {
     "id": "europa-universitaet-viadrina-frankfurt-oder",
     "name_zh": "奧德河畔法蘭克福歐洲大學",
+    "name_zh_src": "wikidata",
     "name_de": "Europa-Universität Viadrina Frankfurt (Oder)",
     "name_en": "European University Viadrina",
     "city": "Frankfurt (Oder)",
@@ -2688,6 +2846,7 @@
   {
     "id": "fachhochschule-potsdam",
     "name_zh": "波茨坦應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Fachhochschule Potsdam",
     "name_en": "University of Applied Sciences Potsdam",
     "city": "Potsdam",
@@ -2704,7 +2863,8 @@
   },
   {
     "id": "fachhochschule-fuer-finanzen-des-landes-brandenburg",
-    "name_zh": null,
+    "name_zh": "勃蘭登堡邦財政應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule für Finanzen des Landes Brandenburg",
     "name_en": "Fachhochschule für Finanzen Brandenburg",
     "city": "Königs Wusterhausen",
@@ -2721,7 +2881,8 @@
   },
   {
     "id": "fachhochschule-fuer-sport-und-management-potsdam",
-    "name_zh": null,
+    "name_zh": "波茨坦運動與管理應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule für Sport und Management Potsdam",
     "name_en": null,
     "city": "Potsdam",
@@ -2739,6 +2900,7 @@
   {
     "id": "filmuniversitaet-babelsberg-konrad-wolf",
     "name_zh": "巴伯爾斯貝格影視學院",
+    "name_zh_src": "wikidata",
     "name_de": "Filmuniversität Babelsberg Konrad Wolf",
     "name_en": "Konrad Wolf Film University of Babelsberg",
     "city": "Babelsberg",
@@ -2755,7 +2917,8 @@
   },
   {
     "id": "german-university-of-digital-science",
-    "name_zh": null,
+    "name_zh": "德國數位科學大學",
+    "name_zh_src": "self",
     "name_de": "German University of Digital Science",
     "name_en": "German University of Digital Science",
     "city": "Potsdam",
@@ -2773,6 +2936,7 @@
   {
     "id": "gisma-university-of-applied-sciences",
     "name_zh": "Gisma商學院",
+    "name_zh_src": "wikidata",
     "name_de": "Gisma University of Applied Sciences",
     "name_en": "Gisma University of Applied Sciences",
     "city": "Berlin",
@@ -2789,7 +2953,8 @@
   },
   {
     "id": "health-and-medical-university-potsdam",
-    "name_zh": null,
+    "name_zh": "波茨坦健康與醫學大學",
+    "name_zh_src": "self",
     "name_de": "Health and Medical University Potsdam",
     "name_en": "HMU Health and Medical University",
     "city": "Erfurt",
@@ -2806,7 +2971,8 @@
   },
   {
     "id": "hochschule-der-polizei-des-landes-brandenburg",
-    "name_zh": null,
+    "name_zh": "勃蘭登堡邦警察學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule der Polizei des Landes Brandenburg",
     "name_en": "Hochschule der Polizei des Landes Brandenburg",
     "city": "Oranienburg",
@@ -2823,7 +2989,8 @@
   },
   {
     "id": "hochschule-fuer-nachhaltige-entwicklung-eberswalde",
-    "name_zh": null,
+    "name_zh": "埃伯斯瓦爾德永續發展應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für nachhaltige Entwicklung Eberswalde",
     "name_en": "Eberswalde University for Sustainable Development",
     "city": "Eberswalde",
@@ -2840,7 +3007,8 @@
   },
   {
     "id": "medizinische-hochschule-brandenburg-theodor-fontane",
-    "name_zh": null,
+    "name_zh": "勃蘭登堡西奧多·豐塔納醫學院",
+    "name_zh_src": "self",
     "name_de": "Medizinische Hochschule Brandenburg Theodor Fontane",
     "name_en": "Medizinische Hochschule Brandenburg Theodor Fontane",
     "city": "Neuruppin",
@@ -2857,7 +3025,8 @@
   },
   {
     "id": "technische-hochschule-brandenburg",
-    "name_zh": null,
+    "name_zh": "勃蘭登堡應用科學大學（技術學院）",
+    "name_zh_src": "self",
     "name_de": "Technische Hochschule Brandenburg",
     "name_en": "University of Applied Sciences in Brandenburg",
     "city": "Brandenburg an der Havel",
@@ -2874,7 +3043,8 @@
   },
   {
     "id": "technische-hochschule-wildau",
-    "name_zh": null,
+    "name_zh": "維爾道應用科學大學（技術學院）",
+    "name_zh_src": "self",
     "name_de": "Technische Hochschule Wildau",
     "name_en": "Technical University of Applied Sciences Wildau",
     "city": "Brandenburg",
@@ -2891,7 +3061,8 @@
   },
   {
     "id": "theologische-hochschule-elstal",
-    "name_zh": null,
+    "name_zh": "埃爾斯塔爾神學院",
+    "name_zh_src": "self",
     "name_de": "Theologische Hochschule Elstal",
     "name_en": "Theologisches Seminar Elstal",
     "city": "Wustermark",
@@ -2909,6 +3080,7 @@
   {
     "id": "university-of-europe-for-applied-sciences",
     "name_zh": "欧洲应用科技大学",
+    "name_zh_src": "wikidata",
     "name_de": "University of Europe for Applied Sciences",
     "name_en": "University of Europe for Applied Sciences",
     "city": "Iserlohn",
@@ -2926,6 +3098,7 @@
   {
     "id": "universitaet-potsdam",
     "name_zh": "波茨坦大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Potsdam",
     "name_en": "University of Potsdam",
     "city": "Potsdam",
@@ -2942,7 +3115,8 @@
   },
   {
     "id": "xu-exponential-university-of-applied-sciences",
-    "name_zh": null,
+    "name_zh": "XU 指數型應用科學大學",
+    "name_zh_src": "self",
     "name_de": "XU Exponential University of Applied Sciences",
     "name_en": "XU Exponential University",
     "city": "Potsdam",
@@ -2959,7 +3133,8 @@
   },
   {
     "id": "apollon-hochschule-der-gesundheitswirtschaft",
-    "name_zh": null,
+    "name_zh": "APOLLON 健康產業應用科學大學",
+    "name_zh_src": "self",
     "name_de": "APOLLON Hochschule der Gesundheitswirtschaft",
     "name_en": "University of Applied Sciences Appollon",
     "city": "Bremen",
@@ -2977,6 +3152,7 @@
   {
     "id": "constructor-university",
     "name_zh": "雅各布大學",
+    "name_zh_src": "wikidata",
     "name_de": "Constructor University",
     "name_en": "Constructor University Bremen",
     "city": "Bremen",
@@ -2994,6 +3170,7 @@
   {
     "id": "hochschule-bremen",
     "name_zh": "不萊梅應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Bremen",
     "name_en": "Bremen University of Applied Sciences",
     "city": "Bremen",
@@ -3010,7 +3187,8 @@
   },
   {
     "id": "hochschule-bremerhaven",
-    "name_zh": null,
+    "name_zh": "不來梅港應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Bremerhaven",
     "name_en": "University of Applied Sciences Bremerhaven",
     "city": "Bremerhaven",
@@ -3028,6 +3206,7 @@
   {
     "id": "hochschule-fuer-kuenste-bremen",
     "name_zh": "德國不來梅藝術學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Künste Bremen",
     "name_en": "University of the Arts Bremen",
     "city": "Bremen",
@@ -3044,7 +3223,8 @@
   },
   {
     "id": "hochschule-fuer-oeffentliche-verwaltung-bremen",
-    "name_zh": null,
+    "name_zh": "不來梅公共行政學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Öffentliche Verwaltung Bremen",
     "name_en": "Academy for public administration Bremen",
     "city": "Bremen",
@@ -3062,6 +3242,7 @@
   {
     "id": "universitaet-bremen",
     "name_zh": "不來梅大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Bremen",
     "name_en": "University of Bremen",
     "city": "Bremen",
@@ -3078,7 +3259,8 @@
   },
   {
     "id": "akademie-der-polizei-hamburg",
-    "name_zh": null,
+    "name_zh": "漢堡警察學院",
+    "name_zh_src": "self",
     "name_de": "Akademie der Polizei Hamburg",
     "name_en": "Akademie der Polizei Hamburg",
     "city": "Hamburg",
@@ -3095,7 +3277,8 @@
   },
   {
     "id": "berufliche-hochschule-hamburg-bhh",
-    "name_zh": null,
+    "name_zh": "漢堡職業大學（BHH）",
+    "name_zh_src": "self",
     "name_de": "Berufliche Hochschule Hamburg (BHH)",
     "name_en": "Berufliche Hochschule Hamburg",
     "city": "Hamburg",
@@ -3112,7 +3295,8 @@
   },
   {
     "id": "brand-university-of-applied-sciences",
-    "name_zh": null,
+    "name_zh": "Brand 應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Brand University of Applied Sciences",
     "name_en": "Brand Academy",
     "city": "Hamburg",
@@ -3130,6 +3314,7 @@
   {
     "id": "bucerius-law-school",
     "name_zh": "漢堡法學院",
+    "name_zh_src": "wikidata",
     "name_de": "Bucerius Law School",
     "name_en": "Bucerius Law School",
     "city": "Hamburg-Mitte",
@@ -3146,7 +3331,8 @@
   },
   {
     "id": "europaeische-fernhochschule-hamburg",
-    "name_zh": null,
+    "name_zh": "歐洲遠距大學漢堡",
+    "name_zh_src": "self",
     "name_de": "Europäische Fernhochschule Hamburg",
     "name_en": "European Fernhochschule Hamburg",
     "city": "Hamburg",
@@ -3163,7 +3349,8 @@
   },
   {
     "id": "evangelische-hochschule-fuer-soziale-arbeit-diakonie",
-    "name_zh": null,
+    "name_zh": "新教社會工作與慈惠事工學院",
+    "name_zh_src": "self",
     "name_de": "Evangelische Hochschule für Soziale Arbeit & Diakonie",
     "name_en": "Evangelical School of Social Work & Diakonie",
     "city": "Hamburg",
@@ -3180,7 +3367,8 @@
   },
   {
     "id": "hsba-hamburg-school-of-business-administration",
-    "name_zh": null,
+    "name_zh": "HSBA 漢堡商學院",
+    "name_zh_src": "self",
     "name_de": "HSBA Hamburg School of Business Administration",
     "name_en": "HSBA Hamburg School of Business Administration",
     "city": "Hamburg",
@@ -3197,7 +3385,8 @@
   },
   {
     "id": "hafencity-universitaet-hamburg",
-    "name_zh": null,
+    "name_zh": "漢堡港城大學",
+    "name_zh_src": "self",
     "name_de": "HafenCity Universität Hamburg",
     "name_en": "HafenCity University Hamburg",
     "city": "Hamburg",
@@ -3214,7 +3403,8 @@
   },
   {
     "id": "hamburger-fern-hochschule-gemeinnuetzige-gmbh",
-    "name_zh": null,
+    "name_zh": "漢堡遠距大學",
+    "name_zh_src": "self",
     "name_de": "Hamburger Fern-Hochschule, gemeinnützige GmbH",
     "name_en": "HFH · Hamburger Fern-Hochschule",
     "city": "Hamburg",
@@ -3232,6 +3422,7 @@
   {
     "id": "helmut-schmidt-universitaet-universitaet-der-bundeswehr-hamb",
     "name_zh": "漢堡聯邦國防軍大學",
+    "name_zh_src": "wikidata",
     "name_de": "Helmut-Schmidt-Universität/Universität der Bundeswehr Hamburg",
     "name_en": "Helmut Schmidt University",
     "city": "Hamburg",
@@ -3249,6 +3440,7 @@
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-hamburg",
     "name_zh": "漢堡應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Angewandte Wissenschaften Hamburg",
     "name_en": "Hamburg University of Applied Sciences",
     "city": "Hamburg",
@@ -3266,6 +3458,7 @@
   {
     "id": "hochschule-fuer-bildende-kuenste-hamburg",
     "name_zh": "漢堡美術學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Bildende Künste Hamburg",
     "name_en": "Hochschule für bildende Künste Hamburg",
     "city": "Hamburg-Nord",
@@ -3283,6 +3476,7 @@
   {
     "id": "hochschule-fuer-musik-und-theater-hamburg",
     "name_zh": "德國漢堡音樂戲劇大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik und Theater Hamburg",
     "name_en": "Hamburg University of Music and Drama",
     "city": "Hamburg",
@@ -3300,6 +3494,7 @@
   {
     "id": "kuehne-logistics-university",
     "name_zh": "Kühne Logistics University",
+    "name_zh_src": "wikidata",
     "name_de": "Kühne Logistics University – Wissenschaftliche Hochschule für Logistik und Unternehmensführung",
     "name_en": "Kuehne Logistics University",
     "city": "Hamburg",
@@ -3316,7 +3511,8 @@
   },
   {
     "id": "msh-medical-school-hamburg",
-    "name_zh": null,
+    "name_zh": "MSH 漢堡醫學院",
+    "name_zh_src": "self",
     "name_de": "MSH Medical School Hamburg – University of Applied Sciences and Medical University",
     "name_en": "Medical School Hamburg",
     "city": "HafenCity",
@@ -3333,7 +3529,8 @@
   },
   {
     "id": "nbs-northern-business-school-university-of-applied-sciences",
-    "name_zh": null,
+    "name_zh": "NBS 北德商學院",
+    "name_zh_src": "self",
     "name_de": "NBS Northern Business School – University of Applied Sciences",
     "name_en": "NBS Northern Business School - Hochschule für Management und Sicherheit",
     "city": "Wandsbek",
@@ -3350,7 +3547,8 @@
   },
   {
     "id": "norddeutsche-akademie-fuer-finanzen-und-steuerrecht",
-    "name_zh": null,
+    "name_zh": "北德財政與稅法學院",
+    "name_zh_src": "self",
     "name_de": "Norddeutsche Akademie für Finanzen und Steuerrecht",
     "name_en": "Norddeutsche Akademie für Finanzen und Steuerrecht",
     "city": "Hamburg-Mitte",
@@ -3368,6 +3566,7 @@
   {
     "id": "technische-universitaet-hamburg",
     "name_zh": "漢堡-哈爾堡工業大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Universität Hamburg",
     "name_en": "Hamburg University of Technology",
     "city": "Hamburg",
@@ -3385,6 +3584,7 @@
   {
     "id": "universitaet-hamburg",
     "name_zh": "漢堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Hamburg",
     "name_en": "University of Hamburg",
     "city": "Hamburg",
@@ -3401,7 +3601,8 @@
   },
   {
     "id": "archivschule-marburg",
-    "name_zh": null,
+    "name_zh": "馬堡檔案學院",
+    "name_zh_src": "self",
     "name_de": "Archivschule Marburg – Hochschule für Archivwissenschaft",
     "name_en": "Archivschule Marburg",
     "city": "Marburg",
@@ -3418,7 +3619,8 @@
   },
   {
     "id": "cvjm-hochschule-kassel",
-    "name_zh": null,
+    "name_zh": "CVJM 基督教青年會應用科學大學（卡塞爾）",
+    "name_zh_src": "self",
     "name_de": "CVJM-Hochschule Kassel",
     "name_en": "YMCA University of Applied Sciences",
     "city": "Kassel",
@@ -3436,6 +3638,7 @@
   {
     "id": "diploma-hochschule",
     "name_zh": "北黑森應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "DIPLOMA Hochschule",
     "name_en": "Diploma Hochschule",
     "city": "Bad Sooden-Allendorf",
@@ -3452,7 +3655,8 @@
   },
   {
     "id": "ebs-universitaet-fuer-wirtschaft-und-recht",
-    "name_zh": null,
+    "name_zh": "EBS 經濟與法律大學",
+    "name_zh_src": "self",
     "name_de": "EBS Universität für Wirtschaft und Recht",
     "name_en": "EBS Universität",
     "city": "Oestrich-Winkel",
@@ -3469,7 +3673,8 @@
   },
   {
     "id": "evangelische-hochschule-darmstadt",
-    "name_zh": null,
+    "name_zh": "達姆施塔特新教應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Evangelische Hochschule Darmstadt",
     "name_en": "Evangelische Hochschule Darmstadt",
     "city": "Darmstadt",
@@ -3486,7 +3691,8 @@
   },
   {
     "id": "evangelische-hochschule-tabor",
-    "name_zh": null,
+    "name_zh": "塔博爾新教應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Evangelische Hochschule Tabor",
     "name_en": "Protestant College of Tabor",
     "city": "Marburg",
@@ -3504,6 +3710,7 @@
   {
     "id": "frankfurt-school-of-finance-management",
     "name_zh": "法兰克福金融管理学院",
+    "name_zh_src": "wikidata",
     "name_de": "Frankfurt School of Finance & Management",
     "name_en": "Frankfurt School of Finance & Management",
     "city": "Frankfurt am Main",
@@ -3521,6 +3728,7 @@
   {
     "id": "frankfurt-university-of-applied-sciences",
     "name_zh": "法蘭克福應用科技大學",
+    "name_zh_src": "wikidata",
     "name_de": "Frankfurt University of Applied Sciences",
     "name_en": "Frankfurt University of Applied Sciences",
     "city": "Frankfurt am Main",
@@ -3537,7 +3745,8 @@
   },
   {
     "id": "freie-theologische-hochschule-giessen",
-    "name_zh": null,
+    "name_zh": "吉森自由神學院",
+    "name_zh_src": "self",
     "name_de": "Freie Theologische Hochschule Gießen",
     "name_en": "Giessen School of Theology",
     "city": "Gießen",
@@ -3554,7 +3763,8 @@
   },
   {
     "id": "hessische-hochschule-fuer-finanzen-und-rechtspflege-rotenbur",
-    "name_zh": null,
+    "name_zh": "黑森財政與司法事務學院（羅滕堡）",
+    "name_zh_src": "self",
     "name_de": "Hessische Hochschule für Finanzen und Rechtspflege Rotenburg a.d. Fulda",
     "name_en": "Verwaltungsfachhochschule Rotenburg an der Fulda",
     "city": "Rotenburg an der Fulda",
@@ -3572,6 +3782,7 @@
   {
     "id": "hochschule-darmstadt",
     "name_zh": "達姆斯塔特應用科技大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Darmstadt",
     "name_en": "Darmstadt University of Applied Sciences",
     "city": "Darmstadt",
@@ -3588,7 +3799,8 @@
   },
   {
     "id": "hochschule-fresenius",
-    "name_zh": null,
+    "name_zh": "弗雷澤尼烏斯應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Fresenius",
     "name_en": "Hochschule Fresenius University of Applied Sciences",
     "city": "Idstein",
@@ -3606,6 +3818,7 @@
   {
     "id": "hochschule-fulda",
     "name_zh": "富爾達應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Fulda – University of Applied Sciences",
     "name_en": "Fulda University of Applied Sciences",
     "city": "Fulda",
@@ -3623,6 +3836,7 @@
   {
     "id": "hochschule-geisenheim",
     "name_zh": "蓋森海姆大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Geisenheim",
     "name_en": "Hochschule Geisenheim University",
     "city": "Geisenheim",
@@ -3639,7 +3853,8 @@
   },
   {
     "id": "hochschule-rheinmain",
-    "name_zh": null,
+    "name_zh": "萊茵美因應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule RheinMain",
     "name_en": "RheinMain University of Applied Sciences",
     "city": "Wiesbaden",
@@ -3657,6 +3872,7 @@
   {
     "id": "hochschule-fuer-bildende-kuenste-staedelschule",
     "name_zh": "施泰德藝術學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Bildende Künste (Städelschule)",
     "name_en": "Städelschule",
     "city": "Frankfurt am Main",
@@ -3674,6 +3890,7 @@
   {
     "id": "hochschule-fuer-gestaltung-offenbach",
     "name_zh": "奧芬巴赫設計學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Gestaltung Offenbach",
     "name_en": "Hochschule für Gestaltung Offenbach",
     "city": "Offenbach am Main",
@@ -3691,6 +3908,7 @@
   {
     "id": "hochschule-fuer-musik-und-darstellende-kunst-frankfurt-am-ma",
     "name_zh": "法兰克福音乐与表演艺术学院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik und Darstellende Kunst Frankfurt am Main",
     "name_en": "Frankfurt University of Music and Performing Arts",
     "city": "Frankfurt am Main",
@@ -3708,6 +3926,7 @@
   {
     "id": "johann-wolfgang-goethe-universitaet-frankfurt-am-main",
     "name_zh": "約翰-沃爾夫岡-歌德法蘭克福大學",
+    "name_zh_src": "wikidata",
     "name_de": "Johann Wolfgang Goethe-Universität Frankfurt am Main",
     "name_en": "Goethe University Frankfurt",
     "city": "Jügelhaus",
@@ -3725,6 +3944,7 @@
   {
     "id": "justus-liebig-universitaet-giessen",
     "name_zh": "吉森大學",
+    "name_zh_src": "wikidata",
     "name_de": "Justus-Liebig-Universität Gießen",
     "name_en": "University of Giessen",
     "city": "Gießen",
@@ -3741,7 +3961,8 @@
   },
   {
     "id": "lutherische-theologische-hochschule-oberursel",
-    "name_zh": null,
+    "name_zh": "奧伯烏澤爾路德宗神學院",
+    "name_zh_src": "self",
     "name_de": "Lutherische Theologische Hochschule Oberursel",
     "name_en": "Lutheran Academy of Theology Oberursel",
     "city": "Oberursel",
@@ -3759,6 +3980,7 @@
   {
     "id": "philipps-universitaet-marburg",
     "name_zh": "馬爾堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Philipps-Universität Marburg",
     "name_en": "University of Marburg",
     "city": "Marburg",
@@ -3775,7 +3997,8 @@
   },
   {
     "id": "philosophisch-theologische-hochschule-sankt-georgen",
-    "name_zh": null,
+    "name_zh": "聖格奧爾根哲學神學院",
+    "name_zh_src": "self",
     "name_de": "Philosophisch-Theologische Hochschule Sankt Georgen",
     "name_en": "Sankt Georgen Graduate School of Philosophy and Theology",
     "city": "Frankfurt am Main",
@@ -3792,7 +4015,8 @@
   },
   {
     "id": "provadis-school-of-international-management-and-technology",
-    "name_zh": null,
+    "name_zh": "Provadis 國際管理與技術學院",
+    "name_zh_src": "self",
     "name_de": "Provadis School of International Management and Technology",
     "name_en": "Provadis School of International Management and Technology",
     "city": "Frankfurt am Main",
@@ -3810,6 +4034,7 @@
   {
     "id": "technische-hochschule-mittelhessen",
     "name_zh": "中黑森應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Hochschule Mittelhessen – THM",
     "name_en": "Mittelhessen University of Applied Sciences",
     "city": "Friedberg",
@@ -3827,6 +4052,7 @@
   {
     "id": "technische-universitaet-darmstadt",
     "name_zh": "達姆施塔特工業大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Universität Darmstadt",
     "name_en": "Technical University of Darmstadt",
     "city": "Darmstadt",
@@ -3843,7 +4069,8 @@
   },
   {
     "id": "theologische-fakultaet-fulda",
-    "name_zh": null,
+    "name_zh": "勞動大學",
+    "name_zh_src": "self",
     "name_de": "Theologische Fakultät Fulda",
     "name_en": "Divine Faculty of Fulda",
     "city": "Fulda",
@@ -3860,7 +4087,8 @@
   },
   {
     "id": "theologisches-seminar-ewersbach",
-    "name_zh": null,
+    "name_zh": "富爾達神學院",
+    "name_zh_src": "self",
     "name_de": "Theologisches Seminar Ewersbach",
     "name_en": "Theologische Hochschule Ewersbach",
     "city": null,
@@ -3877,7 +4105,8 @@
   },
   {
     "id": "university-of-labour",
-    "name_zh": null,
+    "name_zh": "埃弗斯巴赫神學研討班",
+    "name_zh_src": "self",
     "name_de": "University of Labour",
     "name_en": "University of Labour",
     "city": "Frankfurt am Main",
@@ -3895,6 +4124,7 @@
   {
     "id": "universitaet-kassel",
     "name_zh": "卡塞爾大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Kassel",
     "name_en": "University of Kassel",
     "city": "Kassel",
@@ -3911,7 +4141,8 @@
   },
   {
     "id": "wilhelm-buechner-hochschule",
-    "name_zh": null,
+    "name_zh": "威廉·畢希納遠距大學（達姆施塔特）",
+    "name_zh_src": "self",
     "name_de": "Wilhelm Büchner Hochschule – Private Fernhochschule Darmstadt",
     "name_en": "Wilhelm Büchner Hochschule",
     "city": "Darmstadt",
@@ -3928,7 +4159,8 @@
   },
   {
     "id": "accadis-hochschule-bad-homburg",
-    "name_zh": null,
+    "name_zh": "accadis 巴特洪堡應用科學大學",
+    "name_zh_src": "self",
     "name_de": "accadis Hochschule Bad Homburg",
     "name_en": "Accadis Business School Bad Homburg",
     "city": "Bad Homburg vor der Höhe",
@@ -3945,7 +4177,8 @@
   },
   {
     "id": "fachhochschule-fuer-oeffentliche-verwaltung-polizei-und-rech",
-    "name_zh": null,
+    "name_zh": "梅克倫堡—前波美拉尼亞邦公共行政、警察與司法應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule für öffentliche Verwaltung, Polizei und Rechtspflege des Landes Mecklenburg-Vorpommern",
     "name_en": "University of Applied Sciences for Public Administration, Police and Justice",
     "city": "Güstrow",
@@ -3962,7 +4195,8 @@
   },
   {
     "id": "hochschule-neubrandenburg",
-    "name_zh": null,
+    "name_zh": "新勃蘭登堡應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Neubrandenburg – University of Applied Sciences",
     "name_en": "Neubrandenburg University of Applied Sciences",
     "city": "Neubrandenburg",
@@ -3979,7 +4213,8 @@
   },
   {
     "id": "hochschule-stralsund",
-    "name_zh": null,
+    "name_zh": "施特拉爾松德應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Stralsund",
     "name_en": "Hochschule Stralsund",
     "city": "Stralsund",
@@ -3997,6 +4232,7 @@
   {
     "id": "hochschule-wismar",
     "name_zh": "衛斯瑪大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Wismar – University of Applied Sciences: Technology, Business and Design",
     "name_en": "Hochschule Wismar, University of Applied Sciences: Technology, Business and Design",
     "city": "Wismar",
@@ -4014,6 +4250,7 @@
   {
     "id": "hochschule-fuer-musik-und-theater-rostock",
     "name_zh": "羅斯托克音樂戲劇學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik und Theater Rostock",
     "name_en": "Rostock University of Music and Drama",
     "city": "Katharinenkloster Rostock (Franziskaner)",
@@ -4031,6 +4268,7 @@
   {
     "id": "universitaet-greifswald",
     "name_zh": "格來斯瓦德大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Greifswald",
     "name_en": "University of Greifswald",
     "city": "Greifswald",
@@ -4048,6 +4286,7 @@
   {
     "id": "universitaet-rostock",
     "name_zh": "羅斯托克大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Rostock",
     "name_en": "University of Rostock",
     "city": "Hauptgebäude der Universität Rostock",
@@ -4065,6 +4304,7 @@
   {
     "id": "carl-von-ossietzky-universitaet-oldenburg",
     "name_zh": "奧登堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Carl von Ossietzky Universität Oldenburg",
     "name_en": "University of Oldenburg",
     "city": "Oldenburg",
@@ -4081,7 +4321,8 @@
   },
   {
     "id": "fachhochschule-fuer-interkulturelle-theologie-hermannsburg",
-    "name_zh": null,
+    "name_zh": "赫爾曼斯堡跨文化神學應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule für Interkulturelle Theologie Hermannsburg",
     "name_en": "Hermannsburg Mission Seminary",
     "city": "Südheide",
@@ -4098,7 +4339,8 @@
   },
   {
     "id": "fachhochschule-fuer-die-wirtschaft-hannover",
-    "name_zh": null,
+    "name_zh": "漢諾威經濟應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule für die Wirtschaft Hannover",
     "name_en": "Fachhochschule für die Wirtschaft",
     "city": "Hannover",
@@ -4116,6 +4358,7 @@
   {
     "id": "georg-august-universitaet-goettingen",
     "name_zh": "哥廷根大學",
+    "name_zh_src": "wikidata",
     "name_de": "Georg-August-Universität Göttingen",
     "name_en": "University of Göttingen",
     "city": "Göttingen",
@@ -4133,6 +4376,7 @@
   {
     "id": "gottfried-wilhelm-leibniz-universitaet-hannover",
     "name_zh": "漢諾威萊布尼茲大學",
+    "name_zh_src": "wikidata",
     "name_de": "Gottfried Wilhelm Leibniz Universität Hannover",
     "name_en": "Leibniz University Hannover",
     "city": "Hannover",
@@ -4149,7 +4393,8 @@
   },
   {
     "id": "hawk-hochschule-fuer-angewandte-wissenschaft-und-kunst-hilde",
-    "name_zh": null,
+    "name_zh": "HAWK 希爾德斯海姆／霍爾茨明登／哥廷根應用科學與藝術大學",
+    "name_zh_src": "self",
     "name_de": "HAWK Hochschule für angewandte Wissenschaft und Kunst Hildesheim/Holzminden/Göttingen",
     "name_en": "HAWK University of Applied Sciences and Arts",
     "city": "Hildesheim",
@@ -4167,6 +4412,7 @@
   {
     "id": "hochschule-braunschweig-wolfenbuettel-ostfalia-hochschule-fu",
     "name_zh": "奥斯特伐利亚应用科学大学",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Braunschweig/Wolfenbüttel, Ostfalia Hochschule für angewandte Wissenschaften",
     "name_en": "Ostfalia University of Applied Sciences",
     "city": "Wolfenbüttel",
@@ -4183,7 +4429,8 @@
   },
   {
     "id": "hochschule-emden-leer",
-    "name_zh": null,
+    "name_zh": "埃姆登／列爾應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Emden/Leer",
     "name_en": "Hochschule Emden / Leer",
     "city": "Niedersachsen",
@@ -4201,6 +4448,7 @@
   {
     "id": "hochschule-hannover",
     "name_zh": "汉诺威应用科学大学",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Hannover",
     "name_en": "Hochschule Hannover",
     "city": "Hannover",
@@ -4218,6 +4466,7 @@
   {
     "id": "hochschule-osnabrueck",
     "name_zh": "奥斯纳布吕克应用科学大学",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Osnabrück",
     "name_en": "Osnabrück University of Applied Sciences",
     "city": "Osnabrück",
@@ -4234,7 +4483,8 @@
   },
   {
     "id": "hochschule-weserbergland",
-    "name_zh": null,
+    "name_zh": "威悉山地應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Weserbergland",
     "name_en": "Hochschule Weserbergland",
     "city": "Hameln",
@@ -4252,6 +4502,7 @@
   {
     "id": "hochschule-fuer-bildende-kuenste-braunschweig",
     "name_zh": "布倫瑞克美術大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Bildende Künste Braunschweig",
     "name_en": "Braunschweig University of Art",
     "city": "Braunschweig",
@@ -4268,7 +4519,8 @@
   },
   {
     "id": "hochschule-fuer-kuenste-im-sozialen-ottersberg",
-    "name_zh": null,
+    "name_zh": "奧特斯貝格社會藝術學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Künste im Sozialen, Ottersberg",
     "name_en": "Fachhochschule Ottersberg",
     "city": "Ottersberg",
@@ -4286,6 +4538,7 @@
   {
     "id": "hochschule-fuer-musik-theater-und-medien-hannover",
     "name_zh": "漢諾威音樂、戲劇和媒體學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik, Theater und Medien Hannover",
     "name_en": "Hanover University of Music, Drama and Media",
     "city": "Mitte",
@@ -4302,7 +4555,8 @@
   },
   {
     "id": "jade-hochschule",
-    "name_zh": null,
+    "name_zh": "亞德應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Jade Hochschule – Wilhelmshaven/Oldenburg/Elsfleth",
     "name_en": "Jade University of Applied Sciences",
     "city": "Niedersachsen",
@@ -4319,7 +4573,8 @@
   },
   {
     "id": "kommunale-hochschule-fuer-verwaltung-in-niedersachsen",
-    "name_zh": null,
+    "name_zh": "下薩克森邦市鎮行政學院",
+    "name_zh_src": "self",
     "name_de": "Kommunale Hochschule für Verwaltung in Niedersachsen",
     "name_en": "Kommunale Hochschule für Verwaltung in Niedersachsen",
     "city": "Mitte",
@@ -4336,7 +4591,8 @@
   },
   {
     "id": "leibniz-fachhochschule",
-    "name_zh": null,
+    "name_zh": "萊布尼茲應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Leibniz-Fachhochschule",
     "name_en": "Leibniz University of Applied Sciences",
     "city": "Hannover",
@@ -4354,6 +4610,7 @@
   {
     "id": "leuphana-universitaet-lueneburg",
     "name_zh": "呂訥堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Leuphana Universität Lüneburg",
     "name_en": "Leuphana University of Lüneburg",
     "city": "Lüneburg",
@@ -4371,6 +4628,7 @@
   {
     "id": "medizinische-hochschule-hannover-mhh",
     "name_zh": "漢諾威醫學院",
+    "name_zh_src": "wikidata",
     "name_de": "Medizinische Hochschule Hannover (MHH)",
     "name_en": "Hannover Medical School",
     "city": "Buchholz-Kleefeld",
@@ -4387,7 +4645,8 @@
   },
   {
     "id": "norddeutsche-hochschule-fuer-rechtspflege",
-    "name_zh": null,
+    "name_zh": "北德司法事務學院",
+    "name_zh_src": "self",
     "name_de": "Norddeutsche Hochschule für Rechtspflege – Niedersachsen",
     "name_en": "HR Nord",
     "city": "Hildesheim",
@@ -4404,7 +4663,8 @@
   },
   {
     "id": "pfh-private-hochschule-goettingen",
-    "name_zh": null,
+    "name_zh": "PFH 哥廷根私立應用科學大學",
+    "name_zh_src": "self",
     "name_de": "PFH – Private Hochschule Göttingen",
     "name_en": "Private University of Applied Sciences",
     "city": "Göttingen",
@@ -4421,7 +4681,8 @@
   },
   {
     "id": "private-hochschule-fuer-wirtschaft-und-technik-vechta-diepho",
-    "name_zh": null,
+    "name_zh": "費希塔／迪普霍爾茨私立經濟與技術應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Private Hochschule für Wirtschaft und Technik Vechta/Diepholz",
     "name_en": "Private Hochschule für Wirtschaft und Technik",
     "city": "Vechta",
@@ -4439,6 +4700,7 @@
   {
     "id": "stiftung-tieraerztliche-hochschule-hannover",
     "name_zh": "汉诺威兽医学院",
+    "name_zh_src": "wikidata",
     "name_de": "Stiftung Tierärztliche Hochschule Hannover",
     "name_en": "University of Veterinary Medicine Hannover",
     "city": "Hannover",
@@ -4456,6 +4718,7 @@
   {
     "id": "technische-universitaet-carolo-wilhelmina-zu-braunschweig",
     "name_zh": "布倫瑞克工業大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Universität Carolo-Wilhelmina zu Braunschweig",
     "name_en": "TU Braunschweig",
     "city": "Braunschweig",
@@ -4473,6 +4736,7 @@
   {
     "id": "technische-universitaet-clausthal",
     "name_zh": "克勞斯塔爾工業大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Universität Clausthal",
     "name_en": "Clausthal University of Technology",
     "city": "Clausthal-Zellerfeld",
@@ -4490,6 +4754,7 @@
   {
     "id": "universitaet-hildesheim",
     "name_zh": "希爾德斯海姆大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Hildesheim",
     "name_en": "University of Hildesheim",
     "city": "Hildesheim",
@@ -4507,6 +4772,7 @@
   {
     "id": "universitaet-osnabrueck",
     "name_zh": "奧斯納布呂克大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Osnabrück",
     "name_en": "Osnabrück University",
     "city": "Osnabrück",
@@ -4524,6 +4790,7 @@
   {
     "id": "universitaet-vechta",
     "name_zh": "费希塔大学",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Vechta",
     "name_en": "University of Vechta",
     "city": "Vechta",
@@ -4540,7 +4807,8 @@
   },
   {
     "id": "hochschule-21",
-    "name_zh": null,
+    "name_zh": "21 世紀應用科學大學（布克斯特胡德）",
+    "name_zh_src": "self",
     "name_de": "hochschule 21",
     "name_en": "college 21",
     "city": "Buxtehude",
@@ -4558,6 +4826,7 @@
   {
     "id": "alanus-hochschule",
     "name_zh": "阿蘭努斯大學",
+    "name_zh_src": "wikidata",
     "name_de": "Alanus Hochschule",
     "name_en": "Alanus University of Arts and Social Sciences",
     "city": "Alfter",
@@ -4575,6 +4844,7 @@
   {
     "id": "bergische-universitaet-wuppertal",
     "name_zh": "伍珀塔爾大學",
+    "name_zh_src": "wikidata",
     "name_de": "Bergische Universität Wuppertal",
     "name_en": "University of Wuppertal",
     "city": "Wuppertal",
@@ -4592,6 +4862,7 @@
   {
     "id": "cbs-international-business-school",
     "name_zh": "科隆商學院",
+    "name_zh_src": "wikidata",
     "name_de": "CBS International Business School – University of Applied Sciences",
     "name_en": "CBS International Business School",
     "city": "Köln",
@@ -4608,7 +4879,8 @@
   },
   {
     "id": "deutsche-hochschule-der-polizei",
-    "name_zh": null,
+    "name_zh": "德國警察大學",
+    "name_zh_src": "self",
     "name_de": "Deutsche Hochschule der Polizei",
     "name_en": "German Police Academy",
     "city": "Münster",
@@ -4626,6 +4898,7 @@
   {
     "id": "deutsche-sporthochschule-koeln",
     "name_zh": "科隆體育學院",
+    "name_zh_src": "wikidata",
     "name_de": "Deutsche Sporthochschule Köln",
     "name_en": "German Sport University Cologne",
     "city": "Köln",
@@ -4642,7 +4915,8 @@
   },
   {
     "id": "ebz-business-school",
-    "name_zh": null,
+    "name_zh": "EBZ 商學院",
+    "name_zh_src": "self",
     "name_de": "EBZ Business School – University of Applied Sciences",
     "name_en": "EBZ Business School",
     "city": "Bochum",
@@ -4659,7 +4933,8 @@
   },
   {
     "id": "europaeische-fachhochschule-rhein-erft-european-university-o",
-    "name_zh": null,
+    "name_zh": "歐洲萊茵／埃爾夫特應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Europäische Fachhochschule Rhein/Erft, european university of applied sciences",
     "name_en": "European University of Applied Sciences",
     "city": "Brühl",
@@ -4676,7 +4951,8 @@
   },
   {
     "id": "evangelische-hochschule-bochum",
-    "name_zh": null,
+    "name_zh": "波鴻新教應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Evangelische Hochschule Bochum",
     "name_en": "Rheinland-Westfalen-Lippe University of Applied Sciences",
     "city": "Nordrhein-Westfalen",
@@ -4694,6 +4970,7 @@
   {
     "id": "fh-muenster-university-of-applied-sciences",
     "name_zh": "明斯特應用技術大學",
+    "name_zh_src": "wikidata",
     "name_de": "FH Münster University of Applied Sciences",
     "name_en": "FH Münster",
     "city": "Münster",
@@ -4711,6 +4988,7 @@
   {
     "id": "fom-hochschule-fuer-oekonomie-und-management",
     "name_zh": "埃森經濟與管理應用技術大學",
+    "name_zh_src": "wikidata",
     "name_de": "FOM Hochschule für Oekonomie & Management – University of Applied Sciences",
     "name_en": "FOM University of Applied Sciences",
     "city": "Essen",
@@ -4728,6 +5006,7 @@
   {
     "id": "fachhochschule-aachen",
     "name_zh": "亞琛應用技術大學",
+    "name_zh_src": "wikidata",
     "name_de": "Fachhochschule Aachen",
     "name_en": "FH Aachen",
     "city": "Aachen",
@@ -4745,6 +5024,7 @@
   {
     "id": "fachhochschule-dortmund",
     "name_zh": "多特蒙德應用科技大學",
+    "name_zh_src": "wikidata",
     "name_de": "Fachhochschule Dortmund",
     "name_en": "Dortmund University of Applied Sciences and Arts",
     "city": "Dortmund",
@@ -4761,7 +5041,8 @@
   },
   {
     "id": "fachhochschule-suedwestfalen",
-    "name_zh": null,
+    "name_zh": "南威斯特法倫應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule Südwestfalen",
     "name_en": "South Westphalia University of Applied Sciences",
     "city": "Iserlohn",
@@ -4778,7 +5059,8 @@
   },
   {
     "id": "fachhochschule-der-diakonie",
-    "name_zh": null,
+    "name_zh": "慈惠事工應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule der Diakonie – Diaconia – University of Applied Sciences",
     "name_en": "FH Diakonie, Bielefeld",
     "city": "Bielefeld",
@@ -4795,7 +5077,8 @@
   },
   {
     "id": "fachhochschule-der-wirtschaft",
-    "name_zh": null,
+    "name_zh": "經濟應用科學大學（帕德博恩）",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule der Wirtschaft",
     "name_en": "Fachhochschule der Wirtschaft",
     "city": "Paderborn",
@@ -4812,7 +5095,8 @@
   },
   {
     "id": "fachhochschule-des-mittelstands-fhm",
-    "name_zh": null,
+    "name_zh": "中小企業應用科學大學（FHM）",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule des Mittelstands (FHM)",
     "name_en": "Fachhochschule des Mittelstands",
     "city": "Nordrhein-Westfalen",
@@ -4829,7 +5113,8 @@
   },
   {
     "id": "fachhochschule-fuer-rechtspflege-nordrhein-westfalen",
-    "name_zh": null,
+    "name_zh": "北萊茵—威斯特法倫邦司法事務應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule für Rechtspflege Nordrhein-Westfalen",
     "name_en": "Fachhochschule für Rechtspflege NRW",
     "city": "Bad Münstereifel",
@@ -4847,6 +5132,7 @@
   {
     "id": "fernuniversitaet-in-hagen",
     "name_zh": "哈根函授大學",
+    "name_zh_src": "wikidata",
     "name_de": "Fernuniversität in Hagen",
     "name_en": "FernUniversität in Hagen",
     "city": "Hagen",
@@ -4863,7 +5149,8 @@
   },
   {
     "id": "fliedner-fachhochschule-duesseldorf",
-    "name_zh": null,
+    "name_zh": "弗利德納杜塞道夫應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fliedner Fachhochschule Düsseldorf",
     "name_en": "University of Applied Sciences Fliedner Fachhochschule",
     "city": "Düsseldorf",
@@ -4881,6 +5168,7 @@
   {
     "id": "folkwang-universitaet-der-kuenste",
     "name_zh": "富克旺根藝術學院",
+    "name_zh_src": "wikidata",
     "name_de": "Folkwang Universität der Künste",
     "name_en": "Folkwang University of the Arts",
     "city": "Essen",
@@ -4897,7 +5185,8 @@
   },
   {
     "id": "hsd-hochschule-doepfer",
-    "name_zh": null,
+    "name_zh": "HSD 德普弗應用科學大學",
+    "name_zh_src": "self",
     "name_de": "HSD Hochschule Döpfer",
     "name_en": "HSD Hochschule Döpfer",
     "city": "Köln",
@@ -4915,6 +5204,7 @@
   {
     "id": "heinrich-heine-universitaet-duesseldorf",
     "name_zh": "杜塞爾多夫大學",
+    "name_zh_src": "wikidata",
     "name_de": "Heinrich-Heine-Universität Düsseldorf",
     "name_en": "University of Düsseldorf",
     "city": "Düsseldorf",
@@ -4932,6 +5222,7 @@
   {
     "id": "hochschule-bielefeld",
     "name_zh": "比勒费尔德应用科技大学",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Bielefeld",
     "name_en": "Hochschule Bielefeld - University of Applied Sciences and Arts",
     "city": "Bielefeld",
@@ -4948,7 +5239,8 @@
   },
   {
     "id": "hochschule-bochum",
-    "name_zh": null,
+    "name_zh": "波鴻應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Bochum – University of Applied Sciences",
     "name_en": "Bochum University of Applied Sciences",
     "city": "Bochum",
@@ -4966,6 +5258,7 @@
   {
     "id": "hochschule-bonn-rhein-sieg-university-of-applied-sciences",
     "name_zh": "波恩－莱茵－齐格应用技术大学",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Bonn-Rhein-Sieg, University of Applied Sciences",
     "name_en": "Bonn-Rhein-Sieg University of Applied Sciences",
     "city": "Sankt Augustin",
@@ -4983,6 +5276,7 @@
   {
     "id": "hochschule-duesseldorf",
     "name_zh": "杜塞尔多夫音乐学院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Düsseldorf",
     "name_en": "Hochschule Düsseldorf",
     "city": "Düsseldorf",
@@ -4999,7 +5293,8 @@
   },
   {
     "id": "hochschule-hamm-lippstadt",
-    "name_zh": null,
+    "name_zh": "哈姆—利普施塔特應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Hamm-Lippstadt",
     "name_en": "Hamm-Lippstadt University of Applied Sciences",
     "city": "Hamm",
@@ -5016,7 +5311,8 @@
   },
   {
     "id": "hochschule-niederrhein",
-    "name_zh": null,
+    "name_zh": "下萊茵應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Niederrhein",
     "name_en": "Hochschule Niederrhein",
     "city": "Nordrhein-Westfalen",
@@ -5033,7 +5329,8 @@
   },
   {
     "id": "hochschule-rhein-waal",
-    "name_zh": null,
+    "name_zh": "萊茵—瓦爾應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Rhein-Waal – University of Applied Sciences",
     "name_en": "Rhine-Waal University of Applied Sciences",
     "city": "Nordrhein-Westfalen",
@@ -5050,7 +5347,8 @@
   },
   {
     "id": "hochschule-ruhr-west",
-    "name_zh": null,
+    "name_zh": "魯爾西部應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Ruhr West – University of Applied Sciences",
     "name_en": "Ruhr West University of Applied Sciences",
     "city": "Mülheim an der Ruhr",
@@ -5067,7 +5365,8 @@
   },
   {
     "id": "hochschule-der-bildenden-kuenste-hbk-essen",
-    "name_zh": null,
+    "name_zh": "埃森造形藝術學院（HBK）",
+    "name_zh_src": "self",
     "name_de": "Hochschule der bildenden Künste (HBK) Essen",
     "name_en": "Hochschule der bildenden Künste Essen",
     "city": "Essen",
@@ -5085,6 +5384,7 @@
   {
     "id": "hochschule-des-bundes-fuer-oeffentliche-verwaltung",
     "name_zh": "聯邦公共行政應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule des Bundes für öffentliche Verwaltung",
     "name_en": "Fachhochschule des Bundes für öffentliche Verwaltung",
     "city": "Brühl",
@@ -5101,7 +5401,8 @@
   },
   {
     "id": "hochschule-fuer-finanzen-nrw",
-    "name_zh": null,
+    "name_zh": "北萊茵—威斯特法倫財政學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Finanzen NRW",
     "name_en": "University of applied science in Finance Nordrhein-Westfalen",
     "city": "Nordkirchen",
@@ -5118,7 +5419,8 @@
   },
   {
     "id": "hochschule-fuer-finanzwirtschaft-management-gmbh",
-    "name_zh": null,
+    "name_zh": "財務經濟與管理學院（儲蓄銀行應用科學大學）",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Finanzwirtschaft & Management GmbH",
     "name_en": "University of Applied Sciences Sparkasse",
     "city": "Bonn",
@@ -5135,7 +5437,8 @@
   },
   {
     "id": "hochschule-fuer-kirchenmusik-der-evangelischen-kirche-von-we",
-    "name_zh": null,
+    "name_zh": "威斯特法倫新教教會音樂學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Kirchenmusik der Evangelischen Kirche von Westfalen",
     "name_en": "Hochschule für Kirchenmusik der Evangelischen Kirche von Westfalen",
     "city": "Herford",
@@ -5153,6 +5456,7 @@
   {
     "id": "hochschule-fuer-musik-detmold",
     "name_zh": "代特莫爾德音樂學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik Detmold",
     "name_en": "Hochschule für Musik Detmold",
     "city": "Detmold",
@@ -5170,6 +5474,7 @@
   {
     "id": "hochschule-fuer-musik-und-tanz-koeln",
     "name_zh": "科隆音乐与舞蹈学院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik und Tanz Köln",
     "name_en": "Hochschule für Musik und Tanz Köln",
     "city": "Altstadt-Nord",
@@ -5186,7 +5491,8 @@
   },
   {
     "id": "hochschule-fuer-polizei-und-oeffentliche-verwaltung-nordrhei",
-    "name_zh": null,
+    "name_zh": "北萊茵—威斯特法倫警察與公共行政學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Polizei und öffentliche Verwaltung Nordrhein-Westfalen",
     "name_en": "Hochschule für Polizei und öffentliche Verwaltung Nordrhein-Westfalen",
     "city": "Gelsenkirchen",
@@ -5203,7 +5509,8 @@
   },
   {
     "id": "ist-hochschule-fuer-management",
-    "name_zh": null,
+    "name_zh": "IST 管理學院",
+    "name_zh_src": "self",
     "name_de": "IST-Hochschule für Management",
     "name_en": "IST-Hochschule für Management",
     "city": "Düsseldorf",
@@ -5220,7 +5527,8 @@
   },
   {
     "id": "international-school-of-management",
-    "name_zh": null,
+    "name_zh": "國際管理學院",
+    "name_zh_src": "self",
     "name_de": "International School of Management",
     "name_en": "International School of Management",
     "city": "Dortmund",
@@ -5237,7 +5545,8 @@
   },
   {
     "id": "katholische-hochschule-nordrhein-westfalen",
-    "name_zh": null,
+    "name_zh": "北萊茵—威斯特法倫天主教應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Katholische Hochschule Nordrhein-Westfalen – Catholic University of Applied Sciences",
     "name_en": "Katholische Hochschule Nordrhein-Westfalen",
     "city": "Köln",
@@ -5255,6 +5564,7 @@
   {
     "id": "kirchliche-hochschule-wuppertal-bethel-hochschule-fuer-kirch",
     "name_zh": "烏柏途神學院",
+    "name_zh_src": "wikidata",
     "name_de": "Kirchliche Hochschule Wuppertal/Bethel (Hochschule für Kirche und Diakonie)",
     "name_en": "Theological College Wuppertal/Bethel",
     "city": "Wuppertal",
@@ -5271,7 +5581,8 @@
   },
   {
     "id": "kolping-hochschule",
-    "name_zh": null,
+    "name_zh": "科爾平學院",
+    "name_zh_src": "self",
     "name_de": "Kolping Hochschule",
     "name_en": "Kolping Hochschule",
     "city": "Köln",
@@ -5289,6 +5600,7 @@
   {
     "id": "kunstakademie-duesseldorf",
     "name_zh": "杜塞爾多夫藝術學院",
+    "name_zh_src": "wikidata",
     "name_de": "Kunstakademie Düsseldorf",
     "name_en": "Kunstakademie Düsseldorf",
     "city": "Düsseldorf",
@@ -5305,7 +5617,8 @@
   },
   {
     "id": "kunstakademie-muenster-hochschule-fuer-bildende-kuenste",
-    "name_zh": null,
+    "name_zh": "明斯特藝術學院（造形藝術學院）",
+    "name_zh_src": "self",
     "name_de": "Kunstakademie Münster, Hochschule für Bildende Künste",
     "name_en": "Academy of Fine Arts Münster",
     "city": "Münster",
@@ -5323,6 +5636,7 @@
   {
     "id": "kunsthochschule-fuer-medien-koeln",
     "name_zh": "科隆媒體藝術學院",
+    "name_zh_src": "wikidata",
     "name_de": "Kunsthochschule für Medien Köln",
     "name_en": "Academy of Media Arts Cologne",
     "city": "Köln",
@@ -5339,7 +5653,8 @@
   },
   {
     "id": "koelner-hochschule-fuer-katholische-theologie-khkt",
-    "name_zh": null,
+    "name_zh": "科隆天主教神學院（KHKT）",
+    "name_zh_src": "self",
     "name_de": "Kölner Hochschule für Katholische Theologie (KHKT)",
     "name_en": "Cologne University of Catholic Theology",
     "city": "Sankt Augustin",
@@ -5356,7 +5671,8 @@
   },
   {
     "id": "philosophisch-theologische-hochschule-muenster",
-    "name_zh": null,
+    "name_zh": "明斯特哲學神學院",
+    "name_zh_src": "self",
     "name_de": "Philosophisch-Theologische Hochschule Münster",
     "name_en": "Philosophisch-Theologische Hochschule Münster",
     "city": "Münster",
@@ -5374,6 +5690,7 @@
   {
     "id": "rheinisch-westfaelische-technische-hochschule-aachen",
     "name_zh": "阿亨工業大學",
+    "name_zh_src": "wikidata",
     "name_de": "Rheinisch-Westfälische Technische Hochschule Aachen",
     "name_en": "RWTH Aachen University",
     "city": "Aachen",
@@ -5391,6 +5708,7 @@
   {
     "id": "rheinische-friedrich-wilhelms-universitaet-bonn",
     "name_zh": "波昂大學",
+    "name_zh_src": "wikidata",
     "name_de": "Rheinische Friedrich-Wilhelms-Universität Bonn",
     "name_en": "University of Bonn",
     "city": "Bonn",
@@ -5407,7 +5725,8 @@
   },
   {
     "id": "rheinische-hochschule-koeln",
-    "name_zh": null,
+    "name_zh": "萊茵學院科隆",
+    "name_zh_src": "self",
     "name_de": "Rheinische Hochschule Köln",
     "name_en": "Rheinische Hochschule Köln",
     "city": "Köln",
@@ -5425,6 +5744,7 @@
   {
     "id": "robert-schumann-hochschule-duesseldorf",
     "name_zh": "羅伯特·舒曼音樂學院",
+    "name_zh_src": "wikidata",
     "name_de": "Robert-Schumann-Hochschule Düsseldorf",
     "name_en": "Robert Schumann Hochschule",
     "city": "Düsseldorf",
@@ -5442,6 +5762,7 @@
   {
     "id": "ruhr-universitaet-bochum",
     "name_zh": "波鴻大學",
+    "name_zh_src": "wikidata",
     "name_de": "Ruhr-Universität Bochum",
     "name_en": "Ruhr University Bochum",
     "city": "Bochum",
@@ -5458,7 +5779,8 @@
   },
   {
     "id": "srh-hochschule-in-nordrhein-westfalen",
-    "name_zh": null,
+    "name_zh": "SRH 北萊茵—威斯特法倫學院",
+    "name_zh_src": "self",
     "name_de": "SRH Hochschule in Nordrhein-Westfalen",
     "name_en": "SRH Hochschule Hamm",
     "city": "Hamm",
@@ -5475,7 +5797,8 @@
   },
   {
     "id": "technische-hochschule-georg-agricola",
-    "name_zh": null,
+    "name_zh": "格奧爾格·阿格里科拉技術學院",
+    "name_zh_src": "self",
     "name_de": "Technische Hochschule Georg Agricola",
     "name_en": "Technische Hochschule Georg Agricola",
     "city": "Bochum",
@@ -5493,6 +5816,7 @@
   {
     "id": "technische-hochschule-koeln",
     "name_zh": "科隆應用技術大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Hochschule Köln",
     "name_en": "TH Köln – University of Applied Sciences",
     "city": "Köln",
@@ -5509,7 +5833,8 @@
   },
   {
     "id": "technische-hochschule-ostwestfalen-lippe",
-    "name_zh": null,
+    "name_zh": "東威斯特法倫—利珀技術應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Technische Hochschule Ostwestfalen-Lippe",
     "name_en": "Technische Hochschule OWL",
     "city": "Nordrhein-Westfalen",
@@ -5527,6 +5852,7 @@
   {
     "id": "technische-universitaet-dortmund",
     "name_zh": "多特蒙德大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Universität Dortmund",
     "name_en": "Technical University of Dortmund",
     "city": "Dortmund",
@@ -5543,7 +5869,8 @@
   },
   {
     "id": "theologische-fakultaet-paderborn",
-    "name_zh": null,
+    "name_zh": "帕德博恩神學院",
+    "name_zh_src": "self",
     "name_de": "Theologische Fakultät Paderborn",
     "name_en": "Theological Faculty of Paderborn",
     "city": "Paderborn",
@@ -5561,6 +5888,7 @@
   {
     "id": "universitaet-bielefeld",
     "name_zh": "比勒费尔德大学",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Bielefeld",
     "name_en": "Bielefeld University",
     "city": "Bielefeld",
@@ -5578,6 +5906,7 @@
   {
     "id": "universitaet-duisburg-essen",
     "name_zh": "杜伊斯堡-埃森大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Duisburg-Essen",
     "name_en": "University of Duisburg-Essen",
     "city": "Duisburg",
@@ -5595,6 +5924,7 @@
   {
     "id": "universitaet-muenster",
     "name_zh": "明斯特大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Münster",
     "name_en": "University of Münster",
     "city": "Münster",
@@ -5612,6 +5942,7 @@
   {
     "id": "universitaet-paderborn",
     "name_zh": "帕德博恩大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Paderborn",
     "name_en": "University of Paderborn",
     "city": "Paderborn",
@@ -5629,6 +5960,7 @@
   {
     "id": "universitaet-siegen",
     "name_zh": "席根大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Siegen",
     "name_en": "University of Siegen",
     "city": "Siegen",
@@ -5646,6 +5978,7 @@
   {
     "id": "universitaet-witten-herdecke",
     "name_zh": "維滕/黑爾德克大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Witten/Herdecke",
     "name_en": "Witten/Herdecke University",
     "city": "Witten",
@@ -5663,6 +5996,7 @@
   {
     "id": "universitaet-zu-koeln",
     "name_zh": "科隆大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität zu Köln",
     "name_en": "University of Cologne",
     "city": "Hauptgebäude der Kölner Universität",
@@ -5679,7 +6013,8 @@
   },
   {
     "id": "westfaelische-hochschule-gelsenkirchen-bocholt-recklinghause",
-    "name_zh": null,
+    "name_zh": "威斯特法倫應用科學大學（蓋爾森基興、博霍爾特、雷克林豪森）",
+    "name_zh_src": "self",
     "name_de": "Westfälische Hochschule Gelsenkirchen, Bocholt, Recklinghausen",
     "name_en": "Westphalian University of Applied Sciences Gelsenkirchen Bocholt Recklinghausen",
     "city": "Nordrhein-Westfalen",
@@ -5697,6 +6032,7 @@
   {
     "id": "deutsche-universitaet-fuer-verwaltungswissenschaften-speyer",
     "name_zh": "施派尔德国行政科学大学",
+    "name_zh_src": "wikidata",
     "name_de": "Deutsche Universität für Verwaltungswissenschaften Speyer",
     "name_en": "German University of Administrative Sciences Speyer",
     "city": "Speyer",
@@ -5713,7 +6049,8 @@
   },
   {
     "id": "hochschule-kaiserslautern-university-of-applied-sciences",
-    "name_zh": null,
+    "name_zh": "凱澤斯勞滕應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Kaiserslautern (University of Applied Sciences)",
     "name_en": "University of Applied Sciences Kaiserslautern",
     "city": "Kaiserslautern",
@@ -5731,6 +6068,7 @@
   {
     "id": "hochschule-koblenz",
     "name_zh": "科布倫茨應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Koblenz",
     "name_en": "University of Applied Sciences Koblenz",
     "city": "Koblenz",
@@ -5747,7 +6085,8 @@
   },
   {
     "id": "hochschule-mainz",
-    "name_zh": null,
+    "name_zh": "美因茨應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Mainz",
     "name_en": "Mainz University of Applied Sciences",
     "city": "Mainz",
@@ -5764,7 +6103,8 @@
   },
   {
     "id": "hochschule-trier",
-    "name_zh": null,
+    "name_zh": "特里爾應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Trier – Trier University of Applied Sciences",
     "name_en": "University of Applied Sciences Trier",
     "city": "Trier",
@@ -5781,7 +6121,8 @@
   },
   {
     "id": "hochschule-worms-university-of-applied-sciences",
-    "name_zh": null,
+    "name_zh": "沃爾姆斯應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Worms, University of Applied Sciences",
     "name_en": "University of Applied Sciences Worms",
     "city": "Worms",
@@ -5798,7 +6139,8 @@
   },
   {
     "id": "hochschule-der-deutschen-bundesbank",
-    "name_zh": null,
+    "name_zh": "德意志聯邦銀行學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule der Deutschen Bundesbank",
     "name_en": "Hochschule der Deutschen Bundesbank",
     "city": "Hachenburg",
@@ -5815,7 +6157,8 @@
   },
   {
     "id": "hochschule-der-polizei-rheinland-pfalz",
-    "name_zh": null,
+    "name_zh": "萊茵蘭—普法爾茨警察學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule der Polizei Rheinland-Pfalz",
     "name_en": "Rhineland-Palatinate Police University of Applied Sciences",
     "city": "Rheinland-Pfalz",
@@ -5832,7 +6175,8 @@
   },
   {
     "id": "hochschule-fuer-finanzen-rheinland-pfalz",
-    "name_zh": null,
+    "name_zh": "萊茵蘭—普法爾茨財政學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Finanzen Rheinland-Pfalz",
     "name_en": "Hochschule für Finanzen Rheinland-Pfalz",
     "city": "Edenkoben",
@@ -5849,7 +6193,8 @@
   },
   {
     "id": "hochschule-fuer-gesellschaftsgestaltung",
-    "name_zh": null,
+    "name_zh": "社會塑造學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Gesellschaftsgestaltung",
     "name_en": "Hochschule für Gesellschaftsgestaltung",
     "city": "Koblenz",
@@ -5867,6 +6212,7 @@
   {
     "id": "hochschule-fuer-wirtschaft-und-gesellschaft-ludwigshafen",
     "name_zh": "路德維希港應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Wirtschaft und Gesellschaft Ludwigshafen",
     "name_en": "University of Applied Sciences Ludwigshafen",
     "city": "Ludwigshafen am Rhein",
@@ -5883,7 +6229,8 @@
   },
   {
     "id": "hochschule-fuer-oeffentliche-verwaltung-rheinland-pfalz",
-    "name_zh": null,
+    "name_zh": "萊茵蘭—普法爾茨公共行政學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für öffentliche Verwaltung Rheinland-Pfalz",
     "name_en": "Hochschule für Öffentliche Verwaltung Rheinland Pfalz",
     "city": "Mayen",
@@ -5901,6 +6248,7 @@
   {
     "id": "johannes-gutenberg-universitaet-mainz",
     "name_zh": "美因茨大學",
+    "name_zh_src": "wikidata",
     "name_de": "Johannes Gutenberg-Universität Mainz",
     "name_en": "Johannes Gutenberg University Mainz",
     "city": "Mainz",
@@ -5917,7 +6265,8 @@
   },
   {
     "id": "katholische-hochschule-mainz-catholic-university-of-applied-",
-    "name_zh": null,
+    "name_zh": "美因茨天主教應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Katholische Hochschule Mainz Catholic University of Applied Sciences",
     "name_en": "Catholic University of Applied Sciences Mainz",
     "city": "Mainz",
@@ -5935,6 +6284,7 @@
   {
     "id": "rheinland-pfaelzische-technische-universitaet-kaiserslautern",
     "name_zh": "莱茵兰-普法尔茨凯泽斯劳滕-兰道工业大学",
+    "name_zh_src": "wikidata",
     "name_de": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
     "name_en": "University of Kaiserslautern-Landau",
     "city": "Kaiserslautern",
@@ -5951,7 +6301,8 @@
   },
   {
     "id": "technische-hochschule-bingen",
-    "name_zh": null,
+    "name_zh": "賓根應用科學大學（技術學院）",
+    "name_zh_src": "self",
     "name_de": "Technische Hochschule Bingen",
     "name_en": "University of Applied Sciences Bingen",
     "city": "Büdesheim",
@@ -5968,7 +6319,8 @@
   },
   {
     "id": "theologische-fakultaet-trier",
-    "name_zh": null,
+    "name_zh": "特里爾神學院",
+    "name_zh_src": "self",
     "name_de": "Theologische Fakultät Trier",
     "name_en": "Theologische Fakultät Trier",
     "city": "Trier",
@@ -5986,6 +6338,7 @@
   {
     "id": "universitaet-koblenz",
     "name_zh": "科布倫茨大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Koblenz",
     "name_en": "University of Koblenz",
     "city": "Koblenz",
@@ -6003,6 +6356,7 @@
   {
     "id": "universitaet-trier",
     "name_zh": "特里爾大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Trier",
     "name_en": "Trier University",
     "city": "Trier",
@@ -6019,7 +6373,8 @@
   },
   {
     "id": "vinzenz-pallotti-university",
-    "name_zh": null,
+    "name_zh": "文岑茨·帕洛蒂大學",
+    "name_zh_src": "self",
     "name_de": "Vinzenz Pallotti University",
     "name_en": "Vinzenz Pallotti University",
     "city": "Vallendar",
@@ -6037,6 +6392,7 @@
   {
     "id": "whu-otto-beisheim-school-of-management",
     "name_zh": "奥托贝森管理研究院",
+    "name_zh_src": "wikidata",
     "name_de": "WHU – Otto Beisheim School of Management",
     "name_en": "WHU – Otto Beisheim School of Management",
     "city": "Vallendar",
@@ -6053,7 +6409,8 @@
   },
   {
     "id": "deutsche-hochschule-fuer-praevention-und-gesundheitsmanageme",
-    "name_zh": null,
+    "name_zh": "德國預防與健康管理學院",
+    "name_zh_src": "self",
     "name_de": "Deutsche Hochschule für Prävention und Gesundheitsmanagement GmbH",
     "name_en": "Deutsche Hochschule für Prävention und Gesundheitsmanagement",
     "city": "Saarbrücken",
@@ -6070,7 +6427,8 @@
   },
   {
     "id": "fachhochschule-der-verwaltung-des-saarlandes",
-    "name_zh": null,
+    "name_zh": "薩爾蘭行政應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule der Verwaltung des Saarlandes",
     "name_en": null,
     "city": "Quierschied",
@@ -6087,7 +6445,8 @@
   },
   {
     "id": "hochschule-der-bildenden-kuenste-saar",
-    "name_zh": null,
+    "name_zh": "薩爾造形藝術學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule der Bildenden Künste Saar",
     "name_en": "Saar College of Fine Arts",
     "city": "Saarbrücken",
@@ -6105,6 +6464,7 @@
   {
     "id": "hochschule-fuer-musik-saar",
     "name_zh": "薩爾高等音樂學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik Saar",
     "name_en": "Hochschule für Musik Saar",
     "city": "Saarbrücken",
@@ -6122,6 +6482,7 @@
   {
     "id": "hochschule-fuer-technik-und-wirtschaft-des-saarlandes",
     "name_zh": "薩爾蘭高等科技學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Technik und Wirtschaft des Saarlandes",
     "name_en": "htw saar | Saarland University of Applied Sciences",
     "city": "Saarbrücken",
@@ -6139,6 +6500,7 @@
   {
     "id": "universitaet-des-saarlandes",
     "name_zh": "沙爾大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität des Saarlandes",
     "name_en": "Saarland University",
     "city": "Saarbrücken",
@@ -6155,7 +6517,8 @@
   },
   {
     "id": "dresden-international-university",
-    "name_zh": null,
+    "name_zh": "德累斯頓國際大學（DIU）",
+    "name_zh_src": "self",
     "name_de": "DIU – Dresden International University GmbH",
     "name_en": "Dresden International University",
     "city": "Dresden",
@@ -6172,7 +6535,8 @@
   },
   {
     "id": "evangelische-hochschule-dresden",
-    "name_zh": null,
+    "name_zh": "德累斯頓新教應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Evangelische Hochschule Dresden",
     "name_en": "Protestant College for Social service Dresden",
     "city": "Dresden",
@@ -6189,7 +6553,8 @@
   },
   {
     "id": "fachhochschule-dresden",
-    "name_zh": null,
+    "name_zh": "德累斯頓應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule Dresden",
     "name_en": null,
     "city": "Dresden",
@@ -6207,6 +6572,7 @@
   {
     "id": "hhl-leipzig-graduate-school-of-management",
     "name_zh": "萊比錫管理學院",
+    "name_zh_src": "wikidata",
     "name_de": "HHL Leipzig Graduate School of Management",
     "name_en": "Handelshochschule Leipzig",
     "city": "Leipzig",
@@ -6224,6 +6590,7 @@
   {
     "id": "hochschule-mittweida-university-of-applied-sciences",
     "name_zh": "密特威達技術學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Mittweida, University of Applied Sciences",
     "name_en": "Hochschule Mittweida",
     "city": "Mittweida",
@@ -6240,7 +6607,8 @@
   },
   {
     "id": "hochschule-zittau-goerlitz",
-    "name_zh": null,
+    "name_zh": "齊陶／格爾利茨應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Zittau/Görlitz",
     "name_en": "Zittau/Görlitz University of Applied Sciences",
     "city": "Zittau",
@@ -6257,7 +6625,8 @@
   },
   {
     "id": "hochschule-der-saechsischen-polizei-fh",
-    "name_zh": null,
+    "name_zh": "薩克森警察學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule der Sächsischen Polizei (FH)",
     "name_en": "Saxon Police Force School",
     "city": "Rothenburg",
@@ -6275,6 +6644,7 @@
   {
     "id": "hochschule-fuer-bildende-kuenste-dresden",
     "name_zh": "德累斯顿造型艺术学院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Bildende Künste Dresden",
     "name_en": "Dresden Academy of Fine Arts",
     "city": "Dresden",
@@ -6292,6 +6662,7 @@
   {
     "id": "hochschule-fuer-grafik-und-buchkunst-leipzig",
     "name_zh": "萊比錫視覺藝術學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Grafik und Buchkunst Leipzig",
     "name_en": "Academy of Fine Arts Leipzig",
     "city": "Leipzig",
@@ -6308,7 +6679,8 @@
   },
   {
     "id": "hochschule-fuer-kirchenmusik-der-evangelisch-lutherischen-la",
-    "name_zh": null,
+    "name_zh": "薩克森路德宗教會音樂學院",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Kirchenmusik der Evangelisch-Lutherischen Landeskirche Sachsens",
     "name_en": "College of Church Music Dresden",
     "city": "Dresden",
@@ -6326,6 +6698,7 @@
   {
     "id": "hochschule-fuer-musik-carl-maria-von-weber-dresden",
     "name_zh": "卡爾·馬利亞·馮·韋伯音樂學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik Carl Maria von Weber Dresden",
     "name_en": "Hochschule für Musik Carl Maria von Weber",
     "city": "Dresden",
@@ -6343,6 +6716,7 @@
   {
     "id": "hochschule-fuer-musik-und-theater-felix-mendelssohn-barthold",
     "name_zh": "萊比錫孟德爾頌音樂戲劇學院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik und Theater Felix Mendelssohn Bartholdy Leipzig",
     "name_en": "University of Music and Theatre Leipzig",
     "city": "Leipzig",
@@ -6360,6 +6734,7 @@
   {
     "id": "hochschule-fuer-technik-und-wirtschaft-dresden",
     "name_zh": "德累斯顿工程和经济应用技术大学",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Technik und Wirtschaft Dresden – University of Applied Sciences",
     "name_en": "University of Applied Sciences Dresden",
     "city": "Dresden",
@@ -6377,6 +6752,7 @@
   {
     "id": "hochschule-fuer-technik-wirtschaft-und-kultur-leipzig",
     "name_zh": "莱比錫科技，經濟，文化大学",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Technik, Wirtschaft und Kultur Leipzig",
     "name_en": "Leipzig University of Applied Sciences",
     "city": "Leipzig",
@@ -6393,7 +6769,8 @@
   },
   {
     "id": "hochschule-fuer-oeffentliche-verwaltung-und-rechtspflege-fh-",
-    "name_zh": null,
+    "name_zh": "公共行政與司法事務應用科學大學（邁森）",
+    "name_zh_src": "self",
     "name_de": "Hochschule für öffentliche Verwaltung und Rechtspflege (FH), Fortbildungszentrum des Freistaates Sachsen",
     "name_en": "University of Applied Sciences Meissen",
     "city": "Meißen",
@@ -6410,7 +6787,8 @@
   },
   {
     "id": "palucca-hochschule-fuer-tanz-dresden",
-    "name_zh": null,
+    "name_zh": "帕盧卡舞蹈學院（德累斯頓）",
+    "name_zh_src": "self",
     "name_de": "Palucca Hochschule für Tanz Dresden",
     "name_en": "Palucca School of Dance, Dresden",
     "city": "Dresden",
@@ -6428,6 +6806,7 @@
   {
     "id": "technische-universitaet-bergakademie-freiberg",
     "name_zh": "弗萊貝格工業大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Universität Bergakademie Freiberg",
     "name_en": "Freiberg University of Mining and Technology",
     "city": "Freiberg",
@@ -6445,6 +6824,7 @@
   {
     "id": "technische-universitaet-chemnitz",
     "name_zh": "开姆尼茨工业大学",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Universität Chemnitz",
     "name_en": "Chemnitz University of Technology",
     "city": "Chemnitz",
@@ -6462,6 +6842,7 @@
   {
     "id": "technische-universitaet-dresden",
     "name_zh": "德累斯頓工業大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Universität Dresden",
     "name_en": "TU Dresden",
     "city": "Dresden",
@@ -6479,6 +6860,7 @@
   {
     "id": "universitaet-leipzig",
     "name_zh": "萊比錫大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Leipzig",
     "name_en": "Leipzig University",
     "city": "Leipzig",
@@ -6496,6 +6878,7 @@
   {
     "id": "westsaechsische-hochschule-zwickau",
     "name_zh": "茨维考西萨克森应用技术大学",
+    "name_zh_src": "wikidata",
     "name_de": "Westsächsische Hochschule Zwickau",
     "name_en": "Westsächsische Hochschule Zwickau - University of Applied Sciences",
     "city": "Zwickau",
@@ -6513,6 +6896,7 @@
   {
     "id": "burg-giebichenstein-kunsthochschule-halle",
     "name_zh": "哈勒藝術大學",
+    "name_zh_src": "wikidata",
     "name_de": "Burg Giebichenstein Kunsthochschule Halle",
     "name_en": "Burg Giebichenstein University of Art and Design Halle",
     "city": "Halle (Saale)",
@@ -6529,7 +6913,8 @@
   },
   {
     "id": "evangelische-hochschule-fuer-kirchenmusik-halle",
-    "name_zh": null,
+    "name_zh": "哈雷新教教會音樂學院",
+    "name_zh_src": "self",
     "name_de": "Evangelische Hochschule für Kirchenmusik",
     "name_en": "Protestant College for Church Music in Halle",
     "city": "Halle (Saale)",
@@ -6546,7 +6931,8 @@
   },
   {
     "id": "fachhochschule-polizei-sachsen-anhalt",
-    "name_zh": null,
+    "name_zh": "薩克森—安哈特警察應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule Polizei Sachsen-Anhalt",
     "name_en": "University of Applied Police Sciences Saxony Anhalt",
     "city": "Aschersleben",
@@ -6564,6 +6950,7 @@
   {
     "id": "hochschule-anhalt",
     "name_zh": "安哈爾特應用技術大學",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Anhalt – Anhalt University of Applied Sciences",
     "name_en": "Hochschule Anhalt",
     "city": "Köthen",
@@ -6580,7 +6967,8 @@
   },
   {
     "id": "hochschule-harz-hochschule-fuer-angewandte-wissenschaften-fh",
-    "name_zh": null,
+    "name_zh": "哈茨應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Harz, Hochschule für angewandte Wissenschaften (FH)",
     "name_en": "Harz University of Applied Sciences",
     "city": "Wernigerode",
@@ -6597,7 +6985,8 @@
   },
   {
     "id": "hochschule-magdeburg-stendal",
-    "name_zh": null,
+    "name_zh": "馬格德堡—施滕達爾應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Magdeburg-Stendal",
     "name_en": "Magdeburg-Stendal University of Applied Sciences",
     "city": "Magdeburg",
@@ -6614,7 +7003,8 @@
   },
   {
     "id": "hochschule-merseburg",
-    "name_zh": null,
+    "name_zh": "梅澤堡應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Merseburg",
     "name_en": "Merseburg University of Applied Sciences",
     "city": "Merseburg",
@@ -6632,6 +7022,7 @@
   {
     "id": "martin-luther-universitaet-halle-wittenberg",
     "name_zh": "哈雷-维滕贝格大学",
+    "name_zh_src": "wikidata",
     "name_de": "Martin-Luther-Universität Halle-Wittenberg",
     "name_en": "Martin Luther University Halle-Wittenberg",
     "city": "Halle (Saale)",
@@ -6649,6 +7040,7 @@
   {
     "id": "otto-von-guericke-universitaet-magdeburg",
     "name_zh": "馬格德堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Otto-von-Guericke-Universität Magdeburg",
     "name_en": "University of Magdeburg",
     "city": "Magdeburg",
@@ -6666,6 +7058,7 @@
   {
     "id": "steinbeis-hochschule",
     "name_zh": "史太白大学",
+    "name_zh_src": "wikidata",
     "name_de": "Steinbeis Hochschule",
     "name_en": "Steinbeis-Hochschule Berlin",
     "city": "Berlin",
@@ -6682,7 +7075,8 @@
   },
   {
     "id": "theologische-hochschule-friedensau",
-    "name_zh": null,
+    "name_zh": "弗里登紹神學院",
+    "name_zh_src": "self",
     "name_de": "Theologische Hochschule Friedensau",
     "name_en": "Friedensau Adventist University",
     "city": "Möckern",
@@ -6700,6 +7094,7 @@
   {
     "id": "christian-albrechts-universitaet-zu-kiel",
     "name_zh": "基爾大學",
+    "name_zh_src": "wikidata",
     "name_de": "Christian-Albrechts-Universität zu Kiel",
     "name_en": "Kiel University",
     "city": "Kiel",
@@ -6716,7 +7111,8 @@
   },
   {
     "id": "duale-hochschule-schleswig-holstein-dhsh",
-    "name_zh": null,
+    "name_zh": "石勒蘇益格—荷爾斯泰因雙元制大學（DHSH）",
+    "name_zh_src": "self",
     "name_de": "Duale Hochschule Schleswig-Holstein (DHSH)",
     "name_en": "Duale Hochschule Schleswig-Holstein",
     "city": "Schleswig-Holstein",
@@ -6734,6 +7130,7 @@
   {
     "id": "europa-universitaet-flensburg",
     "name_zh": "弗倫斯堡大學",
+    "name_zh_src": "wikidata",
     "name_de": "Europa-Universität Flensburg",
     "name_en": "University of Flensburg",
     "city": "Flensburg",
@@ -6750,7 +7147,8 @@
   },
   {
     "id": "fachhochschule-wedel",
-    "name_zh": null,
+    "name_zh": "韋德爾應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule Wedel",
     "name_en": "University of Applied Sciences Wedel",
     "city": "Wedel",
@@ -6768,6 +7166,7 @@
   {
     "id": "fachhochschule-westkueste-hochschule-fuer-wirtschaft-und-tec",
     "name_zh": "德國西海岸應用技術大學",
+    "name_zh_src": "wikidata",
     "name_de": "Fachhochschule Westküste, Hochschule für Wirtschaft und Technik",
     "name_en": "Fachhochschule Westküste",
     "city": "Schleswig-Holstein",
@@ -6784,7 +7183,8 @@
   },
   {
     "id": "fachhochschule-fuer-verwaltung-und-dienstleistung-in-schlesw",
-    "name_zh": null,
+    "name_zh": "石勒蘇益格—荷爾斯泰因行政與服務應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Fachhochschule für Verwaltung und Dienstleistung in Schleswig-Holstein",
     "name_en": "University of Applied Sciences for Administration and Services",
     "city": "Altenholz",
@@ -6801,7 +7201,8 @@
   },
   {
     "id": "hochschule-flensburg-fachhochschule",
-    "name_zh": null,
+    "name_zh": "弗倫斯堡應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Flensburg",
     "name_en": "Flensburg University of Applied Sciences",
     "city": "Flensburg",
@@ -6818,7 +7219,8 @@
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-kiel",
-    "name_zh": null,
+    "name_zh": "基爾應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule für Angewandte Wissenschaften Kiel",
     "name_en": "Kiel University of Applied Science",
     "city": "Kiel",
@@ -6836,6 +7238,7 @@
   {
     "id": "musikhochschule-luebeck",
     "name_zh": "呂貝克音樂學院",
+    "name_zh_src": "wikidata",
     "name_de": "Musikhochschule Lübeck",
     "name_en": "Lübeck Academy of Music",
     "city": "Lübeck",
@@ -6852,7 +7255,8 @@
   },
   {
     "id": "muthesius-kunsthochschule",
-    "name_zh": null,
+    "name_zh": "穆特修斯藝術學院",
+    "name_zh_src": "self",
     "name_de": "Muthesius Kunsthochschule",
     "name_en": "Muthesius Academy of Art",
     "city": "Schleswig-Holstein",
@@ -6869,7 +7273,8 @@
   },
   {
     "id": "nordakademie",
-    "name_zh": null,
+    "name_zh": "北方學院經濟大學",
+    "name_zh_src": "self",
     "name_de": "Nordakademie Hochschule der Wirtschaft",
     "name_en": "Nordakademie Hochschule der Wirtschaft",
     "city": "Elmshorn",
@@ -6886,7 +7291,8 @@
   },
   {
     "id": "technische-hochschule-luebeck",
-    "name_zh": null,
+    "name_zh": "呂貝克應用科學大學（技術學院）",
+    "name_zh_src": "self",
     "name_de": "Technische Hochschule Lübeck",
     "name_en": "Technische Hochschule Lübeck",
     "city": "Lübeck",
@@ -6904,6 +7310,7 @@
   {
     "id": "universitaet-zu-luebeck",
     "name_zh": "呂貝克大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität zu Lübeck",
     "name_en": "University of Lübeck",
     "city": "Lübeck",
@@ -6921,6 +7328,7 @@
   {
     "id": "bauhaus-universitaet-weimar",
     "name_zh": "威瑪包浩斯大學",
+    "name_zh_src": "wikidata",
     "name_de": "Bauhaus-Universität Weimar",
     "name_en": "Bauhaus-Universität Weimar",
     "city": "Weimar",
@@ -6937,7 +7345,8 @@
   },
   {
     "id": "duale-hochschule-gera-eisenach",
-    "name_zh": null,
+    "name_zh": "格拉—艾森納赫雙元制大學",
+    "name_zh_src": "self",
     "name_de": "Duale Hochschule Gera-Eisenach",
     "name_en": "Duale Hochschule Gera-Eisenach",
     "city": "Gera",
@@ -6954,7 +7363,8 @@
   },
   {
     "id": "ernst-abbe-hochschule-jena",
-    "name_zh": null,
+    "name_zh": "耶拿恩斯特·阿貝應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Ernst-Abbe-Hochschule Jena – University of Applied Sciences",
     "name_en": "University of Applied Sciences Jena",
     "city": "Jena",
@@ -6972,6 +7382,7 @@
   {
     "id": "fachhochschule-erfurt",
     "name_zh": "埃爾福特應用科學大學",
+    "name_zh_src": "wikidata",
     "name_de": "Fachhochschule Erfurt",
     "name_en": "University of Applied Sciences Erfurt",
     "city": "Erfurt",
@@ -6989,6 +7400,7 @@
   {
     "id": "friedrich-schiller-universitaet-jena",
     "name_zh": "耶拿大學",
+    "name_zh_src": "wikidata",
     "name_de": "Friedrich-Schiller-Universität Jena",
     "name_en": "University of Jena",
     "city": "Jena",
@@ -7006,6 +7418,7 @@
   {
     "id": "hochschule-nordhausen",
     "name_zh": "诺德豪森应用技术大学",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule Nordhausen",
     "name_en": "Nordhausen University of Applied Sciences",
     "city": "Nordhausen",
@@ -7022,7 +7435,8 @@
   },
   {
     "id": "hochschule-schmalkalden",
-    "name_zh": null,
+    "name_zh": "施馬爾卡爾登應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Hochschule Schmalkalden",
     "name_en": "Schmalkalden University of Applied Sciences",
     "city": "Schmalkalden",
@@ -7040,6 +7454,7 @@
   {
     "id": "hochschule-fuer-musik-franz-liszt-weimar",
     "name_zh": "弗朗茨·李斯特音乐学院",
+    "name_zh_src": "wikidata",
     "name_de": "Hochschule für Musik Franz Liszt Weimar",
     "name_en": "Hochschule für Musik Franz Liszt Weimar",
     "city": "Weimar",
@@ -7057,6 +7472,7 @@
   {
     "id": "iu-internationale-hochschule",
     "name_zh": "巴德洪内夫-波恩国际应用科学大学",
+    "name_zh_src": "wikidata",
     "name_de": "IU Internationale Hochschule",
     "name_en": "IU International University of Applied Sciences",
     "city": "Erfurt",
@@ -7073,7 +7489,8 @@
   },
   {
     "id": "srh-hochschule-fuer-gesundheit",
-    "name_zh": null,
+    "name_zh": "SRH 健康學院（格拉）",
+    "name_zh_src": "self",
     "name_de": "SRH Hochschule für Gesundheit",
     "name_en": "SRH Hochschule for Health Gera",
     "city": "Gera",
@@ -7091,6 +7508,7 @@
   {
     "id": "technische-universitaet-ilmenau",
     "name_zh": "伊爾默瑙工業大學",
+    "name_zh_src": "wikidata",
     "name_de": "Technische Universität Ilmenau",
     "name_en": "Technische Universität Ilmenau",
     "city": "Ilmenau",
@@ -7107,7 +7525,8 @@
   },
   {
     "id": "thueringer-fachhochschule-fuer-oeffentliche-verwaltung",
-    "name_zh": null,
+    "name_zh": "圖林根公共行政應用科學大學",
+    "name_zh_src": "self",
     "name_de": "Thüringer Fachhochschule für öffentliche Verwaltung",
     "name_en": "Bildungszentrum der Thüringer Landesverwaltung Gotha",
     "city": "Gotha",
@@ -7125,6 +7544,7 @@
   {
     "id": "universitaet-erfurt",
     "name_zh": "愛爾福特大學",
+    "name_zh_src": "wikidata",
     "name_de": "Universität Erfurt",
     "name_en": "University of Erfurt",
     "city": "Erfurt",
