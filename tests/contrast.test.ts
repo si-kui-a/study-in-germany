@@ -67,3 +67,20 @@ describe('layout fixes', () => {
     expect(readFileSync('src/components/edu/WorkflowTimeline.tsx', 'utf8')).toContain('w-36');
   });
 });
+
+describe('touch targets', () => {
+  const files = [
+    'src/components/edu/WorkflowCard.tsx',
+    'src/pages/EduTopic.tsx',
+    'src/pages/Faq.tsx',
+    'src/pages/RecommendationCategory.tsx',
+    'src/pages/Schools.tsx',
+    'src/pages/Universities.tsx',
+  ];
+  it.each(files)('%s chip/trigger buttons carry min-h-11', (f) => {
+    expect(readFileSync(f, 'utf8')).toContain('min-h-11');
+  });
+  it('timeline step button is 44px with a smaller inner dot', () => {
+    expect(readFileSync('src/components/edu/WorkflowTimeline.tsx', 'utf8')).toContain('w-11 h-11');
+  });
+});

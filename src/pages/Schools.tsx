@@ -31,7 +31,7 @@ function FilterChip(props: { on: boolean; count: number; onClick: () => void; ch
       type="button"
       aria-pressed={props.on}
       onClick={props.onClick}
-      className={`text-xs px-2.5 py-1 rounded-lg border transition-colors
+      className={`text-xs px-2.5 py-1 min-h-11 inline-flex items-center rounded-lg border transition-colors
         ${props.on
           ? 'border-brand-burgundy text-brand-burgundy font-medium'
           : 'border-border-subtle text-content-secondary hover:border-brand-gold'}`}
@@ -90,7 +90,7 @@ export default function Schools() {
             value={cityFilter}
             onChange={(e) => setCityFilter(e.target.value)}
             aria-label="城市"
-            className="text-xs px-2.5 py-1 rounded-lg border border-border-subtle
+            className="text-xs px-2.5 py-1 min-h-11 inline-flex items-center rounded-lg border border-border-subtle
                        bg-surface-canvas text-content-primary
                        focus:outline-none focus:border-brand-burgundy
                        hover:border-brand-gold transition-colors"
@@ -153,7 +153,7 @@ export default function Schools() {
 
       {/* 提交新學校 · user_submissions form（PAT-67/68/69） */}
       <details className="text-sm">
-        <summary className="cursor-pointer inline-flex items-center gap-1.5
+        <summary className="cursor-pointer min-h-11 inline-flex items-center gap-1.5
                             text-brand-burgundy hover:text-brand-burgundy-hover">
           <span><Icon name="plus" className="mr-1" /></span>
           <span>提交新語校</span>

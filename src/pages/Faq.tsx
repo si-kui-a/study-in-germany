@@ -33,7 +33,7 @@ export default function Faq() {
             <Link
               key={t.slug}
               to={`/edu/${t.slug}/`}
-              className="text-xs px-3 py-1.5 rounded-lg border border-border-subtle
+              className="text-xs px-3 py-1.5 min-h-11 inline-flex items-center rounded-lg border border-border-subtle
                          hover:border-brand-gold hover:text-brand-burgundy
                          no-underline transition-colors"
             >

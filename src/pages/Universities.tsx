@@ -115,7 +115,7 @@ export default function Universities() {
               type="button"
               aria-pressed={on}
               onClick={() => { setTags((c) => (on ? c.filter((t) => t !== r.id) : [...c, r.id])); reset(); }}
-              className={`px-2.5 py-1 rounded-lg border transition-colors ${on
+              className={`px-2.5 py-1 min-h-11 inline-flex items-center rounded-lg border transition-colors ${on
                 ? 'border-brand-burgundy text-brand-burgundy font-medium'
                 : 'border-border-subtle text-content-secondary hover:border-brand-gold'}`}
             >
@@ -168,7 +168,7 @@ export default function Universities() {
       )}
 
       {filtered.length > shown && (
-        <button type="button" onClick={() => setShown((n) => n + PAGE)} className="text-sm text-brand-burgundy hover:text-brand-burgundy-hover">
+        <button type="button" onClick={() => setShown((n) => n + PAGE)} className="text-sm min-h-11 text-brand-burgundy hover:text-brand-burgundy-hover">
           顯示更多（還有 {filtered.length - shown} 所）
         </button>
       )}

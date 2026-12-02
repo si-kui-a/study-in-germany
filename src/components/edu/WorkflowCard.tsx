@@ -93,7 +93,7 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
           <button
             type="button"
             onClick={() => (status === 'completed' ? onClear?.() : onMarkCompleted?.())}
-            className={`text-xs px-3 py-1.5 rounded-lg border transition-colors ${
+            className={`text-xs px-3 py-1.5 min-h-11 inline-flex items-center rounded-lg border transition-colors ${
               status === 'completed'
                 ? 'bg-brand-burgundy text-white border-brand-burgundy'
                 : 'border-border-subtle text-content-secondary hover:border-brand-gold'
@@ -105,7 +105,7 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
             <button
               type="button"
               onClick={() => (status === 'skipped' ? onClear?.() : onMarkSkipped?.())}
-              className={`text-xs px-3 py-1.5 rounded-lg border transition-colors ${
+              className={`text-xs px-3 py-1.5 min-h-11 inline-flex items-center rounded-lg border transition-colors ${
                 status === 'skipped'
                   ? 'border-brand-gold text-brand-gold-hover'
                   : 'border-border-subtle text-content-muted hover:border-content-secondary'
@@ -122,7 +122,7 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
         onClick={() => setOpen(!open)}
         aria-expanded={open}
         aria-controls={`step-${step.step}-detail`}
-        className="w-full flex items-center justify-between pt-2 border-t border-border-subtle
+        className="w-full min-h-11 flex items-center justify-between pt-2 border-t border-border-subtle
                    text-sm text-brand-burgundy hover:text-brand-burgundy-hover
                    transition-colors"
       >
