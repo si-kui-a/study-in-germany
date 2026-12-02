@@ -31,20 +31,23 @@ export default function WorkflowTimeline({ steps, currentStep, onStepClick }: Pr
             <li
               key={s.step}
               className="flex-shrink-0 snap-start flex flex-col items-center
-                         w-24 sm:w-auto sm:flex-1 relative z-10"
+                         w-36 sm:w-auto sm:flex-1 relative z-10"
             >
               <button
                 onClick={() => onStepClick?.(s.step)}
                 aria-current={isActive ? 'step' : undefined}
                 aria-label={`Step ${s.step} · ${s.title_zh}`}
-                className={`w-5 h-5 rounded-full border-2 flex items-center
-                            justify-center transition-all duration-150
-                            ${
-                              isActive
-                                ? 'bg-brand-burgundy border-brand-burgundy scale-110'
-                                : 'bg-surface-canvas border-border-strong hover:border-brand-burgundy'
-                            }`}
+                className="group w-11 h-11 -my-3 flex items-center justify-center"
               >
+                <span
+                  className={`w-5 h-5 rounded-full border-2 flex items-center
+                              justify-center transition-all duration-150
+                              ${
+                                isActive
+                                  ? 'bg-brand-burgundy border-brand-burgundy scale-110'
+                                  : 'bg-surface-canvas border-border-strong group-hover:border-brand-burgundy'
+                              }`}
+                />
                 <span className="sr-only">Step {s.step}</span>
               </button>
               <div className="mt-2 text-center">

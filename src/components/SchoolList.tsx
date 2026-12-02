@@ -27,7 +27,7 @@ export default function SchoolList({ schools }: Props) {
             ))}
           </div>
           <div className="mt-3 flex items-center justify-between text-xs">
-            <span className="text-brand-gold">{s.level}</span>
+            <span className="text-brand-gold-hover">{s.level}</span>
             <span className="text-content-muted">查看評價 →</span>
           </div>
           {/* Phase AS：資料查證/建立月份，PAT-148。types.ts 受保護，比照

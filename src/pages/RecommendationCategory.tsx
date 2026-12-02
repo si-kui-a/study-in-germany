@@ -294,7 +294,7 @@ export default function RecommendationCategory() {
             <Link
               key={c.key}
               to={`/recommendation/${c.key}/`}
-              className="inline-flex items-center gap-1.5 text-xs px-3 py-1.5 rounded-lg border border-border-subtle
+              className="inline-flex items-center gap-1.5 text-xs px-3 py-1.5 min-h-11 inline-flex items-center rounded-lg border border-border-subtle
                          hover:border-brand-gold hover:text-brand-burgundy
                          no-underline transition-colors"
             >
