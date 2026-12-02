@@ -32,7 +32,7 @@ export default function HeroSection() {
                         border border-brand-gold/30">
           留德華站 · v4.1
         </div>
-        <h1 className="text-3xl sm:text-5xl font-semibold tracking-tight leading-tight">
+        <h1 className="text-[clamp(1.125rem,6vw,1.875rem)] sm:text-5xl font-semibold tracking-tight leading-tight">
           德國語校、住宿、生活資訊
           <span className="text-brand-burgundy">.</span>
         </h1>

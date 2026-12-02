@@ -113,7 +113,7 @@ export default function ReviewForm({ schoolId, onSubmitted, editingReview, onCan
           <span className="text-sm text-content-secondary">
             整體評分（自動計算）
           </span>
-          <span className="text-lg font-semibold text-brand-gold">
+          <span className="text-lg font-semibold text-brand-gold-hover">
             {overall.toFixed(1)} <Icon name="star" filled className="mr-1" />
           </span>
         </div>

@@ -76,7 +76,7 @@ export default function CardRating({ category, cardTitle, cardUrl, stats, onRate
               onClick={() => onRate(n)}
               aria-label={`評 ${n} 顆星`}
               className={`text-base leading-none transition-colors ${
-                n <= filledStars ? 'text-brand-gold' : 'text-content-muted hover:text-brand-gold/60'
+                n <= filledStars ? 'text-brand-gold-hover' : 'text-content-muted hover:text-brand-gold/60'
               }`}
             >
               <Icon name="star" filled className="mr-1" />

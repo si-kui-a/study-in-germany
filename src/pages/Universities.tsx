@@ -143,7 +143,7 @@ export default function Universities() {
                   {u.name_zh_src === 'self' && <span className="ml-1.5 text-xs font-normal text-content-muted">自譯</span>}
                 </div>
                 {u.name_zh && <div className="text-xs text-content-secondary mt-0.5">{u.name_de}</div>}
-                <div className="mt-2 text-xs text-brand-gold">
+                <div className="mt-2 text-xs text-brand-gold-hover">
                   {KIND_LABEL[d.kind]}・{CARRIER_LABEL[d.carrier]}
                 </div>
                 <div className="mt-1 text-xs text-content-secondary">

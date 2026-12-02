@@ -31,7 +31,7 @@ export default function WorkflowTimeline({ steps, currentStep, onStepClick }: Pr
             <li
               key={s.step}
               className="flex-shrink-0 snap-start flex flex-col items-center
-                         w-24 sm:w-auto sm:flex-1 relative z-10"
+                         w-36 sm:w-auto sm:flex-1 relative z-10"
             >
               <button
                 onClick={() => onStepClick?.(s.step)}
