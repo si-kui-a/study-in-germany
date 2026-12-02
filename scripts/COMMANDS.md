@@ -5,11 +5,18 @@
 
 | 腳本 | 用途 |
 |---|---|
+| `harvest_school_facts.py` | Usage: python -I -X utf8 scripts/harvest_school_facts.py OUT.json Why: a home page rarely holds founding year / housi… |
 | `install_hooks.py` | 安裝 pre-commit + pre-push hook。 |
 | `pre_commit_guard.py` | git commit前的強制檢查，安裝於 .git/hooks/pre-commit（見 scripts/install_hooks.py）。 |
 | `pre_push_guard.py` | git push前的強制檢查，安裝於 .git/hooks/pre-push（見 scripts/install_hooks.py / install_hooks_full.py）。 |
 
 ## 呼叫方式
+
+### `harvest_school_facts.py`
+
+```
+python -I -X utf8 scripts/harvest_school_facts.py OUT.json
+```
 
 ### `install_hooks.py`
 

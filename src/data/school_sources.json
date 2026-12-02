@@ -18,6 +18,11 @@
       "url": "https://www.did.de/en/berlin",
       "fetched": "2026-12-02",
       "quote": "Our options include host families in Berlin, student residences and youth hotels."
+    },
+    "accreditation": {
+      "url": "https://www.did.de/en/berlin",
+      "fetched": "2026-12-02",
+      "quote": "did deutsch-institut Berlin is a certified and accredited examination centre for telc in Berlin, telc Deutsch C1 Hochschule and TestDaF in Berlin."
     }
   },
   "neue-schule-berlin": {
@@ -39,6 +44,34 @@
       "url": "https://www.sprachcaffe-frankfurt.com/en/",
       "fetched": "2026-12-02",
       "quote": "We are now offering telc courses and exams!"
+    }
+  },
+  "evolanguage-frankfurt": {
+    "accreditation": {
+      "url": "https://www.evolanguage.de/DE/telc-pruefungsvorbereitungskurse.html",
+      "fetched": "2026-12-02",
+      "quote": "Evolanguage ist ein anerkanntes telc-Prüfungszentrum für die Vorbereitung und Durchführung von telc-Prüfungen."
+    }
+  },
+  "sprachschule-aktiv-bremen": {
+    "accreditation": {
+      "url": "https://www.sprachschule-aktiv-bremen.de/telc-deutsch-pruefungen/",
+      "fetched": "2026-12-02",
+      "quote": "Deutsch telc Prüfungen in Bremen von A1 bis C2 – lizenziertes Prüfungszentrum"
+    }
+  },
+  "sprachschule-aktiv-karlsruhe": {
+    "accreditation": {
+      "url": "https://www.sprachschule-aktiv-karlsruhe.de/telc-test-deutsch/",
+      "fetched": "2026-12-02",
+      "quote": "Anerkanntes telc Prüfungszentrum in Karlsruhe - Prüfungstermine & Preise"
+    }
+  },
+  "sprachschule-aktiv-freiburg": {
+    "accreditation": {
+      "url": "https://www.sprachschule-aktiv-freiburg.de/wir-ueber-uns/",
+      "fetched": "2026-12-02",
+      "quote": "Als lizenziertes telc-Prüfungsinstitut bereiten wir Sie optimal auf Sprachprüfungen vor."
     }
   }
 }
