@@ -15,6 +15,9 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+# Wikidata often serves Simplified labels (zh falls through to zh-cn); this id -> Traditional map
+# was made once with OpenCC s2t and is applied over the Wikidata label so a rebuild keeps it.
+TRAD_ZH = json.loads((Path(__file__).with_name("universities_zh_trad.json")).read_text(encoding="utf-8"))
 SELF_ZH = json.loads((Path(__file__).with_name("universities_zh.json")).read_text(encoding="utf-8"))
 UA = "sig-univ-data/0.1 (study-in-germany site data build)"
 OUT = Path(__file__).resolve().parents[2] / "src" / "data" / "universities.json"
@@ -154,7 +157,7 @@ def main():
         seen.add(sid)
         # Wikidata has no zh label for ~half the schools; fall back to our own translation
         # (universities_zh.json, id -> name) and mark it so the page can say it is not official.
-        zh_wd = d.get("name_zh")
+        zh_wd = TRAD_ZH.get(sid) or d.get("name_zh")
         zh = zh_wd or SELF_ZH.get(sid)
         out.append({
             "id": sid, "name_zh": zh, "name_zh_src": None if not zh else ("wikidata" if zh_wd else "self"),
