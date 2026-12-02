@@ -8,6 +8,7 @@ import DevBadge from './components/DevBadge';
 import PrintHeader from './components/PrintHeader';
 import Home from './pages/Home';
 import Schools from './pages/Schools';
+import Universities from './pages/Universities';
 import SchoolDetail from './components/SchoolDetail';
 import Board from './pages/Board';
 import Privacy from './pages/Privacy';
@@ -51,6 +52,7 @@ export default function App() {
               <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/schools" element={<Schools />} />
+                <Route path="/universities" element={<Universities />} />
                 <Route path="/schools/:id" element={<SchoolDetail />} />
                 <Route path="/board" element={<Board />} />
                 <Route path="/faq" element={<Faq />} />

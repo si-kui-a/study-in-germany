@@ -85,6 +85,7 @@ export default function Header() {
                                 bg-surface-card shadow-lg p-1.5">
                   <NavLink to="/recommendation/" className={dropdownLinkClass}>資源</NavLink>
                   <NavLink to="/schools/" className={dropdownLinkClass}>語校</NavLink>
+                  <NavLink to="/universities/" className={dropdownLinkClass}>大學</NavLink>
                   <NavLink to="/edu/" className={dropdownLinkClass}>赴德指南</NavLink>
                 </div>
               </div>
@@ -230,6 +231,13 @@ export default function Header() {
                            text-content-primary no-underline"
               >
                 語校
+              </NavLink>
+              <NavLink
+                to="/universities/"
+                className="px-3 py-2.5 rounded-lg hover:bg-surface-hover
+                           text-content-primary no-underline"
+              >
+                大學
               </NavLink>
               <NavLink
                 to="/edu/"
