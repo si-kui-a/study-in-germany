@@ -89,7 +89,7 @@
     "level": "A1–C2",
     "website": "https://www.did.de/en/berlin",
     "note": "連鎖語言學校柏林分校，位於市中心 Berlin-Mitte，設備新（含電子白板），提供城市導覽等文化活動。",
-    "accommodation": null,
+    "accommodation": "協助預訂寄宿家庭、學生宿舍與青年旅館",
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
@@ -140,7 +140,9 @@
     "note": "1989 年由杜塞道夫大學衍生成立的非營利機構，主打學術德語、大學預備課程與職業德語。",
     "accommodation": null,
     "founded_year": 1989,
-    "accreditation": null,
+    "accreditation": [
+      "telc"
+    ],
     "price_hint": null,
     "updated_at": "2026-07"
   },
@@ -173,7 +175,7 @@
     "website": "https://www.inlingua-muenchen.de/",
     "note": "國際連鎖語言學校慕尼黑分校，位於 Sendlinger Tor 鬧區，提供實體與線上課程。",
     "accommodation": null,
-    "founded_year": null,
+    "founded_year": 1978,
     "accreditation": null,
     "price_hint": null,
     "updated_at": "2026-07"
@@ -219,7 +221,9 @@
     "note": "1984 年成立，柏林規模最大、最知名語言學校之一，全外師教學，31 間教室。",
     "accommodation": null,
     "founded_year": 1984,
-    "accreditation": null,
+    "accreditation": [
+      "telc"
+    ],
     "price_hint": null,
     "updated_at": "2026-07"
   },
@@ -270,7 +274,9 @@
     "note": "國際連鎖語言學校，法蘭克福 Sachsenhausen 區高樓層教室，經營逾 35 年。",
     "accommodation": "提供學生宿舍與寄宿家庭",
     "founded_year": null,
-    "accreditation": null,
+    "accreditation": [
+      "telc"
+    ],
     "price_hint": null,
     "updated_at": "2026-07"
   },
@@ -426,7 +432,7 @@
     "website": "https://alpha-heidelberg.de",
     "note": "AZAV + DIN EN ISO 9001 認證。",
     "accommodation": "Apartment、學生宿舍（校方安排）",
-    "founded_year": null,
+    "founded_year": 2003,
     "accreditation": [
       "telc",
       "TestDaF",

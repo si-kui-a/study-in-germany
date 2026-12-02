@@ -1,0 +1,44 @@
+{
+  "inlingua-munich": {
+    "founded_year": {
+      "url": "https://www.inlingua-muenchen.de/",
+      "fetched": "2026-12-02",
+      "quote": "Seit 1978 persönlich geführt."
+    }
+  },
+  "alpha-aktiv-heidelberg": {
+    "founded_year": {
+      "url": "https://alpha-heidelberg.de",
+      "fetched": "2026-12-02",
+      "quote": "…betreuen wir seit 2003 Menschen aus der ganzen Welt dabei, Deutsch zu lernen"
+    }
+  },
+  "did-berlin": {
+    "accommodation": {
+      "url": "https://www.did.de/en/berlin",
+      "fetched": "2026-12-02",
+      "quote": "Our options include host families in Berlin, student residences and youth hotels."
+    }
+  },
+  "neue-schule-berlin": {
+    "accreditation": {
+      "url": "https://www.neueschule.de/",
+      "fetched": "2026-12-02",
+      "quote": "…bieten wir eine Vielzahl an Deutschkursen, Fremdsprachenkursen und telc-Prüfungen an."
+    }
+  },
+  "iik-duesseldorf": {
+    "accreditation": {
+      "url": "https://www.iik-duesseldorf.de/en/",
+      "fetched": "2026-12-02",
+      "quote": "Exams: telc B2/C1 Beruf, telc C1 Hochschule, telc Deutsch C1"
+    }
+  },
+  "sprachcaffe-frankfurt": {
+    "accreditation": {
+      "url": "https://www.sprachcaffe-frankfurt.com/en/",
+      "fetched": "2026-12-02",
+      "quote": "We are now offering telc courses and exams!"
+    }
+  }
+}
