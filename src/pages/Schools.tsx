@@ -18,12 +18,42 @@ const tagGroups = (Object.keys(TAG_GROUP_LABEL) as TagGroup[]).map((g) => ({
 
 type AccommodationFilter = 'all' | 'yes' | 'no';
 
+const ROW_LABEL = 'text-xs text-content-muted w-16 shrink-0';
+const accommodationCounts = {
+  yes: schools.filter((s) => Boolean((s as any).accommodation)).length,
+  no: schools.filter((s) => !(s as any).accommodation).length,
+};
+
+function FilterChip(props: { on: boolean; count: number; onClick: () => void; children: React.ReactNode }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={props.on}
+      onClick={props.onClick}
+      className={`text-xs px-2.5 py-1 rounded-lg border transition-colors
+        ${props.on
+          ? 'border-brand-burgundy text-brand-burgundy font-medium'
+          : 'border-border-subtle text-content-secondary hover:border-brand-gold'}`}
+    >
+      {props.children}
+      <span className="ml-1 text-content-muted">{props.count}</span>
+    </button>
+  );
+}
+
 export default function Schools() {
   const [cityFilter, setCityFilter] = useState<string>('all');
   const [accommodationFilter, setAccommodationFilter] = useState<AccommodationFilter>('all');
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const toggleTag = (id: string) =>
     setSelectedTags((cur) => (cur.includes(id) ? cur.filter((t) => t !== id) : [...cur, id]));
+
+  const hasFilter = cityFilter !== 'all' || accommodationFilter !== 'all' || selectedTags.length > 0;
+  const clearAll = () => {
+    setCityFilter('all');
+    setAccommodationFilter('all');
+    setSelectedTags([]);
+  };
 
   const availableCities = useMemo(() => {
     const cities = Array.from(new Set(schools.map((s) => s.city)));
@@ -50,74 +80,66 @@ export default function Schools() {
         </p>
       </div>
 
-      {/* Filter bar（PAT-55） */}
-      <div className="flex flex-wrap items-center gap-3">
-        <select
-          value={cityFilter}
-          onChange={(e) => setCityFilter(e.target.value)}
-          className="text-sm px-3 py-2 rounded-lg border border-border-subtle
-                     bg-surface-canvas text-content-primary
-                     focus:outline-none focus:border-brand-burgundy
-                     hover:border-brand-gold transition-colors"
-        >
-          <option value="all">所有城市</option>
-          {availableCities.map((city) => (
-            <option key={city} value={city}>{city}</option>
+      {/* One filter panel: every row is "label + controls", all chips share one style.
+          Selected chips from any row combine with AND, so results only ever shrink. */}
+      <div className="card space-y-3 text-sm">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className={ROW_LABEL}>城市</span>
+          <select
+            value={cityFilter}
+            onChange={(e) => setCityFilter(e.target.value)}
+            aria-label="城市"
+            className="text-xs px-2.5 py-1 rounded-lg border border-border-subtle
+                       bg-surface-canvas text-content-primary
+                       focus:outline-none focus:border-brand-burgundy
+                       hover:border-brand-gold transition-colors"
+          >
+            <option value="all">所有城市</option>
+            {availableCities.map((city) => (
+              <option key={city} value={city}>{city}</option>
+            ))}
+          </select>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-2">
+          <span className={ROW_LABEL}>住宿</span>
+          <FilterChip on={accommodationFilter === 'yes'} count={accommodationCounts.yes}
+            onClick={() => setAccommodationFilter(accommodationFilter === 'yes' ? 'all' : 'yes')}>
+            提供住宿
+          </FilterChip>
+          <FilterChip on={accommodationFilter === 'no'} count={accommodationCounts.no}
+            onClick={() => setAccommodationFilter(accommodationFilter === 'no' ? 'all' : 'no')}>
+            不提供住宿
+          </FilterChip>
+          {tagGroups.find((g) => g.group === 'housing')!.rules.map((r) => (
+            <FilterChip key={r.id} on={selectedTags.includes(r.id)} count={tagCounts.get(r.id)!}
+              onClick={() => toggleTag(r.id)}>
+              {r.label}
+            </FilterChip>
           ))}
-        </select>
+        </div>
 
-        <select
-          value={accommodationFilter}
-          onChange={(e) => setAccommodationFilter(e.target.value as AccommodationFilter)}
-          className="text-sm px-3 py-2 rounded-lg border border-border-subtle
-                     bg-surface-canvas text-content-primary
-                     focus:outline-none focus:border-brand-burgundy
-                     hover:border-brand-gold transition-colors"
-        >
-          <option value="all">住宿：任意</option>
-          <option value="yes">提供住宿</option>
-          <option value="no">不提供住宿</option>
-        </select>
-
-        <span className="text-xs text-content-muted ml-auto">
-          共 {filtered.length} 所
-        </span>
-      </div>
-
-      {/* Tag filter: every selected tag must match (AND), so results only ever shrink */}
-      <div className="space-y-2">
-        {tagGroups.map(({ group, rules }) => (
-          <div key={group} className="flex flex-wrap items-center gap-2 text-xs">
-            <span className="text-content-muted w-20 shrink-0">{TAG_GROUP_LABEL[group]}</span>
-            {rules.map((r) => {
-              const on = selectedTags.includes(r.id);
-              return (
-                <button
-                  key={r.id}
-                  type="button"
-                  aria-pressed={on}
-                  onClick={() => toggleTag(r.id)}
-                  className={`px-2.5 py-1 rounded-lg border transition-colors
-                    ${on
-                      ? 'border-brand-burgundy text-brand-burgundy font-medium'
-                      : 'border-border-subtle text-content-secondary hover:border-brand-gold'}`}
-                >
-                  {r.label}
-                  <span className="ml-1 text-content-muted">{tagCounts.get(r.id)}</span>
-                </button>
-              );
-            })}
+        {tagGroups.filter((g) => g.group !== 'housing').map(({ group, rules }) => (
+          <div key={group} className="flex flex-wrap items-center gap-2">
+            <span className={ROW_LABEL}>{TAG_GROUP_LABEL[group]}</span>
+            {rules.map((r) => (
+              <FilterChip key={r.id} on={selectedTags.includes(r.id)} count={tagCounts.get(r.id)!}
+                onClick={() => toggleTag(r.id)}>
+                {r.label}
+              </FilterChip>
+            ))}
           </div>
         ))}
-        {selectedTags.length > 0 && (
-          <button
-            type="button"
-            onClick={() => setSelectedTags([])}
-            className="text-xs text-brand-burgundy hover:text-brand-burgundy-hover"
-          >
-            清除標籤篩選
-          </button>
-        )}
+
+        <div className="flex items-center justify-between pt-3 border-t border-border-subtle text-xs">
+          <span className="text-content-muted">共 {filtered.length} 所</span>
+          {hasFilter && (
+            <button type="button" onClick={clearAll}
+              className="text-brand-burgundy hover:text-brand-burgundy-hover">
+              清除全部篩選
+            </button>
+          )}
+        </div>
       </div>
 
       {filtered.length === 0 ? (
