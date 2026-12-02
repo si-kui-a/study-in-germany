@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Icon } from './Icon';
 
 interface Props {
   value: number;
@@ -23,7 +24,7 @@ export default function StarSlider({ value, onChange, label, hint }: Props) {
           {label}
         </label>
         <span className="text-xs text-content-muted">
-          {value > 0 ? `${value} ★` : '未評'}
+          {value > 0 ? <>{value} <Icon name="star" filled /></> : '未評'}
         </span>
       </div>
       {hint && (

@@ -9,6 +9,7 @@ import type { RatingDimension } from '../lib/ratings';
 import type { SchoolReview } from '../lib/types';
 import { EDIT_WINDOW_MINUTES } from '../lib/editWindow';
 import StarSlider from './StarSlider';
+import { Icon } from './Icon';
 
 interface Props {
   schoolId: string;
@@ -113,7 +114,7 @@ export default function ReviewForm({ schoolId, onSubmitted, editingReview, onCan
             整體評分（自動計算）
           </span>
           <span className="text-lg font-semibold text-brand-gold">
-            {overall.toFixed(1)} ★
+            {overall.toFixed(1)} <Icon name="star" filled className="mr-1" />
           </span>
         </div>
       )}

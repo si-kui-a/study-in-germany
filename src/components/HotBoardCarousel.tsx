@@ -7,6 +7,7 @@ import { useHotListings } from '../lib/useHotListings';
 import { boardTypeOf, isDiscussionType } from '../lib/board';
 import ListingCardBody from './ListingCardBody';
 import { SkeletonBox } from './Skeleton';
+import { Icon } from './Icon';
 
 /**
  * 首頁「熱門討論區」區塊（Phase BB 建立，Phase BC 改為原貼文形式，見 PAT-163）
@@ -65,7 +66,7 @@ export default function HotBoardCarousel() {
               <div className="mt-3 flex items-center justify-between text-xs">
                 {l.like_count > 0 ? (
                   <span className="text-brand-gold font-medium">
-                    ♥ {l.like_count}
+                    <Icon name="heart" filled className="mr-1" />{l.like_count}
                   </span>
                 ) : (
                   <span className="text-content-muted">尚無按讚</span>

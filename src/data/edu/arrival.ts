@@ -192,7 +192,7 @@ export const arrivalWorkflow: WorkflowTopic = {
       detail: {
         documents: ['房東確認書（Wohnungsgeberbestätigung）'],
         procedure: [
-          '⚠️ 極重要 · 不是所有租約都能辦戶籍',
+          '[!] 極重要 · 不是所有租約都能辦戶籍',
           {
             text: '可辦戶籍的類型：',
             items: [

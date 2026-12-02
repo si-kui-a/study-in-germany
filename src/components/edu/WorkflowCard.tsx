@@ -2,6 +2,7 @@ import { useState } from 'react';
 import type { WorkflowStep } from '../../data/edu/workflow';
 import PriorityBadge from './PriorityBadge';
 import type { StepStatus } from '../../lib/workflowProgress';
+import { Icon, IconText } from '../Icon';
 
 interface Props {
   step: WorkflowStep;
@@ -49,13 +50,13 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
       {(step.meta.location || step.meta.timing || step.meta.docs_count !== undefined) && (
         <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-content-secondary">
           {step.meta.location && (
-            <span>📍 {step.meta.location}</span>
+            <span><Icon name="pin" className="mr-1" />{step.meta.location}</span>
           )}
           {step.meta.timing && (
-            <span>⏱ {step.meta.timing}</span>
+            <span><Icon name="clock" className="mr-1" />{step.meta.timing}</span>
           )}
           {step.meta.docs_count !== undefined && step.meta.docs_count > 0 && (
-            <span>📄 {step.meta.docs_count} 項文件</span>
+            <span><Icon name="file" className="mr-1" />{step.meta.docs_count} 項文件</span>
           )}
         </div>
       )}
@@ -63,10 +64,10 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
       {(step.updated_at || (step.references && step.references.length > 0)) && (
         <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs text-content-muted">
           {step.updated_at && (
-            <span>📅 更新於 {step.updated_at}</span>
+            <span><Icon name="calendar" className="mr-1" />更新於 {step.updated_at}</span>
           )}
           {step.references && step.references.length > 0 && (
-            <span>🔗 {step.references.length} 來源</span>
+            <span><Icon name="link" className="mr-1" />{step.references.length} 來源</span>
           )}
         </div>
       )}
@@ -78,7 +79,7 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
           <ul className="space-y-0.5">
             {step.outcome.map((o, i) => (
               <li key={i} className="text-sm text-content-primary flex items-start gap-2">
-                <span className="text-brand-gold mt-0.5">✓</span>
+                <span className="text-brand-gold mt-0.5"><Icon name="check" className="mr-1" /></span>
                 <span>{o}</span>
               </li>
             ))}
@@ -98,7 +99,7 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
                 : 'border-border-subtle text-content-secondary hover:border-brand-gold'
             }`}
           >
-            {status === 'completed' ? '✓ 已完成' : '標記完成'}
+            {status === 'completed' ? <><Icon name="check" className="mr-1" />已完成</> : '標記完成'}
           </button>
           {status !== 'completed' && (
             <button
@@ -153,12 +154,12 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
                 {step.detail.procedure.map((p, i) => {
                   if (typeof p === 'string') {
                     return (
-                      <li key={i} className="leading-relaxed">{p}</li>
+                      <li key={i} className="leading-relaxed"><IconText>{p}</IconText></li>
                     );
                   }
                   return (
                     <li key={i} className="leading-relaxed">
-                      <div>{p.text}</div>
+                      <div><IconText>{p.text}</IconText></div>
                       {p.items.length > 0 && (
                         <ul className="mt-1.5 pl-4 space-y-1 list-disc marker:text-content-muted">
                           {p.items.map((sub, j) => (
@@ -201,7 +202,7 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
                       className="text-sm text-brand-burgundy no-underline
                                  hover:text-brand-burgundy-hover"
                     >
-                      {s.name} ↗
+                      {s.name} <Icon name="external" className="ml-0.5" />
                     </a>
                   </li>
                 ))}

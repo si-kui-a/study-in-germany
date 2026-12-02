@@ -5,6 +5,7 @@ import UserSubmissionsList from '../components/UserSubmissionsList';
 import schoolsData from '../data/schools.json';
 import type { School } from '../lib/types';
 import { schoolTagIds, TAG_GROUP_LABEL, TAG_RULES, type TagGroup } from '../lib/schoolTags';
+import { Icon } from '../components/Icon';
 
 const schools = schoolsData as School[];
 const schoolTagMap = new Map(schools.map((s) => [s.id, schoolTagIds(s as any)]));
@@ -154,7 +155,7 @@ export default function Schools() {
       <details className="text-sm">
         <summary className="cursor-pointer inline-flex items-center gap-1.5
                             text-brand-burgundy hover:text-brand-burgundy-hover">
-          <span>➕</span>
+          <span><Icon name="plus" className="mr-1" /></span>
           <span>提交新語校</span>
         </summary>
         <div className="pt-4 mt-3">

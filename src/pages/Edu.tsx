@@ -9,6 +9,7 @@ import { scholarshipWorkflow } from '../data/edu/scholarship';
 import { policyWorkflow } from '../data/edu/policy';
 import { exitWorkflow } from '../data/edu/exit';
 import { VISA_SELECTOR_TITLE, VISA_SELECTOR_MODULE_SUBTITLE } from '../data/edu/visaCards';
+import { Icon } from '../components/Icon';
 
 /**
  * 「選擇簽證」為 14 張同等級並列比較卡，非步驟化流程，資料形狀與
@@ -126,7 +127,7 @@ export default function Edu() {
 
       <section className="card bg-brand-gold-soft border-brand-gold/30 max-w-3xl">
         <div className="text-sm font-medium text-content-primary mb-2">
-          📝 貢獻你的經驗
+          <Icon name="edit" className="mr-1" />貢獻你的經驗
         </div>
         <p className="text-sm text-content-secondary leading-relaxed">
           內容以官方公開資料為基礎，仍持續補充中。

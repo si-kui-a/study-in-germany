@@ -5,6 +5,7 @@ import { fetchWithRetry } from '../lib/fetchWithRetry';
 import { useAuth } from '../lib/useAuth';
 import { translateError } from '../lib/errorMessages';
 import { useToast } from '../lib/toast';
+import { Icon } from './Icon';
 
 interface Comment {
   id: number;
@@ -78,7 +79,7 @@ export default function CommentSection({ listingId }: { listingId: string }) {
         onClick={() => setOpen(!open)}
         className="text-xs text-content-muted hover:text-brand-burgundy transition-colors"
       >
-        💬 留言{comments.length > 0 ? ` (${comments.length})` : ''}
+        <Icon name="comment" className="mr-1" />留言{comments.length > 0 ? ` (${comments.length})` : ''}
       </button>
 
       {open && (

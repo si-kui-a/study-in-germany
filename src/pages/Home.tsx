@@ -37,6 +37,7 @@ import { scholarshipWorkflow } from '../data/edu/scholarship';
 import { policyWorkflow } from '../data/edu/policy';
 import { exitWorkflow } from '../data/edu/exit';
 import type { WorkflowTopic } from '../data/edu/workflow';
+import { Icon } from '../components/Icon';
 
 const EDU_TOPICS_MAP: Record<string, WorkflowTopic> = {
   visa: visaWorkflow,
@@ -173,7 +174,7 @@ export default function Home() {
       {allStepsDone && (
         <div className="card bg-brand-gold-soft border-brand-gold/30">
           <div className="text-sm font-medium text-content-primary">
-            🎉 這個階段的推薦步驟都完成了！
+            <Icon name="check" className="mr-1" />這個階段的推薦步驟都完成了！
           </div>
           {nextStage ? (
             <>

@@ -3,6 +3,7 @@ import { supabase } from '../lib/supabase';
 import { translateError } from '../lib/errorMessages';
 import { useToast } from '../lib/toast';
 import type { CardRatingStats } from '../lib/useCardRatings';
+import { Icon } from './Icon';
 
 const LOW_RATING_MIN_COUNT = 5;
 const LOW_RATING_THRESHOLD = 3.5;
@@ -78,7 +79,7 @@ export default function CardRating({ category, cardTitle, cardUrl, stats, onRate
                 n <= filledStars ? 'text-brand-gold' : 'text-content-muted hover:text-brand-gold/60'
               }`}
             >
-              ★
+              <Icon name="star" filled className="mr-1" />
             </button>
           ))}
         </div>

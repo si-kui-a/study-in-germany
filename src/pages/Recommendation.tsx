@@ -4,6 +4,7 @@ import { RecommendationCategoryIcon } from '../assets/icons/recommendation';
 import { RECOMMENDATION_CATEGORIES } from '../lib/recommendation';
 import SubmissionForm from '../components/SubmissionForm';
 import UserSubmissionsList from '../components/UserSubmissionsList';
+import { Icon } from '../components/Icon';
 
 /**
  * DS v4.2 · 加油站 Hub（原「推薦專區」，Phase AQ 更名，PAT-142）
@@ -73,7 +74,7 @@ export default function Recommendation() {
                               hover:text-brand-burgundy transition-colors">
             <div>
               <div className="text-sm font-medium text-content-primary">
-                📝 有推薦想貢獻？
+                <Icon name="edit" className="mr-1" />有推薦想貢獻？
               </div>
               <div className="text-xs text-content-muted mt-1 leading-relaxed">
                 歡迎提交你認為有用的工具、方案、平台。

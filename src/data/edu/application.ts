@@ -71,7 +71,7 @@ export const applicationWorkflow: WorkflowTopic = {
           '身分證明(僅需 APS 者需要)',
         ],
         procedure: [
-          '⚠️ 重要：台灣學生一般不需要 APS（學歷審核處）審核',
+          '[!] 重要：台灣學生一般不需要 APS（學歷審核處）審核',
           'APS 主要是針對在中國大陸地區受教育的學生，驗證學歷與成績真實性',
           {
             text: '一般台灣學生的正規流程：',

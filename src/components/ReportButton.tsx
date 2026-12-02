@@ -5,6 +5,7 @@ import { translateError } from '../lib/errorMessages';
 import { useToast } from '../lib/toast';
 import { useAuth } from '../lib/useAuth';
 import { communityActionBlockReason, recordCommunityAction } from '../lib/antiAbuse';
+import { Icon } from './Icon';
 
 type TargetType = 'listing' | 'review' | 'submission';
 
@@ -81,7 +82,7 @@ export default function ReportButton({ targetType, targetId }: Props) {
         onClick={() => setOpen(!open)}
         className="text-xs text-content-muted hover:text-state-danger transition-colors"
       >
-        🚩 檢舉
+        <Icon name="flag" className="mr-1" />檢舉
       </button>
 
       {open && (

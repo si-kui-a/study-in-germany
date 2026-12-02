@@ -163,8 +163,8 @@ export const exitWorkflow: WorkflowTopic = {
           '把餘額轉出到台灣帳戶',
           '通知帳戶關閉(可能需現場辦理)',
           '收關閉確認',
-          '⚠️ Neobank(N26 等):可線上關閉 · 但要確認所有 Direct Debit 都取消',
-          '⚠️ 傳統銀行:多需 Termin · 現場辦理',
+          '[!] Neobank(N26 等):可線上關閉 · 但要確認所有 Direct Debit 都取消',
+          '[!] 傳統銀行:多需 Termin · 現場辦理',
         ],
         common_mistakes: [
           '關閉後才發現有未結交易 · 帳戶被凍結',

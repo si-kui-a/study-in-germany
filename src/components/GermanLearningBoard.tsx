@@ -11,6 +11,7 @@ import {
 } from '../lib/recommendation';
 import { useCardRatingsMap } from '../lib/useCardRatings';
 import CardRating from './CardRating';
+import { Icon } from './Icon';
 
 type LevelFilter = 'all' | GermanLearningLevel;
 type FeeFilter = 'all' | GermanLearningFee;
@@ -217,13 +218,13 @@ export default function GermanLearningBoard({ items }: Props) {
                   rel="noopener noreferrer"
                   className="text-xs text-brand-burgundy no-underline hover:text-brand-burgundy-hover shrink-0"
                 >
-                  官網 ↗
+                  官網 <Icon name="external" className="ml-0.5" />
                 </a>
               </div>
 
               {item.is_physical && (
                 <span className="inline-block text-xs px-2 py-0.5 rounded font-medium bg-brand-burgundy-surface text-brand-burgundy">
-                  📘 實體教材
+                  <Icon name="book" className="mr-1" />實體教材
                 </span>
               )}
 
@@ -231,7 +232,7 @@ export default function GermanLearningBoard({ items }: Props) {
                 <span
                   className={`inline-block text-xs px-2 py-0.5 rounded font-medium ${STATUS_BADGE_CLASS[item.resource_status]}`}
                 >
-                  ⚠ {GERMAN_LEARNING_STATUS_LABEL[item.resource_status]}
+                  <Icon name="warning" className="mr-1" />{GERMAN_LEARNING_STATUS_LABEL[item.resource_status]}
                 </span>
               )}
 

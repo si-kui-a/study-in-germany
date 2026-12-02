@@ -24,6 +24,7 @@ import { scholarshipWorkflow } from '../data/edu/scholarship';
 import { policyWorkflow } from '../data/edu/policy';
 import { exitWorkflow } from '../data/edu/exit';
 import type { WorkflowTopic } from '../data/edu/workflow';
+import { Icon } from '../components/Icon';
 
 const EDU_TOPICS: WorkflowTopic[] = [
   visaWorkflow,
@@ -211,7 +212,7 @@ export default function MyProfile() {
         <div className="flex items-center justify-between gap-3">
           <div>
             <div className="text-sm font-medium text-content-primary">
-              🎯 你目前設定的階段
+              <Icon name="target" className="mr-1" />你目前設定的階段
             </div>
             <div className="text-xs text-content-muted mt-1">
               {localStage ? PERSONA_STAGE_LABELS[localStage].label : '尚未設定'}
@@ -290,7 +291,7 @@ export default function MyProfile() {
           ) : (
             <div className="w-16 h-16 rounded-full bg-brand-gold-soft
                             flex items-center justify-center text-brand-gold">
-              👤
+              <Icon name="user" className="mr-1" />
             </div>
           )}
           <div>
@@ -466,12 +467,12 @@ export default function MyProfile() {
           因為這些內容對其他使用者仍有參考價值。
         </p>
         <p className="text-xs text-content-muted leading-relaxed">
-          💡 <strong>7 天內可恢復</strong>：若你在 7 天內用同一個 Google 帳號重新登入，
+          <Icon name="bulb" className="mr-1" /> <strong>7 天內可恢復</strong>：若你在 7 天內用同一個 Google 帳號重新登入，
           系統會詢問你是否要恢復帳號（使用你的 Google 姓名與頭像重建個人資料）。
           超過 7 天未恢復，此請求將視為定案，不再提示。
         </p>
         <p className="text-xs text-content-muted leading-relaxed">
-          ⚠️ 由於技術限制，此動作無法立即刪除你的 Google 登入紀錄本身——
+          <Icon name="warning" className="mr-1" />由於技術限制，此動作無法立即刪除你的 Google 登入紀錄本身——
           你之後仍可用同一個 Google 帳號重新登入（但會是全新的空白個人資料）。
           如需徹底刪除所有紀錄（包含登入資料），請{' '}
           <a

@@ -6,6 +6,7 @@ import { translateError } from '../lib/errorMessages';
 import { useToast } from '../lib/toast';
 import { RECOMMENDATION_CATEGORIES } from '../lib/recommendation';
 import { communityActionBlockReason, recordCommunityAction } from '../lib/antiAbuse';
+import { Icon } from './Icon';
 
 interface Props {
   submissionType: 'school_edit' | 'new_school' | 'new_recommendation' | 'general_feedback';
@@ -79,7 +80,7 @@ export default function SubmissionForm({
       <div className="text-xs px-3 py-1.5 rounded-lg
                       bg-brand-gold-soft border border-brand-gold/30
                       inline-flex items-center gap-2">
-        <span className="text-brand-gold">🕓</span>
+        <span className="text-brand-gold"><Icon name="clock" className="mr-1" /></span>
         <span className="text-content-secondary">
           使用者提交 · 未審核（審核後將出現於相關版面）
         </span>
