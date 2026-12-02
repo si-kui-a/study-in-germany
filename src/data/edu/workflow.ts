@@ -20,7 +20,7 @@ export const PRIORITY_STYLE: Record<Priority, { bg: string; fg: string }> = {
   },
   recommended: {
     bg: 'bg-brand-gold-soft',
-    fg: 'text-brand-gold',
+    fg: 'text-brand-gold-hover',
   },
   supplementary: {
     bg: 'bg-surface-hover',

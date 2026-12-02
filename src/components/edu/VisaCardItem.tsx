@@ -126,7 +126,7 @@ export default function VisaCardItem({
           onClick={onToggleBookmark}
           disabled={busy}
           title={bookmarked ? '取消收藏' : '收藏'}
-          className="shrink-0 p-1 text-brand-gold hover:text-brand-gold-hover
+          className="shrink-0 p-1 text-brand-gold-hover hover:text-brand-gold-hover
                      disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {bookmarked ? (

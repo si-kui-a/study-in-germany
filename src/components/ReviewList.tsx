@@ -102,7 +102,7 @@ export default function ReviewList({ reviews, onDeleted, showSchoolLink }: Props
             </div>
             <div className="flex items-center gap-3 shrink-0">
               {typeof r.stars.overall === 'number' && (
-                <span className="text-sm font-semibold text-brand-gold">
+                <span className="text-sm font-semibold text-brand-gold-hover">
                   {r.stars.overall.toFixed(1)} <Icon name="star" filled className="mr-1" />
                 </span>
               )}

@@ -141,7 +141,7 @@ export default function SchoolDetail() {
               {avgOverall !== null && (
                 <span className="text-content-secondary">
                   平均{' '}
-                  <span className="text-brand-gold font-semibold"><Icon name="star" filled className="mr-1" />{avgOverall}</span>{' '}
+                  <span className="text-brand-gold-hover font-semibold"><Icon name="star" filled className="mr-1" />{avgOverall}</span>{' '}
                   · {reviews.length} 則評價
                 </span>
               )}

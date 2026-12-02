@@ -38,7 +38,7 @@ export default function UserAvatar({
             className="w-full h-full object-cover"
           />
         ) : (
-          <span className="text-brand-gold"><Icon name="user" className="mr-1" /></span>
+          <span className="text-brand-gold-hover"><Icon name="user" className="mr-1" /></span>
         )}
       </div>
     </div>

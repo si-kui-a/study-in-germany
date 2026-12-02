@@ -14,8 +14,8 @@
   --border-strong: 216 211 207;
 
   --content-primary: 59 56 54;
-  --content-secondary: 111 106 103;
-  --content-muted: 148 142 137;
+  --content-secondary: 90 85 82;
+  --content-muted: 112 107 103;
 
   --brand-burgundy: 155 95 95;
   --brand-burgundy-hover: 139 79 79;
@@ -60,7 +60,7 @@
 
   --content-primary: 231 227 223;
   --content-secondary: 176 172 168;
-  --content-muted: 130 126 122;
+  --content-muted: 158 154 150;
 
   --brand-burgundy: 196 139 139;
   --brand-burgundy-hover: 210 155 155;
@@ -201,6 +201,36 @@
   .container-content {
     @apply max-w-content w-full mx-auto px-4;
   }
+}
+
+/* 視覺規範 docs/視覺規範.md：未分層，優先於 utilities。
+   手機輸入欄 ≥16px（避免 iOS 聚焦時放大頁面）；窄螢幕主要控制項點擊區 ≥44px；標題不留孤字。 */
+@media (max-width: 639px) {
+  input:not([type='checkbox']):not([type='radio']),
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+/* 只動有明確外觀的控制項；固定尺寸的圓點、標籤按鈕不套，避免被拉變形 */
+@media (max-width: 1024px) {
+  .btn,
+  .btn-primary,
+  .btn-ghost,
+  .btn-danger,
+  header button,
+  select,
+  input:not([type='checkbox']):not([type='radio']) {
+    min-height: 44px;
+  }
+  header button {
+    min-width: 44px;
+  }
+}
+h1,
+h2,
+h3 {
+  text-wrap: balance;
 }
 
 @media print {

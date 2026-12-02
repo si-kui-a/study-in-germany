@@ -77,3 +77,24 @@
   → **本人在 /my-posts 也看不到自己已過期的貼文**（依提供之 SQL 原樣實作，未擅改）
 - 尚未 git init / commit（等使用者指示）
 - Supabase 端需手動：執行 schema.sql、啟用 Google provider、設定 Redirect URLs（見 README）
+
+## 2026-12-02 — 大學頁（420 所）與中文校名
+
+- 已合併：#109 大學頁、#111 補齊 420 所中文校名（205 筆 Wikidata、215 筆自譯，頁面標「自譯」）、_scripts #596。
+- 校名檢查：Wikidata 有 45 筆是簡體（如「弗赖堡新教大学」），已統一轉繁體。對照表 `scripts/data-build/universities_zh_trad.json`，建置腳本重跑時會套用；`tests/university-names.test.ts` 擋簡體字。
+- 自譯 215 筆全數過目：3 筆互相錯位（Ewersbach／Fulda／University of Labour）已更正，其餘合理；未逐筆對官方譯名（多數校無官方中文名）。
+- 未做：每所大學詳細頁（語校有、大學沒有，待決定）；字型維持 Inter。
+- 機械化：簡體字檢查寫成測試（`prove_check_fails.py` 證明沒修正會失敗）；校名錯位無法用程式判斷，靠人工過目。
+
+## 2026-12-02 — 視覺規範與修正（#110、#112）
+
+- 已合併：#110 `docs/視覺規範.md`（規則、檢查方法、對比實算）、#112 對比與觸控修正（V3 21→0、V2 401→0、V4 26→15；`tests/contrast.test.ts` 48 項對比守門）。
+- 後續同倉庫作業請補做（未做）：
+  1. 深色模式整站走查（只算過對比，沒目視）。
+  2. `/edu/application/` 的警示圖示目視。
+  3. 列印頁首（baseline 59 筆）。
+  4. 長校名斷行（/universities/ 320px）與 768px 步驟標題，共 15 筆 V4。
+  5. 規範庫 10-2601 的 `check_ui_scale.py` 缺逐對對比檢查（另開 `_scripts` 分支）。
+  6. `vite_preview.py` cp950 錯誤。
+- 遠端殘留分支 `fix/visual-standard-a11y`（含他人改動，未用），可刪。
+- 機械化：對比守門寫成 `tests/contrast.test.ts`（`prove_check_fails.py` 證明會擋）。

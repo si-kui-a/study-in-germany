@@ -53,7 +53,7 @@ export default function HotSchoolsCarousel() {
             </div>
             <div className="mt-3 flex items-center justify-between text-xs">
               {s.avg_overall !== null ? (
-                <span className="text-brand-gold font-medium">
+                <span className="text-brand-gold-hover font-medium">
                   <Icon name="star" filled className="mr-1" />{s.avg_overall}
                 </span>
               ) : (
