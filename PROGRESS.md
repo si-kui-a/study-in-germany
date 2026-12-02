@@ -77,3 +77,11 @@
   → **本人在 /my-posts 也看不到自己已過期的貼文**（依提供之 SQL 原樣實作，未擅改）
 - 尚未 git init / commit（等使用者指示）
 - Supabase 端需手動：執行 schema.sql、啟用 Google provider、設定 Redirect URLs（見 README）
+
+## 2026-12-02 — 大學頁（420 所）與中文校名
+
+- 已合併：#109 大學頁、#111 補齊 420 所中文校名（205 筆 Wikidata、215 筆自譯，頁面標「自譯」）、_scripts #596。
+- 校名檢查：Wikidata 有 45 筆是簡體（如「弗赖堡新教大学」），已統一轉繁體。對照表 `scripts/data-build/universities_zh_trad.json`，建置腳本重跑時會套用；`tests/university-names.test.ts` 擋簡體字。
+- 自譯 215 筆全數過目：3 筆互相錯位（Ewersbach／Fulda／University of Labour）已更正，其餘合理；未逐筆對官方譯名（多數校無官方中文名）。
+- 未做：每所大學詳細頁（語校有、大學沒有，待決定）；字型維持 Inter。
+- 機械化：簡體字檢查寫成測試（`prove_check_fails.py` 證明沒修正會失敗）；校名錯位無法用程式判斷，靠人工過目。
