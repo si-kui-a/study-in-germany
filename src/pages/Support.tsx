@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useRegisteredUserCount } from '../lib/useRegisteredUserCount';
 import { daysSinceLaunch } from '../lib/siteStats';
 import { DONATION_CHANNELS } from '../lib/support';
+import { Icon } from '../components/Icon';
 
 /**
  * 2026-11-30：舊占位文案頁改為真實捐款管道（資料在 src/data/support.json，
@@ -26,7 +27,7 @@ export default function Support() {
           <ul className="space-y-1.5 text-sm">
             {DONATION_CHANNELS.map((c) => (
               <li key={c.id}>
-                <a href={c.url} target="_blank" rel="noopener noreferrer">{c.label} ↗</a>
+                <a href={c.url} target="_blank" rel="noopener noreferrer">{c.label} <Icon name="external" className="ml-0.5" /></a>
                 {c.note && <span className="ml-2 text-xs text-content-muted">{c.note}</span>}
               </li>
             ))}

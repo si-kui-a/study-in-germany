@@ -9,6 +9,7 @@ import {
   setLocalPersonaStage,
 } from '../lib/onboarding';
 import type { PersonaStage } from '../lib/onboarding';
+import { Icon } from './Icon';
 
 interface Props {
   open: boolean;
@@ -103,7 +104,7 @@ export default function OnboardingModal({ open, onClose }: Props) {
           className="absolute top-3 right-3 text-content-muted hover:text-content-primary
                      transition-colors p-1"
         >
-          ✕
+          <Icon name="close" className="mr-1" />
         </button>
 
         {step === 'stage' && (

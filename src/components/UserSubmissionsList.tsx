@@ -8,6 +8,7 @@ import type { BadgeId } from '../lib/badges';
 import UserAvatar from './UserAvatar';
 import FollowButton from './FollowButton';
 import ReportButton from './ReportButton';
+import { Icon } from './Icon';
 
 interface SubmitterProfile {
   display_name: string | null;
@@ -210,7 +211,7 @@ export default function UserSubmissionsList({
                              hover:text-brand-burgundy-hover
                              inline-flex items-center gap-1"
                 >
-                  🔗 相關連結 ↗
+                  <Icon name="link" className="mr-1" /> 相關連結 <Icon name="external" className="ml-0.5" />
                 </a>
               )}
             </article>

@@ -6,6 +6,7 @@ import { useToast } from '../lib/toast';
 import {
   computeDeletionStatus, restoreAccount, finalizeDeletion,
 } from '../lib/deleteAccount';
+import { Icon } from './Icon';
 
 interface Status {
   isPendingDeletion: boolean;
@@ -77,7 +78,7 @@ export default function DeletionRestoreBanner() {
     <div className="bg-brand-gold-soft border-b border-brand-gold/30 px-4 py-3">
       <div className="max-w-4xl mx-auto flex flex-wrap items-center justify-between gap-3">
         <div className="text-sm text-content-primary">
-          ⚠️ 你的帳號目前處於刪除寬限期（還剩 <strong>{status.daysRemaining}</strong> 天）。
+          <Icon name="warning" className="mr-1" />你的帳號目前處於刪除寬限期（還剩 <strong>{status.daysRemaining}</strong> 天）。
           若這是誤操作，可以恢復帳號。
         </div>
         <div className="flex items-center gap-2">

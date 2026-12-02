@@ -12,6 +12,7 @@ import CareerBoard from '../components/CareerBoard';
 import CardRating from '../components/CardRating';
 import { useCardRatingsMap } from '../lib/useCardRatings';
 import { DATA_MAP } from '../lib/recommendationIndex';
+import { Icon } from '../components/Icon';
 
 
 type FeeStatusFilter = 'all' | HousingFeeStatus;
@@ -121,7 +122,7 @@ export default function RecommendationCategory() {
       {/* Phase AR：外事局分類提醒制度變動頻繁，不描述具體預約流程（PAT-146） */}
       {meta.key === 'immigration' && (
         <div className="text-xs text-content-muted bg-brand-gold-soft px-3 py-2 rounded-lg">
-          ⚠️ 各城市外事局的預約制度變動頻繁（例如柏林已廢除傳統線上預約系統），
+          <Icon name="warning" className="mr-1" />各城市外事局的預約制度變動頻繁（例如柏林已廢除傳統線上預約系統），
           本頁僅提供官方入口連結，實際申請流程請以官網當下顯示內容為準。
           目前僅收錄柏林、慕尼黑，其餘城市待未來查證後補充。
         </div>
@@ -130,7 +131,7 @@ export default function RecommendationCategory() {
       {/* Phase AU.c：預付卡開卡共通事實，不逐卡重複（PAT-154） */}
       {meta.key === 'telecom' && (
         <div className="text-xs text-content-muted bg-brand-gold-soft px-3 py-2 rounded-lg">
-          ℹ️ 德國預付卡開卡依法須完成身分驗證（VideoIdent／PostIdent／門市臨櫃），備妥護照。
+          <Icon name="info" className="mr-1" />德國預付卡開卡依法須完成身分驗證（VideoIdent／PostIdent／門市臨櫃），備妥護照。
           各品牌對非德國證件（如台灣護照）的支援度不一，請以官網當下的驗證方式頁面為準。
         </div>
       )}
@@ -225,7 +226,7 @@ export default function RecommendationCategory() {
                 rel={item.affiliate ? 'sponsored noopener noreferrer' : 'noopener noreferrer'}
                 className="text-xs text-brand-burgundy no-underline hover:text-brand-burgundy-hover shrink-0"
               >
-                官網 ↗
+                官網 <Icon name="external" className="ml-0.5" />
               </a>
             </div>
 

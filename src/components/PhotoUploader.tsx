@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import { PHOTO_CONFIG, compressImage, uploadPhoto, deletePhoto } from '../lib/storage';
 import { useAuth } from '../lib/useAuth';
 import { translateError } from '../lib/errorMessages';
+import { Icon } from './Icon';
 
 interface Props {
   value: string[];
@@ -66,7 +67,7 @@ export default function PhotoUploader({ value, onChange, disabled }: Props) {
                 aria-label={`移除第 ${i + 1} 張照片`}
                 className="absolute top-1 right-1 bg-black/60 text-white text-xs rounded px-1.5 py-0.5"
               >
-                ✕
+                <Icon name="close" className="mr-1" />
               </button>
             )}
           </div>

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import FAQ from '../components/FAQ';
+import { Icon } from '../components/Icon';
 
 export default function Faq() {
   return (
@@ -15,7 +16,7 @@ export default function Faq() {
 
       <div className="card bg-surface-section max-w-2xl">
         <div className="text-sm font-medium text-content-primary mb-2">
-          🔎 需要更完整的資訊？
+          <Icon name="search" className="mr-1" />需要更完整的資訊？
         </div>
         <p className="text-sm text-content-secondary leading-relaxed mb-3">
           「赴德指南」六個子主題整理成可查、可讀、可帶著走的實用筆記：

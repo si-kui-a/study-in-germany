@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useHotSchools } from '../lib/useHotSchools';
 import { CityIllustration } from '../assets/cities';
 import { SkeletonBox } from './Skeleton';
+import { Icon } from './Icon';
 
 /**
  * DS v4.0 spec §十 · scroll-snap 純 CSS Carousel
@@ -53,7 +54,7 @@ export default function HotSchoolsCarousel() {
             <div className="mt-3 flex items-center justify-between text-xs">
               {s.avg_overall !== null ? (
                 <span className="text-brand-gold font-medium">
-                  ★ {s.avg_overall}
+                  <Icon name="star" filled className="mr-1" />{s.avg_overall}
                 </span>
               ) : (
                 <span className="text-content-muted">尚無評價</span>

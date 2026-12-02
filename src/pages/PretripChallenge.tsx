@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { IconDeviceGamepad2 } from '@tabler/icons-react';
 import CardRating from '../components/CardRating';
 import { useCardRatingsMap } from '../lib/useCardRatings';
+import { Icon } from '../components/Icon';
 
 /**
  * Phase CB：行前互動工具子頁面（獨立於 `資源` 現有 11 分類體系之外，
@@ -91,7 +92,7 @@ export default function PretripChallenge() {
                 rel="noopener noreferrer"
                 className="text-xs text-brand-burgundy no-underline hover:text-brand-burgundy-hover shrink-0"
               >
-                官網 ↗
+                官網 <Icon name="external" className="ml-0.5" />
               </a>
             </div>
 

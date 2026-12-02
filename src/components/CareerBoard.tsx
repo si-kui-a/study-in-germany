@@ -9,6 +9,7 @@ import {
 } from '../lib/recommendation';
 import { useCardRatingsMap } from '../lib/useCardRatings';
 import CardRating from './CardRating';
+import { Icon } from './Icon';
 
 type FeeFilter = 'all' | CareerFee;
 type ModeFilter = 'all' | CareerMode;
@@ -190,7 +191,7 @@ export default function CareerBoard({ items }: Props) {
                   rel="noopener noreferrer"
                   className="text-xs text-brand-burgundy no-underline hover:text-brand-burgundy-hover shrink-0"
                 >
-                  官網 ↗
+                  官網 <Icon name="external" className="ml-0.5" />
                 </a>
               </div>
 

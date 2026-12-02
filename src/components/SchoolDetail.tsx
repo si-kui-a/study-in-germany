@@ -18,6 +18,7 @@ import type { RatingDimension } from '../lib/ratings';
 import RatingBreakdown from './RatingBreakdown';
 import SubmissionForm from './SubmissionForm';
 import UserSubmissionsList from './UserSubmissionsList';
+import { Icon } from './Icon';
 
 const list = schools as School[];
 
@@ -140,7 +141,7 @@ export default function SchoolDetail() {
               {avgOverall !== null && (
                 <span className="text-content-secondary">
                   平均{' '}
-                  <span className="text-brand-gold font-semibold">★{avgOverall}</span>{' '}
+                  <span className="text-brand-gold font-semibold"><Icon name="star" filled className="mr-1" />{avgOverall}</span>{' '}
                   · {reviews.length} 則評價
                 </span>
               )}
@@ -180,7 +181,7 @@ export default function SchoolDetail() {
             住宿
           </div>
           <div className="text-sm text-content-primary">
-            🏠 {(school as any).accommodation}
+            <Icon name="home" className="mr-1" />{(school as any).accommodation}
           </div>
         </div>
       )}
@@ -196,7 +197,7 @@ export default function SchoolDetail() {
                      hover:border-brand-gold hover:text-brand-burgundy
                      no-underline transition-colors"
         >
-          📍 Google 地圖 ↗
+          <Icon name="pin" className="mr-1" /> Google 地圖 <Icon name="external" className="ml-0.5" />
         </a>
         {school.website && (
           <a
@@ -208,7 +209,7 @@ export default function SchoolDetail() {
                        hover:border-brand-gold hover:text-brand-burgundy
                        no-underline transition-colors"
           >
-            🌐 官網 ↗
+            <Icon name="globe" className="mr-1" /> 官網 <Icon name="external" className="ml-0.5" />
           </a>
         )}
       </div>
@@ -260,7 +261,7 @@ export default function SchoolDetail() {
                               hover:text-brand-burgundy transition-colors">
             <div>
               <div className="text-sm font-medium text-content-primary">
-                📝 資訊有誤或想補充？
+                <Icon name="edit" className="mr-1" />資訊有誤或想補充？
               </div>
               <div className="text-xs text-content-muted mt-1 leading-relaxed">
                 歡迎回報學校資訊錯誤、住宿情況、或補充其他細節。

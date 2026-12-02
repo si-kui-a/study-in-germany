@@ -7,6 +7,7 @@ import {
   IMMIGRATION_GUIDE_LINKS,
 } from '../data/recommendations/immigrationGuide';
 import type { GuideBlock, ImmigrationGuideSection } from '../data/recommendations/immigrationGuide';
+import { Icon } from './Icon';
 
 /** 解析 `**粗體**` 標記為 <strong>，僅支援本檔內容範圍內的簡單 inline 粗體 */
 function renderInline(text: string) {
@@ -145,7 +146,7 @@ export default function ImmigrationGuide() {
                 rel="noopener noreferrer"
                 className="text-sm text-brand-burgundy no-underline hover:text-brand-burgundy-hover"
               >
-                {link.label} ↗
+                {link.label} <Icon name="external" className="ml-0.5" />
               </a>
             </li>
           ))}

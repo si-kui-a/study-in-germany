@@ -96,7 +96,7 @@ export const VISA_CARDS: VisaCard[] = [
     number: '01',
     title: '工作簽證',
     officialUpdated: '2025-02-14',
-    sourceNote: '🔗 1 來源',
+    sourceNote: '[src] 1 來源',
     conclusion: '適合：已取得德國企業僱用合約的專業人士',
     summaryPoints: [
       '年齡：官網未列硬性上限，45歲以上另有規定',
@@ -136,7 +136,7 @@ export const VISA_CARDS: VisaCard[] = [
     number: '02',
     title: '藍卡工作簽證（EU Blue Card）',
     officialUpdated: '2025-02-14',
-    sourceNote: '🔗 1 來源',
+    sourceNote: '[src] 1 來源',
     conclusion: '適合：高階外籍人才、科技/工程/醫療等稀缺職業人才',
     summaryPoints: [
       '年齡：無限制',
@@ -191,7 +191,7 @@ export const VISA_CARDS: VisaCard[] = [
     number: '03',
     title: '結婚/同性伴侶登記簽證',
     officialUpdated: '2025-06-02',
-    sourceNote: '🔗 1 來源＋財力替代驗證來源',
+    sourceNote: '[src] 1 來源＋財力替代驗證來源',
     conclusion: '適合：尚未結婚，欲赴德與伴侶完婚或辦理同性伴侶登記',
     summaryPoints: [
       '年齡：官網未列出',
@@ -236,7 +236,7 @@ export const VISA_CARDS: VisaCard[] = [
     number: '04',
     title: '依親簽證（配偶/同性伴侶）',
     officialUpdated: '2025-06-02',
-    sourceNote: '🔗 1 來源＋財力替代驗證來源',
+    sourceNote: '[src] 1 來源＋財力替代驗證來源',
     conclusion: '適合：已完成結婚/伴侶登記，欲與配偶在德團聚',
     summaryPoints: [
       '年齡：官網未列出',
@@ -280,7 +280,7 @@ export const VISA_CARDS: VisaCard[] = [
     number: '05',
     title: '依親簽證（依附未成年德籍子女）',
     officialUpdated: '2024-12-17',
-    sourceNote: '🔗 1 來源＋財力替代驗證來源',
+    sourceNote: '[src] 1 來源＋財力替代驗證來源',
     conclusion: '適合：台灣籍父母欲依附未成年德籍子女赴德',
     summaryPoints: [
       '年齡：子女須未成年，申請人本身無限制',
@@ -322,12 +322,12 @@ export const VISA_CARDS: VisaCard[] = [
     number: '06',
     title: '未成年子女依親父母',
     officialUpdated: '2024-12-17',
-    sourceNote: '🔗 1 來源＋財力替代驗證來源',
+    sourceNote: '[src] 1 來源＋財力替代驗證來源',
     conclusion: '適合：未滿18歲子女依附持監護權之父母赴德',
     summaryPoints: [
       '年齡：申請人須未滿18歲',
       '工作權限：官網未列出',
-      '⚠️ 父母/監護人須親自陪同申請',
+      '[!] 父母/監護人須親自陪同申請',
     ],
     financeSummary: { text: '依擔保人(父母)收入公式估算', confidence: 'alt-medium' },
     eligibility: '未滿18歲之未成年子女，依附持有監護權之父/母（或單獨監護人）赴德',
@@ -364,7 +364,7 @@ export const VISA_CARDS: VisaCard[] = [
     number: '07',
     title: '實習/受訓簽證',
     officialUpdated: '2025-02-18',
-    sourceNote: '🔗 1 來源',
+    sourceNote: '[src] 1 來源',
     conclusion: '適合：在學/畢業2年內實習生，或雙軌制職業培訓生',
     summaryPoints: [
       '年齡：官網未列出',
@@ -402,7 +402,7 @@ export const VISA_CARDS: VisaCard[] = [
     number: '08',
     title: '客座學者/研究人員簽證',
     officialUpdated: '2025-02-14',
-    sourceNote: '🔗 1 來源',
+    sourceNote: '[src] 1 來源',
     conclusion: '適合：受德國學術機構邀請進行研究/授課/交流',
     summaryPoints: [
       '年齡：無限制',
@@ -440,13 +440,13 @@ export const VISA_CARDS: VisaCard[] = [
     number: '09',
     title: '中學交換生簽證',
     officialUpdated: '2024-12-17',
-    sourceNote: '🔗 1 來源（本卡未列入本次更新範圍）',
+    sourceNote: '[src] 1 來源（本卡未列入本次更新範圍）',
     notUpdatedThisRound: true,
     conclusion: '適合：透過合格交換計畫赴德中學交流之台灣國高中生',
     summaryPoints: [
       '年齡：僅稱「未成年」，無具體歲數區間',
       '工作權限：官網未列出',
-      '⚠️ 父母/監護人須親自陪同申請',
+      '[!] 父母/監護人須親自陪同申請',
     ],
     financeSummary: { text: '四擇一彈性證明', confidence: 'gap' },
     eligibility: '台灣國高中生透過合格交換計畫，赴德中學進行文化與學術交流',
@@ -479,7 +479,7 @@ export const VISA_CARDS: VisaCard[] = [
     number: '10',
     title: '語言進修簽證（不含申請學校）',
     officialUpdated: '2024-12-17',
-    sourceNote: '🔗 1 來源',
+    sourceNote: '[src] 1 來源',
     conclusion: '適合：純赴德語言學校學習德文，無升學意圖',
     summaryPoints: [
       '年齡：官網未列出',
@@ -517,7 +517,7 @@ export const VISA_CARDS: VisaCard[] = [
     number: '11',
     title: '高等學院就讀簽證（已獲入學許可）',
     officialUpdated: '2025-02-14',
-    sourceNote: '🔗 1 來源',
+    sourceNote: '[src] 1 來源',
     conclusion: '適合：已取得德國大學/科大正式入學許可',
     summaryPoints: [
       '年齡：無限制',
@@ -554,7 +554,7 @@ export const VISA_CARDS: VisaCard[] = [
     number: '12',
     title: '打工度假簽證',
     officialUpdated: '2025-02-12',
-    sourceNote: '🔗 1 來源',
+    sourceNote: '[src] 1 來源',
     conclusion: '適合：18–30歲台灣青年赴德度假並打工籌旅費',
     summaryPoints: [
       '年齡：18–30歲，每年名額500名',
@@ -592,7 +592,7 @@ export const VISA_CARDS: VisaCard[] = [
     number: '13',
     title: '互惠生（Au-Pair）簽證',
     officialUpdated: '2023-09-22',
-    sourceNote: '🔗 1 來源',
+    sourceNote: '[src] 1 來源',
     conclusion: '適合：赴德接待家庭協助家務/照顧孩童並學德語',
     summaryPoints: [
       '年齡：不得超過26歲',
@@ -631,7 +631,7 @@ export const VISA_CARDS: VisaCard[] = [
     number: '14',
     title: '志願服務者簽證（BFD／FSJ／FÖJ／EFD）',
     officialUpdated: '2023-09-22',
-    sourceNote: '🔗 1 來源＋財力替代驗證來源（官方bmbfsfj.bund.de、ich-will-fsj.de）',
+    sourceNote: '[src] 1 來源＋財力替代驗證來源（官方bmbfsfj.bund.de、ich-will-fsj.de）',
     conclusion: '適合：赴德參加 BFD/FSJ/FÖJ/EFD 志願服務',
     summaryPoints: [
       '年齡：BFD無上限（官方），其餘未列',

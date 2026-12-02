@@ -3,6 +3,7 @@ import { IconBookmark, IconBookmarkFilled } from '@tabler/icons-react';
 import type { ConfidenceEntry, VisaCard } from '../../data/edu/visaCards';
 import { ConfidenceBadge, SummaryConfidenceBadge } from './ConfidenceBadge';
 import FinanceEstimator from './FinanceEstimator';
+import { Icon, IconText } from '../Icon';
 
 /**
  * Phase BS：財力估算小工具嵌入範圍——依親/Bürgergeld 替代驗證類卡片
@@ -49,7 +50,7 @@ function FinanceEntry({ entry }: { entry: ConfidenceEntry }) {
             <li key={s.url}>
               <a href={s.url} target="_blank" rel="noopener noreferrer"
                  className="text-xs text-brand-burgundy no-underline hover:text-brand-burgundy-hover">
-                {s.label} ↗
+                {s.label} <Icon name="external" className="ml-0.5" />
               </a>
             </li>
           ))}
@@ -149,7 +150,7 @@ export default function VisaCardItem({
         </div>
         <ul className="space-y-0.5 pl-4 list-disc text-xs text-content-secondary marker:text-content-muted">
           {card.summaryPoints.map((p, i) => (
-            <li key={i} className="leading-snug">{p}</li>
+            <li key={i} className="leading-snug"><IconText>{p}</IconText></li>
           ))}
         </ul>
       </div>
@@ -242,7 +243,7 @@ export default function VisaCardItem({
                 <li key={s.url}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer"
                      className="text-sm text-brand-burgundy no-underline hover:text-brand-burgundy-hover">
-                    {s.label} ↗
+                    {s.label} <Icon name="external" className="ml-0.5" />
                   </a>
                 </li>
               ))}
@@ -250,7 +251,7 @@ export default function VisaCardItem({
           </Field>
 
           <div className="pt-2 border-t border-border-subtle text-xs text-content-muted">
-            官網更新：{card.officialUpdated}｜{card.sourceNote}｜本卡查證於 {card.verifiedAt}
+            官網更新：{card.officialUpdated}｜<IconText>{card.sourceNote}</IconText>｜本卡查證於 {card.verifiedAt}
           </div>
         </div>
       )}

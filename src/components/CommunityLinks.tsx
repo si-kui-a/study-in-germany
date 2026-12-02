@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import communityData from '../data/community-links.json';
 import { ALL_RECOMMENDATIONS } from '../lib/recommendationIndex';
+import { Icon } from './Icon';
 
 /**
  * 佈告欄頂部的台灣／華人社群與官方窗口清單（2026-11-30 佈告欄降級）。
@@ -20,7 +21,7 @@ export default function CommunityLinks() {
       <ul className="space-y-1.5 text-sm">
         {items.map((item) => (
           <li key={item.id} className="flex flex-wrap items-baseline gap-x-2">
-            <a href={item.url} target="_blank" rel="noopener noreferrer">{item.title} ↗</a>
+            <a href={item.url} target="_blank" rel="noopener noreferrer">{item.title} <Icon name="external" className="ml-0.5" /></a>
             <span className="text-xs text-content-muted">{item.summary}</span>
             {item.updated_at && (
               <span className="text-xs text-content-muted">· 最後核對 {item.updated_at}</span>

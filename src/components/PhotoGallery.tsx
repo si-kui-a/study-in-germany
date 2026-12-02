@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Icon } from './Icon';
 
 interface Props {
   photos: string[];
@@ -53,7 +54,7 @@ export default function PhotoGallery({ photos }: Props) {
             onClick={() => setIdx(null)}
             aria-label="關閉"
           >
-            ✕
+            <Icon name="close" className="mr-1" />
           </button>
           {idx > 0 && (
             <button

@@ -1,6 +1,7 @@
 import { getBadgeById, frameTierClass, computeFrameTier } from '../lib/badges';
 import type { BadgeId } from '../lib/badges';
 import { BadgeIcon } from '../assets/icons/badges';
+import { Icon } from './Icon';
 
 interface Props {
   avatarUrl: string | null | undefined;
@@ -37,7 +38,7 @@ export default function UserAvatar({
             className="w-full h-full object-cover"
           />
         ) : (
-          <span className="text-brand-gold">👤</span>
+          <span className="text-brand-gold"><Icon name="user" className="mr-1" /></span>
         )}
       </div>
     </div>

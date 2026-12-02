@@ -5,6 +5,7 @@ import { useTheme } from '../lib/theme';
 import SearchIcon from '../assets/icons/SearchIcon';
 import SearchModal from './SearchModal';
 import Logo from '../assets/branding/Logo';
+import { Icon } from './Icon';
 
 export default function Header() {
   const { user, loading, signInWithGoogle, signOut } = useAuth();
@@ -48,7 +49,7 @@ export default function Header() {
     setPreference(next);
   };
 
-  const themeIcon = preference === 'light' ? '☀' : preference === 'dark' ? '☾' : '⌂';
+  const themeIcon = preference === 'light' ? 'sun' : preference === 'dark' ? 'moon' : 'monitor';
   const themeLabel = preference === 'light' ? '淺色' : preference === 'dark' ? '深色' : '系統';
 
   return (
@@ -137,7 +138,7 @@ export default function Header() {
               title={`主題：${themeLabel}`}
               className="btn-ghost text-xs px-2.5 py-1.5"
             >
-              <span aria-hidden>{themeIcon}</span>
+              <Icon name={themeIcon} />
             </button>
             {loading ? (
               <div className="text-xs text-content-muted">…</div>

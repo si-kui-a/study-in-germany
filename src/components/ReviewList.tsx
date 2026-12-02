@@ -14,6 +14,7 @@ import type { BadgeId } from '../lib/badges';
 import { isWithinEditWindow } from '../lib/editWindow';
 import ReviewForm from './ReviewForm';
 import schools from '../data/schools.json';
+import { Icon } from './Icon';
 
 function schoolName(schoolId: string): string {
   return (schools as School[]).find((s) => s.id === schoolId)?.name_zh ?? schoolId;
@@ -102,7 +103,7 @@ export default function ReviewList({ reviews, onDeleted, showSchoolLink }: Props
             <div className="flex items-center gap-3 shrink-0">
               {typeof r.stars.overall === 'number' && (
                 <span className="text-sm font-semibold text-brand-gold">
-                  {r.stars.overall.toFixed(1)} ★
+                  {r.stars.overall.toFixed(1)} <Icon name="star" filled className="mr-1" />
                 </span>
               )}
               <ReportButton targetType="review" targetId={String(r.id)} />

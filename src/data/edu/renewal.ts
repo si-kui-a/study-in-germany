@@ -208,7 +208,7 @@ export const renewalWorkflow: WorkflowTopic = {
             ],
           },
           {
-            text: '⚠️ 重要：',
+            text: '[!] 重要：',
             items: [
               '賦予暫時居留，但功能受限',
               '不能出境後再入境（部分邦准許，需詢問）',

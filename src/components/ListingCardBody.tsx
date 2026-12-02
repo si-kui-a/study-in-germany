@@ -4,6 +4,7 @@ import {
   boardTypeOf, isDiscussion, isDiscussionType, stripDiscussionPrefix, BOARD_TYPE_LABEL,
 } from '../lib/board';
 import PhotoGallery from './PhotoGallery';
+import { Icon } from './Icon';
 
 interface Props {
   listing: Listing;
@@ -64,7 +65,8 @@ export default function ListingCardBody({
           }
           return (
             <span className={daysLeft <= 7 ? 'text-state-danger' : 'text-content-muted'}>
-              {daysLeft <= 7 ? `⚠️ 剩 ${daysLeft} 天下架` : `${daysLeft} 天後下架`}
+              {daysLeft <= 7 && <Icon name="warning" className="mr-1" />}
+              {daysLeft <= 7 ? `剩 ${daysLeft} 天下架` : `${daysLeft} 天後下架`}
             </span>
           );
         })()}
