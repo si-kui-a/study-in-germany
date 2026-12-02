@@ -4,14 +4,26 @@ import SubmissionForm from '../components/SubmissionForm';
 import UserSubmissionsList from '../components/UserSubmissionsList';
 import schoolsData from '../data/schools.json';
 import type { School } from '../lib/types';
+import { schoolTagIds, TAG_GROUP_LABEL, TAG_RULES, type TagGroup } from '../lib/schoolTags';
 
 const schools = schoolsData as School[];
+const schoolTagMap = new Map(schools.map((s) => [s.id, schoolTagIds(s as any)]));
+const tagCounts = new Map(
+  TAG_RULES.map((r) => [r.id, schools.filter((s) => schoolTagMap.get(s.id)!.includes(r.id)).length]),
+);
+const tagGroups = (Object.keys(TAG_GROUP_LABEL) as TagGroup[]).map((g) => ({
+  group: g,
+  rules: TAG_RULES.filter((r) => r.group === g),
+}));
 
 type AccommodationFilter = 'all' | 'yes' | 'no';
 
 export default function Schools() {
   const [cityFilter, setCityFilter] = useState<string>('all');
   const [accommodationFilter, setAccommodationFilter] = useState<AccommodationFilter>('all');
+  const [selectedTags, setSelectedTags] = useState<string[]>([]);
+  const toggleTag = (id: string) =>
+    setSelectedTags((cur) => (cur.includes(id) ? cur.filter((t) => t !== id) : [...cur, id]));
 
   const availableCities = useMemo(() => {
     const cities = Array.from(new Set(schools.map((s) => s.city)));
@@ -24,9 +36,10 @@ export default function Schools() {
       const hasAccommodation = Boolean((s as any).accommodation);
       if (accommodationFilter === 'yes' && !hasAccommodation) return false;
       if (accommodationFilter === 'no' && hasAccommodation) return false;
-      return true;
+      const own = schoolTagMap.get(s.id)!;
+      return selectedTags.every((t) => own.includes(t));
     });
-  }, [cityFilter, accommodationFilter]);
+  }, [cityFilter, accommodationFilter, selectedTags]);
 
   return (
     <div className="space-y-6">
@@ -69,6 +82,42 @@ export default function Schools() {
         <span className="text-xs text-content-muted ml-auto">
           共 {filtered.length} 所
         </span>
+      </div>
+
+      {/* Tag filter: every selected tag must match (AND), so results only ever shrink */}
+      <div className="space-y-2">
+        {tagGroups.map(({ group, rules }) => (
+          <div key={group} className="flex flex-wrap items-center gap-2 text-xs">
+            <span className="text-content-muted w-20 shrink-0">{TAG_GROUP_LABEL[group]}</span>
+            {rules.map((r) => {
+              const on = selectedTags.includes(r.id);
+              return (
+                <button
+                  key={r.id}
+                  type="button"
+                  aria-pressed={on}
+                  onClick={() => toggleTag(r.id)}
+                  className={`px-2.5 py-1 rounded-lg border transition-colors
+                    ${on
+                      ? 'border-brand-burgundy text-brand-burgundy font-medium'
+                      : 'border-border-subtle text-content-secondary hover:border-brand-gold'}`}
+                >
+                  {r.label}
+                  <span className="ml-1 text-content-muted">{tagCounts.get(r.id)}</span>
+                </button>
+              );
+            })}
+          </div>
+        ))}
+        {selectedTags.length > 0 && (
+          <button
+            type="button"
+            onClick={() => setSelectedTags([])}
+            className="text-xs text-brand-burgundy hover:text-brand-burgundy-hover"
+          >
+            清除標籤篩選
+          </button>
+        )}
       </div>
 
       {filtered.length === 0 ? (
