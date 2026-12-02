@@ -36,7 +36,7 @@ describe('school tags wiring', () => {
   it('Schools page filters by selected tags with AND semantics', () => {
     const src = readFileSync(new URL('../src/pages/Schools.tsx', import.meta.url), 'utf8');
     expect(src).toMatch(/selectedTags\.every\(/);
-    expect(src).toMatch(/aria-pressed=\{on\}/);
+    expect(src).toMatch(/aria-pressed=\{props\.on\}/);
   });
   it('school cards render their tags', () => {
     const src = readFileSync(new URL('../src/components/SchoolList.tsx', import.meta.url), 'utf8');
