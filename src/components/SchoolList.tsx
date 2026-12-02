@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import type { School } from '../lib/types';
 import { CityIllustration } from '../assets/cities';
+import { schoolTags } from '../lib/schoolTags';
 
 interface Props {
   schools: School[];
@@ -18,6 +19,13 @@ export default function SchoolList({ schools }: Props) {
           <div className="text-sm text-content-muted mb-1">{s.city}</div>
           <div className="font-semibold text-content-primary">{s.name_zh}</div>
           <div className="text-xs text-content-secondary mt-0.5">{s.name_de}</div>
+          <div className="mt-2 flex flex-wrap gap-1.5 text-xs text-content-secondary">
+            {schoolTags(s as any).map((t) => (
+              <span key={t.id} className="px-2 py-0.5 rounded border border-border-subtle">
+                {t.label}
+              </span>
+            ))}
+          </div>
           <div className="mt-3 flex items-center justify-between text-xs">
             <span className="text-brand-gold">{s.level}</span>
             <span className="text-content-muted">查看評價 →</span>
