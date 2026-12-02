@@ -11,6 +11,7 @@ import { RECOMMENDATION_CATEGORIES } from './lib/recommendation';
 import { ALL_RECOMMENDATIONS, DATA_MAP } from './lib/recommendationIndex';
 import { VISA_SELECTOR_TITLE } from './data/edu/visaCards';
 import schools from './data/schools.json';
+import universities from './data/universities.json';
 
 /**
  * Build-time prerender entry (scripts/prerender.mjs). Every public route is
@@ -67,6 +68,8 @@ export function routeMeta(siteUrl: string): RouteMeta[] {
     },
     page('/schools', '德國語言學校評價', `${schools.length} 所德國語言學校、分布 ${cityCount} 個城市，列出城市、課程等級、住宿與使用者六維評分，每校標示資料更新月份。`, undefined,
       newest(schools.map((s) => s.updated_at))),
+    page('/universities', '德國大學一覽', `${universities.length} 所德國高校（綜合大學、應用科學大學、藝術音樂學院、師範與神學院），依邦、類型與公私立篩選，列出創校年、學生數與官網，並附 uni-assist、DAAD、anabin 查找入口。`, undefined,
+      newest(universities.map((u) => u.updated_at))),
     page('/board', '佈告欄', '在德國二手交易、租房（出租／求租）與生活討論的佈告欄；貼文到期自動下架，並整理駐德國台北代表處與台灣、華人社群連結。'),
     page('/faq', '常見問答', `${FAQ_ENTRIES.length} 題留德常見問題：學生簽證、限制提領帳戶、保險、打工時數與生活安全，每題附官方來源。`, {
       '@context': 'https://schema.org',

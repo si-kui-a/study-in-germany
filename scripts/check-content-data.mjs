@@ -55,6 +55,18 @@ for (const [id, fields] of Object.entries(schoolSources)) {
   }
 }
 
+const universities = parsed.get(join(dataRoot, 'universities.json')) ?? [];
+const universityIds = new Set();
+for (const [index, uni] of universities.entries()) {
+  const label = `universities.json[${index}]`;
+  for (const field of ['id', 'name_de', 'land', 'type', 'carrier', 'updated_at']) requiredString(uni[field], `${label}.${field}`);
+  if (universityIds.has(uni.id)) errors.push(`${label} ID 重複：${uni.id}`);
+  universityIds.add(uni.id);
+  if (!/^\d{4}-\d{2}$/.test(uni.updated_at ?? '')) errors.push(`${label}.updated_at 必須為 YYYY-MM`);
+  if (uni.website) validUrl(uni.website, `${label}.website`);
+}
+if (universities.length < 300) errors.push(`universities.json 只有 ${universities.length} 筆，疑似抓取不完整（預期約 420）`);
+
 const announcements = parsed.get(join(dataRoot, 'announcements.json')) ?? [];
 const announcementIds = new Set();
 for (const [index, item] of announcements.entries()) {

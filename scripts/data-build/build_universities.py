@@ -1,0 +1,168 @@
+"""Build src/data/universities.json (all German Hochschulen).
+
+Sources (both free, no auth):
+  1. de.wikipedia 'Liste der Hochschulen in Deutschland' - name, Land, type, Traeger, Promotionsrecht,
+     founding year, students (list is based on HRK Hochschulkompass / Destatis).
+  2. Wikidata (matched through the dewiki article title) - official website, seat city, zh/en labels.
+HRK Hochschulkompass itself sits behind a bot challenge, so it is not scraped.
+Re-run to refresh: python scripts/data-build/build_universities.py
+"""
+import json
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+UA = "sig-univ-data/0.1 (study-in-germany site data build)"
+OUT = Path(__file__).resolve().parents[2] / "src" / "data" / "universities.json"
+LAND = {"BW": "Baden-Württemberg", "BY": "Bayern", "BE": "Berlin", "BB": "Brandenburg", "HB": "Bremen",
+        "HH": "Hamburg", "HE": "Hessen", "MV": "Mecklenburg-Vorpommern", "NI": "Niedersachsen",
+        "NW": "Nordrhein-Westfalen", "RP": "Rheinland-Pfalz", "SL": "Saarland", "SN": "Sachsen",
+        "ST": "Sachsen-Anhalt", "SH": "Schleswig-Holstein", "TH": "Thüringen"}
+
+
+def get(url, tries=6):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+            return json.load(urllib.request.urlopen(req, timeout=90))
+        except Exception as e:  # backoff for rate limits / transient errors
+            if i == tries - 1:
+                raise
+            # WDQS can throttle to 1 request/minute; honour that instead of hammering it.
+            time.sleep(65 if getattr(e, "code", None) == 429 else 2 ** (i + 1))
+    raise RuntimeError("unreachable")
+
+
+def clean(s):
+    s = re.sub(r"<ref[^>]*/>|<ref.*?</ref>", "", s, flags=re.S)
+    s = re.sub(r"\{\{formatnum:(\d+)\}\}", r"\1", s)
+    s = re.sub(r"style=\"[^\"]*\"\s*\|", "", s)
+    return s.strip()
+
+
+def parse_list():
+    q = ("https://de.wikipedia.org/w/api.php?action=parse&page=Liste_der_Hochschulen_in_Deutschland"
+         "&prop=wikitext&format=json&formatversion=2")
+    text = get(q)["parse"]["wikitext"]
+    rows = []
+    for block in text.split("\n|-")[1:]:
+        cells = [c for c in re.split(r"\|\||\n\|", block.strip().lstrip("|").strip()) if c.strip()]
+        cells = [clean(c) for c in cells]
+        if len(cells) < 7:
+            continue
+        m = re.match(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]", cells[0])
+        if not m:
+            continue
+        land = re.search(r"DE-([A-Z]{2})", cells[1])
+        stu = re.sub(r"\D", "", cells[6])
+        yr = re.search(r"\d{4}", cells[5])
+        rows.append({
+            "wiki": m.group(1), "name_de": (m.group(2) or m.group(1)).strip(),
+            "land_key": land.group(1) if land else None, "type": cells[2], "carrier": cells[3],
+            "doctorate": re.sub(r"[\[\]]", "", cells[4]).strip().lower().startswith("ja"),
+            "founded_year": int(yr.group()) if yr else None,
+            "students": int(stu) if stu else None,
+            "hrk_member": cells[7].lower().startswith("ja") if len(cells) > 7 else None,
+        })
+    return rows
+
+
+def enrich(rows):
+    # Uses the ordinary MediaWiki / Wikidata APIs (50 ids per call) instead of the SPARQL endpoint,
+    # which throttles to 1 request/minute during outages.
+    titles = sorted({r["wiki"] for r in rows})
+    qid = {}  # dewiki title -> QID
+    for i in range(0, len(titles), 50):
+        chunk = titles[i:i + 50]
+        url = ("https://de.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item"
+               "&redirects=1&format=json&formatversion=2&titles=" + urllib.parse.quote("|".join(chunk)))
+        res = get(url)["query"]
+        alias = {}
+        for key in ("normalized", "redirects"):
+            for m in res.get(key, []):
+                alias[m["from"]] = m["to"]
+        by_title = {p["title"]: p.get("pageprops", {}).get("wikibase_item") for p in res["pages"]}
+        for t in chunk:
+            end = t
+            for _ in range(3):
+                end = alias.get(end, end)
+            qid[t] = by_title.get(end)
+
+    def entities(ids, props):
+        out = {}
+        ids = sorted({x for x in ids if x})
+        for i in range(0, len(ids), 50):
+            url = ("https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=" + props +
+                   "&languages=zh-hant|zh-tw|zh|en|de&ids=" + "|".join(ids[i:i + 50]))
+            out.update(get(url).get("entities", {}))
+            time.sleep(0.5)
+        return out
+
+    def first_id(ent, prop):
+        for c in ent.get("claims", {}).get(prop, []):
+            v = c.get("mainsnak", {}).get("datavalue", {}).get("value")
+            if isinstance(v, dict) and "id" in v:
+                return v["id"]
+        return None
+
+    def label(ent, langs):
+        for lg in langs:
+            if lg in ent.get("labels", {}):
+                return ent["labels"][lg]["value"]
+        return None
+
+    ents = entities(qid.values(), "claims|labels")
+    city_ids = {first_id(e, "P159") or first_id(e, "P131") for e in ents.values()}
+    city_labels = entities(city_ids, "labels")
+    info = {}
+    for t, q in qid.items():
+        e = ents.get(q or "", {})
+        site = None
+        for c in e.get("claims", {}).get("P856", []):
+            site = c.get("mainsnak", {}).get("datavalue", {}).get("value") or site
+        cid = first_id(e, "P159") or first_id(e, "P131")
+        info[t] = {
+            "website": site,
+            "city": label(city_labels.get(cid or "", {}), ("de", "en")),
+            "name_zh": label(e, ("zh-hant", "zh-tw", "zh")),
+            "name_en": label(e, ("en",)),
+        }
+    return info
+
+
+def slug(s):
+    s = s.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:60]
+
+
+def main():
+    rows = parse_list()
+    info = enrich(rows)
+    out, seen = [], set()
+    for r in rows:
+        d = info.get(r["wiki"], {})
+        city = d.get("city")
+        if city and re.fullmatch(r"Q\d+", city):
+            city = None
+        sid = slug(r["wiki"])
+        if sid in seen:
+            continue
+        seen.add(sid)
+        out.append({
+            "id": sid, "name_zh": d.get("name_zh"), "name_de": r["name_de"], "name_en": d.get("name_en"),
+            "city": city, "land": LAND.get(r["land_key"]), "land_key": r["land_key"],
+            "type": r["type"], "carrier": r["carrier"], "doctorate": r["doctorate"],
+            "founded_year": r["founded_year"], "students": r["students"], "hrk_member": r["hrk_member"],
+            "website": d.get("website"), "updated_at": time.strftime("%Y-%m"),
+        })
+    out.sort(key=lambda x: (x["land"] or "", x["name_de"]))
+    OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    miss = {k: sum(1 for x in out if not x[k]) for k in ("city", "website", "name_zh", "land", "students")}
+    print(len(out), "universities; missing:", miss)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
