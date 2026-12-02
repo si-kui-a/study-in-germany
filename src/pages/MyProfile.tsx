@@ -290,7 +290,7 @@ export default function MyProfile() {
             />
           ) : (
             <div className="w-16 h-16 rounded-full bg-brand-gold-soft
-                            flex items-center justify-center text-brand-gold">
+                            flex items-center justify-center text-brand-gold-hover">
               <Icon name="user" className="mr-1" />
             </div>
           )}

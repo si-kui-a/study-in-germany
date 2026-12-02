@@ -80,7 +80,7 @@ export default function SubmissionForm({
       <div className="text-xs px-3 py-1.5 rounded-lg
                       bg-brand-gold-soft border border-brand-gold/30
                       inline-flex items-center gap-2">
-        <span className="text-brand-gold"><Icon name="clock" className="mr-1" /></span>
+        <span className="text-brand-gold-hover"><Icon name="clock" className="mr-1" /></span>
         <span className="text-content-secondary">
           使用者提交 · 未審核（審核後將出現於相關版面）
         </span>

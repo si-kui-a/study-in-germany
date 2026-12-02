@@ -22,7 +22,7 @@ export default function RatingBreakdown({ stars, compact = false }: Props) {
         {filled.map((d) => (
           <span key={d.key}>
             {d.label}{' '}
-            <span className="text-brand-gold font-medium">
+            <span className="text-brand-gold-hover font-medium">
               {(stars[d.key] as number).toFixed(1)}
             </span>
           </span>

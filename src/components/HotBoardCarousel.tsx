@@ -65,7 +65,7 @@ export default function HotBoardCarousel() {
               <ListingCardBody listing={l} truncateDescription showPhotos={false} />
               <div className="mt-3 flex items-center justify-between text-xs">
                 {l.like_count > 0 ? (
-                  <span className="text-brand-gold font-medium">
+                  <span className="text-brand-gold-hover font-medium">
                     <Icon name="heart" filled className="mr-1" />{l.like_count}
                   </span>
                 ) : (

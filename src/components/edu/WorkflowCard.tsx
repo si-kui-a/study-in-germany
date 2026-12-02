@@ -79,7 +79,7 @@ export default function WorkflowCard({ step, status, onMarkCompleted, onMarkSkip
           <ul className="space-y-0.5">
             {step.outcome.map((o, i) => (
               <li key={i} className="text-sm text-content-primary flex items-start gap-2">
-                <span className="text-brand-gold mt-0.5"><Icon name="check" className="mr-1" /></span>
+                <span className="text-brand-gold-hover mt-0.5"><Icon name="check" className="mr-1" /></span>
                 <span>{o}</span>
               </li>
             ))}
