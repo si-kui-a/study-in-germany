@@ -102,6 +102,10 @@ for (const file of walkHtml(dist)) {
   const body = rootHtml(html);
   const h1 = (body.match(/<h1[\s>]/g) ?? []).length;
   if (h1 !== 1) fail(`${where}：<h1> 應恰好一個（目前 ${h1} 個）`);
+  // Client-only state must not be baked into static HTML: crawlers and AI readers take it as page text
+  // (offline banner: Node's navigator.onLine is undefined; print header: build-time clock).
+  if (/目前離線/.test(body)) fail(`${where}：靜態 HTML 含「目前離線」橫幅（預渲染把離線狀態寫死）`);
+  if (/列印於/.test(body)) fail(`${where}：靜態 HTML 含「列印於」建置時間（應只在瀏覽器掛載後寫入）`);
   const textLen = visibleText(body).length;
   if (textLen < MIN_TEXT_CHARS) fail(`${where}：不跑 JS 時正文只有 ${textLen} 字（門檻 ${MIN_TEXT_CHARS}）`);
   const ldTypes = [];
