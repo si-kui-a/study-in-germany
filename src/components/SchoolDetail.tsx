@@ -188,7 +188,7 @@ export default function SchoolDetail() {
       {/* 連結區塊 · Google Maps + 官網並列（PAT-56） */}
       <div className="flex flex-wrap gap-3 text-xs">
         <a
-          href={`https://www.google.com/maps/search/${encodeURIComponent(`${school.name_zh} ${school.city}`)}`}
+          href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${school.name_de} ${school.city}`)}`}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-1

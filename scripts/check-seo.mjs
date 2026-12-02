@@ -117,6 +117,10 @@ for (const file of walkHtml(dist)) {
   if (/^\/schools\/[^/]+\/$/.test(sitePath) && !/href="[^"]*\/edu\/visa-selector\/"/.test(body)) {
     fail(`${where}：語校頁沒有連到下一步（簽證選擇）`);
   }
+  // The map link must use the official Maps URL form so it resolves to the school, not a blank search.
+  if (/^\/schools\/[^/]+\/$/.test(sitePath) && !/href="https:\/\/www\.google\.com\/maps\/search\/\?api=1&amp;query=[^"]+"/.test(body)) {
+    fail(`${where}：語校頁沒有官方格式的 Google 地圖連結（maps/search/?api=1&query=）`);
+  }
 
   const links = new Set();
   for (const m of body.matchAll(/<a\b[^>]*\bhref="([^"]*)"/g)) {
