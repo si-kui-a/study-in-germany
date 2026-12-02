@@ -15,6 +15,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+SELF_ZH = json.loads((Path(__file__).with_name("universities_zh.json")).read_text(encoding="utf-8"))
 UA = "sig-univ-data/0.1 (study-in-germany site data build)"
 OUT = Path(__file__).resolve().parents[2] / "src" / "data" / "universities.json"
 LAND = {"BW": "Baden-Württemberg", "BY": "Bayern", "BE": "Berlin", "BB": "Brandenburg", "HB": "Bremen",
@@ -151,8 +152,13 @@ def main():
         if sid in seen:
             continue
         seen.add(sid)
+        # Wikidata has no zh label for ~half the schools; fall back to our own translation
+        # (universities_zh.json, id -> name) and mark it so the page can say it is not official.
+        zh_wd = d.get("name_zh")
+        zh = zh_wd or SELF_ZH.get(sid)
         out.append({
-            "id": sid, "name_zh": d.get("name_zh"), "name_de": r["name_de"], "name_en": d.get("name_en"),
+            "id": sid, "name_zh": zh, "name_zh_src": None if not zh else ("wikidata" if zh_wd else "self"),
+            "name_de": r["name_de"], "name_en": d.get("name_en"),
             "city": city, "land": LAND.get(r["land_key"]), "land_key": r["land_key"],
             "type": r["type"], "carrier": r["carrier"], "doctorate": r["doctorate"],
             "founded_year": r["founded_year"], "students": r["students"], "hrk_member": r["hrk_member"],

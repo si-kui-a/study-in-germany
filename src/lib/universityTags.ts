@@ -4,6 +4,7 @@
 export interface University {
   id: string;
   name_zh: string | null;
+  name_zh_src?: 'wikidata' | 'self' | null;
   name_de: string;
   name_en: string | null;
   city: string | null;

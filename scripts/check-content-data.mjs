@@ -62,6 +62,9 @@ for (const [index, uni] of universities.entries()) {
   for (const field of ['id', 'name_de', 'land', 'type', 'carrier', 'updated_at']) requiredString(uni[field], `${label}.${field}`);
   if (universityIds.has(uni.id)) errors.push(`${label} ID 重複：${uni.id}`);
   universityIds.add(uni.id);
+  // Every school needs a Chinese name; ones we translated ourselves must say so (not official).
+  requiredString(uni.name_zh, `${label}.name_zh`);
+  if (!['wikidata', 'self'].includes(uni.name_zh_src)) errors.push(`${label}.name_zh_src 必須是 wikidata 或 self`);
   if (!/^\d{4}-\d{2}$/.test(uni.updated_at ?? '')) errors.push(`${label}.updated_at 必須為 YYYY-MM`);
   if (uni.website) validUrl(uni.website, `${label}.website`);
 }
