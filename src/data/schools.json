@@ -91,7 +91,10 @@
     "note": "連鎖語言學校柏林分校，位於市中心 Berlin-Mitte，設備新（含電子白板），提供城市導覽等文化活動。",
     "accommodation": "協助預訂寄宿家庭、學生宿舍與青年旅館",
     "founded_year": null,
-    "accreditation": null,
+    "accreditation": [
+      "telc考場",
+      "TestDaF考場"
+    ],
     "price_hint": null,
     "updated_at": "2026-07"
   },
@@ -291,7 +294,9 @@
     "note": "私立語言學校，密集德語課程。",
     "accommodation": "私人老師住家安排（第三方 Home Language International 合作）",
     "founded_year": null,
-    "accreditation": null,
+    "accreditation": [
+      "telc考場"
+    ],
     "price_hint": null,
     "updated_at": "2026-07"
   },
@@ -641,7 +646,9 @@
     "note": "Franchise 語言學校連鎖；地址 Pieperstraße 1-3, 28195 Bremen。",
     "accommodation": "Hotel、Pension、Studentenwohnheim、Gastfamilie（校方媒合，第三方）",
     "founded_year": null,
-    "accreditation": null,
+    "accreditation": [
+      "telc考場"
+    ],
     "price_hint": null,
     "updated_at": "2026-07"
   },
@@ -793,7 +800,9 @@
     "note": "Franchise 語言學校連鎖；地址 Kriegsstraße 154, 76133 Karlsruhe。",
     "accommodation": "Gastfamilie、Wohnheim、Hotel（校方協助搜尋，第三方）",
     "founded_year": null,
-    "accreditation": null,
+    "accreditation": [
+      "telc考場"
+    ],
     "price_hint": null,
     "updated_at": "2026-07"
   },
@@ -808,7 +817,9 @@
     "note": "Franchise 語言學校連鎖。",
     "accommodation": "Studentenwohnheim、Gastfamilie、Hostel（校方協助搜尋，第三方）",
     "founded_year": null,
-    "accreditation": null,
+    "accreditation": [
+      "telc考場"
+    ],
     "price_hint": null,
     "updated_at": "2026-07"
   },
