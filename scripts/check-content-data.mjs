@@ -41,6 +41,20 @@ for (const [index, school] of schools.entries()) {
   if (school.website) validUrl(school.website, `${label}.website`);
 }
 
+// Fields filled from a school's own website must keep their evidence (url + fetch date + quote).
+const schoolSources = parsed.get(join(dataRoot, 'school_sources.json')) ?? {};
+for (const [id, fields] of Object.entries(schoolSources)) {
+  const school = schools.find((s) => s.id === id);
+  if (!school) { errors.push(`school_sources.json 引用不存在的學校：${id}`); continue; }
+  for (const [field, ev] of Object.entries(fields)) {
+    const label = `school_sources.json.${id}.${field}`;
+    if (!school[field]) errors.push(`${label} 有來源但 schools.json 該欄位是空的`);
+    validUrl(ev?.url, `${label}.url`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(ev?.fetched ?? '')) errors.push(`${label}.fetched 必須為 YYYY-MM-DD`);
+    requiredString(ev?.quote, `${label}.quote`);
+  }
+}
+
 const announcements = parsed.get(join(dataRoot, 'announcements.json')) ?? [];
 const announcementIds = new Set();
 for (const [index, item] of announcements.entries()) {
