@@ -5,6 +5,18 @@ import { ECTS_PER_STUDY_YEAR, fmt, localToEcts, positive } from '../lib/creditCo
 /** Common rule of thumb (NTNU regulation, several German partner lists); reference only, not binding. */
 const REFERENCE_FACTOR = 2;
 
+const STEPS: [string, string][] = [
+  ['查學年學分', `歐盟定義 ${ECTS_PER_STUDY_YEAR} ECTS＝一學年學習量，先查你系上一學年的正常學分數。`],
+  ['算係數', `係數＝${ECTS_PER_STUDY_YEAR} ÷ 一學年學分數。不採固定的「1 學分＝幾 LP」，因各校制度不同。`],
+  ['乘上學分', '把要換算的學分乘以係數，與常見的 1 學分＝2 ECTS 對照，看差多少。'],
+];
+
+const LIMITS: [string, string][] = [
+  ['內容優先', '學分數相同的課，內容與深度仍可能不被認列；德國學校看課程內容與學程要求的領域，不只看總數。'],
+  ['領域門檻', '學程若寫「某領域需 X ECTS」，是看該領域的課；請逐科對照課綱，不要只用總學分換算。'],
+  ['最終決定', '是否認列由目標校決定；成績單與課程說明的要求，以學程頁與 uni-assist 公告為準。'],
+];
+
 const SOURCES = [
   {
     name: '歐盟執委會：ECTS（60 ECTS＝一學年的學習或工作量；學士 180 或 240、碩士多為 90 或 120）',
@@ -68,12 +80,27 @@ export default function CreditConverter() {
 
       <section className="space-y-2 max-w-2xl">
         <h2 className="text-base font-semibold text-content-primary">算法與限制</h2>
-        <ul className="list-disc pl-5 space-y-1 text-sm text-content-secondary leading-relaxed">
-          <li>依據：歐盟定義 {ECTS_PER_STUDY_YEAR} ECTS 相當於一學年的學習量，所以係數＝{ECTS_PER_STUDY_YEAR}÷你學校一學年的正常學分數。本站沒有採用任何「1 學分＝幾 LP」的固定數字，因為各校修業制度不同。</li>
-          <li>學分數相同的課，內容與深度仍可能不被認列；德國學校看的是課程內容與學程要求的領域，不只看總數。</li>
-          <li>學程若寫「需要某領域 X ECTS」，是看該領域的課，請逐科對照課綱，不要只用總學分換算。</li>
-          <li>最終是否認列由目標校決定；成績單、課程說明文件的要求，以學程頁與 uni-assist 公告為準。</li>
-        </ul>
+        <ol className="grid gap-2 sm:grid-cols-3 list-none p-0">
+          {STEPS.map(([k, v], i) => (
+            <li key={k} className="border border-border-subtle rounded-lg p-3 bg-surface-section">
+              <div className="text-xs text-content-muted">步驟 {i + 1}</div>
+              <div className="text-sm font-semibold text-content-primary">{k}</div>
+              <div className="text-sm text-content-secondary leading-relaxed mt-1">{v}</div>
+            </li>
+          ))}
+        </ol>
+        <div className="overflow-x-auto rounded-lg border border-border-subtle p-1">
+          <table className="w-full text-sm border-collapse">
+            <tbody>
+              {LIMITS.map(([k, v], i) => (
+                <tr key={k} className={i > 0 ? 'border-t border-border-subtle' : ''}>
+                  <th scope="row" className="text-left font-semibold text-content-primary px-3 py-2 align-top whitespace-nowrap bg-surface-hover">{k}</th>
+                  <td className="text-content-secondary px-3 py-2 leading-relaxed">{v}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section className="space-y-2 max-w-2xl">

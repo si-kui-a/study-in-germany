@@ -9,6 +9,15 @@ const SOURCES = [
   { name: 'uni-assist：成員學校清單與適用流程', url: 'https://www.uni-assist.de/tools/uni-assist-hochschulen/' },
 ];
 
+const RULES: [string, string][] = [
+  ['送件時間', `至少在截止前 ${LEAD_WEEKS} 週送出線上申請；截止前可補傳缺的文件，截止後不再列入審核。`],
+  ['初審', `${PROCESSING_WEEKS_MIN}–${PROCESSING_WEEKS_MAX} 週，從送出當日起算。`],
+  ['VPD', '自核發起一年有效，與在 My assist 選的學期無關；不適用 uni-assist 與學校另訂的延後截止安排。'],
+  ['文件', '全程線上，不需寄紙本；須為官方簽章或附驗證碼的版本，非德文／英文需附宣誓譯者翻譯。'],
+  ['費用', '同學期第一志願 €75，每增加一個志願 €30；已上傳文件最多保存至上次申請結束後 3 個日曆年，新申請仍須重送並重新付費。'],
+  ['適用學校', '不是每所學校都走 uni-assist；走標準流程或 VPD 由學校決定，請查官方成員清單。'],
+];
+
 /** Local calendar day as YYYY-MM-DD; only called after the user typed a date, so SSR markup is unaffected. */
 const todayLocal = () => {
   const d = new Date();
@@ -72,14 +81,18 @@ export default function UniAssistTimeline() {
 
       <section className="space-y-2 max-w-2xl">
         <h2 className="text-base font-semibold text-content-primary">試算依據</h2>
-        <ul className="list-disc pl-5 space-y-1 text-sm text-content-secondary leading-relaxed">
-          <li>官方建議至少在截止前 {LEAD_WEEKS} 週送出線上申請；初審通常 {PROCESSING_WEEKS_MIN}–{PROCESSING_WEEKS_MAX} 週，從送出當日起算。</li>
-          <li>缺的文件可在截止前補上傳；截止後不再列入審核。</li>
-          <li>VPD 自核發起一年有效，與你在 My assist 選的學期無關；VPD 流程不適用 uni-assist 與學校另訂的延後截止安排。</li>
-          <li>申請全程線上，不需要把文件寄到 uni-assist；文件須為官方簽章或附驗證碼的版本，非德文／英文需附宣誓譯者翻譯。</li>
-          <li>費用：同一學期第一個志願 €75，每增加一個志願 €30。已上傳的文件最多保存至上次申請結束後 3 個日曆年，但每次新申請仍要重新送出並重新付費。</li>
-          <li>不是每所學校都走 uni-assist，走標準流程或 VPD 也由學校決定，請查官方成員清單。</li>
-        </ul>
+        <div className="overflow-x-auto rounded-lg border border-border-subtle p-1">
+          <table className="w-full text-sm border-collapse">
+            <tbody>
+              {RULES.map(([k, v], i) => (
+                <tr key={k} className={i > 0 ? 'border-t border-border-subtle' : ''}>
+                  <th scope="row" className="text-left font-semibold text-content-primary px-3 py-2 align-top whitespace-nowrap bg-surface-hover">{k}</th>
+                  <td className="text-content-secondary px-3 py-2 leading-relaxed">{v}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
         <p className="text-xs text-content-muted">以上整理自 uni-assist 官網（2026-12-03 核對），規則可能調整，請以官網為準。</p>
       </section>
 
