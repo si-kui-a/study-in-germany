@@ -100,18 +100,9 @@ export default function CareerBoard({ items }: Props) {
       {/* 實習/求職 子板塊 tab */}
       <div className="flex flex-wrap gap-2 border-b border-border-subtle pb-3">
         {CAREER_TYPE_ORDER.map((t) => (
-          <button
-            key={t}
-            type="button"
-            onClick={() => handleTypeClick(t)}
-            className={`px-3 py-1.5 min-h-11 text-sm rounded-lg border transition-colors ${
-              type === t
-                ? 'border-brand-burgundy text-brand-burgundy bg-brand-burgundy/5'
-                : 'border-border-subtle text-content-secondary hover:border-border-strong'
-            }`}
-          >
+          <FilterChip key={t} on={type === t} onClick={() => handleTypeClick(t)}>
             {CAREER_TYPE_LABEL[t]}
-          </button>
+          </FilterChip>
         ))}
       </div>
 

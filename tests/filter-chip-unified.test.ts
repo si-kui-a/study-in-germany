@@ -18,6 +18,8 @@ describe('filter bars share FilterChip', () => {
       const src = readFileSync(file, 'utf8');
       expect(src).toContain("import FilterChip from");
       expect(src).toContain('<FilterChip');
+      // No hand-made chip styling left (tab bars included, whatever the text size).
+      expect(src).not.toContain('bg-brand-burgundy/5');
       // The old hand-made chip styling for multi-select options.
       expect(src).not.toMatch(/border-brand-burgundy text-brand-burgundy bg-brand-burgundy\/5[\s\S]{0,200}text-xs/);
     });
