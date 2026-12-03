@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import schools from '../src/data/schools.json';
-import { filterTagIds, schoolTagIds, TAG_RULES } from '../src/lib/schoolTags';
+import { filterTagIds, schoolTagIds, schoolTags, TAG_RULES } from '../src/lib/schoolTags';
 
 const ids = (s: object) => schoolTagIds(s as never);
 
@@ -24,18 +24,22 @@ describe('school tags', () => {
 
   it('age tags only use evidenced age_group; no field means no age tag', () => {
     expect(ids({ note: '歡迎青少年' })).not.toContain('age-teen');
-    expect(ids({ age_group: ['child', 'teen'] })).toEqual(
-      expect.arrayContaining(['age-child', 'age-teen', 'age-family']),
-    );
-    expect(ids({ age_group: ['adult'] })).not.toContain('age-family');
+    expect(ids({ age_group: ['child', 'teen'] })).toEqual(expect.arrayContaining(['age-child', 'age-teen']));
+    expect(ids({ age_group: ['adult'] })).not.toContain('age-teen');
   });
 
   it('a school with no age label matches every age filter but shows no age tag on its card', () => {
     expect(ids({ note: 'x' })).not.toContain('age-teen');
     expect(filterTagIds({ note: 'x' } as never)).toEqual(
-      expect.arrayContaining(['age-adult', 'age-teen', 'age-child', 'age-family']),
+      expect.arrayContaining(['age-adult', 'age-teen', 'age-child']),
     );
     expect(filterTagIds({ age_group: ['adult'] } as never)).not.toContain('age-teen');
+  });
+
+  it('housing has one row: the any-housing chip is filter-only', () => {
+    expect(ids({ accommodation: '提供宿舍' })).toEqual(expect.arrayContaining(['housing-any', 'dorm']));
+    expect(ids({ note: 'x' })).not.toContain('housing-any');
+    expect(schoolTags({ accommodation: '提供宿舍' } as never).map((r) => r.id)).not.toContain('housing-any');
   });
 
   it('every tag covers enough real schools to be a useful filter', () => {
@@ -53,7 +57,17 @@ describe('school tags wiring', () => {
     const src = readFileSync(new URL('../src/pages/Schools.tsx', import.meta.url), 'utf8');
     expect(src).toMatch(/filterTagIds\(s as any\)/);
     expect(src).toMatch(/selectedTags\.every\(/);
-    expect(src).toMatch(/aria-pressed=\{props\.on\}/);
+    expect(src).not.toMatch(/accommodationFilter/);
+    expect(src).toMatch(/<FilterChip /);
+  });
+  it('school and university filter bars share one FilterChip', () => {
+    const chip = readFileSync(new URL('../src/components/FilterChip.tsx', import.meta.url), 'utf8');
+    expect(chip).toMatch(/aria-pressed=\{props\.on\}/);
+    for (const page of ['Schools', 'Universities']) {
+      const src = readFileSync(new URL(`../src/pages/${page}.tsx`, import.meta.url), 'utf8');
+      expect(src, page).toMatch(/from '\.\.\/components\/FilterChip'/);
+      expect(src, page).not.toMatch(/aria-pressed/);
+    }
   });
   it('school cards render their tags', () => {
     const src = readFileSync(new URL('../src/components/SchoolList.tsx', import.meta.url), 'utf8');

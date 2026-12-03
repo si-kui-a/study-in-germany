@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
+import FilterChip from '../components/FilterChip';
 import universitiesData from '../data/universities.json';
 import lookupData from '../data/recommendations/lookup.json';
 import {
@@ -140,18 +141,10 @@ export default function Universities() {
             const n = on ? filtered.length : countWith({ [x.key]: value });
             if (n === 0 && !on) return null;
             return (
-              <button
-                key={x.key}
-                type="button"
-                aria-pressed={on}
-                aria-label={x.aria}
-                onClick={() => set({ [x.key]: on ? 'all' : value })}
-                className={`px-2.5 py-1 min-h-11 inline-flex items-center rounded-lg border transition-colors ${on
-                  ? 'border-brand-burgundy text-brand-burgundy font-medium'
-                  : 'border-border-subtle text-content-secondary hover:border-brand-gold'}`}
-              >
-                {label}<span className="ml-1 text-content-muted">{n}</span>
-              </button>
+              <FilterChip key={x.key} on={on} count={n} ariaLabel={x.aria}
+                onClick={() => set({ [x.key]: on ? 'all' : value })}>
+                {label}
+              </FilterChip>
             );
           })}
           {UNI_TAG_RULES.map((r) => {
@@ -159,17 +152,10 @@ export default function Universities() {
             const n = on ? filtered.length : countWith({ tags: [...f.tags, r.id] });
             if (n === 0 && !on) return null;
             return (
-              <button
-                key={r.id}
-                type="button"
-                aria-pressed={on}
-                onClick={() => set({ tags: on ? f.tags.filter((t) => t !== r.id) : [...f.tags, r.id] })}
-                className={`px-2.5 py-1 min-h-11 inline-flex items-center rounded-lg border transition-colors ${on
-                  ? 'border-brand-burgundy text-brand-burgundy font-medium'
-                  : 'border-border-subtle text-content-secondary hover:border-brand-gold'}`}
-              >
-                {r.label}<span className="ml-1 text-content-muted">{n}</span>
-              </button>
+              <FilterChip key={r.id} on={on} count={n}
+                onClick={() => set({ tags: on ? f.tags.filter((t) => t !== r.id) : [...f.tags, r.id] })}>
+                {r.label}
+              </FilterChip>
             );
           })}
         </div>
