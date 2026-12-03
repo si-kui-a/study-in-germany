@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ECTS_PER_STUDY_YEAR, fmt, localToEcts, positive } from '../lib/creditConversion';
-import { AREAS, ORIGINS, SOURCES as ADMISSION_SOURCES, assess, type Area, type ExamEra, type Origin, type Verdict } from '../lib/admission';
+import { AREAS, ORIGINS, SOURCES as ADMISSION_SOURCES, assess, UNI_OPTIONS, type UniStatus, type Area, type ExamEra, type Origin, type Verdict } from '../lib/admission';
 
 /** Common rule of thumb (NTNU regulation, several German partner lists); reference only, not binding. */
 const REFERENCE_FACTOR = 2;
@@ -53,7 +53,12 @@ export default function QualificationCheck() {
   const [origin, setOrigin] = useState<Origin>('senior-high');
   const [area, setArea] = useState<Area>('stem');
   const [era, setEra] = useState<ExamEra>('from2022');
-  const verdictInfo = assess(origin, area, era);
+  const [uni, setUni] = useState<UniStatus>('none');
+  const [gsat, setGsat] = useState(false);
+  const [fsp, setFsp] = useState(false);
+  // 就讀中 has no 'none' option, so a stale 'none' from another origin reads as 就讀中.
+  const uniEff: UniStatus = origin === 'bachelor-ongoing' && uni === 'none' ? 'ongoing' : uni;
+  const verdictInfo = assess({ origin, area, era, uni: uniEff, gsat, fsp });
   const [perYear, setPerYear] = useState('');
   const [credits, setCredits] = useState('');
   const year = positive(perYear);
@@ -86,10 +91,38 @@ export default function QualificationCheck() {
             ))}
           </div>
         </fieldset>
+        {origin !== 'bachelor-done' && (
+          <>
+            <fieldset className="space-y-1.5">
+              <legend className="label">是否已預科結業並通過 Feststellungsprüfung</legend>
+              <div className="grid grid-cols-2 gap-2">
+                <Choice name="qc-fsp" value="no" current={fsp ? 'yes' : 'no'} onPick={() => setFsp(false)} label="還沒有" />
+                <Choice name="qc-fsp" value="yes" current={fsp ? 'yes' : 'no'} onPick={() => setFsp(true)} label="已通過" />
+              </div>
+            </fieldset>
+            <fieldset className="space-y-1.5">
+              <legend className="label">台灣四年制大學入讀狀況</legend>
+              <div className="grid sm:grid-cols-3 gap-2">
+                {UNI_OPTIONS.filter((u) => origin !== 'bachelor-ongoing' || u.id !== 'none').map((u) => (
+                  <Choice key={u.id} name="qc-uni" value={u.id} current={uniEff} onPick={(v) => setUni(v as UniStatus)} label={u.label} />
+                ))}
+              </div>
+            </fieldset>
+          </>
+        )}
+        {(origin === 'senior-high' || origin === 'vocational') && (
+          <fieldset className="space-y-1.5">
+            <legend className="label">是否考過學測</legend>
+            <div className="grid grid-cols-2 gap-2">
+              <Choice name="qc-gsat" value="no" current={gsat ? 'yes' : 'no'} onPick={() => setGsat(false)} label="沒有" />
+              <Choice name="qc-gsat" value="yes" current={gsat ? 'yes' : 'no'} onPick={() => setGsat(true)} label="有" />
+            </div>
+          </fieldset>
+        )}
         {origin === 'senior-high' && (
           <>
             <fieldset className="space-y-1.5">
-              <legend className="label">學測年度</legend>
+              <legend className="label">學測年度（有考或打算補考時看）</legend>
               <div className="grid grid-cols-2 gap-2">
                 <Choice name="qc-era" value="from2022" current={era} onPick={(v) => setEra(v as ExamEra)} label="2022 年起" />
                 <Choice name="qc-era" value="upto2021" current={era} onPick={(v) => setEra(v as ExamEra)} label="2021 年（含）以前" />
