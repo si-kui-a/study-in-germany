@@ -191,6 +191,22 @@ for (const path of pages.keys()) {
   else if (d > MAX_CLICK_DEPTH) fail(`${path}：離首頁 ${d} 次點擊（上限 ${MAX_CLICK_DEPTH}）`);
 }
 
+// ---- discoverability through sitemap pages only: Google reads the sitemap and follows links, so
+// every sitemap URL needs a link chain that never leaves the sitemap (branch pages are not in it) ----
+const inSitemap = new Set([...locs].map(sitePathOfUrl));
+const sitemapDepth = new Set(['/']);
+const sitemapQueue = ['/'];
+while (sitemapQueue.length) {
+  for (const next of pages.get(sitemapQueue.shift())?.links ?? []) {
+    if (!inSitemap.has(next) || sitemapDepth.has(next)) continue;
+    sitemapDepth.add(next);
+    sitemapQueue.push(next);
+  }
+}
+for (const path of inSitemap) {
+  if (!sitemapDepth.has(path)) fail(`${path}：sitemap 內沒有任何頁面連到它（只能經由不在 sitemap 的頁面到達）`);
+}
+
 if (errors.length) {
   console.error(`check-seo: ${errors.length} 項不合格\n- ${errors.join('\n- ')}`);
   process.exit(1);
