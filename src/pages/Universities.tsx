@@ -9,6 +9,9 @@ import {
   uniCarrier,
   uniKind,
   uniTagIds,
+  uniTuition,
+  TUITION_LABEL,
+  type TuitionKey,
   type CarrierKey,
   type UniKind,
   type University,
@@ -16,7 +19,7 @@ import {
 
 const universities = universitiesData as University[];
 const derived = new Map(
-  universities.map((u) => [u.id, { kind: uniKind(u.type, u.name_de), carrier: uniCarrier(u.carrier), tags: uniTagIds(u) }]),
+  universities.map((u) => [u.id, { kind: uniKind(u.type, u.name_de), carrier: uniCarrier(u.carrier), tags: uniTagIds(u), tuition: uniTuition(u) }]),
 );
 const count = (pred: (id: string) => boolean) => universities.filter((u) => pred(u.id)).length;
 const kindCounts = new Map(
@@ -33,6 +36,7 @@ export default function Universities() {
   const [land, setLand] = useState('all');
   const [kind, setKind] = useState<'all' | UniKind>('all');
   const [carrier, setCarrier] = useState<'all' | CarrierKey>('all');
+  const [tuition, setTuition] = useState<'all' | TuitionKey>('all');
   const [tags, setTags] = useState<string[]>([]);
   const [q, setQ] = useState('');
   const [shown, setShown] = useState(PAGE);
@@ -45,11 +49,12 @@ export default function Universities() {
       if (land !== 'all' && u.land !== land) return false;
       if (kind !== 'all' && d.kind !== kind) return false;
       if (carrier !== 'all' && d.carrier !== carrier) return false;
+      if (tuition !== 'all' && d.tuition !== tuition) return false;
       if (!tags.every((t) => d.tags.includes(t))) return false;
       if (!needle) return true;
       return [u.name_zh, u.name_de, u.name_en, u.city].some((v) => v?.toLowerCase().includes(needle));
     });
-  }, [land, kind, carrier, tags, q]);
+  }, [land, kind, carrier, tuition, tags, q]);
 
   return (
     <div className="space-y-6">
@@ -102,6 +107,10 @@ export default function Universities() {
           <option value="all">辦學性質：全部</option>
           {(Object.keys(CARRIER_LABEL) as CarrierKey[]).map((c) => <option key={c} value={c}>{CARRIER_LABEL[c]}</option>)}
         </select>
+        <select value={tuition} onChange={(e) => { setTuition(e.target.value as 'all' | TuitionKey); reset(); }} className={selectClass} aria-label="學費">
+          <option value="all">學費：全部</option>
+          {(Object.keys(TUITION_LABEL) as TuitionKey[]).map((t) => <option key={t} value={t}>{TUITION_LABEL[t]}</option>)}
+        </select>
         <span className="text-xs text-content-muted ml-auto">共 {filtered.length} 所</span>
       </div>
 
@@ -146,6 +155,7 @@ export default function Universities() {
                 <div className="mt-2 text-xs text-brand-gold-hover">
                   {KIND_LABEL[d.kind]}・{CARRIER_LABEL[d.carrier]}
                 </div>
+                <div className="mt-1 text-xs text-content-secondary">學費：{TUITION_LABEL[d.tuition]}</div>
                 <div className="mt-1 text-xs text-content-secondary">
                   {[
                     u.founded_year ? `創校 ${u.founded_year}` : null,

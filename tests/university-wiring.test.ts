@@ -16,4 +16,19 @@ describe('universities page wiring', () => {
     expect(page).toContain('recommendations/lookup.json');
     expect(page).toContain('/recommendation/lookup/');
   });
+
+  it('universities sit beside schools as top-level entries, not inside the explore dropdown', () => {
+    const header = src('src/components/Header.tsx');
+    const top = header.slice(0, header.indexOf('探索 ▾'));
+    expect(top).toContain('to="/universities/"');
+    expect(top).toContain('to="/schools/"');
+    expect(src('src/pages/Home.tsx')).toContain("to: '/universities/'");
+    expect(src('src/components/HeroSection.tsx')).toContain('to="/universities/"');
+  });
+
+  it('page filters by tuition from the single rule in universityTags', () => {
+    const page = src('src/pages/Universities.tsx');
+    expect(page).toContain('uniTuition');
+    expect(page).toContain('aria-label="學費"');
+  });
 });
