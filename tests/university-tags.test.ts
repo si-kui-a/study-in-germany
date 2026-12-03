@@ -34,6 +34,19 @@ describe('university categories', () => {
   it('derives degree only from the doctorate-right field', () => {
     expect(uniDegree({ doctorate: true })).toBe('phd');
     expect(uniDegree({ doctorate: false })).toBe('nophd');
+    expect(uniDegree({ doctorate: null })).toBe('unknown');
+  });
+
+  it('lists every uni-assist member school the Wikipedia list lacks, with unchecked facts left null', () => {
+    const extra = JSON.parse(readFileSync('scripts/data-build/extra_universities.json', 'utf-8')).schools;
+    expect(extra.length).toBeGreaterThan(0);
+    for (const e of extra) {
+      const u = all.find((x) => x.id === e.id);
+      expect(u, e.id).toBeDefined();
+      expect(u?.uni_assist, e.id).toBe(true);
+      expect(u?.doctorate, e.id).toBeNull();
+      expect(u?.website, e.id).toMatch(/^https:\/\//);
+    }
   });
 
   it('keeps subject-area ids identical between the build script and the labels', () => {

@@ -1,0 +1,50 @@
+{
+  "_note": "Schools on the uni-assist member list that the de.wikipedia list does not contain. Only facts checked on the school's own site or a state press release (2026-12-03); anything not checked stays null and the page shows it as pending. Same shape as the Wikipedia rows; the Chinese names live in universities_zh.json.",
+  "schools": [
+    {
+      "id": "charite-universitaetsmedizin-berlin",
+      "name_de": "Charité – Universitätsmedizin Berlin",
+      "name_en": "Charité – Universitätsmedizin Berlin",
+      "city": "Berlin",
+      "land_key": "BE",
+      "type": "Universität",
+      "carrier": "öffentlich-rechtlich",
+      "doctorate": null,
+      "founded_year": null,
+      "students": null,
+      "hrk_member": null,
+      "website": "https://www.charite.de/",
+      "source": "https://www.charite.de/"
+    },
+    {
+      "id": "medizinische-universitaet-lausitz-carl-thiem",
+      "name_de": "Medizinische Universität Lausitz – Carl Thiem",
+      "name_en": "Lusatian Medical University – Carl Thiem",
+      "city": "Cottbus",
+      "land_key": "BB",
+      "type": "Universität",
+      "carrier": "öffentlich-rechtlich",
+      "doctorate": null,
+      "founded_year": 2024,
+      "students": null,
+      "hrk_member": null,
+      "website": "https://mul-ct.de/",
+      "source": "https://mwfk.brandenburg.de/sixcms/media.php/9/PM%2039%20Medizinische%20Universit%C3%A4t%20Lausitz%20%E2%80%93%20Carl%20Thiem%20.pdf"
+    },
+    {
+      "id": "inu-innovative-university-of-applied-sciences",
+      "name_de": "INU – Innovative University of Applied Sciences",
+      "name_en": "INU – Innovative University of Applied Sciences",
+      "city": "Köln",
+      "land_key": "NW",
+      "type": "Fachhochschule / HAW",
+      "carrier": "privat",
+      "doctorate": null,
+      "founded_year": null,
+      "students": null,
+      "hrk_member": null,
+      "website": "https://www.inu.de/",
+      "source": "https://uni-assist.de/en/tools/uni-assist-universities/detail/hochschule/781"
+    }
+  ]
+}
