@@ -17,11 +17,11 @@ export default function WorkflowTimeline({ steps, currentStep, onStepClick }: Pr
     <div className="overflow-x-auto snap-x scroll-smooth
                     [scrollbar-width:thin]
                     [scrollbar-color:rgb(var(--border-strong))_transparent]">
-      <ol className="flex items-start gap-2 sm:gap-0 sm:justify-between
-                     min-w-max sm:min-w-full pb-3 pt-2 relative">
+      <ol className="flex items-start gap-2 lg:gap-0 lg:justify-between
+                     min-w-max lg:min-w-full pb-3 pt-2 relative">
         {/* 背景橫線 · 連結所有 step */}
         <div
-          className="hidden sm:block absolute top-[10px] left-0 right-0 h-0.5
+          className="hidden lg:block absolute top-[10px] left-0 right-0 h-0.5
                      bg-border-subtle -z-0"
           aria-hidden="true"
         />
@@ -31,7 +31,7 @@ export default function WorkflowTimeline({ steps, currentStep, onStepClick }: Pr
             <li
               key={s.step}
               className="flex-shrink-0 snap-start flex flex-col items-center
-                         w-36 sm:w-auto sm:flex-1 relative z-10"
+                         w-36 lg:w-auto lg:flex-1 relative z-10"
             >
               <button
                 onClick={() => onStepClick?.(s.step)}
