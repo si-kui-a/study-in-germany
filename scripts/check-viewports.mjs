@@ -80,6 +80,6 @@ if (!up) {
 }
 const urls = pages.map((p) => `http://localhost:${PORT}${base}${p === '/' ? '/' : p}`);
 console.log(`check-viewports: ${urls.length} 頁 × 9 種裝置寬`);
-const res = spawnSync(PYTHON, ['-I', '-X', 'utf8', CHECKER, ...urls, '--strict', '--block', BLOCK, '--top', '5'], { stdio: 'inherit' });
+const res = spawnSync(PYTHON, ['-I', '-X', 'utf8', CHECKER, ...urls, '--strict', '--block', BLOCK, '--top', '5', ...process.argv.slice(2)], { stdio: 'inherit' });
 stop();
 process.exit(res.status ?? 1);
