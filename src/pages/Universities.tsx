@@ -8,6 +8,8 @@ import {
   FIELD_LABEL,
   KIND_LABEL,
   NO_FILTERS,
+  SIGNAL_LABEL,
+  SIGNAL_SHORT,
   TUITION_LABEL,
   TUITION_SHORT,
   UNI_TAG_RULES,
@@ -17,7 +19,7 @@ import {
   type UniFilters,
 } from '../lib/universityTags';
 
-const universities = universitiesData as University[];
+const universities = universitiesData as unknown as University[];
 const derived = new Map(universities.map((u) => [u.id, uniDerive(u)]));
 const lands = Array.from(new Set(universities.map((u) => u.land).filter(Boolean) as string[])).sort();
 const PAGE = 60;
@@ -27,7 +29,7 @@ const selectClass = `text-sm px-3 py-2 min-h-11 rounded-lg border border-border-
 const chipClass = 'inline-flex items-center rounded-md border border-border-subtle px-2 py-0.5 text-xs text-content-secondary';
 
 // Single-choice facets rendered as selects. Order and labels come from universityTags.
-type FacetKey = 'land' | 'kind' | 'carrier' | 'tuition' | 'degree' | 'field';
+type FacetKey = 'land' | 'kind' | 'carrier' | 'tuition' | 'degree' | 'level' | 'lang' | 'grant' | 'field';
 type Facet = { key: FacetKey; aria: string; all: string; options: [string, string][] };
 const FACETS: Facet[] = [
   { key: 'land', aria: '邦', all: '所有邦', options: lands.map((l) => [l, l]) },
@@ -35,6 +37,9 @@ const FACETS: Facet[] = [
   { key: 'carrier', aria: '辦學性質', all: '辦學性質：全部', options: Object.entries(CARRIER_LABEL) },
   { key: 'tuition', aria: '學費', all: '學費：全部', options: Object.entries(TUITION_LABEL) },
   { key: 'degree', aria: '學制', all: '學制：全部', options: Object.entries(DEGREE_LABEL) },
+  { key: 'level', aria: '學士碩士', all: '學士／碩士：全部', options: [['bachelor', SIGNAL_LABEL.bachelor], ['master', SIGNAL_LABEL.master]] },
+  { key: 'lang', aria: '授課語言', all: '授課語言：全部', options: [['en', SIGNAL_LABEL.lang_en]] },
+  { key: 'grant', aria: '獎學金', all: '獎學金：全部', options: [['any', SIGNAL_LABEL.grant], ['intl', SIGNAL_LABEL.grant_intl], ['taiwan', SIGNAL_LABEL.taiwan]] },
   { key: 'field', aria: '科系領域', all: '科系領域：全部', options: [...Object.entries(FIELD_LABEL), ['none', '官網未查到／待補']] },
 ];
 
@@ -74,7 +79,8 @@ export default function Universities() {
           <ul className="list-disc pl-5 space-y-1">
             <li>基本資料整理自維基百科高校列表與 Wikidata；中文校名取自 Wikidata，查無者由本站自譯（標「自譯」，非官方譯名，以德文校名為準）。</li>
             <li>科系領域由程式讀取各校官網的院系與課程連結標題，點領域名稱可看出處；只代表官網上看得到該領域，不等於完整開課清單，查無者標「待補」。</li>
-            <li>學制只標示是否有博士授予權；學士、碩士開設情形無逐校資料，未列入。</li>
+            <li>學制分兩種：「可授博士學位」來自高校列表；學士／碩士、英語授課、獎學金、台灣，都是程式讀各校官網連結與標題的證據，點卡片上的標籤可看出處頁面。「官網提到台灣」只代表該校網站出現台灣字樣（多為夥伴校、交換或獎學金頁），不代表台灣學生一定可申請，請點進去確認資格。</li>
+            <li>學費依邦別規則整理（巴登-符騰堡非歐盟每學期 €1,500；北萊茵-西發里亞免學費；巴伐利亞各校自訂；薩克森法案審議中），卡片上的「學費說明」連結為該校官網的學費頁。各邦規定仍在變動，金額以學校官網為準。</li>
             <li>招生條件與學費請以學校官網為準。</li>
           </ul>
         </details>
@@ -191,6 +197,17 @@ export default function Universities() {
                       </a>
                     ))
                   ) : <span className="text-content-muted">待補</span>}
+                </div>
+
+                <div className="flex flex-wrap items-center gap-1.5 text-xs">
+                  <span className="text-content-muted">官網</span>
+                  {Object.keys(SIGNAL_LABEL).filter((k) => u.signals?.[k]).map((k) => (
+                    <a key={k} href={u.signals?.[k]} target="_blank" rel="noopener noreferrer"
+                      className="rounded-md border border-border-subtle px-2 py-0.5 text-brand-burgundy hover:border-brand-gold">
+                      {SIGNAL_SHORT[k]}
+                    </a>
+                  ))}
+                  {!u.signals || Object.keys(u.signals).length === 0 ? <span className="text-content-muted">待補</span> : null}
                 </div>
 
                 <div className="mt-auto flex items-center justify-between border-t border-border-subtle pt-2 text-xs">

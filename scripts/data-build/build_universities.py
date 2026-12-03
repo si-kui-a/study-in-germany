@@ -173,7 +173,7 @@ def main():
         # no cache entry or an unreadable site stays empty and the page shows "待補".
         f = FIELDS.get(sid, {})
         out[-1].update({"fields": sorted(f.get("areas", {})), "fields_src": f.get("areas", {}),
-                        "fields_status": f.get("status", "unchecked")})
+                        "fields_status": f.get("status", "unchecked"), "signals": f.get("signals", {})})
     out.sort(key=lambda x: (x["land"] or "", x["name_de"]))
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     miss = {k: sum(1 for x in out if not x[k]) for k in ("city", "website", "name_zh", "land", "students")}

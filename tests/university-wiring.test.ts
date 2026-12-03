@@ -40,6 +40,16 @@ describe('universities page wiring', () => {
     expect(page).toContain('fields_src'); // every area links to its evidence page
   });
 
+  it('page offers level, teaching-language and scholarship filters with evidence links', () => {
+    const page = src('src/pages/Universities.tsx');
+    for (const a of ['學士碩士', '授課語言', '獎學金']) expect(page).toContain(`aria: '${a}'`);
+    expect(page).toContain('u.signals?.[k]');
+  });
+
+  it('the data build merges the scanned signals into universities.json', () => {
+    expect(src('scripts/data-build/build_universities.py')).toContain('"signals": f.get("signals", {})');
+  });
+
   it('page hides filter options that would match no school (faceted counts)', () => {
     const page = src('src/pages/Universities.tsx');
     expect(page).toContain('countWith');

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import universities from '../src/data/universities.json';
 import { readFileSync } from 'node:fs';
-import { FIELD_LABEL, NO_FILTERS, uniDegree, uniCarrier, uniDerive, uniKind, uniMatches, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
+import { FIELD_LABEL, NO_FILTERS, SIGNAL_LABEL, SIGNAL_SHORT, uniDegree, uniCarrier, uniDerive, uniKind, uniMatches, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
 
 const all = universities as University[];
 
@@ -42,6 +42,23 @@ describe('university categories', () => {
     expect(ids).toEqual(Object.keys(FIELD_LABEL).sort());
   });
 
+  it('keeps signal ids identical between the build script and the labels (grant_intl is derived)', () => {
+    const py = readFileSync('scripts/data-build/build_university_fields.py', 'utf-8');
+    const ids = [...py.matchAll(/^ {4}"(\w+)": \(r"/gm)].map((m) => m[1]);
+    expect([...ids, 'grant_intl'].sort()).toEqual(Object.keys(SIGNAL_LABEL).sort());
+    expect(Object.keys(SIGNAL_SHORT).sort()).toEqual(Object.keys(SIGNAL_LABEL).sort());
+  });
+
+  it('every stored signal is a known id with a page URL', () => {
+    for (const u of all) {
+      for (const [k, url] of Object.entries(u.signals ?? {})) {
+        expect(SIGNAL_LABEL[k], u.id).toBeTruthy();
+        expect(url, u.id).toMatch(/^https?:\/\//);
+      }
+      if (u.fields_status !== 'ok') expect(Object.keys(u.signals ?? {}), u.id).toEqual([]);
+    }
+  });
+
   it('only records evidence that points to a page, and only for readable sites', () => {
     for (const u of all) {
       for (const f of u.fields ?? []) {
@@ -56,7 +73,8 @@ describe('university categories', () => {
     expect(uniTuition({ carrier: 'privat', land_key: 'BW' })).toBe('private');
     expect(uniTuition({ carrier: 'kirchlich', land_key: 'NW' })).toBe('check');
     expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'BW' })).toBe('bw');
-    expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'BY' })).toBe('check');
+    expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'BY' })).toBe('by');
+    expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'SN' })).toBe('sn');
     expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'NW' })).toBe('free');
   });
 });
@@ -83,6 +101,16 @@ describe('faceted filtering (uniMatches)', () => {
       const real = all.filter((u) => uniDerive(u).carrier === 'private' && uniDerive(u).kind === k).length;
       expect(n).toBe(real);
     }
+  });
+
+  it('signal facets match only schools whose site showed the evidence page', () => {
+    const level = run({ level: 'master' });
+    expect(level.length).toBeGreaterThan(0);
+    for (const u of level) expect(u.signals?.master).toMatch(/^https?:\/\//);
+    for (const u of run({ lang: 'en' })) expect(u.signals?.lang_en).toBeTruthy();
+    for (const u of run({ grant: 'taiwan' })) expect(u.signals?.taiwan).toBeTruthy();
+    // an intl-scholarship page implies a scholarship page was seen, never the reverse
+    for (const u of run({ grant: 'intl' })) expect(u.signals?.grant).toBeTruthy();
   });
 
   it("field 'none' matches only schools with no evidenced area", () => {

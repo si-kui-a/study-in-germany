@@ -47,6 +47,26 @@ AREA_RX = {k: re.compile(v, re.I) for k, v in AREAS.items()}
 NAV_RX = re.compile(r"studium|studieren|studiengäng|studienangebot|fakultät|fachbereich|fachgebiet|departments?|"
                     r"faculties|study|studies|degree|programmes?|programs?\b", re.I)
 
+# Second kind of evidence: what the school's own site says about degree levels, scholarships and Taiwan.
+# Each id -> (regex over link text/heading, whether the link href is searched too). They record only that
+# the site shows such a page or word, with the URL as proof; they never claim eligibility or availability.
+SIGNALS = {
+    "bachelor": (r"bachelor|grundständig|undergraduate|\bB\.\s?(?:Sc|A|Eng|Ed)\b", False),
+    "master": (r"master(?!plan|class)|postgraduate|\bM\.\s?(?:Sc|A|Eng|Ed)\b", False),
+    # teaching language: English-taught programme pages / German-language programme pages
+    "lang_en": (r"english[- ]taught|englischsprachig|taught in english|in english\b|programmes? in english|international (?:master|bachelor|degree|programmes?|programs?)|english[- ]language (?:programmes?|programs?|degree)", False),
+    "grant": (r"stipendi|scholarship|studienfinanzierung|finanzierung des studiums|funding opportunit|förderung für|fellowship", False),
+    # fee page: evidence URL only (amounts differ per state/programme, so none is parsed or guessed)
+    "tuition": (r"studiengebühr|tuition fee|studiengebuehr|gebührenordnung", False),
+    "taiwan": (r"\btaiwan\b|taipei|臺灣|台灣", True),
+}
+SIGNAL_RX = {k: (re.compile(v, re.I), href) for k, (v, href) in SIGNALS.items()}
+# A scholarship link counts as "for international students" when its text or URL says so or is the English page.
+INTL_RX = re.compile(r"international|incoming|ausländ|foreign|study-abroad|/en/|/english|english", re.I)
+# Pages worth one extra request each for scholarship / international / partner (Taiwan) evidence.
+GRANT_NAV_RX = re.compile(r"stipendi|scholarship|finanz|förder|funding|international|incoming|austausch|exchange|"
+                          r"partnerhochschul|partner universit|worldwide|weltweit|gebühr|tuition", re.I)
+
 
 class Page(HTMLParser):
     """Collects (text, href) of anchors and the text of headings/title."""
@@ -112,8 +132,12 @@ def scan(uni):
     if not allowed(rp, site):
         return {"status": "robots", "areas": {}}
     html = fetch(site)
+    if html is None and site.rstrip("/") != root:
+        # Wikidata often stores a stale deep link (/welcome, /en); the site root is the stable entry point.
+        site = root + "/"
+        html = fetch(site)
     if html is None:
-        return {"status": "unreachable", "areas": {}}
+        return {"status": "unreachable", "areas": {}, "signals": {}}
     host = urllib.parse.urlparse(site).netloc
     pages = [(site, html)]
     p0 = Page()
@@ -130,12 +154,23 @@ def scan(uni):
         nav.append(full)
         if len(nav) == 5:
             break
+    # up to 4 more pages for scholarship / international / partner evidence (scholarship words first)
+    grant_cands = [(t, h) for t, h in p0.links if h and GRANT_NAV_RX.search(t + " " + h)]
+    n_before = len(nav)
+    for text, href in sorted(grant_cands, key=lambda c: not SIGNAL_RX["grant"][0].search(c[0])):
+        full = urllib.parse.urljoin(site, href).split("#")[0]
+        if urllib.parse.urlparse(full).netloc != host or full in seen or not allowed(rp, full):
+            continue
+        seen.add(full)
+        nav.append(full)
+        if len(nav) == n_before + 4:
+            break
     for u in nav:
         time.sleep(1)  # politeness: 1 request per second per school
         h = fetch(u)
         if h:
             pages.append((u, h))
-    areas = {}
+    areas, signals = {}, {}
     for url, h in pages:
         p = Page()
         p.feed(h)
@@ -143,7 +178,14 @@ def scan(uni):
             for k, rx in AREA_RX.items():
                 if k not in areas and rx.search(text):
                     areas[k] = url
-    return {"status": "ok", "areas": areas}
+        for text, href in p.links + [(t, "") for t in p.heads]:
+            for k, (rx, with_href) in SIGNAL_RX.items():
+                if rx.search(text) or (with_href and rx.search(href or "")):
+                    signals.setdefault(k, url)
+                    # a scholarship page aimed at international students is its own, stronger signal
+                    if k == "grant" and INTL_RX.search(text + " " + (href or "")):
+                        signals.setdefault("grant_intl", url)
+    return {"status": "ok", "areas": areas, "signals": signals}
 
 
 def main():
@@ -164,6 +206,8 @@ def main():
     for r in cache.values():
         stat[r["status"]] = stat.get(r["status"], 0) + 1
     print(stat, "with >=1 area:", sum(1 for r in cache.values() if r["areas"]))
+    for k in ("bachelor", "master", "lang_en", "grant", "grant_intl", "tuition", "taiwan"):
+        print(k, sum(1 for r in cache.values() if k in r.get("signals", {})))
 
 
 if __name__ == "__main__":
