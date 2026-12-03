@@ -58,7 +58,16 @@ describe('school tags wiring', () => {
     expect(src).toMatch(/filterTagIds\(s as any\)/);
     expect(src).toMatch(/selectedTags\.every\(/);
     expect(src).not.toMatch(/accommodationFilter/);
-    expect(src).toMatch(/aria-pressed=\{props\.on\}/);
+    expect(src).toMatch(/<FilterChip /);
+  });
+  it('school and university filter bars share one FilterChip', () => {
+    const chip = readFileSync(new URL('../src/components/FilterChip.tsx', import.meta.url), 'utf8');
+    expect(chip).toMatch(/aria-pressed=\{props\.on\}/);
+    for (const page of ['Schools', 'Universities']) {
+      const src = readFileSync(new URL(`../src/pages/${page}.tsx`, import.meta.url), 'utf8');
+      expect(src, page).toMatch(/from '\.\.\/components\/FilterChip'/);
+      expect(src, page).not.toMatch(/aria-pressed/);
+    }
   });
   it('school cards render their tags', () => {
     const src = readFileSync(new URL('../src/components/SchoolList.tsx', import.meta.url), 'utf8');
