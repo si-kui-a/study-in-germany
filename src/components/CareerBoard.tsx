@@ -10,6 +10,7 @@ import {
 import { useCardRatingsMap } from '../lib/useCardRatings';
 import CardRating from './CardRating';
 import { Icon } from './Icon';
+import FilterChip from './FilterChip';
 
 type FeeFilter = 'all' | CareerFee;
 type ModeFilter = 'all' | CareerMode;
@@ -84,6 +85,16 @@ export default function CareerBoard({ items }: Props) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [items, type, feeFilter, modeFilter, countryFilter, audienceFilter]);
 
+  // Chip counts: items in this tab that pass the other filters and carry that audience.
+  const audienceCounts = useMemo(() => {
+    const base = items.filter((item) =>
+      item.career_type?.includes(type)
+      && (feeFilter === 'all' || item.career_fee?.includes(feeFilter))
+      && (modeFilter === 'all' || item.career_mode?.includes(modeFilter))
+      && (countryFilter === 'all' || item.career_country?.includes(countryFilter)));
+    return new Map(AUDIENCE_OPTIONS.map((a) => [a, base.filter((i) => i.career_audience?.includes(a)).length]));
+  }, [items, type, feeFilter, modeFilter, countryFilter]);
+
   return (
     <div className="space-y-4">
       {/* 實習/求職 子板塊 tab */}
@@ -151,18 +162,10 @@ export default function CareerBoard({ items }: Props) {
 
         <div className="flex flex-wrap gap-2">
           {AUDIENCE_OPTIONS.map((a) => (
-            <button
-              key={a}
-              type="button"
-              onClick={() => toggleAudience(a)}
-              className={`px-3 py-1.5 min-h-11 text-xs rounded-lg border transition-colors ${
-                audienceFilter.includes(a)
-                  ? 'border-brand-burgundy text-brand-burgundy bg-brand-burgundy/5'
-                  : 'border-border-subtle text-content-secondary hover:border-border-strong'
-              }`}
-            >
+            <FilterChip key={a} on={audienceFilter.includes(a)} count={audienceCounts.get(a) ?? 0}
+              onClick={() => toggleAudience(a)}>
               {CAREER_AUDIENCE_LABEL[a]}
-            </button>
+            </FilterChip>
           ))}
         </div>
 

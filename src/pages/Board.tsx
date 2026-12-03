@@ -17,6 +17,7 @@ import { MOCK_MODE, mockLog } from '../lib/mockMode';
 import { MOCK_LISTINGS } from '../lib/mockData';
 import { boardTypeOf, isDiscussion, isRentalType, BOARD_TYPE_LABEL } from '../lib/board';
 import { fetchBadgesMap } from '../lib/badges';
+import FilterChip from '../components/FilterChip';
 import CommunityLinks from '../components/CommunityLinks';
 import type { BadgeId } from '../lib/badges';
 
@@ -293,34 +294,18 @@ export default function Board() {
         <div className="space-y-3">
           <div className="flex flex-wrap items-center gap-2 text-xs">
             {MAIN_FILTERS.map((f) => (
-              <button
-                key={f.key}
-                onClick={() => handleMainFilterClick(f.key)}
-                className={`px-3 py-1.5 min-h-11 rounded-lg border transition-colors ${
-                  mainFilter === f.key
-                    ? 'border-brand-burgundy text-brand-burgundy bg-brand-burgundy/5'
-                    : 'border-border-subtle text-content-secondary hover:border-border-strong'
-                }`}
-              >
+              <FilterChip key={f.key} on={mainFilter === f.key} onClick={() => handleMainFilterClick(f.key)}>
                 {f.label}
-              </button>
+              </FilterChip>
             ))}
           </div>
 
           {(mainFilter === 'rental' || mainFilter === 'discussion') && (
             <div className="pl-4 border-l-2 border-brand-gold/30 flex flex-wrap gap-2">
               {(mainFilter === 'rental' ? SUB_FILTERS_RENTAL : SUB_FILTERS_DISCUSSION).map((f) => (
-                <button
-                  key={f.key}
-                  onClick={() => setSubFilter(f.key)}
-                  className={`text-xs px-2.5 py-1 min-h-11 rounded transition-colors ${
-                    subFilter === f.key
-                      ? 'text-brand-burgundy font-medium'
-                      : 'text-content-muted hover:text-content-secondary'
-                  }`}
-                >
+                <FilterChip key={f.key} on={subFilter === f.key} onClick={() => setSubFilter(f.key)}>
                   {f.label}
-                </button>
+                </FilterChip>
               ))}
             </div>
           )}

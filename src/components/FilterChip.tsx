@@ -3,7 +3,8 @@ import type { ReactNode } from 'react';
 /** One toggle chip with a result count. Shared by the school and university filter bars. */
 export default function FilterChip(props: {
   on: boolean;
-  count: number;
+  /** Omit when the result count is unknown (e.g. paginated lists). */
+  count?: number;
   onClick: () => void;
   ariaLabel?: string;
   children: ReactNode;
@@ -20,7 +21,7 @@ export default function FilterChip(props: {
           : 'border-border-subtle text-content-secondary hover:border-brand-gold'}`}
     >
       {props.children}
-      <span className="ml-1 text-content-muted">{props.count}</span>
+      {props.count !== undefined && <span className="ml-1 text-content-muted">{props.count}</span>}
     </button>
   );
 }

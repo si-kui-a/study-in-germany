@@ -13,6 +13,7 @@ import CardRating from '../components/CardRating';
 import { useCardRatingsMap } from '../lib/useCardRatings';
 import { DATA_MAP } from '../lib/recommendationIndex';
 import { Icon } from '../components/Icon';
+import FilterChip from '../components/FilterChip';
 
 
 type FeeStatusFilter = 'all' | HousingFeeStatus;
@@ -81,6 +82,14 @@ export default function RecommendationCategory() {
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [items, isHousing, feeStatusFilter, termFilter, targetFilter]);
+
+  // Chip counts: items that pass the other filters and carry that target (same meaning as the school bars).
+  const targetCounts = useMemo(() => {
+    const base = (items ?? []).filter((item) =>
+      (feeStatusFilter === 'all' || item.fee_status === feeStatusFilter)
+      && (termFilter === 'all' || item.term?.includes(termFilter)));
+    return new Map(TARGET_OPTIONS.map((t) => [t, base.filter((i) => i.target?.includes(t)).length]));
+  }, [items, feeStatusFilter, termFilter]);
 
   if (!meta || !items) {
     return (
@@ -180,18 +189,10 @@ export default function RecommendationCategory() {
 
           <div className="flex flex-wrap gap-2">
             {TARGET_OPTIONS.map((t) => (
-              <button
-                key={t}
-                type="button"
-                onClick={() => toggleTarget(t)}
-                className={`px-3 py-1.5 text-xs rounded-lg border transition-colors ${
-                  targetFilter.includes(t)
-                    ? 'border-brand-burgundy text-brand-burgundy bg-brand-burgundy/5'
-                    : 'border-border-subtle text-content-secondary hover:border-border-strong'
-                }`}
-              >
+              <FilterChip key={t} on={targetFilter.includes(t)} count={targetCounts.get(t) ?? 0}
+                onClick={() => toggleTarget(t)}>
                 {HOUSING_TARGET_LABEL[t]}
-              </button>
+              </FilterChip>
             ))}
           </div>
 
