@@ -1,14 +1,17 @@
 // Single owner of school filter tags. Tags are derived from existing school fields by rules
 // (no AI, no stored copy), so they stay correct when schools.json changes.
-// Only tags that cover >= 7 of the schools are listed; rarer ones are not useful as filters.
+// Non-age tags must cover >= 7 schools to be useful filters. Age tags are exempt: they only count
+// evidenced schools, and the youth/child ones are rare by nature.
 
 export interface TagSource {
   note?: string | null;
   accommodation?: string | null;
   accreditation?: string[] | null;
+  // Only age groups the school's own site evidences (see school_sources.json); missing = 查無, never guessed.
+  age_group?: string[] | null;
 }
 
-export type TagGroup = 'exam' | 'housing' | 'kind';
+export type TagGroup = 'age' | 'exam' | 'housing' | 'kind';
 
 export interface TagRule {
   id: string;
@@ -18,6 +21,7 @@ export interface TagRule {
 }
 
 export const TAG_GROUP_LABEL: Record<TagGroup, string> = {
+  age: '適用年齡',
   exam: '考試',
   housing: '住宿',
   kind: '類型與形式',
@@ -28,8 +32,19 @@ const examText = (s: TagSource) =>
   `${(s.accreditation ?? []).join(' ')} ${s.note ?? ''}`.replace(/非官方考場/g, '');
 const housing = (s: TagSource) => s.accommodation ?? '';
 const note = (s: TagSource) => s.note ?? '';
+const ages = (s: TagSource) => s.age_group ?? [];
 
 export const TAG_RULES: TagRule[] = [
+  { id: 'age-adult', group: 'age', label: '成人班', test: (s) => ages(s).includes('adult') },
+  { id: 'age-teen', group: 'age', label: '青少年', test: (s) => ages(s).includes('teen') },
+  { id: 'age-child', group: 'age', label: '兒童', test: (s) => ages(s).includes('child') },
+  // 親子家庭 = the school runs minors' courses, so a family can book for the children too.
+  {
+    id: 'age-family',
+    group: 'age',
+    label: '親子家庭',
+    test: (s) => ages(s).some((a) => a === 'child' || a === 'teen' || a === 'family'),
+  },
   { id: 'telc', group: 'exam', label: 'telc', test: (s) => /telc/i.test(examText(s)) },
   { id: 'goethe', group: 'exam', label: 'Goethe', test: (s) => /Goethe/i.test(examText(s)) },
   { id: 'testdaf', group: 'exam', label: 'TestDaF／DSH', test: (s) => /TestDaF|DSH/i.test(examText(s)) },

@@ -1,5 +1,33 @@
 [
   {
+    "id": "language-visa-weekly-hours",
+    "q": "語言簽證（語言課程居留許可）每週要上幾小時的課？",
+    "a": "法條沒有寫每週時數：《居留法》第 16f 條只規定為語言課程而居留的許可，由各地外國人局決定。柏林的辦事入口網站把密集課程描述為「原則上每天上課、每週至少 18 堂」，並要求至少 3 個月的課程證明；這是行政慣例，各邦、各外國人局可能不同，申請前請向你居住地的外國人局確認。學校不能替你保證符合簽證，本站也不標示任何學校「符合簽證」。",
+    "sources": [
+      {
+        "name": "柏林服務入口：申請語言課程居留許可",
+        "url": "https://service.berlin.de/dienstleistung/324289/de/"
+      },
+      {
+        "name": "《居留法》第 16f 條原文（Gesetze im Internet）",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16f.html"
+      }
+    ],
+    "updated_at": "2026-12-03"
+  },
+  {
+    "id": "language-visa-work-hours",
+    "q": "持語言課程居留許可可以打工嗎？每週幾小時？",
+    "a": "可以，但有上限：依《居留法》第 16f 條，語言課程的居留許可只允許每週最多 20 小時的就業。這個數字是法條明文；實際可否打工、需不需要另行申請，仍以你的外國人局核發的居留許可上的註記為準。",
+    "sources": [
+      {
+        "name": "《居留法》第 16f 條原文（Gesetze im Internet）",
+        "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16f.html"
+      }
+    ],
+    "updated_at": "2026-12-03"
+  },
+  {
     "id": "language-visa-without-german",
     "q": "我完全沒有德語基礎，可以申請語言簽證嗎？",
     "a": "可以。語言簽證原則無最低德語門檻，但語校可能要求 A1 起點，落地後從零學起也常見。若目標是進大學，通常需在一年內達 B1-B2。",

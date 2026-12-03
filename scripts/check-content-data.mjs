@@ -39,6 +39,25 @@ for (const [index, school] of schools.entries()) {
   schoolIds.add(school.id);
   if (!/^\d{4}-\d{2}$/.test(school.updated_at ?? '')) errors.push(`${label}.updated_at 必須為 YYYY-MM`);
   if (school.website) validUrl(school.website, `${label}.website`);
+  // Age/address are written only from the school's own page; unknown stays absent (shown as 查無).
+  if (school.age_group !== undefined && (!Array.isArray(school.age_group) || school.age_group.length === 0
+    || school.age_group.some((g) => !['adult', 'teen', 'child', 'family'].includes(g)))) {
+    errors.push(`${label}.age_group 只能是 adult/teen/child/family 的非空陣列`);
+  }
+  if (school.min_age !== undefined && !(Number.isInteger(school.min_age) && school.min_age >= 3 && school.min_age <= 30)) {
+    errors.push(`${label}.min_age 必須是 3–30 的整數`);
+  }
+  if (school.verified_at !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(school.verified_at)) {
+    errors.push(`${label}.verified_at 必須為 YYYY-MM-DD`);
+  }
+}
+{
+  const evidence = parsed.get(join(dataRoot, 'school_sources.json')) ?? {};
+  for (const s of schools) {
+    for (const f of ['age_group', 'min_age', 'address']) {
+      if (s[f] !== undefined && !evidence[s.id]?.[f]) errors.push(`schools.json ${s.id}.${f} 沒有 school_sources.json 證據`);
+    }
+  }
 }
 
 // Fields filled from a school's own website must keep their evidence (url + fetch date + quote).
