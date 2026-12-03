@@ -61,9 +61,10 @@ for (const r of routes) {
     failures.push(r.path);
     continue;
   }
+  const canonicalUrl = pageUrl(r.canonicalPath ?? r.path); // chain branch pages defer to their chain page
   const head = [
-    `<link rel="canonical" href="${esc(pageUrl(r.path))}" />`,
-    `<meta property="og:url" content="${esc(pageUrl(r.path))}" />`,
+    `<link rel="canonical" href="${esc(canonicalUrl)}" />`,
+    `<meta property="og:url" content="${esc(canonicalUrl)}" />`,
     r.jsonLd ? `<script type="application/ld+json">${jsonLd(r.jsonLd)}</script>` : '',
     r.path === '/' ? '' : `<script type="application/ld+json">${jsonLd(breadcrumbLd(r.path))}</script>`,
   ].filter(Boolean).join('\n    ');
@@ -85,7 +86,7 @@ if (failures.length) {
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${routes.map((r) => `  <url><loc>${esc(pageUrl(r.path))}</loc>${r.lastmod ? `<lastmod>${esc(r.lastmod)}</lastmod>` : ''}</url>`).join('\n')}
+${routes.filter((r) => !r.canonicalPath).map((r) => `  <url><loc>${esc(pageUrl(r.path))}</loc>${r.lastmod ? `<lastmod>${esc(r.lastmod)}</lastmod>` : ''}</url>`).join('\n')}
 </urlset>
 `;
 writeFileSync(join(dist, 'sitemap.xml'), sitemap);

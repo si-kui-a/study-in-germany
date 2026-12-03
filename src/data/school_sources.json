@@ -228,5 +228,158 @@
       "fetched": "2026-12-03",
       "quote": "Rolandstr. 57 50677 Köln"
     }
+  },
+  "kapito-muenster": {
+    "address": {
+      "url": "https://www.kapito.com",
+      "fetched": "2026-12-03",
+      "quote": "Servatiiplatz 9 … 48143 Münster"
+    },
+    "accommodation": {
+      "url": "https://www.kapito.com/unterkunft/",
+      "fetched": "2026-12-03",
+      "quote": "KAPITO vermittelt Ihnen ein Einzelzimmer in einer Familie oder bei einer Privatperson. Sie erhalten Frühstück und können in den meisten Fällen die Küche mitbenutzen."
+    },
+    "age_group": {
+      "url": "https://www.kapito.com/jugendkurse-deutsch/",
+      "fetched": "2026-12-03",
+      "quote": "Alter: 12-15 Jahre"
+    },
+    "note": {
+      "url": "https://www.kapito.com/deutsch-onlinekurse/",
+      "fetched": "2026-12-03",
+      "quote": "Online telc B2/C1 Vorbereitungskurse"
+    },
+    "accreditation": {
+      "url": "https://www.kapito.com/telc-pruefungen/",
+      "fetched": "2026-12-03",
+      "quote": "KAPITO führt telc-Prüfungen als offizielles Prüfungszentrum durch"
+    }
+  },
+  "berlitz-bochum": {
+    "address": {
+      "url": "https://www.berlitz.com/de-de/sprachschulen/bochum",
+      "fetched": "2026-12-03",
+      "quote": "Dr.-Ruer-Platz 4 … 44787 Bochum"
+    }
+  },
+  "berlitz-bielefeld": {
+    "address": {
+      "url": "https://www.berlitz.com/de-de/sprachschulen/bielefeld",
+      "fetched": "2026-12-03",
+      "quote": "Jahnplatz 6 … 33602 Bielefeld"
+    },
+    "accreditation": {
+      "url": "https://www.berlitz.com/de-de/sprachschulen/bielefeld",
+      "fetched": "2026-12-03",
+      "quote": "Die Berlitz Sprachschule in Bielefeld ist offizielles Testcenter für telc Deutsch Prüfungen."
+    }
+  },
+  "berlitz-mainz": {
+    "address": {
+      "url": "https://www.berlitz.com/de-de/sprachschulen/mainz/deutsch",
+      "fetched": "2026-12-03",
+      "quote": "Emmeransstraße 29 … 55116 Mainz"
+    }
+  },
+  "berlitz-kassel": {
+    "address": {
+      "url": "https://www.berlitz.com/de-de/sprachschulen/kassel",
+      "fetched": "2026-12-03",
+      "quote": "Karthäuserstraße 7–9 … 34117 Kassel"
+    },
+    "accreditation": {
+      "url": "https://www.berlitz.com/de-de/sprachschulen/kassel",
+      "fetched": "2026-12-03",
+      "quote": "telc Deutsch Prüfung direkt in unserem Berlitz Center ablegen"
+    }
+  },
+  "berlitz-saarbruecken": {
+    "address": {
+      "url": "https://www.berlitz.com/de-de/sprachschulen/saarbruecken",
+      "fetched": "2026-12-03",
+      "quote": "Bahnhofstraße 77 … 66111 Saarbrücken"
+    },
+    "accreditation": {
+      "url": "https://www.berlitz.com/de-de/sprachschulen/saarbruecken",
+      "fetched": "2026-12-03",
+      "quote": "Sie haben die Möglichkeit, die telc Deutsch Prüfung direkt im Berlitz Center Saarbrücken abzulegen."
+    }
+  },
+  "berlitz-ulm": {
+    "address": {
+      "url": "https://www.berlitz.com/de-de/sprachschulen/ulm",
+      "fetched": "2026-12-03",
+      "quote": "Münsterplatz 6 … 89073 Ulm"
+    }
+  },
+  "berlitz-kiel": {
+    "address": {
+      "url": "https://www.berlitz.com/de-de/sprachschulen/kiel",
+      "fetched": "2026-12-03",
+      "quote": "Alter Markt 13. 3. OG … 24103 Kiel"
+    }
+  },
+  "berlitz-luebeck": {
+    "address": {
+      "url": "https://www.berlitz.com/de-de/sprachschulen/luebeck",
+      "fetched": "2026-12-03",
+      "quote": "Wahmstraße 2–20 … 23552 Lübeck"
+    }
+  },
+  "berlitz-erfurt": {
+    "address": {
+      "url": "https://www.berlitz.com/de-de/sprachschulen/erfurt",
+      "fetched": "2026-12-03",
+      "quote": "Schlösserstraße 5 … 99084 Erfurt"
+    }
+  },
+  "vivat-lingua-tuebingen": {
+    "address": {
+      "url": "https://www.vivat-lingua.de",
+      "fetched": "2026-12-03",
+      "quote": "Friedrichstrasse 18 … 72072 Tuebingen"
+    },
+    "accreditation": {
+      "url": "https://www.vivat-lingua.de/",
+      "fetched": "2026-12-03",
+      "quote": "exam centre (TestDaF and telc):"
+    },
+    "note": {
+      "url": "https://www.vivat-lingua.de/",
+      "fetched": "2026-12-03",
+      "quote": "German intensive courses online A1-C1"
+    }
+  },
+  "inlingua-augsburg": {
+    "address": {
+      "url": "https://www.inlingua-augsburg.de",
+      "fetched": "2026-12-03",
+      "quote": "Bürgermeister-Fischer-Straße 9 … 86150 Augsburg"
+    },
+    "accreditation": {
+      "url": "https://www.inlingua-augsburg.de/",
+      "fetched": "2026-12-03",
+      "quote": "lizenziertes Prüfungszentrum für telc Sprachprüfungen"
+    },
+    "note": {
+      "url": "https://www.inlingua-augsburg.de/",
+      "fetched": "2026-12-03",
+      "quote": "Präsenzunterricht in Augsburg oder online (E-Learning)"
+    }
+  },
+  "learngerman-erlangen": {
+    "address": {
+      "url": "https://www.learn-german-erlangen.de/kurse-preise",
+      "fetched": "2026-12-03",
+      "quote": "Schuhstraße 12 … 91052 Erlangen"
+    }
+  },
+  "ib-sprachinstitut-rostock": {
+    "address": {
+      "url": "https://internationaler-bund.de/standort/212258",
+      "fetched": "2026-12-03",
+      "quote": "Albrecht-Tischbein-Straße 48 … 18109 Rostock"
+    }
   }
 }

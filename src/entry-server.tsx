@@ -12,6 +12,7 @@ import { ALL_RECOMMENDATIONS, DATA_MAP } from './lib/recommendationIndex';
 import { VISA_SELECTOR_TITLE } from './data/edu/visaCards';
 import schools from './data/schools.json';
 import { CITY_GROUPS } from './lib/cities';
+import { CHAIN_GROUPS, chainOfSchool } from './lib/chains';
 import universities from './data/universities.json';
 
 /**
@@ -45,8 +46,9 @@ function faqQuestion(q: string, answer: string) {
 }
 
 export function routeMeta(siteUrl: string): RouteMeta[] {
-  const page = (path: string, title: string, description: string, jsonLd?: Record<string, unknown>, lastmod?: string) =>
-    ({ path, name: title, title: `${title} | ${SITE_NAME}`, description, jsonLd, lastmod });
+  // canonicalPath: set on chain branch pages so they defer to the chain page (and stay out of the sitemap).
+  const page = (path: string, title: string, description: string, jsonLd?: Record<string, unknown>, lastmod?: string, canonicalPath?: string) =>
+    ({ path, name: title, title: `${title} | ${SITE_NAME}`, description, jsonLd, lastmod, canonicalPath });
   const faqPages = FAQ_ENTRIES.filter(faqHasOwnPage);
   const topicDate = (t: (typeof EDU_TOPICS)[string]) => newest(t.steps.map((s) => s.updated_at));
   // Descriptions are built from the page's own data (step titles, item names, counts) so they stay
@@ -107,10 +109,18 @@ export function routeMeta(siteUrl: string): RouteMeta[] {
         },
         ...(x.min_age ? { audience: { '@type': 'PeopleAudience', suggestedMinAge: x.min_age } } : {}),
         ...(s.website ? { url: s.website } : {}),
-      }, x.verified_at ?? s.updated_at);
+      }, x.verified_at ?? s.updated_at, chainOfSchool(s.id) ? `/chains/${chainOfSchool(s.id)!.slug}` : undefined);
     }),
     page('/data-sources', '資料來源與核對日期', `${schools.length} 所語校的官網核對日期與原文引述來源；官網沒寫的欄位標示查無，不推測，並說明本站為非官方整理。`, undefined,
       newest(schools.map((s) => (s as { verified_at?: string }).verified_at))),
+    ...CHAIN_GROUPS.map((g) =>
+      page(`/chains/${g.slug}`, `${g.zh} 德國各分校（${g.branches.length} 校區）`,
+        clip(`${g.zh} 在德國的 ${g.branches.length} 個校區：${g.branches.map((s) => s.city).join('、')}，列出各校區課程等級與官網核對日期；地址與收生年齡只在官網有明列時才顯示。`), {
+          '@context': 'https://schema.org',
+          '@type': 'ItemList',
+          name: `${g.zh} 德國各分校`,
+          itemListElement: g.branches.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name_de, url: `${siteUrl}schools/${s.id}/` })),
+        }, newest(g.branches.map((s) => (s as { verified_at?: string }).verified_at ?? s.updated_at)))),
     ...CITY_GROUPS.map((g) =>
       page(`/cities/${g.key}`, `${g.zh}的德國語言學校（${g.city}）`,
         clip(`${g.city}的 ${g.schools.length} 所語言學校：${g.schools.slice(0, 4).map((s) => s.name_zh).join('、')}等，列出課程等級、住宿、考試標籤與官網核對資訊。`), {

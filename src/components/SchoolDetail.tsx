@@ -1,6 +1,9 @@
 import { Link, useParams } from 'react-router-dom';
+import { chainOfSchool } from '../lib/chains';
 import { useCallback, useEffect, useState } from 'react';
 import schools from '../data/schools.json';
+import sources from '../data/school_sources.json';
+import { EVIDENCE_LABELS } from '../lib/evidenceLabels';
 import type { School, SchoolReview } from '../lib/types';
 import { attachProfiles } from '../lib/types';
 import { supabase } from '../lib/supabase';
@@ -78,6 +81,9 @@ export default function SchoolDetail() {
     );
   }
 
+  const evidence = Object.entries(
+    (sources as Record<string, Record<string, { url: string; fetched: string; quote: string }>>)[school.id] ?? {},
+  );
   const sameCity = list.filter((s) => s.city_key === school.city_key && s.id !== school.id).slice(0, 8);
 
   const avgOverall =
@@ -168,6 +174,13 @@ export default function SchoolDetail() {
         </div>
       </section>
 
+      {chainOfSchool(school.id) && (
+        <p className="text-sm text-content-secondary">
+          這是連鎖語校的一個校區，各校區總覽見
+          <Link to={`/chains/${chainOfSchool(school.id)!.slug}/`} className="ml-1">{chainOfSchool(school.id)!.zh} 德國各分校</Link>。
+        </p>
+      )}
+
       {school.note && (
         <p className="text-sm text-content-secondary leading-relaxed
                       border-l-2 border-brand-gold/60 pl-4 py-1">
@@ -199,6 +212,21 @@ export default function SchoolDetail() {
           <div className="text-sm text-content-primary">
             <Icon name="home" className="mr-1" />{(school as any).accommodation}
           </div>
+        </div>
+      )}
+
+      {evidence.length > 0 && (
+        <div className="pt-3 border-t border-border-subtle">
+          <div className="text-xs font-medium text-content-muted uppercase tracking-wider mb-1">官網依據</div>
+          <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
+            {evidence.map(([f, e]) => (
+              <li key={f}>
+                <a href={e.url} target="_blank" rel="noopener noreferrer" title={e.quote}>
+                  {EVIDENCE_LABELS[f] ?? f}（{e.fetched}）
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       )}
 
