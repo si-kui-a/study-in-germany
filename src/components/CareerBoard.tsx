@@ -93,7 +93,7 @@ export default function CareerBoard({ items }: Props) {
             key={t}
             type="button"
             onClick={() => handleTypeClick(t)}
-            className={`px-3 py-1.5 text-sm rounded-lg border transition-colors ${
+            className={`px-3 py-1.5 min-h-11 text-sm rounded-lg border transition-colors ${
               type === t
                 ? 'border-brand-burgundy text-brand-burgundy bg-brand-burgundy/5'
                 : 'border-border-subtle text-content-secondary hover:border-border-strong'
@@ -155,7 +155,7 @@ export default function CareerBoard({ items }: Props) {
               key={a}
               type="button"
               onClick={() => toggleAudience(a)}
-              className={`px-3 py-1.5 text-xs rounded-lg border transition-colors ${
+              className={`px-3 py-1.5 min-h-11 text-xs rounded-lg border transition-colors ${
                 audienceFilter.includes(a)
                   ? 'border-brand-burgundy text-brand-burgundy bg-brand-burgundy/5'
                   : 'border-border-subtle text-content-secondary hover:border-border-strong'
