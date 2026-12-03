@@ -22,7 +22,7 @@ const derived = new Map(universities.map((u) => [u.id, uniDerive(u)]));
 const lands = Array.from(new Set(universities.map((u) => u.land).filter(Boolean) as string[])).sort();
 const PAGE = 60;
 
-const selectClass = `text-sm px-3 py-2 min-h-11 rounded-lg border border-border-subtle bg-surface-canvas
+const selectClass = `max-w-full text-sm px-3 py-2 min-h-11 rounded-lg border border-border-subtle bg-surface-canvas
   text-content-primary focus:outline-none focus:border-brand-burgundy hover:border-brand-gold transition-colors`;
 const chipClass = 'inline-flex items-center rounded-md border border-border-subtle px-2 py-0.5 text-xs text-content-secondary';
 
@@ -41,8 +41,8 @@ const FACETS: Facet[] = [
 function Fact({ label, value, title }: { label: string; value: string; title?: string }) {
   return (
     <div title={title}>
-      <dt className="text-[11px] text-content-muted">{label}</dt>
-      <dd className="text-sm text-content-primary">{value}</dd>
+      <dt className="text-xs text-content-muted">{label}</dt>
+      <dd className="text-sm text-content-primary whitespace-nowrap">{value}</dd>
     </div>
   );
 }
