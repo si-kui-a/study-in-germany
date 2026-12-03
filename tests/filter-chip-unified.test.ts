@@ -9,6 +9,7 @@ const BARS = [
   'src/pages/RecommendationCategory.tsx',
   'src/components/CareerBoard.tsx',
   'src/components/GermanLearningBoard.tsx',
+  'src/pages/Board.tsx',
 ];
 
 describe('filter bars share FilterChip', () => {
