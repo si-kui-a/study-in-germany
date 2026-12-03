@@ -1,0 +1,7 @@
+{
+  "_note": "Hand-checked 2026-12-03: the school's own page names a specific Taiwanese university as an exchange/partner. A school missing here means 'not found yet', never 'has none'. Add entries only after reading the page.",
+  "fachhochschule-potsdam": {"partner": "Taipei Tech（國立臺北科技大學）", "url": "https://www.fh-potsdam.de/campus-services/internationales/wege-welt-studierende/studieren-im-ausland/weltweit-bilateraler-austausch/auslandsaufenthalt-taipei-tech-taiwan"},
+  "hhl-leipzig-graduate-school-of-management": {"partner": "National Chengchi University（國立政治大學）", "url": "https://www.hhl.de/programs/full-time-master-in-management/"},
+  "merz-akademie": {"partner": "Taipei National University of the Arts（國立臺北藝術大學）", "url": "https://www.merz-akademie.de/international-office/"},
+  "whu-otto-beisheim-school-of-management": {"partner": "National Taiwan University（國立臺灣大學）, College of Management", "url": "http://www.whu.edu/de/programme/austauschprogramme/"}
+}

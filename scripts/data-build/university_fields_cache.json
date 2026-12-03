@@ -9,6 +9,12 @@
    "eng": "http://www.accadis.com/",
    "soc": "http://www.accadis.com/"
   },
+  "signals": {
+   "bachelor": "http://www.accadis.com/",
+   "master": "http://www.accadis.com/",
+   "tuition": "http://www.accadis.com/live/Bachelorvollzeitstudium/ba-vz.aspx",
+   "lang_en": "http://www.accadis.com/live/International-Sports-Management/ba-spm.aspx"
+  },
   "checked": "2026-12-03"
  },
  "akad-bildungsgesellschaft": {
@@ -23,6 +29,11 @@
    "med": "http://www.akad.de/",
    "nat": "http://www.akad.de/"
   },
+  "signals": {
+   "bachelor": "http://www.akad.de/",
+   "master": "http://www.akad.de/",
+   "tuition": "https://www.akad.de/abschluss/bachelor/international-business-communication-ba/"
+  },
   "checked": "2026-12-03"
  },
  "akademie-der-bildenden-kuenste-muenchen": {
@@ -32,6 +43,10 @@
    "edu": "https://www.adbk.de/de/studium/lehrangebot.html",
    "med": "https://www.adbk.de/de/studium/lehrangebot.html"
   },
+  "signals": {
+   "master": "https://www.adbk.de/",
+   "bachelor": "https://www.adbk.de/de/studium/lehrangebot.html"
+  },
   "checked": "2026-12-03"
  },
  "akademie-der-bildenden-kuenste-nuernberg": {
@@ -40,11 +55,16 @@
    "edu": "https://adbk-nuernberg.de",
    "art": "https://adbk-nuernberg.de"
   },
+  "signals": {
+   "bachelor": "https://adbk-nuernberg.de",
+   "master": "https://adbk-nuernberg.de"
+  },
   "checked": "2026-12-03"
  },
  "akademie-der-polizei-hamburg": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "akkon-hochschule-fuer-humanwissenschaften": {
@@ -55,6 +75,11 @@
    "soc": "http://www.akkon-hochschule.de/",
    "art": "http://www.akkon-hochschule.de/"
   },
+  "signals": {
+   "bachelor": "http://www.akkon-hochschule.de/",
+   "master": "http://www.akkon-hochschule.de/",
+   "tuition": "http://www.akkon-hochschule.de/"
+  },
   "checked": "2026-12-03"
  },
  "alanus-hochschule": {
@@ -64,6 +89,12 @@
    "med": "http://www.alanus.edu/",
    "edu": "http://www.alanus.edu/",
    "nat": "https://www.alanus.edu/hochschule/fachbereiche-und-fachgebiete/bildende-kunst/"
+  },
+  "signals": {
+   "bachelor": "http://www.alanus.edu/",
+   "master": "http://www.alanus.edu/",
+   "lang_en": "http://www.alanus.edu/",
+   "tuition": "https://www.alanus.edu/studium/studienfinanzierung/"
   },
   "checked": "2026-12-03"
  },
@@ -80,6 +111,11 @@
    "hum": "https://uni-freiburg.de/universitaet/fakultaeten/",
    "biz": "https://uni-freiburg.de/universitaet/fakultaeten/"
   },
+  "signals": {
+   "bachelor": "https://uni-freiburg.de/studium/orientieren/",
+   "master": "https://uni-freiburg.de/studium/orientieren/",
+   "tuition": "https://uni-freiburg.de/studium/orientieren/"
+  },
   "checked": "2026-12-03"
  },
  "alice-salomon-hochschule-berlin": {
@@ -89,6 +125,10 @@
    "med": "https://www.ash-berlin.eu/",
    "soc": "https://www.ash-berlin.eu/",
    "edu": "https://www.ash-berlin.eu/studium/studiengaenge/"
+  },
+  "signals": {
+   "master": "https://www.ash-berlin.eu/",
+   "bachelor": "https://www.ash-berlin.eu/studium/studiengaenge/"
   },
   "checked": "2026-12-03"
  },
@@ -101,16 +141,34 @@
    "nat": "http://www.allensbach-hochschule.de",
    "biz": "http://www.allensbach-hochschule.de"
   },
+  "signals": {
+   "bachelor": "http://www.allensbach-hochschule.de",
+   "master": "http://www.allensbach-hochschule.de",
+   "lang_en": "http://www.allensbach-hochschule.de",
+   "tuition": "https://www.allensbach-hochschule.de/studium/studienfinanzierung/"
+  },
   "checked": "2026-12-03"
  },
  "apollon-hochschule-der-gesundheitswirtschaft": {
-  "status": "unreachable",
-  "areas": {},
+  "status": "ok",
+  "areas": {
+   "soc": "https://www.apollon-hochschule.de/",
+   "med": "https://www.apollon-hochschule.de/",
+   "edu": "https://www.apollon-hochschule.de/",
+   "agri": "https://www.apollon-hochschule.de/",
+   "biz": "https://www.apollon-hochschule.de/",
+   "nat": "https://www.apollon-hochschule.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.apollon-hochschule.de/",
+   "master": "https://www.apollon-hochschule.de/"
+  },
   "checked": "2026-12-03"
  },
  "archivschule-marburg": {
-  "status": "unreachable",
+  "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "augustana-hochschule-neuendettelsau": {
@@ -120,6 +178,7 @@
    "hum": "http://www.augustana.de",
    "art": "http://www.augustana.de"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "bard-college-berlin-a-liberal-arts-university": {
@@ -128,6 +187,9 @@
    "biz": "http://www.berlin.bard.edu",
    "hum": "http://www.berlin.bard.edu"
   },
+  "signals": {
+   "master": "http://www.berlin.bard.edu"
+  },
   "checked": "2026-12-03"
  },
  "barenboim-said-akademie": {
@@ -135,6 +197,10 @@
   "areas": {
    "art": "https://barenboimsaid.de",
    "hum": "https://barenboimsaid.de"
+  },
+  "signals": {
+   "bachelor": "https://barenboimsaid.de",
+   "master": "https://barenboimsaid.de"
   },
   "checked": "2026-12-03"
  },
@@ -147,6 +213,9 @@
    "cs": "http://www.uni-weimar.de/de/studium/studiengaenge/",
    "edu": "http://www.uni-weimar.de/de/studium/studiengaenge/"
   },
+  "signals": {
+   "lang_en": "http://www.uni-weimar.de/de/studium/studiengaenge/"
+  },
   "checked": "2026-12-03"
  },
  "bbw-hochschule": {
@@ -154,6 +223,11 @@
   "areas": {
    "eng": "https://www.bbw-hochschule.de/",
    "biz": "https://www.bbw-hochschule.de/studium.html"
+  },
+  "signals": {
+   "master": "https://www.bbw-hochschule.de/",
+   "lang_en": "https://www.bbw-hochschule.de/",
+   "bachelor": "https://www.bbw-hochschule.de/"
   },
   "checked": "2026-12-03"
  },
@@ -169,6 +243,11 @@
    "med": "https://www.uni-wuppertal.de",
    "edu": "https://www.uni-wuppertal.de/de/studium/"
   },
+  "signals": {
+   "bachelor": "https://www.uni-wuppertal.de/de/universitaet/nachhaltigkeit/studium-und-lehre/",
+   "lang_en": "https://www.uni-wuppertal.de/de/universitaet/nachhaltigkeit/studium-und-lehre/",
+   "master": "https://www.uni-wuppertal.de/de/universitaet/nachhaltigkeit/studium-und-lehre/"
+  },
   "checked": "2026-12-03"
  },
  "berlin-international-university-of-applied-sciences": {
@@ -176,6 +255,10 @@
   "areas": {
    "biz": "https://www.berlin-international.de",
    "cs": "https://www.berlin-international.de"
+  },
+  "signals": {
+   "master": "https://www.berlin-international.de",
+   "lang_en": "https://www.berlin-international.de"
   },
   "checked": "2026-12-03"
  },
@@ -191,6 +274,12 @@
    "biz": "https://www.bht-berlin.de/studiengaenge",
    "agri": "https://www.bht-berlin.de/studiengaenge"
   },
+  "signals": {
+   "bachelor": "https://www.bht-berlin.de/",
+   "master": "https://www.bht-berlin.de/",
+   "lang_en": "https://www.bht-berlin.de/",
+   "tuition": "https://www.bht-berlin.de/"
+  },
   "checked": "2026-12-03"
  },
  "berufliche-hochschule-hamburg-bhh": {
@@ -201,11 +290,15 @@
    "biz": "https://bhh.hamburg.de/",
    "eng": "https://bhh.hamburg.de/newsreader/neues-bildungsangebot-in-hamburg-verbindet-berufliche-ausbildung-und-hochschulstudium-in-der-pflege"
   },
+  "signals": {
+   "bachelor": "https://bhh.hamburg.de/"
+  },
   "checked": "2026-12-03"
  },
  "brand-university-of-applied-sciences": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "brandenburgische-technische-universitaet-cottbus-senftenberg": {
@@ -220,6 +313,11 @@
    "nat": "https://www.b-tu.de/studium/studienangebot/studiengaenge?tx_btucoursesofstudies_course%5Bfilter%5D%5BdegreeType%5D%5B0%5D=1&cHash=50e84b4ff0aec71b05db33b6df01948d",
    "biz": "https://www.b-tu.de/studium/studienangebot/studiengaenge?tx_btucoursesofstudies_course%5Bfilter%5D%5BdegreeType%5D%5B0%5D=1&cHash=50e84b4ff0aec71b05db33b6df01948d"
   },
+  "signals": {
+   "bachelor": "https://www.b-tu.de/",
+   "master": "https://www.b-tu.de/",
+   "lang_en": "https://www.b-tu.de/international/aus-dem-ausland-an-die-btu/studium-mit-abschluss"
+  },
   "checked": "2026-12-03"
  },
  "bsp-business-law-school-berlin": {
@@ -227,6 +325,11 @@
   "areas": {
    "soc": "https://www.businessschool-berlin.de/",
    "biz": "https://www.businessschool-berlin.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.businessschool-berlin.de/",
+   "master": "https://www.businessschool-berlin.de/",
+   "lang_en": "https://www.businessschool-berlin.de/"
   },
   "checked": "2026-12-03"
  },
@@ -237,6 +340,10 @@
    "cs": "http://www.law-school.de/",
    "med": "http://www.law-school.de/"
   },
+  "signals": {
+   "master": "http://www.law-school.de/",
+   "bachelor": "http://www.law-school.de/studium/recht-digitale-transformation"
+  },
   "checked": "2026-12-03"
  },
  "burg-giebichenstein-kunsthochschule-halle": {
@@ -244,6 +351,9 @@
   "areas": {
    "art": "https://www.burg-halle.de/",
    "edu": "https://www.burg-halle.de/"
+  },
+  "signals": {
+   "master": "https://www.burg-halle.de/"
   },
   "checked": "2026-12-03"
  },
@@ -260,11 +370,16 @@
    "art": "https://uol.de/fakultaeten",
    "theo": "https://uol.de/fakultaeten"
   },
+  "signals": {
+   "master": "https://uol.de/fk3",
+   "tuition": "https://uol.de/studium/finanzierung"
+  },
   "checked": "2026-12-03"
  },
  "cbs-international-business-school": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "christian-albrechts-universitaet-zu-kiel": {
@@ -282,6 +397,9 @@
    "eng": "https://www.uni-kiel.de/de/universitaet/einrichtungen-fakultaeten",
    "cs": "https://www.uni-kiel.de/de/universitaet/einrichtungen-fakultaeten"
   },
+  "signals": {
+   "master": "https://www.uni-kiel.de/de/"
+  },
   "checked": "2026-12-03"
  },
  "code-university-of-applied-sciences": {
@@ -289,6 +407,12 @@
   "areas": {
    "eng": "https://code.berlin",
    "biz": "https://code.berlin"
+  },
+  "signals": {
+   "bachelor": "https://code.berlin",
+   "master": "https://code.berlin",
+   "tuition": "https://code.berlin/en/study/bachelor/financing/tuition",
+   "lang_en": "https://code.berlin/en/study/master/tuition"
   },
   "checked": "2026-12-03"
  },
@@ -300,6 +424,12 @@
    "soc": "https://escp.eu/programmes/bachelor-in-management-BSc",
    "eng": "https://escp.eu/programmes/master-in-management"
   },
+  "signals": {
+   "bachelor": "https://escp.eu/",
+   "master": "https://escp.eu/",
+   "tuition": "https://escp.eu/programmes/bachelor-in-politics-economics-and-management",
+   "lang_en": "https://escp.eu/programmes/master-in-management"
+  },
   "checked": "2026-12-03"
  },
  "constructor-university": {
@@ -308,13 +438,19 @@
    "biz": "https://constructor.university/",
    "soc": "https://constructor.university/",
    "eng": "https://constructor.university/",
-   "cs": "https://constructor.university/"
+   "cs": "https://constructor.university/",
+   "art": "https://constructor.university/scholarship-checker"
+  },
+  "signals": {
+   "bachelor": "https://constructor.university/",
+   "master": "https://constructor.university/"
   },
   "checked": "2026-12-03"
  },
  "cvjm-hochschule-kassel": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "deutsche-hochschule-der-polizei": {
@@ -322,6 +458,9 @@
   "areas": {
    "biz": "http://www.dhpol.de/departments/ueberblick/005_ueberblick.php",
    "soc": "http://www.dhpol.de/departments/ueberblick/005_ueberblick.php"
+  },
+  "signals": {
+   "master": "http://www.dhpol.de"
   },
   "checked": "2026-12-03"
  },
@@ -331,6 +470,9 @@
    "biz": "https://gu-hochschule.de/",
    "cs": "https://gu-hochschule.de/",
    "soc": "https://gu-hochschule.de/"
+  },
+  "signals": {
+   "bachelor": "https://gu-hochschule.de/"
   },
   "checked": "2026-12-03"
  },
@@ -343,6 +485,11 @@
    "soc": "https://www.dhfpg.de/",
    "edu": "https://www.dhfpg.de/"
   },
+  "signals": {
+   "bachelor": "https://www.dhfpg.de/",
+   "master": "https://www.dhfpg.de/",
+   "tuition": "https://www.dhfpg.de/unternehmen/"
+  },
   "checked": "2026-12-03"
  },
  "deutsche-sporthochschule-koeln": {
@@ -353,6 +500,10 @@
    "edu": "https://www.dshs-koeln.de/",
    "art": "https://www.dshs-koeln.de/"
   },
+  "signals": {
+   "master": "https://www.dshs-koeln.de/",
+   "bachelor": "https://www.dshs-koeln.de/"
+  },
   "checked": "2026-12-03"
  },
  "deutsche-universitaet-fuer-verwaltungswissenschaften-speyer": {
@@ -360,19 +511,29 @@
   "areas": {
    "art": "https://www.uni-speyer.de/",
    "soc": "https://www.uni-speyer.de/",
-   "biz": "https://www.uni-speyer.de/"
+   "biz": "https://www.uni-speyer.de/",
+   "med": "https://www.uni-speyer.de/universitaet/kooperation/internationale-kooperation"
+  },
+  "signals": {
+   "master": "https://www.uni-speyer.de/"
   },
   "checked": "2026-12-03"
  },
  "dhgs-deutsche-hochschule-fuer-gesundheit-und-sport": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "digital-business-university-of-applied-sciences": {
   "status": "ok",
   "areas": {
    "cs": "https://dbuas.de/"
+  },
+  "signals": {
+   "bachelor": "https://dbuas.de/",
+   "master": "https://dbuas.de/",
+   "tuition": "https://dbuas.de/"
   },
   "checked": "2026-12-03"
  },
@@ -387,6 +548,11 @@
    "cs": "http://diploma.de/",
    "nat": "http://diploma.de/"
   },
+  "signals": {
+   "bachelor": "http://diploma.de/",
+   "master": "http://diploma.de/",
+   "tuition": "http://diploma.de/"
+  },
   "checked": "2026-12-03"
  },
  "dresden-international-university": {
@@ -397,6 +563,11 @@
    "med": "http://www.di-uni.de/",
    "eng": "http://www.di-uni.de/"
   },
+  "signals": {
+   "bachelor": "http://www.di-uni.de/",
+   "master": "http://www.di-uni.de/",
+   "lang_en": "http://www.di-uni.de/"
+  },
   "checked": "2026-12-03"
  },
  "duale-hochschule-baden-wuerttemberg": {
@@ -405,6 +576,12 @@
    "cs": "http://www.dhbw.de/english/studyprogrammes/undergraduate-studies",
    "eng": "http://www.dhbw.de/english/studyprogrammes/undergraduate-studies",
    "biz": "http://www.dhbw.de/english/studyprogrammes/undergraduate-studies"
+  },
+  "signals": {
+   "bachelor": "http://www.dhbw.de/english.html",
+   "master": "http://www.dhbw.de/english.html",
+   "lang_en": "http://www.dhbw.de/english.html",
+   "tuition": "http://www.dhbw.de/english/application-admission"
   },
   "checked": "2026-12-03"
  },
@@ -417,6 +594,10 @@
    "soc": "http://www.dhge.de/DHGE/Studium/Studien--und-Weiterbildungsangebote/Studienangebote/Studiengaenge-Soziales.html",
    "edu": "http://www.dhge.de/DHGE/Studium/Studien--und-Weiterbildungsangebote/Studienangebote/Studiengaenge-Soziales.html"
   },
+  "signals": {
+   "bachelor": "http://www.dhge.de",
+   "master": "http://www.dhge.de/DHGE/Studium/Studien--und-Weiterbildungsangebote/Studienangebote/Studiengaenge-Wirtschaft.html"
+  },
   "checked": "2026-12-03"
  },
  "duale-hochschule-schleswig-holstein-dhsh": {
@@ -426,6 +607,10 @@
    "eng": "https://www.dhsh.de/",
    "cs": "https://www.dhsh.de/",
    "soc": "https://www.dhsh.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.dhsh.de/",
+   "master": "https://www.dhsh.de/"
   },
   "checked": "2026-12-03"
  },
@@ -442,6 +627,10 @@
    "cs": "https://uni-tuebingen.de/fakultaeten/juristische-fakultaet/fakultaet/",
    "art": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fakultaet/"
   },
+  "signals": {
+   "master": "https://uni-tuebingen.de/",
+   "bachelor": "https://uni-tuebingen.de/"
+  },
   "checked": "2026-12-03"
  },
  "ebs-universitaet-fuer-wirtschaft-und-recht": {
@@ -449,11 +638,16 @@
   "areas": {
    "biz": "http://www.ebs.edu/"
   },
+  "signals": {
+   "bachelor": "http://www.ebs.edu/",
+   "master": "http://www.ebs.edu/"
+  },
   "checked": "2026-12-03"
  },
  "ebz-business-school": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "ernst-abbe-hochschule-jena": {
@@ -466,6 +660,12 @@
    "cs": "https://www.eah-jena.de/studienangebot/bachelor/technik",
    "soc": "https://www.eah-jena.de/studienangebot/bachelor/soziales"
   },
+  "signals": {
+   "master": "https://www.eah-jena.de/",
+   "tuition": "https://www.eah-jena.de/",
+   "bachelor": "https://www.eah-jena.de/",
+   "lang_en": "https://www.eah-jena.de/"
+  },
   "checked": "2026-12-03"
  },
  "esmt-european-school-of-management-and-technology": {
@@ -473,6 +673,9 @@
   "areas": {
    "cs": "https://esmt.berlin/",
    "soc": "https://esmt.berlin/"
+  },
+  "signals": {
+   "master": "https://esmt.berlin/"
   },
   "checked": "2026-12-03"
  },
@@ -488,6 +691,10 @@
    "med": "https://www.uni-flensburg.de/die-universitaet/organisation-und-struktur/satzungen-und-ordnungen/dokumente-zum-studium",
    "eng": "https://www.uni-flensburg.de/die-universitaet/organisation-und-struktur/satzungen-und-ordnungen/dokumente-zum-studium"
   },
+  "signals": {
+   "master": "https://www.uni-flensburg.de/",
+   "bachelor": "https://www.uni-flensburg.de?53390"
+  },
   "checked": "2026-12-03"
  },
  "europa-universitaet-viadrina-frankfurt-oder": {
@@ -495,6 +702,10 @@
   "areas": {
    "biz": "https://www.europa-uni.de",
    "hum": "https://www.europa-uni.de"
+  },
+  "signals": {
+   "bachelor": "https://www.europa-uni.de",
+   "master": "https://www.europa-uni.de"
   },
   "checked": "2026-12-03"
  },
@@ -506,6 +717,11 @@
    "eng": "http://www.eufh.de/",
    "soc": "http://www.eufh.de/",
    "edu": "http://www.eufh.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.eufh.de/",
+   "master": "http://www.eufh.de/",
+   "tuition": "http://www.eufh.de/"
   },
   "checked": "2026-12-03"
  },
@@ -521,6 +737,10 @@
    "eng": "https://www.euro-fh.de/",
    "biz": "https://www.euro-fh.de/"
   },
+  "signals": {
+   "bachelor": "https://www.euro-fh.de/",
+   "master": "https://www.euro-fh.de/"
+  },
   "checked": "2026-12-03"
  },
  "europaeische-hochschule-fuer-innovation-und-perspektive": {
@@ -530,6 +750,10 @@
    "med": "https://www.ehip.eu/",
    "biz": "https://www.ehip.eu/fernstudium/bachelor/bwl-fernstudium/",
    "cs": "https://www.ehip.eu/fernstudium/bachelor/digital-marketing-studium/"
+  },
+  "signals": {
+   "bachelor": "https://www.ehip.eu/",
+   "tuition": "https://www.ehip.eu/duales-studium/bachelor/business-administration/"
   },
   "checked": "2026-12-03"
  },
@@ -541,11 +765,17 @@
    "med": "https://www.eh-berlin.de",
    "art": "https://www.eh-berlin.de"
   },
+  "signals": {
+   "bachelor": "https://www.eh-berlin.de",
+   "master": "https://www.eh-berlin.de",
+   "lang_en": "https://www.eh-berlin.de"
+  },
   "checked": "2026-12-03"
  },
  "evangelische-hochschule-bochum": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "evangelische-hochschule-darmstadt": {
@@ -555,6 +785,10 @@
    "edu": "http://www.eh-darmstadt.de/",
    "med": "http://www.eh-darmstadt.de/",
    "theo": "http://www.eh-darmstadt.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.eh-darmstadt.de/",
+   "master": "http://www.eh-darmstadt.de/"
   },
   "checked": "2026-12-03"
  },
@@ -566,6 +800,10 @@
    "soc": "http://www.ehs-dresden.de/",
    "art": "http://www.ehs-dresden.de/"
   },
+  "signals": {
+   "bachelor": "http://www.ehs-dresden.de/studium/studiengaenge",
+   "master": "http://www.ehs-dresden.de/studium/studiengaenge"
+  },
   "checked": "2026-12-03"
  },
  "evangelische-hochschule-freiburg": {
@@ -575,6 +813,10 @@
    "soc": "http://www.eh-freiburg.de",
    "art": "http://www.eh-freiburg.de"
   },
+  "signals": {
+   "bachelor": "http://www.eh-freiburg.de",
+   "master": "http://www.eh-freiburg.de"
+  },
   "checked": "2026-12-03"
  },
  "evangelische-hochschule-fuer-kirchenmusik-halle": {
@@ -583,12 +825,21 @@
    "art": "https://www.ehk-halle.de/",
    "edu": "https://www.ehk-halle.de/"
   },
+  "signals": {
+   "bachelor": "https://www.ehk-halle.de/",
+   "master": "https://www.ehk-halle.de/"
+  },
   "checked": "2026-12-03"
  },
  "evangelische-hochschule-fuer-soziale-arbeit-diakonie": {
   "status": "ok",
   "areas": {
    "soc": "http://www.ev-hochschule-hh.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.ev-hochschule-hh.de/",
+   "master": "http://www.ev-hochschule-hh.de/",
+   "tuition": "http://www.ev-hochschule-hh.de/studienangebot/bachelor-soziale-arbeit-diakonie/"
   },
   "checked": "2026-12-03"
  },
@@ -599,6 +850,10 @@
    "edu": "https://www.eh-ludwigsburg.de/",
    "med": "https://www.eh-ludwigsburg.de/",
    "biz": "https://www.eh-ludwigsburg.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.eh-ludwigsburg.de/",
+   "master": "https://www.eh-ludwigsburg.de/studium/studienangebot/bachelorstudiengaenge/bildung-und-erziehung-im-kindesalter-kindheitspaedagogik-ba"
   },
   "checked": "2026-12-03"
  },
@@ -611,6 +866,11 @@
    "soc": "https://www.evhn.de/",
    "edu": "https://www.evhn.de/"
   },
+  "signals": {
+   "bachelor": "https://www.evhn.de/",
+   "master": "https://www.evhn.de/",
+   "lang_en": "https://www.evhn.de/"
+  },
   "checked": "2026-12-03"
  },
  "evangelische-hochschule-tabor": {
@@ -620,21 +880,29 @@
    "soc": "http://www.eh-tabor.de/",
    "med": "http://www.eh-tabor.de/"
   },
+  "signals": {
+   "bachelor": "http://www.eh-tabor.de/",
+   "tuition": "http://www.eh-tabor.de/",
+   "master": "http://www.eh-tabor.de/studieren"
+  },
   "checked": "2026-12-03"
  },
  "fachhochschule-aachen": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "fachhochschule-der-diakonie": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "fachhochschule-der-verwaltung-des-saarlandes": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "fachhochschule-der-wirtschaft": {
@@ -642,6 +910,10 @@
   "areas": {
    "biz": "https://www.fhdw.de/",
    "cs": "https://www.fhdw.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.fhdw.de/",
+   "master": "https://www.fhdw.de/"
   },
   "checked": "2026-12-03"
  },
@@ -655,6 +927,10 @@
    "eng": "http://www.fh-mittelstand.de/",
    "art": "http://www.fh-mittelstand.de/"
   },
+  "signals": {
+   "bachelor": "http://www.fh-mittelstand.de/",
+   "master": "http://www.fh-mittelstand.de/"
+  },
   "checked": "2026-12-03"
  },
  "fachhochschule-dortmund": {
@@ -665,6 +941,9 @@
    "art": "https://www.fh-dortmund.de/studieren/vorbereiten/informationen-erstsemester/index.php",
    "eng": "https://www.fh-dortmund.de/studieren/vorbereiten/informationen-erstsemester/index.php",
    "cs": "https://www.fh-dortmund.de/studieren/vorbereiten/informationen-erstsemester/index.php"
+  },
+  "signals": {
+   "bachelor": "https://www.fh-dortmund.de/index.php?loc=en"
   },
   "checked": "2026-12-03"
  },
@@ -678,6 +957,11 @@
    "art": "http://www.fh-dresden.eu/",
    "cs": "http://www.fh-dresden.eu/de/hochschule/organisation-gremien/fakultaeten/design/"
   },
+  "signals": {
+   "bachelor": "http://www.fh-dresden.eu/",
+   "master": "http://www.fh-dresden.eu/",
+   "tuition": "http://www.fh-dresden.eu/de/studienorientierung/finanzierung/"
+  },
   "checked": "2026-12-03"
  },
  "fachhochschule-erfurt": {
@@ -689,7 +973,13 @@
    "agri": "http://www.fh-erfurt.de/",
    "soc": "http://www.fh-erfurt.de/",
    "biz": "http://www.fh-erfurt.de/",
-   "edu": "http://www.fh-erfurt.de/angebote-studium-und-weiterbildung/bewerbung"
+   "edu": "http://www.fh-erfurt.de/angebote-studium-und-weiterbildung/bewerbung",
+   "nat": "http://www.fh-erfurt.de/zentrale-einrichtungen/international-office/partnerhochschulen"
+  },
+  "signals": {
+   "bachelor": "http://www.fh-erfurt.de/",
+   "master": "http://www.fh-erfurt.de/",
+   "lang_en": "http://www.fh-erfurt.de/zentrale-einrichtungen/international-office/incoming-studierende"
   },
   "checked": "2026-12-03"
  },
@@ -700,6 +990,11 @@
    "biz": "http://www.fhdw-hannover.de/studienangebot/",
    "eng": "http://www.fhdw-hannover.de/master/"
   },
+  "signals": {
+   "bachelor": "http://www.fhdw-hannover.de/",
+   "master": "http://www.fhdw-hannover.de/",
+   "tuition": "https://www.fhdw-hannover.de/finanzierung/"
+  },
   "checked": "2026-12-03"
  },
  "fachhochschule-fuer-finanzen-des-landes-brandenburg": {
@@ -709,6 +1004,7 @@
    "soc": "https://fhf.brandenburg.de/fhf/de/studium/vor-dem-studium/bewerbungsverfahren/",
    "biz": "https://fhf.brandenburg.de/fhf/de/studium/vor-dem-studium/bewerbungsverfahren/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "fachhochschule-fuer-interkulturelle-theologie-hermannsburg": {
@@ -716,19 +1012,23 @@
   "areas": {
    "theo": "http://www.fh-hermannsburg.de/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "fachhochschule-fuer-oeffentliche-verwaltung-polizei-und-rech": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "fachhochschule-fuer-rechtspflege-nordrhein-westfalen": {
   "status": "ok",
   "areas": {
    "biz": "http://www.fhr.nrw.de/",
-   "med": "http://www.fhr.nrw.de/"
+   "med": "http://www.fhr.nrw.de/",
+   "art": "http://www.fhr.nrw.de/aufgaben/fortbildung/tagungen2027/rechtspflege/Nachlassrecht/index.php"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "fachhochschule-fuer-sport-und-management-potsdam": {
@@ -737,11 +1037,17 @@
    "edu": "https://www.fhsmp.de/",
    "med": "https://www.fhsmp.de/"
   },
+  "signals": {
+   "bachelor": "https://www.fhsmp.de/",
+   "master": "https://www.fhsmp.de/",
+   "tuition": "https://www.fhsmp.de/masterstudiengaenge-fhsmp/masterstudium-in-sporttherapie-und-bewegungstherapie-an-der-fhsmp/"
+  },
   "checked": "2026-12-03"
  },
  "fachhochschule-fuer-verwaltung-und-dienstleistung-in-schlesw": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "fachhochschule-polizei-sachsen-anhalt": {
@@ -749,6 +1055,10 @@
   "areas": {
    "soc": "https://fh-polizei.sachsen-anhalt.de/",
    "biz": "https://fh-polizei.sachsen-anhalt.de/"
+  },
+  "signals": {
+   "bachelor": "https://fh-polizei.sachsen-anhalt.de/",
+   "master": "https://fh-polizei.sachsen-anhalt.de/"
   },
   "checked": "2026-12-03"
  },
@@ -760,6 +1070,10 @@
    "art": "http://www.fh-potsdam.de/",
    "med": "http://www.fh-potsdam.de/",
    "soc": "http://www.fh-potsdam.de/studium-weiterbildung/studiengaenge"
+  },
+  "signals": {
+   "bachelor": "http://www.fh-potsdam.de/",
+   "master": "http://www.fh-potsdam.de/studium-weiterbildung/studiengaenge"
   },
   "checked": "2026-12-03"
  },
@@ -775,6 +1089,10 @@
    "eng": "https://www.fh-swf.de/",
    "med": "https://www.fh-swf.de/"
   },
+  "signals": {
+   "bachelor": "https://www.fh-swf.de/",
+   "master": "https://www.fh-swf.de/"
+  },
   "checked": "2026-12-03"
  },
  "fachhochschule-wedel": {
@@ -786,11 +1104,18 @@
    "eng": "http://www.fh-wedel.de",
    "nat": "http://www.fh-wedel.de"
   },
+  "signals": {
+   "bachelor": "http://www.fh-wedel.de",
+   "master": "http://www.fh-wedel.de"
+  },
   "checked": "2026-12-03"
  },
  "fachhochschule-westkueste-hochschule-fuer-wirtschaft-und-tec": {
   "status": "ok",
   "areas": {},
+  "signals": {
+   "master": "http://www.fh-westkueste.de/international/"
+  },
   "checked": "2026-12-03"
  },
  "fernuniversitaet-in-hagen": {
@@ -803,11 +1128,16 @@
    "edu": "https://www.fernuni-hagen.de/",
    "med": "https://www.fernuni-hagen.de/"
   },
+  "signals": {
+   "bachelor": "https://www.fernuni-hagen.de/studium/studienangebot/index.shtml",
+   "master": "https://www.fernuni-hagen.de/studium/studienangebot/index.shtml"
+  },
   "checked": "2026-12-03"
  },
  "fh-muenster-university-of-applied-sciences": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "filmuniversitaet-babelsberg-konrad-wolf": {
@@ -815,6 +1145,11 @@
   "areas": {
    "art": "http://www.filmuniversitaet.de/",
    "hum": "http://www.filmuniversitaet.de/studium/studienangebot/bachelorstudiengaenge/drehbuch-dramaturgie"
+  },
+  "signals": {
+   "bachelor": "http://www.filmuniversitaet.de/",
+   "master": "http://www.filmuniversitaet.de/",
+   "lang_en": "http://www.filmuniversitaet.de/"
   },
   "checked": "2026-12-03"
  },
@@ -825,6 +1160,10 @@
    "med": "http://www.fliedner-fachhochschule.de",
    "edu": "http://www.fliedner-fachhochschule.de"
   },
+  "signals": {
+   "bachelor": "http://www.fliedner-fachhochschule.de",
+   "master": "http://www.fliedner-fachhochschule.de"
+  },
   "checked": "2026-12-03"
  },
  "folkwang-universitaet-der-kuenste": {
@@ -833,6 +1172,10 @@
    "art": "http://www.folkwang-uni.de/",
    "edu": "http://www.folkwang-uni.de/",
    "med": "http://www.folkwang-uni.de/home/hochschule/studium/studienangebot"
+  },
+  "signals": {
+   "master": "http://www.folkwang-uni.de/",
+   "bachelor": "http://www.folkwang-uni.de/"
   },
   "checked": "2026-12-03"
  },
@@ -843,6 +1186,11 @@
    "eng": "https://www.fom-international.com/",
    "biz": "https://www.fom-international.com/"
   },
+  "signals": {
+   "bachelor": "https://www.fom-international.com/",
+   "master": "https://www.fom-international.com/",
+   "lang_en": "https://www.fom-international.com/en/international-bachelor/preparation-course-for-bachelor-programmes.html"
+  },
   "checked": "2026-12-03"
  },
  "frankfurt-school-of-finance-management": {
@@ -851,6 +1199,10 @@
    "biz": "https://www.frankfurt-school.de/study",
    "eng": "https://www.frankfurt-school.de/study",
    "cs": "https://www.frankfurt-school.de/study"
+  },
+  "signals": {
+   "bachelor": "https://www.frankfurt-school.de/home",
+   "master": "https://www.frankfurt-school.de/home"
   },
   "checked": "2026-12-03"
  },
@@ -865,6 +1217,10 @@
    "edu": "https://www.frankfurt-university.de/studium-1/studienangebot/die-studiengaenge",
    "biz": "https://www.frankfurt-university.de/studium-1/studienangebot/die-studiengaenge"
   },
+  "signals": {
+   "bachelor": "https://www.frankfurt-university.de/",
+   "master": "https://www.frankfurt-university.de/"
+  },
   "checked": "2026-12-03"
  },
  "freie-hochschule-stuttgart": {
@@ -875,11 +1231,24 @@
    "med": "http://www.freie-hochschule-stuttgart.de/",
    "nat": "http://www.freie-hochschule-stuttgart.de/"
   },
+  "signals": {
+   "master": "http://www.freie-hochschule-stuttgart.de/",
+   "lang_en": "http://www.freie-hochschule-stuttgart.de/",
+   "bachelor": "http://www.freie-hochschule-stuttgart.de/",
+   "tuition": "http://www.freie-hochschule-stuttgart.de/de/studierende/service/finanzierung"
+  },
   "checked": "2026-12-03"
  },
  "freie-theologische-hochschule-giessen": {
-  "status": "unreachable",
-  "areas": {},
+  "status": "ok",
+  "areas": {
+   "theo": "http://www.fthgiessen.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.fthgiessen.de/",
+   "master": "http://www.fthgiessen.de/",
+   "tuition": "http://www.fthgiessen.de/international/en/?etcc_cu=onsite&etcc_cmp_onsite=socket&etcc_med_onsite=link"
+  },
   "checked": "2026-12-03"
  },
  "freie-universitaet-berlin": {
@@ -887,22 +1256,26 @@
   "areas": {
    "soc": "https://www.fu-berlin.de/",
    "nat": "https://www.fu-berlin.de/",
-   "edu": "https://www.fu-berlin.de/"
+   "edu": "https://www.fu-berlin.de/",
+   "med": "https://www.fu-berlin.de/presse/informationen/fup/2026/fup_26_151-sfb1349-foerderung-fluor-spezifische-wechselwirkungen/index.html"
+  },
+  "signals": {
+   "bachelor": "https://www.fu-berlin.de/studium/studienangebot/index.html",
+   "master": "https://www.fu-berlin.de/studium/studienangebot/index.html",
+   "lang_en": "https://www.fu-berlin.de/studium/studienangebot/index.html"
   },
   "checked": "2026-12-03"
  },
  "friedrich-alexander-universitaet-erlangen-nuernberg": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "friedrich-schiller-universitaet-jena": {
   "status": "ok",
-  "areas": {
-   "cs": "https://www.uni-jena.de/",
-   "biz": "https://www.uni-jena.de/",
-   "nat": "https://www.uni-jena.de/"
-  },
+  "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "georg-august-universitaet-goettingen": {
@@ -918,6 +1291,11 @@
    "hum": "https://www.uni-goettingen.de/de/fakult%c3%a4ten/2925.html",
    "theo": "https://www.uni-goettingen.de/de/fakult%c3%a4ten/2925.html"
   },
+  "signals": {
+   "bachelor": "https://www.uni-goettingen.de/de/46526.html",
+   "master": "https://www.uni-goettingen.de/de/46526.html",
+   "lang_en": "https://www.uni-goettingen.de/de/studium/13.html"
+  },
   "checked": "2026-12-03"
  },
  "german-university-of-digital-science": {
@@ -927,6 +1305,9 @@
    "biz": "https://german-uds.de/",
    "cs": "https://german-uds.de/"
   },
+  "signals": {
+   "master": "https://german-uds.de/"
+  },
   "checked": "2026-12-03"
  },
  "gisma-university-of-applied-sciences": {
@@ -935,6 +1316,12 @@
    "cs": "https://www.gisma.com/why-gisma",
    "eng": "https://www.gisma.com/programmes/postgraduate",
    "biz": "https://www.gisma.com/programmes/shortcourse"
+  },
+  "signals": {
+   "tuition": "https://www.gisma.com/",
+   "bachelor": "https://www.gisma.com/",
+   "master": "https://www.gisma.com/",
+   "lang_en": "https://www.gisma.com/blog/cost-of-studying-in-germany-for-international-students"
   },
   "checked": "2026-12-03"
  },
@@ -948,6 +1335,11 @@
    "hum": "https://www.uni-hannover.de/en/",
    "soc": "https://www.uni-hannover.de/en/"
   },
+  "signals": {
+   "lang_en": "https://www.uni-hannover.de/en/studium/studienangebot",
+   "bachelor": "https://www.uni-hannover.de/en/studium/studienangebot",
+   "master": "https://www.uni-hannover.de/en/studium/studienangebot"
+  },
   "checked": "2026-12-03"
  },
  "hafencity-universitaet-hamburg": {
@@ -956,6 +1348,10 @@
    "art": "https://www.hcu-hamburg.de",
    "eng": "https://www.hcu-hamburg.de",
    "cs": "https://www.hcu-hamburg.de"
+  },
+  "signals": {
+   "bachelor": "https://www.hcu-hamburg.de",
+   "master": "https://www.hcu-hamburg.de"
   },
   "checked": "2026-12-03"
  },
@@ -970,6 +1366,10 @@
    "biz": "https://www.hfh-fernstudium.de",
    "nat": "https://www.hfh-fernstudium.de"
   },
+  "signals": {
+   "bachelor": "https://www.hfh-fernstudium.de",
+   "master": "https://www.hfh-fernstudium.de"
+  },
   "checked": "2026-12-03"
  },
  "hawk-hochschule-fuer-angewandte-wissenschaft-und-kunst-hilde": {
@@ -983,6 +1383,10 @@
    "med": "https://www.hawk.de/de/studium/bewerbung/bewerbungsfristen",
    "nat": "https://www.hawk.de/de/taxonomy/term/865"
   },
+  "signals": {
+   "bachelor": "https://www.hawk.de/",
+   "master": "https://www.hawk.de/"
+  },
   "checked": "2026-12-03"
  },
  "health-and-medical-university-potsdam": {
@@ -992,11 +1396,16 @@
    "edu": "https://www.health-and-medical-university.de/",
    "soc": "https://www.health-and-medical-university.de/"
   },
+  "signals": {
+   "bachelor": "https://www.health-and-medical-university.de/",
+   "master": "https://www.health-and-medical-university.de/"
+  },
   "checked": "2026-12-03"
  },
  "health-innovation-university-of-applied-sciences": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "heinrich-heine-universitaet-duesseldorf": {
@@ -1010,6 +1419,11 @@
    "biz": "https://www.hhu.de/studium/studienangebot",
    "soc": "https://www.hhu.de/studium/studienangebot"
   },
+  "signals": {
+   "master": "https://www.hhu.de/",
+   "lang_en": "https://www.hhu.de/",
+   "bachelor": "https://www.hhu.de/studium/studienangebot"
+  },
   "checked": "2026-12-03"
  },
  "helmut-schmidt-universitaet-universitaet-der-bundeswehr-hamb": {
@@ -1019,6 +1433,10 @@
    "soc": "https://www.hsu-hh.de/",
    "edu": "https://www.hsu-hh.de/"
   },
+  "signals": {
+   "bachelor": "https://www.hsu-hh.de/studium/",
+   "master": "https://www.hsu-hh.de/studium/"
+  },
   "checked": "2026-12-03"
  },
  "hertie-school": {
@@ -1027,6 +1445,10 @@
    "cs": "http://www.hertie-school.org/",
    "biz": "http://www.hertie-school.org/"
   },
+  "signals": {
+   "master": "http://www.hertie-school.org/",
+   "tuition": "http://www.hertie-school.org/en/mia"
+  },
   "checked": "2026-12-03"
  },
  "hessische-hochschule-fuer-finanzen-und-rechtspflege-rotenbur": {
@@ -1034,6 +1456,7 @@
   "areas": {
    "med": "http://www.studienzentrum-rotenburg.de/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hhl-leipzig-graduate-school-of-management": {
@@ -1042,6 +1465,11 @@
    "soc": "https://www.hhl.de/",
    "biz": "https://www.hhl.de/",
    "cs": "https://www.hhl.de/"
+  },
+  "signals": {
+   "master": "https://www.hhl.de/",
+   "bachelor": "https://www.hhl.de/programs/master-programs/",
+   "tuition": "https://www.hhl.de/programs/full-time-master-in-management/"
   },
   "checked": "2026-12-03"
  },
@@ -1052,6 +1480,11 @@
    "eng": "http://www.hs21.de/",
    "med": "http://www.hs21.de/fuer-bewerber/studiengaenge",
    "nat": "http://www.hs21.de/fuer-studierende/studieren-an-der-hs21"
+  },
+  "signals": {
+   "master": "http://www.hs21.de/",
+   "bachelor": "http://www.hs21.de/fuer-bewerber/studiengaenge",
+   "tuition": "http://www.hs21.de/fuer-studierende/bibliothek"
   },
   "checked": "2026-12-03"
  },
@@ -1065,6 +1498,11 @@
    "soc": "http://www.hs-aalen.de/",
    "edu": "http://www.hs-aalen.de/"
   },
+  "signals": {
+   "bachelor": "http://www.hs-aalen.de/",
+   "master": "http://www.hs-aalen.de/",
+   "lang_en": "http://www.hs-aalen.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-albstadt-sigmaringen": {
@@ -1074,6 +1512,12 @@
    "biz": "https://www.hs-albsig.de/",
    "eng": "https://www.hs-albsig.de/",
    "cs": "https://www.hs-albsig.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.hs-albsig.de/",
+   "master": "https://www.hs-albsig.de/",
+   "tuition": "https://www.hs-albsig.de/",
+   "lang_en": "https://www.hs-albsig.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1089,6 +1533,11 @@
    "med": "https://www.hs-anhalt.de/studieren/orientierung/studienangebot.html",
    "soc": "https://www.hs-anhalt.de/studieren/orientierung/studienangebot.html"
   },
+  "signals": {
+   "master": "https://www.hs-anhalt.de",
+   "bachelor": "https://www.hs-anhalt.de",
+   "lang_en": "https://www.hs-anhalt.de/studieren/orientierung/studienangebot.html"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-biberach": {
@@ -1100,6 +1549,11 @@
    "med": "http://www.hochschule-biberach.de/",
    "nat": "http://www.hochschule-biberach.de/studium/bachelorstudium/bauingenieurwesen",
    "cs": "http://www.hochschule-biberach.de/studium/bachelorstudium/betriebswirtschaftslehre"
+  },
+  "signals": {
+   "bachelor": "http://www.hochschule-biberach.de/",
+   "master": "http://www.hochschule-biberach.de/",
+   "lang_en": "http://www.hochschule-biberach.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1113,6 +1567,10 @@
    "med": "https://www.hsbi.de/",
    "soc": "https://www.hsbi.de/fachbereiche",
    "edu": "https://www.hsbi.de/fachbereiche"
+  },
+  "signals": {
+   "master": "https://www.hsbi.de/",
+   "bachelor": "https://www.hsbi.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1128,6 +1586,10 @@
    "soc": "https://www.hochschule-bochum.de/ba-studium/",
    "nat": "https://www.hochschule-bochum.de/studium/studienangebote/masterstudiengaenge/"
   },
+  "signals": {
+   "bachelor": "https://www.hochschule-bochum.de/",
+   "master": "https://www.hochschule-bochum.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-bonn-rhein-sieg-university-of-applied-sciences": {
@@ -1139,6 +1601,10 @@
    "nat": "http://www.h-brs.de",
    "art": "http://www.h-brs.de",
    "soc": "http://www.h-brs.de/de/alle-studiengaenge"
+  },
+  "signals": {
+   "bachelor": "http://www.h-brs.de",
+   "master": "http://www.h-brs.de"
   },
   "checked": "2026-12-03"
  },
@@ -1152,6 +1618,11 @@
    "med": "http://www.ostfalia.de",
    "biz": "http://www.ostfalia.de/studieren/studiengaenge"
   },
+  "signals": {
+   "lang_en": "http://www.ostfalia.de",
+   "master": "http://www.ostfalia.de",
+   "bachelor": "http://www.ostfalia.de/studieren/studiengaenge"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-bremen": {
@@ -1164,6 +1635,11 @@
    "med": "http://www.hs-bremen.de/die-hsb/fakultaeten/gesellschaftswissenschaften/",
    "soc": "http://www.hs-bremen.de/die-hsb/fakultaeten/gesellschaftswissenschaften/"
   },
+  "signals": {
+   "bachelor": "http://www.hs-bremen.de/",
+   "master": "http://www.hs-bremen.de/",
+   "lang_en": "http://www.hs-bremen.de/die-hsb/fakultaeten/wirtschaftswissenschaften/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-bremerhaven": {
@@ -1171,6 +1647,9 @@
   "areas": {
    "art": "https://www.hs-bremerhaven.de",
    "nat": "https://www.hs-bremerhaven.de"
+  },
+  "signals": {
+   "master": "https://www.hs-bremerhaven.de"
   },
   "checked": "2026-12-03"
  },
@@ -1184,6 +1663,11 @@
    "soc": "http://www.h-da.de/",
    "biz": "http://www.h-da.de/studium/studienangebot/bewerbung"
   },
+  "signals": {
+   "bachelor": "http://www.h-da.de/",
+   "master": "http://www.h-da.de/",
+   "lang_en": "http://www.h-da.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-der-bayerischen-wirtschaft": {
@@ -1194,12 +1678,21 @@
    "biz": "http://hdbw-hochschule.de/studium",
    "art": "http://hdbw-hochschule.de/masterstudium"
   },
+  "signals": {
+   "bachelor": "http://hdbw-hochschule.de",
+   "master": "http://hdbw-hochschule.de",
+   "tuition": "http://hdbw-hochschule.de",
+   "lang_en": "http://hdbw-hochschule.de"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-der-bildenden-kuenste-hbk-essen": {
   "status": "ok",
   "areas": {
    "med": "http://www.hbk-essen.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.hbk-essen.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1210,16 +1703,24 @@
    "art": "http://www.hbksaar.de",
    "edu": "http://www.hbksaar.de/projekte/masterstudiengaenge"
   },
+  "signals": {
+   "master": "http://www.hbksaar.de"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-der-bundesagentur-fuer-arbeit": {
   "status": "ok",
   "areas": {},
+  "signals": {
+   "bachelor": "http://www.hdba.de/",
+   "master": "http://www.hdba.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-der-deutschen-bundesbank": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-der-medien-stuttgart": {
@@ -1231,11 +1732,16 @@
    "art": "https://www.hdm-stuttgart.de",
    "med": "https://www.hdm-stuttgart.de"
   },
+  "signals": {
+   "bachelor": "https://www.hdm-stuttgart.de",
+   "master": "https://www.hdm-stuttgart.de"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-der-polizei-des-landes-brandenburg": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-der-polizei-rheinland-pfalz": {
@@ -1245,11 +1751,16 @@
    "cs": "https://www.polizei.rlp.de/die-polizei/dienststellen/hochschule-der-polizei-rheinland-pfalz",
    "med": "https://www.polizei.rlp.de/karriere/studium/campusleben/wohnen"
   },
+  "signals": {
+   "master": "https://www.polizei.rlp.de/die-polizei/dienststellen/hochschule-der-polizei-rheinland-pfalz",
+   "bachelor": "https://www.polizei.rlp.de/karriere/studium"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-der-saechsischen-polizei-fh": {
-  "status": "unreachable",
+  "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-der-wirtschaft-fuer-management": {
@@ -1257,12 +1768,22 @@
   "areas": {
    "soc": "http://www.hdwm.de/"
   },
+  "signals": {
+   "bachelor": "http://www.hdwm.de/",
+   "master": "http://www.hdwm.de/",
+   "tuition": "http://www.hdwm.de/",
+   "lang_en": "http://www.hdwm.de/en/bachelor"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-des-bundes-fuer-oeffentliche-verwaltung": {
   "status": "ok",
   "areas": {
    "cs": "http://www.hsbund.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.hsbund.de/",
+   "master": "http://www.hsbund.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1274,6 +1795,9 @@
    "hum": "https://www.hs-duesseldorf.de/",
    "biz": "https://www.hs-duesseldorf.de/"
   },
+  "signals": {
+   "master": "https://www.hs-duesseldorf.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-emden-leer": {
@@ -1282,6 +1806,10 @@
    "soc": "http://www.hs-emden-leer.de/",
    "eng": "http://www.hs-emden-leer.de/",
    "nat": "http://www.hs-emden-leer.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.hs-emden-leer.de/",
+   "master": "http://www.hs-emden-leer.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1297,11 +1825,18 @@
    "eng": "http://www.hs-esslingen.de",
    "biz": "http://www.hs-esslingen.de/studium/studienangebot/bachelor-studiengaenge"
   },
+  "signals": {
+   "bachelor": "http://www.hs-esslingen.de",
+   "master": "http://www.hs-esslingen.de",
+   "lang_en": "http://www.hs-esslingen.de",
+   "tuition": "http://www.hs-esslingen.de/studium/beratung-und-unterstuetzung/finanzierung"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-flensburg-fachhochschule": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fresenius": {
@@ -1311,11 +1846,17 @@
    "med": "http://www.hs-fresenius.de/en/",
    "cs": "http://www.hs-fresenius.de/en/"
   },
+  "signals": {
+   "bachelor": "http://www.hs-fresenius.de/en/",
+   "master": "http://www.hs-fresenius.de/en/",
+   "lang_en": "http://www.hs-fresenius.de/en/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fresenius-heidelberg": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-angewandte-wissenschaften-ansbach": {
@@ -1328,6 +1869,11 @@
    "cs": "http://www.hs-ansbach.de",
    "art": "http://www.hs-ansbach.de",
    "nat": "http://www.hs-ansbach.de"
+  },
+  "signals": {
+   "lang_en": "http://www.hs-ansbach.de",
+   "bachelor": "http://www.hs-ansbach.de",
+   "master": "http://www.hs-ansbach.de"
   },
   "checked": "2026-12-03"
  },
@@ -1342,11 +1888,31 @@
    "art": "https://www.hs-coburg.de/studieren/bachelor/",
    "med": "https://www.hs-coburg.de/studieren/master/"
   },
+  "signals": {
+   "bachelor": "http://www.hs-coburg.de/",
+   "master": "http://www.hs-coburg.de/",
+   "lang_en": "https://www.hs-coburg.de/studieren/bachelor/",
+   "tuition": "https://www.hs-coburg.de/studieren/anmelden-und-einschreiben/internationale-bewerberinnen/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-angewandte-wissenschaften-hamburg": {
-  "status": "unreachable",
-  "areas": {},
+  "status": "ok",
+  "areas": {
+   "cs": "https://www.haw-hamburg.de/",
+   "med": "https://www.haw-hamburg.de/",
+   "art": "https://www.haw-hamburg.de/",
+   "nat": "https://www.haw-hamburg.de/",
+   "eng": "https://www.haw-hamburg.de/studium/studiengaenge-a-z/",
+   "biz": "https://www.haw-hamburg.de/studium/studiengaenge-a-z/",
+   "soc": "https://www.haw-hamburg.de/studium/studiengaenge-a-z/",
+   "edu": "https://www.haw-hamburg.de/studium/studiengaenge-a-z/"
+  },
+  "signals": {
+   "bachelor": "https://www.haw-hamburg.de/",
+   "master": "https://www.haw-hamburg.de/",
+   "lang_en": "https://www.haw-hamburg.de/international/erasmus-gaststudierende/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-angewandte-wissenschaften-hof": {
@@ -1355,6 +1921,11 @@
    "cs": "https://www.hof-university.de/",
    "eng": "https://www.hof-university.de/",
    "biz": "https://www.hof-university.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.hof-university.de/ueber-die-hochschule/fakultaeten.html",
+   "master": "https://www.hof-university.de/studium.html",
+   "tuition": "https://www.hof-university.de/studium/dual-studieren.html"
   },
   "checked": "2026-12-03"
  },
@@ -1369,6 +1940,10 @@
    "nat": "http://www.hochschule-kempten.de/studienangebot/bachelor",
    "art": "http://www.hochschule-kempten.de/studienangebot/bachelor"
   },
+  "signals": {
+   "bachelor": "http://www.hochschule-kempten.de/",
+   "master": "http://www.hochschule-kempten.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-angewandte-wissenschaften-kiel": {
@@ -1380,6 +1955,10 @@
    "soc": "https://www.fh-kiel.de/",
    "edu": "https://www.fh-kiel.de/",
    "med": "https://www.fh-kiel.de/studium/studienangebot/duales-studium/"
+  },
+  "signals": {
+   "bachelor": "https://www.fh-kiel.de/",
+   "master": "https://www.fh-kiel.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1394,6 +1973,12 @@
    "med": "http://www.haw-landshut.de/",
    "art": "http://www.haw-landshut.de/studienangebot"
   },
+  "signals": {
+   "bachelor": "http://www.haw-landshut.de/studienangebot",
+   "master": "http://www.haw-landshut.de/studienangebot",
+   "lang_en": "http://www.haw-landshut.de/internationales",
+   "tuition": "http://www.haw-landshut.de/internationales"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-angewandte-wissenschaften-muenchen": {
@@ -1405,30 +1990,42 @@
    "cs": "http://hm.edu/",
    "soc": "http://hm.edu/"
   },
+  "signals": {
+   "bachelor": "http://hm.edu/",
+   "master": "http://hm.edu/",
+   "lang_en": "http://hm.edu/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-angewandte-wissenschaften-neu-ulm": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-angewandte-wissenschaften-weihenstephan-trie": {
-  "status": "ok",
-  "areas": {
-   "eng": "https://www.hswt.de/en.html",
-   "agri": "https://www.hswt.de/en.html",
-   "art": "https://www.hswt.de/hochschule/organisation/fakultaeten"
-  },
+  "status": "unreachable",
+  "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-angewandtes-management": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-bildende-kuenste-braunschweig": {
-  "status": "unreachable",
-  "areas": {},
+  "status": "ok",
+  "areas": {
+   "edu": "http://www.hbk-bs.de/",
+   "art": "http://www.hbk-bs.de/"
+  },
+  "signals": {
+   "lang_en": "http://www.hbk-bs.de/",
+   "bachelor": "http://www.hbk-bs.de/studium/studienangebot/darstellendes-spiel/",
+   "master": "http://www.hbk-bs.de/studium/studienangebot/darstellendes-spiel/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-bildende-kuenste-dresden": {
@@ -1438,6 +2035,7 @@
    "med": "http://www.hfbk-dresden.de",
    "hum": "http://www.hfbk-dresden.de"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-bildende-kuenste-hamburg": {
@@ -1446,11 +2044,16 @@
    "edu": "http://www.hfbk-hamburg.de/",
    "art": "http://www.hfbk-hamburg.de/"
   },
+  "signals": {
+   "bachelor": "http://www.hfbk-hamburg.de/",
+   "master": "http://www.hfbk-hamburg.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-bildende-kuenste-staedelschule": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-den-oeffentlichen-dienst-in-bayern": {
@@ -1458,6 +2061,10 @@
   "areas": {
    "med": "http://www.hfoed.bayern.de/",
    "cs": "http://www.hfoed.bayern.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.hfoed.bayern.de/",
+   "master": "http://www.hfoed.bayern.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1467,12 +2074,21 @@
    "art": "https://www.hfk-bayreuth.de/",
    "edu": "https://www.hfk-bayreuth.de/studieren/bachelorstudiengaenge"
   },
+  "signals": {
+   "bachelor": "https://www.hfk-bayreuth.de/",
+   "master": "https://www.hfk-bayreuth.de/",
+   "tuition": "https://www.hfk-bayreuth.de/studieren"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-fernsehen-und-film-muenchen": {
   "status": "ok",
   "areas": {
    "art": "https://www.hff-muenchen.de"
+  },
+  "signals": {
+   "bachelor": "https://www.hff-muenchen.de",
+   "master": "https://www.hff-muenchen.de"
   },
   "checked": "2026-12-03"
  },
@@ -1481,6 +2097,7 @@
   "areas": {
    "art": "http://www.fhf-nordkirchen.de/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-finanzen-rheinland-pfalz": {
@@ -1488,11 +2105,17 @@
   "areas": {
    "art": "http://www.fachhochschule-edenkoben.de/campus"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-finanzwirtschaft-management-gmbh": {
   "status": "ok",
   "areas": {},
+  "signals": {
+   "bachelor": "http://www.s-hochschule.de/",
+   "master": "http://www.s-hochschule.de/",
+   "tuition": "http://www.s-hochschule.de/studium/business-management-bachelor"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-forstwirtschaft-rottenburg": {
@@ -1502,6 +2125,11 @@
    "biz": "http://www.hs-rottenburg.net/international/mobilitaet-incoming/studienangebot/",
    "agri": "http://www.hs-rottenburg.net/international/mobilitaet-incoming/studienangebot/"
   },
+  "signals": {
+   "bachelor": "http://www.hs-rottenburg.net",
+   "master": "http://www.hs-rottenburg.net",
+   "tuition": "http://www.hs-rottenburg.net"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-gesellschaftsgestaltung": {
@@ -1510,12 +2138,20 @@
    "art": "https://www.hfgg.de",
    "soc": "https://www.hfgg.de"
   },
+  "signals": {
+   "bachelor": "https://www.hfgg.de",
+   "master": "https://www.hfgg.de"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-gestaltung-offenbach": {
   "status": "ok",
   "areas": {
    "art": "http://www.hfg-offenbach.de/en#feature_and_news"
+  },
+  "signals": {
+   "bachelor": "http://www.hfg-offenbach.de/en/pages/studies",
+   "master": "http://www.hfg-offenbach.de/en/pages/studies"
   },
   "checked": "2026-12-03"
  },
@@ -1524,11 +2160,17 @@
   "areas": {
    "art": "http://www.hfg-gmuend.de/en/Latest_news.html"
   },
+  "signals": {
+   "bachelor": "http://www.hfg-gmuend.de/en/Latest_news.html",
+   "master": "http://www.hfg-gmuend.de/en/Latest_news.html",
+   "lang_en": "http://www.hfg-gmuend.de/en/Latest_news.html"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-grafik-und-buchkunst-leipzig": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-juedische-studien-heidelberg": {
@@ -1539,6 +2181,10 @@
    "edu": "http://www.hfjs.eu/",
    "soc": "http://www.hfjs.eu/"
   },
+  "signals": {
+   "bachelor": "http://www.hfjs.eu/",
+   "master": "http://www.hfjs.eu/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-katholische-kirchenmusik-und-musikpaedagogik": {
@@ -1546,6 +2192,10 @@
   "areas": {
    "art": "http://www.hfkm-regensburg.de/",
    "edu": "http://www.hfkm-regensburg.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.hfkm-regensburg.de/",
+   "master": "http://www.hfkm-regensburg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1555,6 +2205,10 @@
    "art": "http://www.kirchenmusik-hochschule.org/",
    "edu": "http://www.kirchenmusik-hochschule.org/"
   },
+  "signals": {
+   "bachelor": "http://www.kirchenmusik-hochschule.org/",
+   "master": "http://www.kirchenmusik-hochschule.org/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-kirchenmusik-der-evangelisch-lutherischen-la": {
@@ -1563,6 +2217,9 @@
    "art": "http://www.kirchenmusik-dresden.de/",
    "edu": "http://www.kirchenmusik-dresden.de/"
   },
+  "signals": {
+   "tuition": "http://www.kirchenmusik-dresden.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-kirchenmusik-der-evangelischen-kirche-von-we": {
@@ -1570,6 +2227,7 @@
   "areas": {
    "art": "http://www.hochschule-herford.de/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-kirchenmusik-der-evangelischen-landeskirche-": {
@@ -1577,11 +2235,16 @@
   "areas": {
    "art": "http://www.hfk-heidelberg.de"
   },
+  "signals": {
+   "bachelor": "https://www.hfk-heidelberg.de/studium/studiengaenge/",
+   "master": "https://www.hfk-heidelberg.de/studium/studiengaenge/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-kommunikation-und-gestaltung": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-kuenste-bremen": {
@@ -1589,6 +2252,9 @@
   "areas": {
    "art": "https://www.hfk-bremen.de/",
    "edu": "https://www.hfk-bremen.de/"
+  },
+  "signals": {
+   "master": "https://www.hfk-bremen.de/de/studium/musik"
   },
   "checked": "2026-12-03"
  },
@@ -1601,11 +2267,17 @@
    "soc": "http://www.hks-ottersberg.de//",
    "eng": "http://www.hks-ottersberg.de/studium/tanzpaedagogik-theaterpaedagogik/projekte/?pro=1"
   },
+  "signals": {
+   "bachelor": "http://www.hks-ottersberg.de//",
+   "master": "http://www.hks-ottersberg.de//",
+   "tuition": "http://www.hks-ottersberg.de/EN/study/chinese.php"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-musik-carl-maria-von-weber-dresden": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-musik-detmold": {
@@ -1617,6 +2289,11 @@
    "soc": "https://www.hfm-detmold.de/studium/bibliothek/",
    "hum": "https://www.hfm-detmold.de/studium/bibliothek/"
   },
+  "signals": {
+   "bachelor": "https://www.hfm-detmold.de",
+   "master": "https://www.hfm-detmold.de",
+   "lang_en": "https://www.hfm-detmold.de/studium/bibliothek/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-musik-franz-liszt-weimar": {
@@ -1624,6 +2301,10 @@
   "areas": {
    "art": "http://www.hfm-weimar.de/",
    "edu": "http://www.hfm-weimar.de/"
+  },
+  "signals": {
+   "tuition": "http://www.hfm-weimar.de/",
+   "master": "http://www.hfm-weimar.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1634,6 +2315,11 @@
    "med": "http://www.mh-freiburg.de",
    "edu": "http://www.mh-freiburg.de"
   },
+  "signals": {
+   "bachelor": "http://www.mh-freiburg.de",
+   "master": "http://www.mh-freiburg.de",
+   "tuition": "http://www.mh-freiburg.de"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-musik-hanns-eisler-berlin": {
@@ -1641,6 +2327,7 @@
   "areas": {
    "art": "https://www.hfm-berlin.de/en/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-musik-karlsruhe": {
@@ -1651,6 +2338,11 @@
    "cs": "http://www.hfm-karlsruhe.de",
    "edu": "http://www.hfm-karlsruhe.de/studieren/studienangebote"
   },
+  "signals": {
+   "bachelor": "http://www.hfm-karlsruhe.de/studieren/studienangebote",
+   "master": "http://www.hfm-karlsruhe.de/studieren/studienangebote",
+   "tuition": "http://www.hfm-karlsruhe.de/studieren"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-musik-nuernberg": {
@@ -1658,6 +2350,10 @@
   "areas": {
    "art": "http://www.hfm-nuernberg.de/",
    "edu": "http://www.hfm-nuernberg.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.hfm-nuernberg.de/",
+   "master": "http://www.hfm-nuernberg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1667,11 +2363,16 @@
    "art": "https://www.hfmsaar.de/",
    "edu": "https://www.hfmsaar.de/"
   },
+  "signals": {
+   "bachelor": "https://www.hfmsaar.de/",
+   "master": "https://www.hfmsaar.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-musik-theater-und-medien-hannover": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-musik-und-darstellende-kunst-frankfurt-am-ma": {
@@ -1680,6 +2381,7 @@
    "art": "http://www.hfmdk-frankfurt.info/",
    "edu": "http://www.hfmdk-frankfurt.info/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-musik-und-tanz-koeln": {
@@ -1688,6 +2390,10 @@
    "art": "http://www.hfmt-koeln.de/",
    "edu": "http://www.hfmt-koeln.de/musik/studiengaenge/",
    "med": "http://www.hfmt-koeln.de/musik/studiengaenge/"
+  },
+  "signals": {
+   "bachelor": "http://www.hfmt-koeln.de/musik/studiengaenge/",
+   "master": "http://www.hfmt-koeln.de/musik/studiengaenge/"
   },
   "checked": "2026-12-03"
  },
@@ -1698,6 +2404,9 @@
    "edu": "https://www.hmt-leipzig.de/",
    "med": "https://www.hmt-leipzig.de/"
   },
+  "signals": {
+   "tuition": "https://www.hmt-leipzig.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-musik-und-theater-hamburg": {
@@ -1706,6 +2415,9 @@
    "art": "https://www.hfmt-hamburg.de/",
    "edu": "https://www.hfmt-hamburg.de/",
    "med": "https://www.hfmt-hamburg.de/"
+  },
+  "signals": {
+   "master": "https://www.hfmt-hamburg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1717,6 +2429,10 @@
    "med": "https://hmtm.de/",
    "soc": "https://hmtm.de/"
   },
+  "signals": {
+   "bachelor": "https://hmtm.de/",
+   "master": "https://hmtm.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-musik-und-theater-rostock": {
@@ -1724,6 +2440,10 @@
   "areas": {
    "art": "https://www.hmt-rostock.de/",
    "edu": "https://www.hmt-rostock.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.hmt-rostock.de/studium/studienangebot/musik/",
+   "master": "https://www.hmt-rostock.de/studium/studienangebot/musik/"
   },
   "checked": "2026-12-03"
  },
@@ -1734,6 +2454,10 @@
    "med": "https://www.hfm-wuerzburg.de",
    "edu": "https://www.hfm-wuerzburg.de/studiengaenge"
   },
+  "signals": {
+   "master": "https://www.hfm-wuerzburg.de",
+   "bachelor": "https://www.hfm-wuerzburg.de/studiengaenge"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-nachhaltige-entwicklung-eberswalde": {
@@ -1742,16 +2466,28 @@
    "eng": "http://www.hnee.de",
    "agri": "http://www.hnee.de/studium/studium-hnee/studiengaenge"
   },
+  "signals": {
+   "master": "http://www.hnee.de",
+   "bachelor": "http://www.hnee.de/studium/studium-hnee/studiengaenge"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-oeffentliche-verwaltung-bremen": {
   "status": "ok",
   "areas": {},
+  "signals": {
+   "bachelor": "http://www.hfoev.bremen.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-oeffentliche-verwaltung-kehl": {
   "status": "ok",
   "areas": {},
+  "signals": {
+   "bachelor": "https://www.hs-kehl.de/",
+   "master": "https://www.hs-kehl.de/",
+   "lang_en": "https://www.hs-kehl.de/pmic/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-oeffentliche-verwaltung-rheinland-pfalz": {
@@ -1760,16 +2496,26 @@
    "biz": "http://www.hoev-rlp.de/",
    "cs": "http://www.hoev-rlp.de/"
   },
+  "signals": {
+   "bachelor": "http://www.hoev-rlp.de/",
+   "master": "http://www.hoev-rlp.de/",
+   "tuition": "http://www.hoev-rlp.de/studium/duales-bachelor-studium"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-oeffentliche-verwaltung-und-finanzen-ludwigs": {
   "status": "ok",
   "areas": {},
+  "signals": {
+   "bachelor": "http://www.hs-ludwigsburg.de/",
+   "master": "http://www.hs-ludwigsburg.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-oeffentliche-verwaltung-und-rechtspflege-fh-": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-philosophie-muenchen": {
@@ -1778,11 +2524,16 @@
    "hum": "http://www.hfph.de/",
    "med": "http://www.hfph.de/"
   },
+  "signals": {
+   "bachelor": "http://www.hfph.de/",
+   "master": "http://www.hfph.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-polizei-baden-wuerttemberg": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-polizei-und-oeffentliche-verwaltung-nordrhei": {
@@ -1791,6 +2542,10 @@
    "med": "https://www.hspv.nrw.de/",
    "cs": "https://www.hspv.nrw.de/studium/bachelorstudiengaenge/duales-studium"
   },
+  "signals": {
+   "bachelor": "https://www.hspv.nrw.de/",
+   "master": "https://www.hspv.nrw.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-rechtspflege-schwetzingen": {
@@ -1798,6 +2553,7 @@
   "areas": {
    "med": "http://www.fh-schwetzingen.de/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-schauspielkunst-ernst-busch": {
@@ -1805,6 +2561,7 @@
   "areas": {
    "art": "https://www.hfs-berlin.de/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-soziale-arbeit-und-paedagogik": {
@@ -1812,7 +2569,12 @@
   "areas": {
    "soc": "http://www.hsap.de/",
    "edu": "http://www.hsap.de/",
-   "nat": "http://www.hsap.de/"
+   "nat": "http://www.hsap.de/",
+   "art": "http://www.hsap.de/weiterbildung/sprachkompetenz-foerdern-gemeinsam-fuer-starke-grundschulkinder/"
+  },
+  "signals": {
+   "bachelor": "http://www.hsap.de/",
+   "master": "http://www.hsap.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1826,6 +2588,12 @@
    "biz": "https://www.hft-stuttgart.de/",
    "soc": "https://www.hft-stuttgart.de/"
   },
+  "signals": {
+   "bachelor": "https://www.hft-stuttgart.de/",
+   "master": "https://www.hft-stuttgart.de/",
+   "lang_en": "https://www.hft-stuttgart.de/",
+   "tuition": "https://www.hft-stuttgart.de/studium/vor-dem-studium/studieninteressierte-aus-dem-ausland"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-technik-und-wirtschaft-berlin": {
@@ -1834,13 +2602,20 @@
    "biz": "https://www.htw-berlin.de/studium/studiengaenge",
    "eng": "https://www.htw-berlin.de/studium/studiengaenge",
    "nat": "https://www.htw-berlin.de/studium/studiengaenge",
-   "cs": "https://www.htw-berlin.de/studium/studiengaenge"
+   "cs": "https://www.htw-berlin.de/studium/studiengaenge",
+   "art": "https://www.htw-berlin.de/hochschule/hochschulprofil/transfer-kooperation"
+  },
+  "signals": {
+   "master": "https://www.htw-berlin.de/",
+   "bachelor": "https://www.htw-berlin.de/",
+   "lang_en": "https://www.htw-berlin.de/international"
   },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-technik-und-wirtschaft-des-saarlandes": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-technik-und-wirtschaft-dresden": {
@@ -1853,6 +2628,10 @@
    "art": "http://www.htw-dresden.de/",
    "agri": "http://www.htw-dresden.de/studium/vor-dem-studium/zukunft-studieren"
   },
+  "signals": {
+   "bachelor": "http://www.htw-dresden.de/studium/vor-dem-studium/studienangebot",
+   "master": "http://www.htw-dresden.de/studium/vor-dem-studium/studienangebot"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-technik-wirtschaft-und-kultur-leipzig": {
@@ -1862,6 +2641,11 @@
    "eng": "https://www.htwk-leipzig.de/en/htwk-leipzig/faculties",
    "cs": "https://www.htwk-leipzig.de/en/htwk-leipzig/faculties",
    "biz": "https://www.htwk-leipzig.de/en/htwk-leipzig/faculties"
+  },
+  "signals": {
+   "lang_en": "https://www.htwk-leipzig.de/en/htwk-leipzig/",
+   "bachelor": "https://www.htwk-leipzig.de/en/schnelleinstieg",
+   "master": "https://www.htwk-leipzig.de/en/schnelleinstieg"
   },
   "checked": "2026-12-03"
  },
@@ -1877,6 +2661,10 @@
    "soc": "https://www.hs-offenburg.de/",
    "nat": "https://www.hs-offenburg.de/"
   },
+  "signals": {
+   "bachelor": "https://www.hs-offenburg.de/",
+   "master": "https://www.hs-offenburg.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-wirtschaft-und-gesellschaft-ludwigshafen": {
@@ -1887,6 +2675,10 @@
    "soc": "https://www.hwg-lu.de/",
    "med": "https://www.hwg-lu.de/studium/uebersicht-studiengaenge",
    "edu": "https://www.hwg-lu.de/studium/uebersicht-studiengaenge"
+  },
+  "signals": {
+   "bachelor": "https://www.hwg-lu.de/",
+   "master": "https://www.hwg-lu.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1900,6 +2692,10 @@
    "hum": "https://www.hwr-berlin.de/",
    "eng": "https://www.hwr-berlin.de/studium/studiengaenge"
   },
+  "signals": {
+   "bachelor": "https://www.hwr-berlin.de/",
+   "master": "https://www.hwr-berlin.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-fuer-wirtschaft-und-umwelt-nuertingen-geislingen": {
@@ -1911,6 +2707,12 @@
    "biz": "https://www.hfwu.de/studium/studienangebot/",
    "art": "https://www.hfwu.de/studium/studienangebot/",
    "soc": "https://www.hfwu.de/studium/studienangebot/"
+  },
+  "signals": {
+   "bachelor": "https://www.hfwu.de/",
+   "master": "https://www.hfwu.de/",
+   "tuition": "https://www.hfwu.de/",
+   "lang_en": "https://www.hfwu.de/studium/studienangebot/"
   },
   "checked": "2026-12-03"
  },
@@ -1925,6 +2727,10 @@
    "eng": "https://www.hs-fulda.de/studienangebot/studiengaenge/abschluss/master",
    "hum": "http://www.hs-fulda.de/hochschule/fachbereiche"
   },
+  "signals": {
+   "bachelor": "http://www.hs-fulda.de/",
+   "master": "http://www.hs-fulda.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-furtwangen": {
@@ -1938,6 +2744,12 @@
    "soc": "https://www.hs-furtwangen.de/en/study/programmes",
    "nat": "https://www.hs-furtwangen.de/en/study/programmes"
   },
+  "signals": {
+   "master": "https://www.hs-furtwangen.de/en/",
+   "bachelor": "https://www.hs-furtwangen.de/en/study/programmes",
+   "lang_en": "https://www.hs-furtwangen.de/en/study/international",
+   "tuition": "https://www.hs-furtwangen.de/en/study/planning"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-geisenheim": {
@@ -1950,6 +2762,10 @@
    "med": "http://www.hs-geisenheim.de/",
    "biz": "http://www.hs-geisenheim.de/"
   },
+  "signals": {
+   "bachelor": "http://www.hs-geisenheim.de/",
+   "master": "http://www.hs-geisenheim.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-hamm-lippstadt": {
@@ -1959,6 +2775,11 @@
    "biz": "http://www.hshl.de/en/",
    "soc": "http://www.hshl.de/en/",
    "cs": "http://www.hshl.de/en/studying/"
+  },
+  "signals": {
+   "master": "http://www.hshl.de/en/",
+   "bachelor": "http://www.hshl.de/en/",
+   "tuition": "http://www.hshl.de/en/studying/faq/"
   },
   "checked": "2026-12-03"
  },
@@ -1973,6 +2794,12 @@
    "nat": "https://hs-hannover.de/studium/studienangebot/studiengaenge-a-z",
    "biz": "https://hs-hannover.de/studium/studienangebot/studiengaenge-a-z"
   },
+  "signals": {
+   "master": "https://hs-hannover.de/",
+   "bachelor": "https://hs-hannover.de/",
+   "tuition": "https://hs-hannover.de/",
+   "lang_en": "https://hs-hannover.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-harz-hochschule-fuer-angewandte-wissenschaften-fh": {
@@ -1983,6 +2810,11 @@
    "biz": "https://www.hs-harz.de/en/",
    "soc": "https://www.hs-harz.de/en/"
   },
+  "signals": {
+   "bachelor": "https://www.hs-harz.de/en/",
+   "master": "https://www.hs-harz.de/en/",
+   "lang_en": "https://www.hs-harz.de/en/study/student-services/admission-and-registrars-office"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-heilbronn-technik-wirtschaft-informatik": {
@@ -1991,6 +2823,10 @@
    "eng": "http://www.hs-heilbronn.de/",
    "cs": "http://www.hs-heilbronn.de/",
    "biz": "http://www.hs-heilbronn.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.hs-heilbronn.de/",
+   "master": "http://www.hs-heilbronn.de/de/schnuppervorlesung-fuehrung-und-kommunikation-berufsbegleitender-bachelor-betriebswirtschaft-8ac364c8c054a379"
   },
   "checked": "2026-12-03"
  },
@@ -2002,6 +2838,10 @@
    "cs": "https://www.hs-kl.de/en/",
    "nat": "https://www.hs-kl.de/en/"
   },
+  "signals": {
+   "lang_en": "https://www.hs-kl.de/en/",
+   "master": "https://www.hs-kl.de/en/university/departments/dezernat-fuer-studien-und-pruefungsangelegenheiten"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-karlsruhe-technik-und-wirtschaft": {
@@ -2011,6 +2851,11 @@
    "cs": "https://www.h-ka.de/en/",
    "nat": "https://www.h-ka.de/en/",
    "biz": "https://www.h-ka.de/en/about-hka/faculties/management-science-and-engineering/overview"
+  },
+  "signals": {
+   "lang_en": "https://www.h-ka.de/en/",
+   "bachelor": "https://www.h-ka.de/en/",
+   "master": "https://www.h-ka.de/en/"
   },
   "checked": "2026-12-03"
  },
@@ -2025,16 +2870,34 @@
    "soc": "http://www.hs-koblenz.de/",
    "biz": "http://www.hs-koblenz.de/"
   },
+  "signals": {
+   "lang_en": "http://www.hs-koblenz.de/",
+   "master": "http://www.hs-koblenz.de/",
+   "bachelor": "http://www.hs-koblenz.de/",
+   "tuition": "http://www.hs-koblenz.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-konstanz-technik-wirtschaft-und-gestaltung": {
-  "status": "unreachable",
-  "areas": {},
+  "status": "ok",
+  "areas": {
+   "art": "http://www.htwg-konstanz.de/",
+   "eng": "http://www.htwg-konstanz.de/",
+   "cs": "http://www.htwg-konstanz.de/",
+   "biz": "http://www.htwg-konstanz.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.htwg-konstanz.de/",
+   "master": "http://www.htwg-konstanz.de/",
+   "lang_en": "http://www.htwg-konstanz.de/informationen-fuer/internationale-studierende",
+   "tuition": "http://www.htwg-konstanz.de/informationen-fuer/internationale-studierende"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-macromedia": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-magdeburg-stendal": {
@@ -2046,6 +2909,10 @@
    "biz": "http://www.hs-magdeburg.de/",
    "med": "http://www.hs-magdeburg.de/"
   },
+  "signals": {
+   "bachelor": "http://www.hs-magdeburg.de/",
+   "master": "http://www.hs-magdeburg.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-mainz": {
@@ -2056,6 +2923,10 @@
    "eng": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/",
    "biz": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/",
    "hum": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/"
+  },
+  "signals": {
+   "bachelor": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/",
+   "master": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/"
   },
   "checked": "2026-12-03"
  },
@@ -2071,6 +2942,11 @@
    "edu": "https://www.hs-merseburg.de/studium/studiengaenge/",
    "art": "https://www.hs-merseburg.de/hochschule/fachbereiche/ingenieur-und-naturwissenschaften/"
   },
+  "signals": {
+   "bachelor": "https://www.hs-merseburg.de/",
+   "master": "https://www.hs-merseburg.de/",
+   "lang_en": "https://www.hs-merseburg.de/international/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-mittweida-university-of-applied-sciences": {
@@ -2083,6 +2959,10 @@
    "biz": "http://www.hs-mittweida.de/studieren/studienangebote/",
    "med": "http://www.hs-mittweida.de/ueber-uns/fakultaet-angewandte-computer-und-biowissenschaften/",
    "edu": "http://www.hs-mittweida.de/ueber-uns/fakultaet-ingenieurwissenschaften/"
+  },
+  "signals": {
+   "bachelor": "http://www.hs-mittweida.de/",
+   "master": "http://www.hs-mittweida.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2098,6 +2978,11 @@
    "art": "https://www.hs-nb.de/studium-weiterbildung/im-studium/studiengaenge/",
    "eng": "https://www.hs-nb.de/studium-weiterbildung/im-studium/studiengaenge/"
   },
+  "signals": {
+   "master": "https://www.hs-nb.de/",
+   "bachelor": "https://www.hs-nb.de/studium-weiterbildung/vor-dem-studium/studienangebot/",
+   "tuition": "https://www.hs-nb.de/studium-weiterbildung/vor-dem-studium/finanzierung-und-stipendien/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-niederrhein": {
@@ -2112,6 +2997,10 @@
    "soc": "https://www.hs-niederrhein.de/studienangebot/",
    "med": "https://www.hs-niederrhein.de/studienangebot/"
   },
+  "signals": {
+   "master": "https://www.hs-niederrhein.de/",
+   "bachelor": "https://www.hs-niederrhein.de/studienangebot/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-nordhausen": {
@@ -2121,6 +3010,9 @@
    "soc": "https://www.hs-nordhausen.de/",
    "cs": "https://www.hs-nordhausen.de/studienangebote/sprachenzentrum/sprachzertifikat-unicert/",
    "edu": "https://www.hs-nordhausen.de/studienangebote/sprachenzentrum/sprachzertifikat-unicert/"
+  },
+  "signals": {
+   "bachelor": "https://www.hs-nordhausen.de/unsere-hsn/fachbereich-ingenieurwissenschaften/"
   },
   "checked": "2026-12-03"
  },
@@ -2138,11 +3030,17 @@
    "nat": "https://www.hs-osnabrueck.de/studium/studienangebot/was-soll-ich-studieren/",
    "hum": "https://www.hs-osnabrueck.de/studium/studienangebot/bachelor/"
   },
+  "signals": {
+   "bachelor": "https://www.hs-osnabrueck.de/",
+   "master": "https://www.hs-osnabrueck.de/",
+   "lang_en": "https://www.hs-osnabrueck.de/studium/studienangebot/studiengaenge-a-z/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-pforzheim-gestaltung-technik-wirtschaft-und-recht": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-ravensburg-weingarten": {
@@ -2156,6 +3054,11 @@
    "edu": "https://www.rwu.de/studium/studiengaenge",
    "nat": "https://www.rwu.de/studium/studiengaenge"
   },
+  "signals": {
+   "master": "https://www.rwu.de/",
+   "lang_en": "https://www.rwu.de/international/internationale-austauschstudierende/studienangebot",
+   "tuition": "https://www.rwu.de/finde-dein-studium/studienorientierung"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-reutlingen": {
@@ -2164,6 +3067,10 @@
    "nat": "https://www.reutlingen-university.de/en/",
    "eng": "https://www.reutlingen-university.de/en/",
    "art": "https://www.reutlingen-university.de/en/studies/study-orientation"
+  },
+  "signals": {
+   "bachelor": "https://www.reutlingen-university.de/en/",
+   "master": "https://www.reutlingen-university.de/en/"
   },
   "checked": "2026-12-03"
  },
@@ -2180,6 +3087,11 @@
    "soc": "http://www.hochschule-rhein-waal.de/studieren/studiengaenge-und-modelle/studiengaenge",
    "edu": "http://www.hochschule-rhein-waal.de/studieren/studiengaenge-und-modelle/studiengaenge"
   },
+  "signals": {
+   "bachelor": "http://www.hochschule-rhein-waal.de/",
+   "master": "http://www.hochschule-rhein-waal.de/",
+   "lang_en": "http://www.hochschule-rhein-waal.de/studieren/studiengaenge-und-modelle/studiengaenge"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-rheinmain": {
@@ -2193,6 +3105,10 @@
    "soc": "https://www.hs-rm.de/",
    "med": "https://www.hs-rm.de/"
   },
+  "signals": {
+   "bachelor": "https://www.hs-rm.de/",
+   "master": "https://www.hs-rm.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-ruhr-west": {
@@ -2202,6 +3118,10 @@
    "eng": "http://en.hochschule-ruhr-west.de/",
    "biz": "http://en.hochschule-ruhr-west.de/",
    "nat": "http://en.hochschule-ruhr-west.de/"
+  },
+  "signals": {
+   "bachelor": "http://en.hochschule-ruhr-west.de/",
+   "master": "http://en.hochschule-ruhr-west.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2214,6 +3134,11 @@
    "cs": "https://www.hs-schmalkalden.de/en.html",
    "nat": "https://www.hs-schmalkalden.de/en.html"
   },
+  "signals": {
+   "bachelor": "https://www.hs-schmalkalden.de/en.html",
+   "master": "https://www.hs-schmalkalden.de/en.html",
+   "lang_en": "https://www.hs-schmalkalden.de/en/application/international-applicants"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-stralsund": {
@@ -2225,6 +3150,10 @@
    "biz": "https://www.hochschule-stralsund.de/studium-und-lehre/studienangebot/",
    "soc": "https://www.hochschule-stralsund.de/studium-und-lehre/studienangebot/",
    "med": "https://www.hochschule-stralsund.de/studium-und-lehre/studienangebot/"
+  },
+  "signals": {
+   "bachelor": "https://www.hochschule-stralsund.de/",
+   "master": "https://www.hochschule-stralsund.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2239,6 +3168,11 @@
    "med": "https://www.hochschule-trier.de/studium/studienangebot-weiterbildung/bachelor-studiengaenge",
    "soc": "https://www.hochschule-trier.de/studium/studienangebot-weiterbildung/bachelor-studiengaenge"
   },
+  "signals": {
+   "bachelor": "https://www.hochschule-trier.de/",
+   "master": "https://www.hochschule-trier.de/",
+   "lang_en": "https://www.hochschule-trier.de/"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-weserbergland": {
@@ -2250,6 +3184,10 @@
    "soc": "https://www.hsw-hameln.de/",
    "med": "https://www.hsw-hameln.de/",
    "agri": "https://www.hsw-hameln.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.hsw-hameln.de/",
+   "master": "https://www.hsw-hameln.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2263,6 +3201,10 @@
    "med": "http://www.hs-wismar.de/studium/beratung-und-information/alle-studiengaenge/",
    "soc": "http://www.hs-wismar.de/studium/beratung-und-information/alle-studiengaenge/"
   },
+  "signals": {
+   "master": "http://www.hs-wismar.de",
+   "bachelor": "http://www.hs-wismar.de"
+  },
   "checked": "2026-12-03"
  },
  "hochschule-worms-university-of-applied-sciences": {
@@ -2270,6 +3212,10 @@
   "areas": {
    "cs": "https://www.hs-worms.de/",
    "biz": "https://www.hs-worms.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.hs-worms.de/",
+   "master": "https://www.hs-worms.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2282,6 +3228,10 @@
    "soc": "https://www.hszg.de/en",
    "biz": "https://www.hszg.de/en"
   },
+  "signals": {
+   "bachelor": "https://www.hszg.de/en",
+   "master": "https://www.hszg.de/en"
+  },
   "checked": "2026-12-03"
  },
  "hsba-hamburg-school-of-business-administration": {
@@ -2289,6 +3239,11 @@
   "areas": {
    "biz": "https://www.hsba.de/en/",
    "cs": "https://www.hsba.de/en/"
+  },
+  "signals": {
+   "bachelor": "https://www.hsba.de/en/",
+   "master": "https://www.hsba.de/en/",
+   "tuition": "https://www.hsba.de/en/studies/master/financing"
   },
   "checked": "2026-12-03"
  },
@@ -2300,11 +3255,16 @@
    "soc": "https://www.hs-doepfer.de/",
    "art": "https://www.hs-doepfer.de/studium/bsc-angew-therapiewissenschaften"
   },
+  "signals": {
+   "bachelor": "https://www.hs-doepfer.de/",
+   "master": "https://www.hs-doepfer.de/"
+  },
   "checked": "2026-12-03"
  },
  "humboldt-universitaet-zu-berlin": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "international-psychoanalytic-university-berlin": {
@@ -2313,13 +3273,21 @@
    "art": "https://www.ipu-berlin.de/",
    "soc": "https://www.ipu-berlin.de/",
    "med": "https://www.ipu-berlin.de/",
-   "hum": "https://www.ipu-berlin.de/"
+   "hum": "https://www.ipu-berlin.de/",
+   "cs": "https://www.ipu-berlin.de/finanzierung-und-foerderung/deutschlandstipendium"
+  },
+  "signals": {
+   "master": "https://www.ipu-berlin.de/",
+   "bachelor": "https://www.ipu-berlin.de/",
+   "lang_en": "https://www.ipu-berlin.de/",
+   "tuition": "https://www.ipu-berlin.de/studium/downloads"
   },
   "checked": "2026-12-03"
  },
  "international-school-of-management": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "internationale-hochschule-liebenzell-ihl": {
@@ -2329,6 +3297,11 @@
    "soc": "http://www.ihl.eu/",
    "edu": "http://www.ihl.eu/"
   },
+  "signals": {
+   "bachelor": "http://www.ihl.eu/",
+   "master": "http://www.ihl.eu/",
+   "tuition": "https://www.ihl.eu/studium/kosten-und-gebuehren/"
+  },
   "checked": "2026-12-03"
  },
  "ist-hochschule-fuer-management": {
@@ -2337,6 +3310,11 @@
    "soc": "https://www.ist-hochschule.de/",
    "biz": "https://www.ist-hochschule.de/",
    "med": "https://www.ist-hochschule.de/"
+  },
+  "signals": {
+   "master": "https://www.ist-hochschule.de/",
+   "bachelor": "https://www.ist-hochschule.de/",
+   "tuition": "https://www.ist-hochschule.de/international-sportbusiness-hochschulzertifikat"
   },
   "checked": "2026-12-03"
  },
@@ -2352,6 +3330,11 @@
    "eng": "https://www.iu.de/",
    "art": "https://www.iu.de/"
   },
+  "signals": {
+   "bachelor": "https://www.iu.de/",
+   "master": "https://www.iu.de/",
+   "tuition": "https://www.iu.de/"
+  },
   "checked": "2026-12-03"
  },
  "jade-hochschule": {
@@ -2361,6 +3344,11 @@
    "art": "http://www.jade-hs.de/ueber-uns/organisation/fachbereiche/",
    "med": "http://www.jade-hs.de/studieren-weiterbilden/studieren/"
   },
+  "signals": {
+   "bachelor": "http://www.jade-hs.de/studieren-weiterbilden/studieren/",
+   "master": "http://www.jade-hs.de/studieren-weiterbilden/studieren/",
+   "tuition": "http://www.jade-hs.de/studieren-weiterbilden/studieren/unterstuetzung-finanzierung/"
+  },
   "checked": "2026-12-03"
  },
  "johann-wolfgang-goethe-universitaet-frankfurt-am-main": {
@@ -2368,11 +3356,16 @@
   "areas": {
    "biz": "http://www.uni-frankfurt.de"
   },
+  "signals": {
+   "bachelor": "https://www.uni-frankfurt.de/en/studium/bewerbung-einschreibung?mtm_campaign=bewerbung-sose2027-en&mtm_source=web-hinweis&mtm_medium=link&mtm_content=mit-nc",
+   "master": "https://www.uni-frankfurt.de/en/studium/bewerbung-einschreibung?mtm_campaign=bewerbung-sose2027-en&mtm_source=web-hinweis&mtm_medium=link&mtm_content=mit-nc"
+  },
   "checked": "2026-12-03"
  },
  "johannes-gutenberg-universitaet-mainz": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "julius-maximilians-universitaet-wuerzburg": {
@@ -2383,11 +3376,28 @@
    "med": "http://www.uni-wuerzburg.de/en/",
    "biz": "http://www.uni-wuerzburg.de/en/"
   },
+  "signals": {
+   "lang_en": "http://www.uni-wuerzburg.de/en/studying-at-jmu/prospective-students/"
+  },
   "checked": "2026-12-03"
  },
  "justus-liebig-universitaet-giessen": {
-  "status": "unreachable",
-  "areas": {},
+  "status": "ok",
+  "areas": {
+   "nat": "https://www.uni-giessen.de/",
+   "med": "https://www.uni-giessen.de/",
+   "biz": "https://www.uni-giessen.de/de/fbz",
+   "hum": "https://www.uni-giessen.de/de/fbz",
+   "soc": "https://www.uni-giessen.de/de/fbz",
+   "cs": "https://www.uni-giessen.de/de/fbz",
+   "agri": "https://www.uni-giessen.de/de/fbz",
+   "edu": "https://www.uni-giessen.de/de/studium/studienangebot/weiterbildung"
+  },
+  "signals": {
+   "master": "https://www.uni-giessen.de/de/studium/studienangebot/weiterbildung",
+   "bachelor": "https://www.uni-giessen.de/de/studium/studienangebot/weiterbildung",
+   "lang_en": "https://www.uni-giessen.de/de/internationales"
+  },
   "checked": "2026-12-03"
  },
  "karlshochschule-international-university": {
@@ -2396,6 +3406,10 @@
    "soc": "http://www.karlshochschule.de/",
    "cs": "http://www.karlshochschule.de/",
    "biz": "http://www.karlshochschule.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.karlshochschule.de/",
+   "lang_en": "http://www.karlshochschule.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2409,6 +3423,11 @@
    "soc": "https://www.kit.edu/studieren/fakultaeten.php",
    "biz": "https://www.kit.edu/studieren/fakultaeten.php"
   },
+  "signals": {
+   "master": "https://www.kit.edu/",
+   "lang_en": "https://www.kit.edu/",
+   "bachelor": "https://www.kit.edu/"
+  },
   "checked": "2026-12-03"
  },
  "katholische-hochschule-freiburg": {
@@ -2419,6 +3438,10 @@
    "edu": "http://www.kh-freiburg.de/",
    "soc": "http://www.kh-freiburg.de/"
   },
+  "signals": {
+   "bachelor": "http://www.kh-freiburg.de/",
+   "master": "http://www.kh-freiburg.de/"
+  },
   "checked": "2026-12-03"
  },
  "katholische-hochschule-fuer-sozialwesen-berlin": {
@@ -2428,11 +3451,22 @@
    "edu": "https://www.khsb-berlin.de/hochschule/hochschulportrait/hochschulprofil/katholisches-profil.html",
    "theo": "https://www.khsb-berlin.de/hochschule/hochschulportrait/hochschulprofil/katholisches-profil.html"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "katholische-hochschule-mainz-catholic-university-of-applied-": {
-  "status": "unreachable",
-  "areas": {},
+  "status": "ok",
+  "areas": {
+   "soc": "https://www.kh-mz.de/",
+   "med": "https://www.kh-mz.de/",
+   "theo": "https://www.kh-mz.de/",
+   "edu": "https://www.kh-mz.de/",
+   "hum": "https://www.kh-mz.de/international/internationale-kooperationen/fachbereich-soziale-arbeit-und-sozialwissenschaften"
+  },
+  "signals": {
+   "bachelor": "https://www.kh-mz.de/",
+   "master": "https://www.kh-mz.de/"
+  },
   "checked": "2026-12-03"
  },
  "katholische-hochschule-nordrhein-westfalen": {
@@ -2443,6 +3477,11 @@
    "edu": "http://www.katho-nrw.de/",
    "soc": "http://www.katho-nrw.de/"
   },
+  "signals": {
+   "bachelor": "http://www.katho-nrw.de/",
+   "master": "http://www.katho-nrw.de/",
+   "tuition": "http://www.katho-nrw.de/"
+  },
   "checked": "2026-12-03"
  },
  "katholische-stiftungshochschule-muenchen": {
@@ -2452,6 +3491,10 @@
    "edu": "https://www.ksh-muenchen.de/",
    "med": "https://www.ksh-muenchen.de/",
    "art": "https://www.ksh-muenchen.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.ksh-muenchen.de/",
+   "master": "https://www.ksh-muenchen.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2464,6 +3507,11 @@
    "theo": "https://www.ku.de/en/study-at-the-ku/experience-the-ku/ku-scouts",
    "cs": "https://www.ku.de/en/study-at-the-ku/experience-the-ku/ku-scouts"
   },
+  "signals": {
+   "master": "https://www.ku.de/en/",
+   "bachelor": "https://www.ku.de/en/study-at-the-ku/experience-the-ku/ku-scouts",
+   "lang_en": "https://www.ku.de/en/study-at-the-ku/experience-the-ku/information-for-international-students"
+  },
   "checked": "2026-12-03"
  },
  "kirchliche-hochschule-wuppertal-bethel-hochschule-fuer-kirch": {
@@ -2471,6 +3519,10 @@
   "areas": {
    "theo": "http://www.kiho-wuppertal-bethel.de",
    "hum": "http://www.kiho-wuppertal-bethel.de"
+  },
+  "signals": {
+   "master": "http://www.kiho-wuppertal-bethel.de",
+   "lang_en": "http://www.kiho-wuppertal-bethel.de"
   },
   "checked": "2026-12-03"
  },
@@ -2480,6 +3532,9 @@
    "theo": "https://www.khkt.de/",
    "hum": "https://www.khkt.de/studium/lehrstuehle-mit-aktuellen-kursen",
    "soc": "https://www.khkt.de/studium/lehrstuehle-mit-aktuellen-kursen"
+  },
+  "signals": {
+   "bachelor": "https://www.khkt.de/studium/studienangebot"
   },
   "checked": "2026-12-03"
  },
@@ -2491,11 +3546,16 @@
  "kommunale-hochschule-fuer-verwaltung-in-niedersachsen": {
   "status": "ok",
   "areas": {},
+  "signals": {
+   "bachelor": "https://www.nsi-hsvn.de/",
+   "master": "https://www.nsi-hsvn.de/"
+  },
   "checked": "2026-12-03"
  },
  "kuehne-logistics-university": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "kunstakademie-duesseldorf": {
@@ -2503,6 +3563,7 @@
   "areas": {
    "edu": "http://www.kunstakademie-duesseldorf.de/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "kunstakademie-muenster-hochschule-fuer-bildende-kuenste": {
@@ -2511,6 +3572,7 @@
    "art": "http://www.kunstakademie-muenster.de/",
    "edu": "http://www.kunstakademie-muenster.de/infos-fuer-studierende/international-office"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "kunsthochschule-berlin-weissensee": {
@@ -2520,6 +3582,10 @@
    "art": "https://www.kh-berlin.de/",
    "cs": "https://www.kh-berlin.de/hochschule/profil/fachgebiete/ba/ma-produkt-design"
   },
+  "signals": {
+   "master": "https://www.kh-berlin.de/",
+   "bachelor": "https://www.kh-berlin.de/"
+  },
   "checked": "2026-12-03"
  },
  "kunsthochschule-fuer-medien-koeln": {
@@ -2527,11 +3593,13 @@
   "areas": {
    "art": "https://en.khm.de/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "leibniz-fachhochschule": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "leuphana-universitaet-lueneburg": {
@@ -2546,11 +3614,16 @@
    "eng": "https://www.leuphana.de/studium.html",
    "cs": "https://www.leuphana.de/studium.html"
   },
+  "signals": {
+   "bachelor": "https://www.leuphana.de/",
+   "master": "https://www.leuphana.de/"
+  },
   "checked": "2026-12-03"
  },
  "ludwig-maximilians-universitaet-muenchen": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "lutherische-theologische-hochschule-oberursel": {
@@ -2559,6 +3632,7 @@
    "theo": "http://www.lthh-oberursel.de/",
    "med": "http://www.lthh-oberursel.de/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "martin-luther-universitaet-halle-wittenberg": {
@@ -2570,11 +3644,13 @@
    "theo": "https://www.uni-halle.de/fakultaeten/",
    "biz": "https://www.uni-halle.de/fakultaeten/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "media-akademie-hochschule-stuttgart": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "media-university-of-applied-sciences": {
@@ -2584,6 +3660,10 @@
    "soc": "https://www.hmkw.de/en/",
    "hum": "https://www.hmkw.de/en/",
    "cs": "https://www.hmkw.de/en/"
+  },
+  "signals": {
+   "bachelor": "https://www.hmkw.de/en/",
+   "master": "https://www.hmkw.de/en/"
   },
   "checked": "2026-12-03"
  },
@@ -2596,6 +3676,11 @@
    "cs": "http://www.mediadesign.de",
    "soc": "http://www.mediadesign.de"
   },
+  "signals": {
+   "bachelor": "http://www.mediadesign.de",
+   "master": "http://www.mediadesign.de",
+   "tuition": "http://www.mediadesign.de"
+  },
   "checked": "2026-12-03"
  },
  "medizinische-hochschule-brandenburg-theodor-fontane": {
@@ -2603,7 +3688,12 @@
   "areas": {
    "med": "http://www.mhb-fontane.de/",
    "soc": "http://www.mhb-fontane.de/",
-   "nat": "http://www.mhb-fontane.de/"
+   "nat": "http://www.mhb-fontane.de/",
+   "art": "http://www.mhb-fontane.de/de/finanzierung"
+  },
+  "signals": {
+   "bachelor": "http://www.mhb-fontane.de/",
+   "master": "http://www.mhb-fontane.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2614,12 +3704,17 @@
    "nat": "http://www.mh-hannover.de/",
    "cs": "http://www.mh-hannover.de/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "merz-akademie": {
   "status": "ok",
   "areas": {
    "art": "http://www.merz-akademie.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.merz-akademie.de/",
+   "master": "http://www.merz-akademie.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2632,6 +3727,10 @@
    "biz": "http://www.medicalschool-berlin.de/",
    "nat": "http://www.medicalschool-berlin.de/"
   },
+  "signals": {
+   "bachelor": "http://www.medicalschool-berlin.de/",
+   "master": "http://www.medicalschool-berlin.de/"
+  },
   "checked": "2026-12-03"
  },
  "msh-medical-school-hamburg": {
@@ -2641,6 +3740,10 @@
    "art": "http://www.medicalschool-hamburg.de/",
    "soc": "http://www.medicalschool-hamburg.de/",
    "edu": "http://www.medicalschool-hamburg.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.medicalschool-hamburg.de/",
+   "master": "http://www.medicalschool-hamburg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2655,12 +3758,21 @@
    "cs": "https://www.munich-business-school.de/master/pre-master",
    "hum": "https://www.munich-business-school.de/master/pre-master"
   },
+  "signals": {
+   "bachelor": "https://www.munich-business-school.de/",
+   "master": "https://www.munich-business-school.de/",
+   "tuition": "https://www.munich-business-school.de/mbs/international/studieren-im-ausland",
+   "lang_en": "https://www.munich-business-school.de/en/mbs/international/study-abroad-portal"
+  },
   "checked": "2026-12-03"
  },
  "musikhochschule-luebeck": {
   "status": "ok",
   "areas": {
    "art": "http://www.mh-luebeck.de/"
+  },
+  "signals": {
+   "master": "http://www.mh-luebeck.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2670,6 +3782,10 @@
    "art": "http://www.muthesius-kunsthochschule.de",
    "edu": "http://www.muthesius-kunsthochschule.de"
   },
+  "signals": {
+   "bachelor": "http://www.muthesius-kunsthochschule.de",
+   "master": "http://www.muthesius-kunsthochschule.de"
+  },
   "checked": "2026-12-03"
  },
  "nbs-northern-business-school-university-of-applied-sciences": {
@@ -2678,6 +3794,12 @@
    "biz": "http://www.nbs.de/",
    "soc": "http://www.nbs.de/",
    "edu": "http://www.nbs.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.nbs.de/",
+   "master": "http://www.nbs.de/",
+   "tuition": "http://www.nbs.de/",
+   "lang_en": "http://www.nbs.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2690,6 +3812,12 @@
    "soc": "https://www.nordakademie.de/",
    "nat": "https://www.nordakademie.de/"
   },
+  "signals": {
+   "bachelor": "https://www.nordakademie.de/",
+   "master": "https://www.nordakademie.de/",
+   "tuition": "https://www.nordakademie.de/",
+   "lang_en": "https://www.nordakademie.de/studium/internationales/"
+  },
   "checked": "2026-12-03"
  },
  "norddeutsche-akademie-fuer-finanzen-und-steuerrecht": {
@@ -2699,11 +3827,13 @@
    "art": "https://www.hamburg.de/fb/norddeutsche-akademie-fuer-finanzen-und-steuerrecht-hamburg/",
    "soc": "https://www.hamburg.de/leben-in-hamburg/ausbildung-studium/science-made-in-hamburg"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "norddeutsche-hochschule-fuer-rechtspflege": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "ostbayerische-technische-hochschule-amberg-weiden": {
@@ -2716,6 +3846,11 @@
    "biz": "http://www.oth-aw.de/studium/studienangebote/studiengaenge/",
    "med": "http://www.oth-aw.de/studium/studienangebote/studiengaenge/",
    "nat": "http://www.oth-aw.de/studium/studienangebote/studiengaenge/"
+  },
+  "signals": {
+   "master": "http://www.oth-aw.de/",
+   "bachelor": "http://www.oth-aw.de/",
+   "lang_en": "http://www.oth-aw.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2730,19 +3865,28 @@
    "eng": "http://www.oth-regensburg.de/die-oth/organisation/fakultaeten",
    "nat": "http://www.oth-regensburg.de/die-oth/organisation/fakultaeten"
   },
+  "signals": {
+   "bachelor": "http://www.oth-regensburg.de/",
+   "master": "http://www.oth-regensburg.de/"
+  },
   "checked": "2026-12-03"
  },
  "otto-friedrich-universitaet-bamberg": {
   "status": "ok",
   "areas": {},
+  "signals": {
+   "master": "https://www.uni-bamberg.de/es/universidad-de-bamberg/"
+  },
   "checked": "2026-12-03"
  },
  "otto-von-guericke-universitaet-magdeburg": {
   "status": "ok",
   "areas": {
    "nat": "http://www.ovgu.de/",
-   "med": "http://www.ovgu.de/",
-   "edu": "http://www.ovgu.de/studium.html"
+   "med": "http://www.ovgu.de/"
+  },
+  "signals": {
+   "master": "http://www.ovgu.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2758,11 +3902,16 @@
    "nat": "https://www.ph-freiburg.de/",
    "eng": "https://www.ph-freiburg.de/"
   },
+  "signals": {
+   "master": "https://www.ph-freiburg.de/",
+   "bachelor": "https://www.ph-freiburg.de/"
+  },
   "checked": "2026-12-03"
  },
  "paedagogische-hochschule-heidelberg": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "paedagogische-hochschule-karlsruhe": {
@@ -2777,6 +3926,10 @@
    "cs": "https://www.ph-karlsruhe.de/",
    "biz": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher"
   },
+  "signals": {
+   "bachelor": "https://www.ph-karlsruhe.de/",
+   "master": "https://www.ph-karlsruhe.de/"
+  },
   "checked": "2026-12-03"
  },
  "paedagogische-hochschule-ludwigsburg": {
@@ -2789,6 +3942,7 @@
    "art": "https://www.ph-ludwigsburg.de/en/",
    "edu": "https://www.ph-ludwigsburg.de/en/"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "paedagogische-hochschule-schwaebisch-gmuend": {
@@ -2804,6 +3958,10 @@
    "nat": "http://www.ph-gmuend.de/hochschule/fakultaeten",
    "eng": "http://www.ph-gmuend.de/studium/studiengaenge"
   },
+  "signals": {
+   "master": "http://www.ph-gmuend.de/studium/studiengaenge",
+   "bachelor": "http://www.ph-gmuend.de/studium/studiengaenge"
+  },
   "checked": "2026-12-03"
  },
  "paedagogische-hochschule-weingarten": {
@@ -2817,12 +3975,21 @@
    "med": "https://www.ph-weingarten.de/",
    "biz": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge"
   },
+  "signals": {
+   "bachelor": "https://www.ph-weingarten.de/",
+   "master": "https://www.ph-weingarten.de/",
+   "lang_en": "https://www.ph-weingarten.de/de/studium/internationale-und-gaststudierende"
+  },
   "checked": "2026-12-03"
  },
  "palucca-hochschule-fuer-tanz-dresden": {
   "status": "ok",
   "areas": {
    "art": "https://palucca.eu/en/"
+  },
+  "signals": {
+   "master": "https://palucca.eu/en/",
+   "lang_en": "https://palucca.eu/en/study-programmes/dance/ba-dance-programme-1"
   },
   "checked": "2026-12-03"
  },
@@ -2835,6 +4002,12 @@
    "eng": "https://www.pfh-university.com/",
    "edu": "https://www.pfh-university.com/",
    "med": "https://www.pfh-university.com/"
+  },
+  "signals": {
+   "master": "https://www.pfh-university.com/",
+   "lang_en": "https://www.pfh-university.com/",
+   "bachelor": "https://www.pfh-university.com/",
+   "tuition": "https://www.pfh-university.com/"
   },
   "checked": "2026-12-03"
  },
@@ -2851,6 +4024,10 @@
    "edu": "https://www.uni-marburg.de/",
    "art": "https://www.uni-marburg.de/de/studium/vor-dem-studium"
   },
+  "signals": {
+   "master": "https://www.uni-marburg.de/de/studium",
+   "bachelor": "https://www.uni-marburg.de/de/studium/vor-dem-studium"
+  },
   "checked": "2026-12-03"
  },
  "philosophisch-theologische-hochschule-muenster": {
@@ -2858,6 +4035,9 @@
   "areas": {
    "theo": "http://www.pth-muenster.de",
    "soc": "http://www.pth-muenster.de"
+  },
+  "signals": {
+   "bachelor": "http://www.pth-muenster.de"
   },
   "checked": "2026-12-03"
  },
@@ -2870,11 +4050,16 @@
    "soc": "http://www.sankt-georgen.de/",
    "edu": "http://www.sankt-georgen.de/"
   },
+  "signals": {
+   "bachelor": "http://www.sankt-georgen.de/",
+   "master": "http://www.sankt-georgen.de/"
+  },
   "checked": "2026-12-03"
  },
  "private-hochschule-fuer-wirtschaft-und-technik-vechta-diepho": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "provadis-school-of-international-management-and-technology": {
@@ -2885,6 +4070,10 @@
    "cs": "https://www.provadis-hochschule.de/",
    "eng": "https://www.provadis-hochschule.de/"
   },
+  "signals": {
+   "bachelor": "https://www.provadis-hochschule.de/",
+   "master": "https://www.provadis-hochschule.de/"
+  },
   "checked": "2026-12-03"
  },
  "psychologische-hochschule-berlin-phb": {
@@ -2893,6 +4082,10 @@
    "soc": "http://www.psychologische-hochschule.de/",
    "med": "http://www.psychologische-hochschule.de/"
   },
+  "signals": {
+   "bachelor": "http://www.psychologische-hochschule.de/",
+   "master": "http://www.psychologische-hochschule.de/"
+  },
   "checked": "2026-12-03"
  },
  "quadriga-hochschule-berlin": {
@@ -2900,6 +4093,10 @@
   "areas": {
    "eng": "https://www.quadriga-hochschule.com/mba-master-studium/flexibilitaet-durch-yourmba/",
    "art": "https://www.quadriga-hochschule.com/mba-master-studium/unsere-versprechen-fuer-ihren-erfolg/"
+  },
+  "signals": {
+   "master": "http://www.quadriga-hochschule.com/",
+   "lang_en": "https://www.quadriga-hochschule.com/mba-master-studium/faq-zum-studienangebot/"
   },
   "checked": "2026-12-03"
  },
@@ -2915,13 +4112,19 @@
    "edu": "https://www.rwth-aachen.de/cms/root/studium/Beratung-Hilfe/~tmy/Fachstudienberatungen/lidx/1/",
    "soc": "https://www.rwth-aachen.de/cms/root/studium/Beratung-Hilfe/~tmy/Fachstudienberatungen/lidx/1/"
   },
+  "signals": {
+   "master": "https://www.rwth-aachen.de/cms/root/studium/Beratung-Hilfe/~tmy/Fachstudienberatungen/lidx/1/",
+   "bachelor": "https://www.rwth-aachen.de/cms/root/studium/Beratung-Hilfe/~tmy/Fachstudienberatungen/lidx/1/"
+  },
   "checked": "2026-12-03"
  },
  "rheinische-friedrich-wilhelms-universitaet-bonn": {
   "status": "ok",
   "areas": {
-   "agri": "https://www.uni-bonn.de"
+   "agri": "https://www.uni-bonn.de",
+   "art": "https://www.uni-bonn.de/de/international"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "rheinische-hochschule-koeln": {
@@ -2935,11 +4138,17 @@
    "art": "https://rh-koeln.de/",
    "nat": "https://rh-koeln.de/"
   },
+  "signals": {
+   "bachelor": "https://rh-koeln.de/",
+   "master": "https://rh-koeln.de/",
+   "tuition": "https://rh-koeln.de/"
+  },
   "checked": "2026-12-03"
  },
  "rheinland-pfaelzische-technische-universitaet-kaiserslautern": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "robert-schumann-hochschule-duesseldorf": {
@@ -2948,11 +4157,16 @@
    "art": "https://www.rsh-duesseldorf.de/",
    "edu": "https://www.rsh-duesseldorf.de/"
   },
+  "signals": {
+   "bachelor": "https://www.rsh-duesseldorf.de/",
+   "master": "https://www.rsh-duesseldorf.de/"
+  },
   "checked": "2026-12-03"
  },
  "ruhr-universitaet-bochum": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "ruprecht-karls-universitaet-heidelberg": {
@@ -2968,6 +4182,10 @@
    "soc": "https://www.uni-heidelberg.de/en/institutions/faculties",
    "med": "https://www.uni-heidelberg.de/en/institutions/faculties"
   },
+  "signals": {
+   "bachelor": "https://www.uni-heidelberg.de/en/study",
+   "master": "https://www.uni-heidelberg.de/en/study"
+  },
   "checked": "2026-12-03"
  },
  "sprachen-dolmetscher-institut-muenchen": {
@@ -2976,11 +4194,17 @@
    "med": "https://www.sdi-muenchen.de/kurse/deutsch-lernen",
    "art": "https://www.sdi-muenchen.de/kurse/deutsch-lernen"
   },
+  "signals": {
+   "bachelor": "https://www.sdi-muenchen.de/",
+   "master": "https://www.sdi-muenchen.de/",
+   "tuition": "https://www.sdi-muenchen.de/hochschule/ueber-uns"
+  },
   "checked": "2026-12-03"
  },
  "srh-berlin-university-of-applied-sciences": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "srh-fernhochschule": {
@@ -2994,6 +4218,12 @@
    "cs": "https://www.mobile-university.de/de/startseite/",
    "eng": "https://www.mobile-university.de/de/startseite/"
   },
+  "signals": {
+   "bachelor": "https://www.mobile-university.de/de/startseite/",
+   "master": "https://www.mobile-university.de/de/startseite/",
+   "tuition": "https://www.mobile-university.de/de/startseite/",
+   "lang_en": "https://www.mobile-university.de/master-fernstudium/"
+  },
   "checked": "2026-12-03"
  },
  "srh-hochschule-fuer-gesundheit": {
@@ -3003,6 +4233,10 @@
    "edu": "https://www.srh-university.de/de/unsere-standorte/gera/",
    "soc": "https://www.srh-university.de/de/unsere-standorte/gera/",
    "art": "https://www.srh-university.de/de/unsere-standorte/gera/"
+  },
+  "signals": {
+   "bachelor": "https://www.srh-university.de/de/unsere-standorte/gera/",
+   "master": "https://www.srh-university.de/de/unsere-standorte/gera/"
   },
   "checked": "2026-12-03"
  },
@@ -3019,6 +4253,11 @@
    "nat": "https://www.srh-hochschule-heidelberg.de/de/programmfinder/",
    "agri": "https://www.srh-hochschule-heidelberg.de/de/programmfinder/"
   },
+  "signals": {
+   "bachelor": "https://www.srh-hochschule-heidelberg.de/",
+   "master": "https://www.srh-hochschule-heidelberg.de/",
+   "lang_en": "https://www.srh-hochschule-heidelberg.de/de/programmfinder/"
+  },
   "checked": "2026-12-03"
  },
  "srh-hochschule-in-nordrhein-westfalen": {
@@ -3033,6 +4272,11 @@
    "biz": "http://www.fh-hamm.de/de/programmfinder/",
    "nat": "http://www.fh-hamm.de/de/programmfinder/",
    "agri": "http://www.fh-hamm.de/de/programmfinder/"
+  },
+  "signals": {
+   "bachelor": "http://www.fh-hamm.de",
+   "master": "http://www.fh-hamm.de",
+   "lang_en": "http://www.fh-hamm.de/de/programmfinder/"
   },
   "checked": "2026-12-03"
  },
@@ -3049,12 +4293,22 @@
    "nat": "https://www.srh-university.de/de/programmfinder/",
    "agri": "https://www.srh-university.de/de/programmfinder/"
   },
+  "signals": {
+   "bachelor": "https://www.srh-university.de/de/",
+   "master": "https://www.srh-university.de/de/",
+   "lang_en": "https://www.srh-university.de/de/programmfinder/"
+  },
   "checked": "2026-12-03"
  },
  "staatliche-akademie-der-bildenden-kuenste-karlsruhe": {
   "status": "ok",
   "areas": {
    "edu": "http://www.kunstakademie-karlsruhe.de"
+  },
+  "signals": {
+   "bachelor": "http://www.kunstakademie-karlsruhe.de",
+   "master": "http://www.kunstakademie-karlsruhe.de",
+   "tuition": "http://www.kunstakademie-karlsruhe.de"
   },
   "checked": "2026-12-03"
  },
@@ -3063,7 +4317,12 @@
   "areas": {
    "art": "https://www.abk-stuttgart.de/",
    "edu": "https://www.abk-stuttgart.de/",
-   "biz": "https://www.abk-stuttgart.de/studienangebot/industrial-design/"
+   "biz": "https://www.abk-stuttgart.de/"
+  },
+  "signals": {
+   "master": "https://www.abk-stuttgart.de/",
+   "bachelor": "https://www.abk-stuttgart.de/studienangebot/architektur/",
+   "tuition": "https://www.abk-stuttgart.de/studium/gebuehren/"
   },
   "checked": "2026-12-03"
  },
@@ -3073,6 +4332,9 @@
    "art": "http://www.hfg-karlsruhe.de",
    "hum": "http://www.hfg-karlsruhe.de/studium/"
   },
+  "signals": {
+   "lang_en": "http://www.hfg-karlsruhe.de"
+  },
   "checked": "2026-12-03"
  },
  "staatliche-hochschule-fuer-musik-trossingen": {
@@ -3080,6 +4342,11 @@
   "areas": {
    "art": "http://www.mh-trossingen.de//",
    "edu": "http://www.mh-trossingen.de//"
+  },
+  "signals": {
+   "tuition": "http://www.mh-trossingen.de//",
+   "bachelor": "http://www.mh-trossingen.de//",
+   "master": "http://www.mh-trossingen.de//"
   },
   "checked": "2026-12-03"
  },
@@ -3089,6 +4356,10 @@
    "art": "http://www.muho-mannheim.de/",
    "edu": "http://www.muho-mannheim.de/studienangebote/"
   },
+  "signals": {
+   "bachelor": "http://www.muho-mannheim.de/",
+   "master": "http://www.muho-mannheim.de/studienangebote/"
+  },
   "checked": "2026-12-03"
  },
  "staatliche-hochschule-fuer-musik-und-darstellende-kunst-stut": {
@@ -3096,6 +4367,11 @@
   "areas": {
    "art": "http://www.mh-stuttgart.de",
    "edu": "http://www.mh-stuttgart.de/fakultaeten-und-institute"
+  },
+  "signals": {
+   "bachelor": "http://www.mh-stuttgart.de/studiengaenge",
+   "master": "http://www.mh-stuttgart.de/studiengaenge",
+   "tuition": "http://www.mh-stuttgart.de/vor-dem-studium"
   },
   "checked": "2026-12-03"
  },
@@ -3110,6 +4386,10 @@
    "cs": "https://www.steinbeis-hochschule.de/unsere-studiengaenge/",
    "eng": "https://www.steinbeis-hochschule.de/unsere-studiengaenge/"
   },
+  "signals": {
+   "bachelor": "https://www.steinbeis-hochschule.de/unsere-studiengaenge/",
+   "master": "https://www.steinbeis-hochschule.de/unsere-studiengaenge/"
+  },
   "checked": "2026-12-03"
  },
  "stiftung-tieraerztliche-hochschule-hannover": {
@@ -3117,6 +4397,10 @@
   "areas": {
    "med": "https://www.tiho-hannover.de/en/",
    "eng": "https://www.tiho-hannover.de/en/"
+  },
+  "signals": {
+   "master": "https://www.tiho-hannover.de/en/",
+   "tuition": "https://www.tiho-hannover.de/en/studies-education/general-information-for-students/lecture-periods-and-re-registration"
   },
   "checked": "2026-12-03"
  },
@@ -3127,6 +4411,10 @@
    "soc": "http://www.th-ab.de",
    "cs": "http://www.th-ab.de/hochschule/organisation/fakultaeten/",
    "biz": "http://www.th-ab.de/studium/vor-dem-studium/studiengaenge-von-a-z/"
+  },
+  "signals": {
+   "master": "http://www.th-ab.de",
+   "bachelor": "http://www.th-ab.de/studium/vor-dem-studium/studiengaenge-von-a-z/"
   },
   "checked": "2026-12-03"
  },
@@ -3139,6 +4427,11 @@
    "cs": "http://www.tha.de/",
    "biz": "http://www.tha.de/studium/studienangebot/bachelorstudiengaenge/"
   },
+  "signals": {
+   "bachelor": "http://www.tha.de/",
+   "master": "http://www.tha.de/",
+   "lang_en": "http://www.tha.de/studium/studienangebot/"
+  },
   "checked": "2026-12-03"
  },
  "technische-hochschule-bingen": {
@@ -3147,6 +4440,12 @@
    "cs": "https://www.th-bingen.de/en",
    "nat": "https://www.th-bingen.de/en",
    "agri": "https://www.th-bingen.de/en/studium/studienangebot/degree-programmes-a-z"
+  },
+  "signals": {
+   "lang_en": "https://www.th-bingen.de/en",
+   "master": "https://www.th-bingen.de/en",
+   "bachelor": "https://www.th-bingen.de/studium/vor-dem-studium/bewerbung-und-einschreibung",
+   "tuition": "https://www.th-bingen.de/en/international/ins-ausland"
   },
   "checked": "2026-12-03"
  },
@@ -3158,6 +4457,10 @@
    "biz": "http://www.th-brandenburg.de/studium/studienangebote/studiengaenge/",
    "eng": "http://www.th-brandenburg.de/studium/studienangebote/studiengaenge/",
    "edu": "http://www.th-brandenburg.de/studium/studienangebote/studiengaenge/"
+  },
+  "signals": {
+   "bachelor": "http://www.th-brandenburg.de/",
+   "master": "http://www.th-brandenburg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3172,11 +4475,17 @@
    "med": "https://www.th-deg.de/de/weiterbildung/bachelor",
    "soc": "https://www.th-deg.de/de/weiterbildung/master"
   },
+  "signals": {
+   "bachelor": "https://www.th-deg.de/",
+   "master": "https://www.th-deg.de/",
+   "tuition": "https://www.th-deg.de/de/studieninteressierte/finanzierung-und-stipendien"
+  },
   "checked": "2026-12-03"
  },
  "technische-hochschule-georg-agricola": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "technische-hochschule-ingolstadt": {
@@ -3189,6 +4498,12 @@
    "biz": "https://www.thi.de/studium/studium-an-der-thi/",
    "med": "https://www.thi.de/studium/studium-an-der-thi/",
    "soc": "https://www.thi.de/studium/studium-an-der-thi/"
+  },
+  "signals": {
+   "master": "https://www.thi.de/",
+   "bachelor": "https://www.thi.de/studium/studienangebote/duales-studium/",
+   "tuition": "https://www.thi.de/studium/studienfinanzierung/",
+   "lang_en": "https://www.thi.de/studium/internationale-vollstudierende/"
   },
   "checked": "2026-12-03"
  },
@@ -3204,6 +4519,11 @@
    "biz": "https://www.th-koeln.de/",
    "edu": "https://www.th-koeln.de/studium/alle-studiengaenge-auf-einen-blick_76.php"
   },
+  "signals": {
+   "lang_en": "https://www.th-koeln.de/",
+   "bachelor": "https://www.th-koeln.de/",
+   "master": "https://www.th-koeln.de/"
+  },
   "checked": "2026-12-03"
  },
  "technische-hochschule-luebeck": {
@@ -3214,7 +4534,12 @@
    "cs": "https://www.th-luebeck.de/",
    "art": "https://www.th-luebeck.de/",
    "biz": "https://www.th-luebeck.de/studium/studienangebot/studium-im-unternehmen/",
-   "med": "https://www.th-luebeck.de/studium/studienangebot/studium-im-unternehmen/"
+   "med": "https://www.th-luebeck.de/studium/studienangebot/studium-im-unternehmen/",
+   "hum": "https://www.th-luebeck.de/international/thl-international/sprachenzentrum/"
+  },
+  "signals": {
+   "bachelor": "https://www.th-luebeck.de/",
+   "master": "https://www.th-luebeck.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3229,6 +4554,10 @@
    "soc": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge.html",
    "edu": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge.html"
   },
+  "signals": {
+   "master": "https://www.hs-mannheim.de/",
+   "bachelor": "https://www.hs-mannheim.de/"
+  },
   "checked": "2026-12-03"
  },
  "technische-hochschule-mittelhessen": {
@@ -3241,6 +4570,10 @@
    "biz": "http://www.thm.de/site/studium/unsere-studienangebote.html",
    "med": "http://www.thm.de/site/studium/unsere-studienangebote.html"
   },
+  "signals": {
+   "bachelor": "http://www.thm.de/",
+   "master": "http://www.thm.de/"
+  },
   "checked": "2026-12-03"
  },
  "technische-hochschule-nuernberg-georg-simon-ohm": {
@@ -3252,6 +4585,12 @@
    "art": "https://www.th-nuernberg.de/",
    "biz": "https://www.th-nuernberg.de/",
    "soc": "https://www.th-nuernberg.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.th-nuernberg.de/",
+   "master": "https://www.th-nuernberg.de/",
+   "lang_en": "https://www.th-nuernberg.de/",
+   "tuition": "https://www.th-nuernberg.de/internationales/ohm-international-school/internationale-studiengaenge/"
   },
   "checked": "2026-12-03"
  },
@@ -3266,6 +4605,11 @@
    "edu": "http://www.th-owl.de/",
    "med": "http://www.th-owl.de/",
    "soc": "http://www.th-owl.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.th-owl.de/",
+   "master": "http://www.th-owl.de/",
+   "lang_en": "https://www.th-owl.de/international/bewerben-an-der-th-owl/"
   },
   "checked": "2026-12-03"
  },
@@ -3282,6 +4626,11 @@
    "biz": "https://www.th-rosenheim.de/studium-und-weiterbildung/studienauswahl",
    "hum": "https://www.th-rosenheim.de/die-hochschule/fakultaeten"
   },
+  "signals": {
+   "bachelor": "https://www.th-rosenheim.de/",
+   "lang_en": "https://www.th-rosenheim.de/studium-und-weiterbildung/studienauswahl",
+   "master": "https://www.th-rosenheim.de/studium-und-weiterbildung/studienauswahl"
+  },
   "checked": "2026-12-03"
  },
  "technische-hochschule-ulm": {
@@ -3294,6 +4643,12 @@
    "art": "http://hs-ulm.de",
    "nat": "http://hs-ulm.de"
   },
+  "signals": {
+   "bachelor": "http://hs-ulm.de",
+   "master": "http://hs-ulm.de",
+   "lang_en": "http://hs-ulm.de",
+   "tuition": "http://hs-ulm.de"
+  },
   "checked": "2026-12-03"
  },
  "technische-hochschule-wildau": {
@@ -3304,6 +4659,10 @@
    "biz": "http://www.th-wildau.de/studieren-und-weiterbilden/studiengaenge",
    "eng": "http://www.th-wildau.de/studieren-und-weiterbilden/studiengaenge",
    "art": "http://www.th-wildau.de/studieren-weiterbilden/neuigkeiten-und-veranstaltungen"
+  },
+  "signals": {
+   "bachelor": "http://www.th-wildau.de/studieren-und-weiterbilden/studiengaenge",
+   "master": "http://www.th-wildau.de/studieren-und-weiterbilden/studiengaenge"
   },
   "checked": "2026-12-03"
  },
@@ -3320,6 +4679,12 @@
    "nat": "http://www.thws.de/",
    "edu": "http://www.thws.de/studium-an-der-thws/studieren/studiengaenge/"
   },
+  "signals": {
+   "master": "http://www.thws.de/",
+   "bachelor": "http://www.thws.de/",
+   "lang_en": "http://www.thws.de/",
+   "tuition": "http://www.thws.de/studium-an-der-thws/studieren/studiengaenge/"
+  },
   "checked": "2026-12-03"
  },
  "technische-universitaet-bergakademie-freiberg": {
@@ -3331,6 +4696,10 @@
    "nat": "https://tubaf.org/en/home",
    "art": "https://tubaf.org/en/university/facilities/university-administration/department-2-studies-and-research",
    "edu": "https://tubaf.org/studium/vor-dem-studium/studienangebot/?value_preset_studiengebiet_target_id[15]=15"
+  },
+  "signals": {
+   "bachelor": "https://tubaf.org/en/home",
+   "master": "https://tubaf.org/en/home"
   },
   "checked": "2026-12-03"
  },
@@ -3344,6 +4713,10 @@
    "med": "https://www.tu.berlin/",
    "hum": "https://www.tu.berlin/humanities",
    "soc": "https://www.tu.berlin/vm"
+  },
+  "signals": {
+   "bachelor": "https://www.tu.berlin/",
+   "master": "https://www.tu.berlin/"
   },
   "checked": "2026-12-03"
  },
@@ -3359,6 +4732,11 @@
    "soc": "https://www.tu-braunschweig.de/studienangebot/",
    "med": "https://www.tu-braunschweig.de/flw/"
   },
+  "signals": {
+   "bachelor": "https://www.tu-braunschweig.de/studienangebot/",
+   "master": "https://www.tu-braunschweig.de/studienangebot/",
+   "tuition": "https://www.tu-braunschweig.de/studium-lehre/im-studium/finanzierung/"
+  },
   "checked": "2026-12-03"
  },
  "technische-universitaet-chemnitz": {
@@ -3372,6 +4750,9 @@
    "med": "https://www.tu-chemnitz.de/",
    "edu": "https://www.tu-chemnitz.de/"
   },
+  "signals": {
+   "master": "https://www.tu-chemnitz.de/"
+  },
   "checked": "2026-12-03"
  },
  "technische-universitaet-clausthal": {
@@ -3382,6 +4763,10 @@
    "nat": "http://www.tu-clausthal.de/studierende/pruefungsamt/zustaendigkeiten-nach-studiengaengen",
    "eng": "http://www.tu-clausthal.de/studierende/pruefungsamt/zustaendigkeiten-nach-studiengaengen",
    "cs": "http://www.tu-clausthal.de/studierende/pruefungsamt/zustaendigkeiten-nach-studiengaengen"
+  },
+  "signals": {
+   "bachelor": "http://www.tu-clausthal.de/",
+   "master": "http://www.tu-clausthal.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3398,6 +4783,11 @@
    "hum": "https://www.tu-darmstadt.de/universitaet/fachbereiche/index.en.jsp",
    "edu": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp"
   },
+  "signals": {
+   "bachelor": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp",
+   "master": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp",
+   "lang_en": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp"
+  },
   "checked": "2026-12-03"
  },
  "technische-universitaet-dortmund": {
@@ -3412,6 +4802,11 @@
    "soc": "https://udo.edu/",
    "theo": "https://udo.edu/",
    "hum": "https://udo.edu/"
+  },
+  "signals": {
+   "bachelor": "https://udo.edu/",
+   "master": "https://udo.edu/",
+   "lang_en": "https://udo.edu/"
   },
   "checked": "2026-12-03"
  },
@@ -3428,6 +4823,10 @@
    "hum": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start?listView=1&stichworte=+",
    "biz": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start?listView=1&stichworte=+"
   },
+  "signals": {
+   "bachelor": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start?listView=1&stichworte=+",
+   "master": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start?listView=1&stichworte=+"
+  },
   "checked": "2026-12-03"
  },
  "technische-universitaet-hamburg": {
@@ -3437,6 +4836,10 @@
    "cs": "https://www.tuhh.de/",
    "nat": "https://www.tuhh.de/",
    "edu": "https://www.tuhh.de/tuhh/dekanate/technologie-und-innovation-in-der-bildung/studiengaenge"
+  },
+  "signals": {
+   "bachelor": "https://www.tuhh.de/tuhh/studium/vor-dem-studium/studienangebot",
+   "master": "https://www.tuhh.de/tuhh/studium/vor-dem-studium/studienangebot"
   },
   "checked": "2026-12-03"
  },
@@ -3450,6 +4853,10 @@
    "art": "https://www.tu-ilmenau.de",
    "med": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-informatik-und-automatisierung",
    "soc": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-wirtschaftswissenschaften-und-medien"
+  },
+  "signals": {
+   "bachelor": "https://www.tu-ilmenau.de",
+   "master": "https://www.tu-ilmenau.de"
   },
   "checked": "2026-12-03"
  },
@@ -3466,6 +4873,11 @@
    "cs": "https://www.tum.de/",
    "biz": "https://www.tum.de/"
   },
+  "signals": {
+   "bachelor": "https://www.tum.de/",
+   "master": "https://www.tum.de/",
+   "tuition": "https://www.tum.de/"
+  },
   "checked": "2026-12-03"
  },
  "technische-universitaet-nuernberg": {
@@ -3474,11 +4886,16 @@
    "cs": "https://www.utn.de/",
    "soc": "https://www.utn.de/"
   },
+  "signals": {
+   "master": "https://www.utn.de/",
+   "bachelor": "https://www.utn.de/"
+  },
   "checked": "2026-12-03"
  },
  "theologische-fakultaet-fulda": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "theologische-fakultaet-paderborn": {
@@ -3488,6 +4905,9 @@
    "hum": "http://www.thf-paderborn.de/",
    "med": "http://www.thf-paderborn.de/"
   },
+  "signals": {
+   "master": "http://www.thf-paderborn.de/"
+  },
   "checked": "2026-12-03"
  },
  "theologische-fakultaet-trier": {
@@ -3496,6 +4916,10 @@
    "theo": "https://theologie-trier.de/studium-1/studiengaenge-und-abschluesse",
    "edu": "https://theologie-trier.de/studium-1/studiengaenge-und-abschluesse"
   },
+  "signals": {
+   "bachelor": "https://theologie-trier.de/studium-1/studiengaenge-und-abschluesse",
+   "master": "https://theologie-trier.de/studium-1/studiengaenge-und-abschluesse"
+  },
   "checked": "2026-12-03"
  },
  "theologische-hochschule-elstal": {
@@ -3503,6 +4927,10 @@
   "areas": {
    "theo": "https://www.th-elstal.de/",
    "soc": "https://www.th-elstal.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.th-elstal.de/",
+   "master": "https://www.th-elstal.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3514,6 +4942,11 @@
    "art": "https://www.thh-friedensau.de/",
    "theo": "https://www.thh-friedensau.de/"
   },
+  "signals": {
+   "tuition": "https://www.thh-friedensau.de/",
+   "bachelor": "https://www.thh-friedensau.de/",
+   "master": "https://www.thh-friedensau.de/"
+  },
   "checked": "2026-12-03"
  },
  "theologische-hochschule-reutlingen": {
@@ -3523,6 +4956,11 @@
    "theo": "http://www.th-reutlingen.de/",
    "edu": "http://www.th-reutlingen.de/"
   },
+  "signals": {
+   "bachelor": "http://www.th-reutlingen.de/",
+   "master": "http://www.th-reutlingen.de/",
+   "tuition": "http://www.th-reutlingen.de/"
+  },
   "checked": "2026-12-03"
  },
  "theologisches-seminar-ewersbach": {
@@ -3530,16 +4968,23 @@
   "areas": {
    "theo": "http://th-ewersbach.de/"
   },
+  "signals": {
+   "bachelor": "http://th-ewersbach.de/",
+   "master": "http://th-ewersbach.de/",
+   "tuition": "https://th-ewersbach.de/studium/bachelor-ev-theol/"
+  },
   "checked": "2026-12-03"
  },
  "thueringer-fachhochschule-fuer-oeffentliche-verwaltung": {
   "status": "unreachable",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "touro-university-berlin": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "ukrainische-freie-universitaet": {
@@ -3550,6 +4995,9 @@
    "soc": "https://www.ufu-muenchen.de/",
    "edu": "https://www.ufu-muenchen.de/",
    "art": "https://www.ufu-muenchen.de/"
+  },
+  "signals": {
+   "master": "https://www.ufu-muenchen.de/studium/"
   },
   "checked": "2026-12-03"
  },
@@ -3568,6 +5016,10 @@
    "edu": "http://www.uni-augsburg.de/de/studium/studienangebot/uebersicht/",
    "theo": "http://www.uni-augsburg.de/de/studium/studienangebot/uebersicht/"
   },
+  "signals": {
+   "master": "http://www.uni-augsburg.de/",
+   "bachelor": "http://www.uni-augsburg.de/de/studium/studienangebot/uebersicht/"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-bayreuth": {
@@ -3577,6 +5029,10 @@
    "nat": "https://www.uni-bayreuth.de/en/",
    "soc": "https://www.uni-bayreuth.de/en/",
    "hum": "https://www.uni-bayreuth.de/en/"
+  },
+  "signals": {
+   "bachelor": "https://www.uni-bayreuth.de/en/",
+   "master": "https://www.uni-bayreuth.de/en/"
   },
   "checked": "2026-12-03"
  },
@@ -3590,6 +5046,11 @@
    "theo": "https://www.uni-bielefeld.de/",
    "soc": "https://www.uni-bielefeld.de/",
    "biz": "https://www.uni-bielefeld.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.uni-bielefeld.de/fakultaeten/biologie/",
+   "master": "https://www.uni-bielefeld.de/fakultaeten/biologie/",
+   "lang_en": "https://www.uni-bielefeld.de/fakultaeten/biologie/"
   },
   "checked": "2026-12-03"
  },
@@ -3606,6 +5067,11 @@
    "med": "https://www.uni-bremen.de/dgs/",
    "art": "https://www.uni-bremen.de/fachbereich-4-produktionstechnik-maschinenbau-und-verfahrenstechnik"
   },
+  "signals": {
+   "bachelor": "https://www.uni-bremen.de/dgs/",
+   "master": "https://www.uni-bremen.de/dgs/",
+   "tuition": "https://www.uni-bremen.de/dgs/"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-der-bundeswehr-muenchen": {
@@ -3619,6 +5085,10 @@
    "soc": "https://www.unibw.de/studium/studieninformation/studiengaenge/studiengaenge",
    "biz": "https://www.unibw.de/home/fakultaeten"
   },
+  "signals": {
+   "bachelor": "https://www.unibw.de/studium/studieninformation/studiengaenge/studiengaenge",
+   "master": "https://www.unibw.de/studium/studieninformation/studiengaenge/studiengaenge"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-der-kuenste-berlin": {
@@ -3626,13 +5096,24 @@
   "areas": {
    "art": "https://www.udk-berlin.de/"
   },
+  "signals": {
+   "master": "https://www.udk-berlin.de/studium/tanz-und-choreographie-am-hochschuluebergreifenden-zentrum-tanz-berlin/",
+   "bachelor": "https://www.udk-berlin.de/studium/tanz-und-choreographie-am-hochschuluebergreifenden-zentrum-tanz-berlin/"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-des-saarlandes": {
   "status": "ok",
   "areas": {
    "nat": "https://www.uni-saarland.de/fr/",
-   "med": "https://www.uni-saarland.de/fr/"
+   "med": "https://www.uni-saarland.de/fr/",
+   "cs": "https://www.uni-saarland.de/fr/formation/formations/international.html",
+   "eng": "https://www.uni-saarland.de/fr/formation/formations/international.html",
+   "hum": "https://www.uni-saarland.de/fr/formation/formations/international.html"
+  },
+  "signals": {
+   "bachelor": "https://www.uni-saarland.de/fr/",
+   "master": "https://www.uni-saarland.de/fr/"
   },
   "checked": "2026-12-03"
  },
@@ -3648,6 +5129,11 @@
    "edu": "https://www.uni-due.de/studierendensekretariat/",
    "nat": "https://www.uni-due.de/en/studying/index.php"
   },
+  "signals": {
+   "lang_en": "https://www.uni-due.de/en/index.php",
+   "bachelor": "https://www.uni-due.de/studierendensekretariat/",
+   "master": "https://www.uni-due.de/studierendensekretariat/"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-erfurt": {
@@ -3657,7 +5143,12 @@
    "biz": "https://www.uni-erfurt.de/en/",
    "theo": "https://www.uni-erfurt.de/en/",
    "eng": "https://www.uni-erfurt.de/en/studies/course-offerings/all-courses-of-study?tx_solr%5Bfilter%5D%5B0%5D=study_art:1",
-   "art": "https://www.uni-erfurt.de/en/studies/course-offerings/all-courses-of-study?tx_solr%5Bfilter%5D%5B0%5D=study_art:1"
+   "art": "https://www.uni-erfurt.de/en/studies/course-offerings/all-courses-of-study?tx_solr%5Bfilter%5D%5B0%5D=study_art:1",
+   "edu": "https://www.uni-erfurt.de/en/international/outgoing"
+  },
+  "signals": {
+   "bachelor": "https://www.uni-erfurt.de/en/",
+   "master": "https://www.uni-erfurt.de/en/"
   },
   "checked": "2026-12-03"
  },
@@ -3674,6 +5165,11 @@
    "edu": "https://www.uni-greifswald.de/en/study/prior-to-studies/study-opportunities/courses-and-degrees/",
    "soc": "https://www.uni-greifswald.de/en/study/prior-to-studies/study-opportunities/courses-and-degrees/"
   },
+  "signals": {
+   "lang_en": "https://www.uni-greifswald.de/en/",
+   "master": "https://www.uni-greifswald.de/en/",
+   "bachelor": "https://www.uni-greifswald.de/en/study/prior-to-studies/study-opportunities/courses-and-degrees/"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-hamburg": {
@@ -3689,6 +5185,10 @@
    "art": "https://www.uni-hamburg.de/",
    "theo": "https://www.uni-hamburg.de/einrichtungen/fakultaeten.html?etcc_cu=onsite&etcc_cmp_onsite=fakultaeten&etcc_med_onsite=footer-de"
   },
+  "signals": {
+   "bachelor": "https://www.uni-hamburg.de/campuscenter/studienangebot.html",
+   "master": "https://www.uni-hamburg.de/campuscenter/studienangebot.html"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-hildesheim": {
@@ -3698,7 +5198,12 @@
    "med": "https://www.uni-hildesheim.de/",
    "soc": "https://www.uni-hildesheim.de/",
    "hum": "https://www.uni-hildesheim.de/",
-   "cs": "https://www.uni-hildesheim.de/"
+   "cs": "https://www.uni-hildesheim.de/",
+   "edu": "https://www.uni-hildesheim.de/studium/international/"
+  },
+  "signals": {
+   "bachelor": "https://www.uni-hildesheim.de/studium/studieninteressierte/bewerbung/",
+   "master": "https://www.uni-hildesheim.de/studium/studieninteressierte/bewerbung/"
   },
   "checked": "2026-12-03"
  },
@@ -3715,6 +5220,10 @@
    "soc": "https://www.uni-hohenheim.de/",
    "eng": "https://www.uni-hohenheim.de/fakultaeten-institute",
    "theo": "https://www.uni-hohenheim.de/fakultaeten-institute"
+  },
+  "signals": {
+   "bachelor": "https://www.uni-hohenheim.de/",
+   "master": "https://www.uni-hohenheim.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3733,6 +5242,11 @@
    "cs": "https://www.uni-kassel.de/uni/studium/alle-studiengaenge.html",
    "med": "https://www.uni-kassel.de/uni/studium/alle-studiengaenge.html"
   },
+  "signals": {
+   "bachelor": "https://www.uni-kassel.de/uni",
+   "master": "https://www.uni-kassel.de/uni",
+   "lang_en": "https://www.uni-kassel.de/uni"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-koblenz": {
@@ -3743,6 +5257,7 @@
    "nat": "https://www.uni-koblenz.de/de",
    "cs": "https://www.uni-koblenz.de/de"
   },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "universitaet-konstanz": {
@@ -3757,11 +5272,20 @@
    "edu": "https://www.uni-konstanz.de/studieren/vor-dem-studium/studienangebot/studiengaenge-a-z/",
    "med": "https://www.uni-konstanz.de/studieren/vor-dem-studium/studienangebot/studiengaenge-a-z/"
   },
+  "signals": {
+   "bachelor": "https://www.uni-konstanz.de/",
+   "master": "https://www.uni-konstanz.de/",
+   "tuition": "https://www.uni-konstanz.de/studieren/vor-dem-studium/studienangebot/studiengaenge-a-z/",
+   "lang_en": "https://www.uni-konstanz.de/international-office/"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-leipzig": {
-  "status": "unreachable",
+  "status": "ok",
   "areas": {},
+  "signals": {
+   "lang_en": "https://www.uni-leipzig.de/"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-mannheim": {
@@ -3775,6 +5299,10 @@
    "med": "https://www.uni-mannheim.de/",
    "art": "https://www.uni-mannheim.de/",
    "hum": "https://www.uni-mannheim.de/"
+  },
+  "signals": {
+   "bachelor": "https://www.uni-mannheim.de/",
+   "master": "https://www.uni-mannheim.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3790,6 +5318,9 @@
    "cs": "https://www.uni-muenster.de/die-universitaet/fak_fb/",
    "art": "https://www.uni-muenster.de/die-universitaet/fak_fb/"
   },
+  "signals": {
+   "master": "https://www.uni-muenster.de/studium/weiterbildung.shtml"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-osnabrueck": {
@@ -3804,6 +5335,10 @@
    "theo": "http://www.uni-osnabrueck.de",
    "med": "http://www.uni-osnabrueck.de",
    "art": "http://www.uni-osnabrueck.de"
+  },
+  "signals": {
+   "bachelor": "http://www.uni-osnabrueck.de",
+   "master": "http://www.uni-osnabrueck.de"
   },
   "checked": "2026-12-03"
  },
@@ -3822,6 +5357,11 @@
    "edu": "https://www.uni-paderborn.de/studienangebot",
    "agri": "https://www.uni-paderborn.de/studienangebot"
   },
+  "signals": {
+   "master": "https://www.uni-paderborn.de/studienangebot",
+   "bachelor": "https://www.uni-paderborn.de/studienangebot",
+   "lang_en": "https://www.uni-paderborn.de/studienangebot"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-passau": {
@@ -3833,6 +5373,11 @@
    "edu": "https://www.uni-passau.de/en/",
    "eng": "https://www.uni-passau.de/en/",
    "theo": "https://www.uni-passau.de/en/university/faculties"
+  },
+  "signals": {
+   "bachelor": "https://www.uni-passau.de/en/",
+   "master": "https://www.uni-passau.de/en/",
+   "lang_en": "https://www.uni-passau.de/en/"
   },
   "checked": "2026-12-03"
  },
@@ -3851,6 +5396,11 @@
    "med": "https://www.uni-potsdam.de/de/humfak/",
    "agri": "https://www.uni-potsdam.de/de/mnfakul/"
   },
+  "signals": {
+   "master": "http://www.uni-potsdam.de/",
+   "bachelor": "https://www.uni-potsdam.de/de/jura/",
+   "lang_en": "https://www.uni-potsdam.de/de/studium/konkret/wohnen-finanzen/stipendien"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-regensburg": {
@@ -3861,6 +5411,10 @@
    "cs": "https://www.uni-regensburg.de/en/university/organization/faculties",
    "hum": "https://www.uni-regensburg.de/en/university/organization/faculties",
    "med": "https://www.uni-regensburg.de/en/university/organization/faculties"
+  },
+  "signals": {
+   "master": "https://www.uni-regensburg.de/en",
+   "tuition": "https://www.uni-regensburg.de/en/studies/beyond-studying/funding-your-studies"
   },
   "checked": "2026-12-03"
  },
@@ -3878,6 +5432,11 @@
    "art": "https://www.uni-rostock.de/",
    "soc": "https://www.uni-rostock.de/universitaet/organisation/fakultaeten/"
   },
+  "signals": {
+   "master": "https://www.uni-rostock.de/",
+   "lang_en": "https://www.uni-rostock.de/",
+   "bachelor": "https://www.uni-rostock.de/studium/lebensraum-hochschule/stipendien/stiftungen/"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-siegen": {
@@ -3891,6 +5450,10 @@
    "soc": "https://www.uni-siegen.de/",
    "biz": "https://www.uni-siegen.de/studienangebot",
    "med": "https://www.uni-siegen.de/studienangebot"
+  },
+  "signals": {
+   "bachelor": "https://www.uni-siegen.de/studienangebot",
+   "master": "https://www.uni-siegen.de/studienangebot"
   },
   "checked": "2026-12-03"
  },
@@ -3907,6 +5470,10 @@
    "med": "https://www.uni-stuttgart.de/studium/bachelor/",
    "soc": "https://www.uni-stuttgart.de/studium/bachelor/"
   },
+  "signals": {
+   "bachelor": "https://www.uni-stuttgart.de",
+   "master": "https://www.uni-stuttgart.de"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-trier": {
@@ -3920,6 +5487,11 @@
    "art": "https://www.uni-trier.de/universitaet/fachbereiche-faecher",
    "cs": "https://www.uni-trier.de/universitaet/fachbereiche-faecher",
    "nat": "https://www.uni-trier.de/universitaet/fachbereiche-faecher"
+  },
+  "signals": {
+   "bachelor": "https://www.uni-trier.de/",
+   "master": "https://www.uni-trier.de/",
+   "lang_en": "https://www.uni-trier.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3935,6 +5507,12 @@
    "edu": "https://www.uni-ulm.de/",
    "biz": "https://www.uni-ulm.de/universitaet/organisation-einrichtungen/fakultaeten/"
   },
+  "signals": {
+   "master": "https://www.uni-ulm.de/",
+   "bachelor": "https://www.uni-ulm.de/",
+   "tuition": "https://www.uni-ulm.de/",
+   "lang_en": "https://www.uni-ulm.de/studium/bewerbung-und-immatrikulation/masterstudiengaenge/"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-vechta": {
@@ -3947,6 +5525,11 @@
    "hum": "http://www.uni-vechta.de/fakultaeten/",
    "theo": "http://www.uni-vechta.de/fakultaeten/",
    "med": "http://www.uni-vechta.de/studium/studiengaenge/"
+  },
+  "signals": {
+   "bachelor": "http://www.uni-vechta.de/",
+   "master": "http://www.uni-vechta.de/",
+   "tuition": "http://www.uni-vechta.de/studium/studiengaenge/"
   },
   "checked": "2026-12-03"
  },
@@ -3961,20 +5544,17 @@
    "nat": "https://www.uni-wh.de/",
    "cs": "https://www.uni-wh.de/"
   },
+  "signals": {
+   "bachelor": "https://www.uni-wh.de/",
+   "master": "https://www.uni-wh.de/",
+   "tuition": "https://www.uni-wh.de/studium/studienangebot/bachelor-studiengaenge"
+  },
   "checked": "2026-12-03"
  },
  "universitaet-zu-koeln": {
-  "status": "ok",
-  "areas": {
-   "soc": "https://uni-koeln.de",
-   "biz": "https://uni-koeln.de",
-   "med": "https://uni-koeln.de",
-   "nat": "https://uni-koeln.de",
-   "art": "https://uni-koeln.de",
-   "edu": "https://uni-koeln.de",
-   "cs": "https://uni-koeln.de",
-   "hum": "https://uni-koeln.de"
-  },
+  "status": "unreachable",
+  "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "universitaet-zu-luebeck": {
@@ -3986,12 +5566,21 @@
    "soc": "https://www.uni-luebeck.de/",
    "hum": "https://www.uni-luebeck.de/"
   },
+  "signals": {
+   "bachelor": "https://www.uni-luebeck.de/",
+   "lang_en": "https://www.uni-luebeck.de/studium.html"
+  },
   "checked": "2026-12-03"
  },
  "university-of-europe-for-applied-sciences": {
   "status": "ok",
   "areas": {
    "soc": "http://www.bits-hochschule.de/"
+  },
+  "signals": {
+   "bachelor": "http://www.bits-hochschule.de/",
+   "master": "http://www.bits-hochschule.de/",
+   "tuition": "http://www.bits-hochschule.de/de/studiengaenge"
   },
   "checked": "2026-12-03"
  },
@@ -4001,6 +5590,9 @@
    "biz": "https://www.university-of-labour.de/",
    "art": "https://www.university-of-labour.de/"
   },
+  "signals": {
+   "bachelor": "https://www.university-of-labour.de/"
+  },
   "checked": "2026-12-03"
  },
  "victoria-internationale-hochschule": {
@@ -4008,11 +5600,15 @@
   "areas": {
    "biz": "http://www.hwtk.de/"
   },
+  "signals": {
+   "bachelor": "http://www.hwtk.de/"
+  },
   "checked": "2026-12-03"
  },
  "vinzenz-pallotti-university": {
   "status": "ok",
   "areas": {},
+  "signals": {},
   "checked": "2026-12-03"
  },
  "vwa-hochschule-fuer-berufsbegleitendes-studium": {
@@ -4021,6 +5617,10 @@
    "biz": "https://w-vwa.de/",
    "eng": "https://w-vwa.de/",
    "soc": "https://w-vwa.de/"
+  },
+  "signals": {
+   "bachelor": "https://w-vwa.de/",
+   "master": "https://w-vwa.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4033,6 +5633,10 @@
    "edu": "http://www.w-hs.de/studium/studiengaenge/",
    "soc": "http://www.w-hs.de/fachbereiche/wirtschaft/",
    "biz": "http://www.w-hs.de/win/portrait-des-fachbereichs/"
+  },
+  "signals": {
+   "bachelor": "http://www.w-hs.de/",
+   "master": "http://www.w-hs.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4047,6 +5651,12 @@
    "biz": "https://www.fh-zwickau.de/",
    "edu": "https://www.fh-zwickau.de/"
   },
+  "signals": {
+   "bachelor": "https://www.fh-zwickau.de/",
+   "master": "https://www.fh-zwickau.de/",
+   "tuition": "https://www.fh-zwickau.de/",
+   "lang_en": "https://www.fh-zwickau.de/studium/internationales/internationales-profil/internationale-studiengaenge/"
+  },
   "checked": "2026-12-03"
  },
  "whu-otto-beisheim-school-of-management": {
@@ -4057,7 +5667,13 @@
    "nat": "http://www.whu.edu",
    "cs": "http://www.whu.edu/de/fakultaet-forschung/",
    "med": "http://www.whu.edu/de/fakultaet-forschung/",
-   "agri": "http://www.whu.edu/de/fakultaet-forschung/"
+   "agri": "http://www.whu.edu/de/fakultaet-forschung/",
+   "art": "http://www.whu.edu/de/programme/bachelor-programm/bachelor-in-internationaler-betriebswirtschaft/",
+   "eng": "http://www.whu.edu/de/programme/master-of-science-programme/master-in-international-business/"
+  },
+  "signals": {
+   "bachelor": "http://www.whu.edu",
+   "master": "http://www.whu.edu"
   },
   "checked": "2026-12-03"
  },
@@ -4072,6 +5688,11 @@
    "art": "http://www.wb-fernstudium.de/",
    "biz": "http://www.wb-fernstudium.de/mba/ueberblick.html"
   },
+  "signals": {
+   "bachelor": "http://www.wb-fernstudium.de/",
+   "master": "http://www.wb-fernstudium.de/",
+   "tuition": "http://www.wb-fernstudium.de/"
+  },
   "checked": "2026-12-03"
  },
  "xu-exponential-university-of-applied-sciences": {
@@ -4079,6 +5700,10 @@
   "areas": {
    "eng": "https://xu-university.com",
    "cs": "https://xu-university.com"
+  },
+  "signals": {
+   "bachelor": "https://xu-university.com",
+   "master": "https://xu-university.com"
   },
   "checked": "2026-12-03"
  },
@@ -4089,6 +5714,10 @@
    "biz": "http://www.zeppelin-university.com",
    "soc": "http://www.zeppelin-university.com",
    "cs": "http://www.zeppelin-university.com"
+  },
+  "signals": {
+   "bachelor": "http://www.zeppelin-university.com",
+   "master": "http://www.zeppelin-university.com"
   },
   "checked": "2026-12-03"
  }
