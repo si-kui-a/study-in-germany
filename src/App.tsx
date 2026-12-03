@@ -28,6 +28,7 @@ import PretripChallenge from './pages/PretripChallenge';
 import Support from './pages/Support';
 import Disclosure from './pages/Disclosure';
 import CityPage from './pages/CityPage';
+import ChainPage from './pages/ChainPage';
 import DataSources from './pages/DataSources';
 import NotFound from './pages/NotFound';
 import { WorkflowProgressProvider } from './lib/WorkflowProgressContext';
@@ -75,6 +76,7 @@ export default function App() {
                 <Route path="/disclosure" element={<Disclosure />} />
                 <Route path="/data-sources" element={<DataSources />} />
                 <Route path="/cities/:key" element={<CityPage />} />
+                <Route path="/chains/:slug" element={<ChainPage />} />
                 <Route path="/my-profile" element={<MyProfile />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>

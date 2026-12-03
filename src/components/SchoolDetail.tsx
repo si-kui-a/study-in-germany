@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
+import { chainOfSchool } from '../lib/chains';
 import { useCallback, useEffect, useState } from 'react';
 import schools from '../data/schools.json';
 import type { School, SchoolReview } from '../lib/types';
@@ -167,6 +168,13 @@ export default function SchoolDetail() {
           </div>
         </div>
       </section>
+
+      {chainOfSchool(school.id) && (
+        <p className="text-sm text-content-secondary">
+          這是連鎖語校的一個校區，各校區總覽見
+          <Link to={`/chains/${chainOfSchool(school.id)!.slug}/`} className="ml-1">{chainOfSchool(school.id)!.zh} 德國各分校</Link>。
+        </p>
+      )}
 
       {school.note && (
         <p className="text-sm text-content-secondary leading-relaxed

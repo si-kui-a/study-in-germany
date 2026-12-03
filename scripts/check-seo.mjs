@@ -93,11 +93,17 @@ for (const file of walkHtml(dist)) {
   if (!description) fail(`${where}：缺 meta description`);
   else if ([...description].length < MIN_DESCRIPTION_CHARS) fail(`${where}：meta description 只有 ${[...description].length} 字（門檻 ${MIN_DESCRIPTION_CHARS}）`);
   const canonical = decode(html.match(/<link rel="canonical" href="([^"]*)"/)?.[1] ?? '');
-  if (canonical !== url) fail(`${where}：canonical 應為 ${url}，實際為 ${canonical || '（無）'}`);
+  // Chain branch pages (/schools/<chain>-<city>/) defer to /chains/<chain>/ and stay out of the sitemap.
+  const chain = sitePath.match(/^\/schools\/(sprachschule-aktiv|deutschakademie|alpadia|bws-germanlingua)-/)?.[1];
+  const expected = chain ? `${SITE_URL}chains/${chain}/` : url;
+  if (canonical !== expected) fail(`${where}：canonical 應為 ${expected}，實際為 ${canonical || '（無）'}`);
   const ogUrl = decode(html.match(/<meta property="og:url" content="([^"]*)"/)?.[1] ?? '');
-  if (ogUrl !== url) fail(`${where}：og:url 與 canonical 不一致`);
+  if (ogUrl !== canonical) fail(`${where}：og:url 與 canonical 不一致`);
   if (/<meta[^>]+name="robots"[^>]+noindex/i.test(html)) fail(`${where}：有 noindex`);
-  if (!locs.has(url)) fail(`${where}：預渲染了但不在 sitemap`);
+  if (chain) {
+    if (locs.has(url)) fail(`${where}：連鎖分校頁不應在 sitemap（已指向連鎖頁）`);
+    if (!locs.has(expected)) fail(`${where}：指向的連鎖頁 ${expected} 不在 sitemap`);
+  } else if (!locs.has(url)) fail(`${where}：預渲染了但不在 sitemap`);
 
   const body = rootHtml(html);
   const h1 = (body.match(/<h1[\s>]/g) ?? []).length;
