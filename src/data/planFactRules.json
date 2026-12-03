@@ -1,0 +1,10 @@
+{
+  "_comment": "方案與價格事實的唯一規則來源：前端（src/lib/planFacts.ts）與檢查腳本（scripts/check-content-data.mjs）都讀這份。只允許已列出的分類與標籤；數字超過 staleDays 天就在頁面上隱藏。",
+  "staleDays": 45,
+  "labelsByCategory": {
+    "finance": ["月費", "一次性費用", "卡片與寄送費", "方案內容"],
+    "telecom": ["月費", "一次性費用", "方案內容"],
+    "expense": ["起價", "方案內容", "承保條件"]
+  },
+  "bannedPattern": "cashback|geld\\s*zur[uü]ck|aktion|rabatt|gutschein|promo|bonus|優惠|促銷|折扣|限時|最佳|最便宜|最划算|第一名|排名|評分|推薦第一"
+}

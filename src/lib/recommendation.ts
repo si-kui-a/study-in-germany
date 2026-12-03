@@ -3,6 +3,9 @@
  *
  * 每項推薦 = 可長期查證的公開實體。
  * 不寫時效性資訊（價格、優惠碼、日期），使用者可自行至官網看最新。
+ * 唯一例外（2026-12-03 使用者決定）：finance／telecom／expense 三類可用 `facts`
+ * 寫非促銷的方案與價格，且每筆必須帶撰寫日期與來源，超過期限自動隱藏數字；
+ * 規則見 src/data/planFactRules.json，其他分類仍不得出現價格。促銷、優惠碼一律不放。
  *
  * Phase AQ：分類徹底重組，舊 6 分類（general/visa/arrival/edu/scholarship/
  * taiwan）→ 新 8 分類（finance/transport/telecom/housing/lookup/scholarship/
@@ -89,6 +92,16 @@ export const RECOMMENDATION_CATEGORIES: RecommendationCategoryMeta[] = [
   },
 ];
 
+/** 方案／價格事實；label 只能用 planFactRules.json 為該分類列出的標籤 */
+export interface PlanFact {
+  label: string;
+  value: string; // 查不到就寫「未確認」，不得留空
+  price_kind?: 'fixed' | 'from'; // from = 官網標示「起」價，頁面會顯示為起價
+  source_url: string;
+  source_type: 'official' | 'archive'; // archive = 公開網頁存檔，verified_at 為存檔日
+  verified_at: string; // 'YYYY-MM-DD'，此事實的撰寫（或存檔）日期
+}
+
 export interface Recommendation {
   id: string;
   category: RecommendationCategory;
@@ -103,6 +116,7 @@ export interface Recommendation {
   note?: string; // 額外註記，例如「需 GitHub 帳號」
   // 2026-11-30：聯盟連結必須標示（見 /disclosure）；check-content-data 檢查型別
   affiliate?: boolean;
+  facts?: PlanFact[]; // 僅 finance／telecom／expense；規則見 PlanFact 與 planFactRules.json
 
   // Phase BD：找房分類篩選欄位（僅 category === 'housing' 使用，其餘分類留空）
   fee_status?: HousingFeeStatus;
