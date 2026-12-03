@@ -58,7 +58,7 @@ describe('school tags wiring', () => {
     expect(src).toMatch(/filterTagIds\(s as any\)/);
     expect(src).toMatch(/selectedTags\.every\(/);
     expect(src).not.toMatch(/accommodationFilter/);
-    expect(src).toMatch(/aria-pressed=\{props\.on\}/);
+    expect(src).toMatch(/<FilterChip /);
   });
   it('school and university filter bars share one FilterChip', () => {
     const chip = readFileSync(new URL('../src/components/FilterChip.tsx', import.meta.url), 'utf8');
