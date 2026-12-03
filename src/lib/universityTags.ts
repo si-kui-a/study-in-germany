@@ -18,6 +18,39 @@ export interface University {
   hrk_member: boolean | null;
   website: string | null;
   updated_at: string;
+  // Subject areas seen on the school's own website (build_university_fields.py); area id -> page URL.
+  // fields_status !== 'ok' (robots, unreachable, no website) means "待補", never a guess.
+  fields?: string[];
+  fields_src?: Record<string, string>;
+  fields_status?: string;
+}
+
+// Subject-area labels. Ids must match AREAS in scripts/data-build/build_university_fields.py (test-checked).
+export const FIELD_LABEL: Record<string, string> = {
+  eng: '工程技術',
+  cs: '資訊',
+  nat: '自然科學與數學',
+  med: '醫學與健康',
+  soc: '社會科學與心理',
+  biz: '經濟管理與法律',
+  hum: '人文語言',
+  art: '藝術設計音樂建築',
+  edu: '教育與師資',
+  theo: '神學',
+  agri: '農林、環境與營養',
+};
+
+// Degree filter. Only what the source list states: whether the school may award doctorates.
+// Bachelor/master offerings are NOT recorded per school, so they are deliberately not claimed.
+export type DegreeKey = 'phd' | 'nophd';
+
+export const DEGREE_LABEL: Record<DegreeKey, string> = {
+  phd: '可授博士學位',
+  nophd: '無博士授予權（學士／碩士為主）',
+};
+
+export function uniDegree(u: Pick<University, 'doctorate'>): DegreeKey {
+  return u.doctorate ? 'phd' : 'nophd';
 }
 
 export type UniKind = 'uni' | 'fh' | 'art' | 'edu' | 'theo' | 'admin' | 'other';
@@ -66,7 +99,6 @@ export interface UniTagRule {
 }
 
 export const UNI_TAG_RULES: UniTagRule[] = [
-  { id: 'doctorate', label: '可授博士學位', test: (u) => u.doctorate },
   { id: 'large', label: '大型（2 萬人以上）', test: (u) => (u.students ?? 0) >= 20000 },
   { id: 'small', label: '小型（3,000 人以下）', test: (u) => u.students !== null && u.students <= 3000 },
   { id: 'old', label: '1800 年前創校', test: (u) => u.founded_year !== null && u.founded_year < 1800 },
@@ -97,4 +129,56 @@ export function uniTuition(u: Pick<University, 'carrier' | 'land_key'>): Tuition
   if (u.land_key === 'BW') return 'bw';
   if (u.land_key === 'BY' || u.land_key === 'SN') return 'check';
   return 'free';
+}
+
+// Short tuition wording for cards; the long TUITION_LABEL stays in the select and the card tooltip.
+export const TUITION_SHORT: Record<TuitionKey, string> = {
+  free: '免學費',
+  bw: '€1,500／學期',
+  check: '請查官網',
+  private: '各校自訂',
+};
+
+export interface UniDerived {
+  kind: UniKind;
+  carrier: CarrierKey;
+  tags: string[];
+  tuition: TuitionKey;
+  degree: DegreeKey;
+}
+
+export function uniDerive(u: University): UniDerived {
+  return { kind: uniKind(u.type, u.name_de), carrier: uniCarrier(u.carrier), tags: uniTagIds(u), tuition: uniTuition(u), degree: uniDegree(u) };
+}
+
+export interface UniFilters {
+  land: string;
+  kind: string;
+  carrier: string;
+  tuition: string;
+  degree: string;
+  field: string; // an area id, 'none' (no area found / pending) or 'all'
+  tags: string[];
+  q: string;
+}
+
+export const NO_FILTERS: UniFilters = { land: 'all', kind: 'all', carrier: 'all', tuition: 'all', degree: 'all', field: 'all', tags: [], q: '' };
+
+// Single filter rule. `skip` ignores one facet, which is how each option's count is computed:
+// "how many schools would remain if this option were chosen, with every OTHER filter kept".
+export function uniMatches(u: University, d: UniDerived, f: UniFilters, skip?: keyof UniFilters): boolean {
+  const on = (k: keyof UniFilters) => k !== skip;
+  if (on('land') && f.land !== 'all' && u.land !== f.land) return false;
+  if (on('kind') && f.kind !== 'all' && d.kind !== f.kind) return false;
+  if (on('carrier') && f.carrier !== 'all' && d.carrier !== f.carrier) return false;
+  if (on('tuition') && f.tuition !== 'all' && d.tuition !== f.tuition) return false;
+  if (on('degree') && f.degree !== 'all' && d.degree !== f.degree) return false;
+  if (on('field') && f.field !== 'all') {
+    const known = u.fields_status === 'ok' && (u.fields?.length ?? 0) > 0;
+    if (f.field === 'none' ? known : !u.fields?.includes(f.field)) return false;
+  }
+  if (on('tags') && !f.tags.every((t) => d.tags.includes(t))) return false;
+  const needle = f.q.trim().toLowerCase();
+  if (on('q') && needle && ![u.name_zh, u.name_de, u.name_en, u.city].some((v) => v?.toLowerCase().includes(needle))) return false;
+  return true;
 }

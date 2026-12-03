@@ -4,72 +4,86 @@ import universitiesData from '../data/universities.json';
 import lookupData from '../data/recommendations/lookup.json';
 import {
   CARRIER_LABEL,
+  DEGREE_LABEL,
+  FIELD_LABEL,
   KIND_LABEL,
-  UNI_TAG_RULES,
-  uniCarrier,
-  uniKind,
-  uniTagIds,
-  uniTuition,
+  NO_FILTERS,
   TUITION_LABEL,
-  type TuitionKey,
-  type CarrierKey,
-  type UniKind,
+  TUITION_SHORT,
+  UNI_TAG_RULES,
+  uniDerive,
+  uniMatches,
   type University,
+  type UniFilters,
 } from '../lib/universityTags';
 
 const universities = universitiesData as University[];
-const derived = new Map(
-  universities.map((u) => [u.id, { kind: uniKind(u.type, u.name_de), carrier: uniCarrier(u.carrier), tags: uniTagIds(u), tuition: uniTuition(u) }]),
-);
-const count = (pred: (id: string) => boolean) => universities.filter((u) => pred(u.id)).length;
-const kindCounts = new Map(
-  (Object.keys(KIND_LABEL) as UniKind[]).map((k) => [k, count((id) => derived.get(id)!.kind === k)]),
-);
-const tagCounts = new Map(UNI_TAG_RULES.map((r) => [r.id, count((id) => derived.get(id)!.tags.includes(r.id))]));
+const derived = new Map(universities.map((u) => [u.id, uniDerive(u)]));
 const lands = Array.from(new Set(universities.map((u) => u.land).filter(Boolean) as string[])).sort();
 const PAGE = 60;
 
-const selectClass = `text-sm px-3 py-2 rounded-lg border border-border-subtle bg-surface-canvas
+const selectClass = `text-sm px-3 py-2 min-h-11 rounded-lg border border-border-subtle bg-surface-canvas
   text-content-primary focus:outline-none focus:border-brand-burgundy hover:border-brand-gold transition-colors`;
+const chipClass = 'inline-flex items-center rounded-md border border-border-subtle px-2 py-0.5 text-xs text-content-secondary';
+
+// Single-choice facets rendered as selects. Order and labels come from universityTags.
+type FacetKey = 'land' | 'kind' | 'carrier' | 'tuition' | 'degree' | 'field';
+type Facet = { key: FacetKey; aria: string; all: string; options: [string, string][] };
+const FACETS: Facet[] = [
+  { key: 'land', aria: '邦', all: '所有邦', options: lands.map((l) => [l, l]) },
+  { key: 'kind', aria: '類型', all: '類型：全部', options: Object.entries(KIND_LABEL) },
+  { key: 'carrier', aria: '辦學性質', all: '辦學性質：全部', options: Object.entries(CARRIER_LABEL) },
+  { key: 'tuition', aria: '學費', all: '學費：全部', options: Object.entries(TUITION_LABEL) },
+  { key: 'degree', aria: '學制', all: '學制：全部', options: Object.entries(DEGREE_LABEL) },
+  { key: 'field', aria: '科系領域', all: '科系領域：全部', options: [...Object.entries(FIELD_LABEL), ['none', '官網未查到／待補']] },
+];
+
+function Fact({ label, value, title }: { label: string; value: string; title?: string }) {
+  return (
+    <div title={title}>
+      <dt className="text-[11px] text-content-muted">{label}</dt>
+      <dd className="text-sm text-content-primary">{value}</dd>
+    </div>
+  );
+}
 
 export default function Universities() {
-  const [land, setLand] = useState('all');
-  const [kind, setKind] = useState<'all' | UniKind>('all');
-  const [carrier, setCarrier] = useState<'all' | CarrierKey>('all');
-  const [tuition, setTuition] = useState<'all' | TuitionKey>('all');
-  const [tags, setTags] = useState<string[]>([]);
-  const [q, setQ] = useState('');
+  const [f, setF] = useState<UniFilters>(NO_FILTERS);
   const [shown, setShown] = useState(PAGE);
-  const reset = () => setShown(PAGE);
+  const set = (patch: Partial<UniFilters>) => { setF((c) => ({ ...c, ...patch })); setShown(PAGE); };
 
-  const filtered = useMemo(() => {
-    const needle = q.trim().toLowerCase();
-    return universities.filter((u) => {
-      const d = derived.get(u.id)!;
-      if (land !== 'all' && u.land !== land) return false;
-      if (kind !== 'all' && d.kind !== kind) return false;
-      if (carrier !== 'all' && d.carrier !== carrier) return false;
-      if (tuition !== 'all' && d.tuition !== tuition) return false;
-      if (!tags.every((t) => d.tags.includes(t))) return false;
-      if (!needle) return true;
-      return [u.name_zh, u.name_de, u.name_en, u.city].some((v) => v?.toLowerCase().includes(needle));
-    });
-  }, [land, kind, carrier, tuition, tags, q]);
+  const filtered = useMemo(() => universities.filter((u) => uniMatches(u, derived.get(u.id)!, f)), [f]);
+
+  // Faceted counts: for each option, how many schools remain if it is chosen while every other filter is kept.
+  // Options that would leave nothing are hidden (the currently chosen one always stays so it can be undone).
+  const countWith = (patch: Partial<UniFilters>) => {
+    const next = { ...f, ...patch };
+    return universities.reduce((n, u) => n + (uniMatches(u, derived.get(u.id)!, next) ? 1 : 0), 0);
+  };
+  const active = FACETS.filter((x) => f[x.key] !== 'all').length + f.tags.length + (f.q.trim() ? 1 : 0);
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-5">
       <div>
         <h1 className="text-2xl font-semibold text-content-primary">德國大學</h1>
         <p className="mt-1 text-sm text-content-secondary">
-          收錄德國各類高校 {universities.length} 所（綜合大學、應用科學大學、藝術音樂學院、師範、神學等），可依邦、類型與辦學性質篩選。
-          資料整理自維基百科高校列表與 Wikidata，中文校名取自 Wikidata，查無者由本站自譯（標「自譯」，非官方譯名，請以德文校名為準）。各校實際招生條件請以學校官網為準。
+          收錄德國 {universities.length} 所高校，可依邦、類型、辦學性質、學費、學制與科系領域篩選。選了某項之後，沒有對應學校的選項會自動隱藏。
         </p>
+        <details className="mt-2 text-xs text-content-muted">
+          <summary className="cursor-pointer min-h-11 inline-flex items-center">資料來源與限制</summary>
+          <ul className="list-disc pl-5 space-y-1">
+            <li>基本資料整理自維基百科高校列表與 Wikidata；中文校名取自 Wikidata，查無者由本站自譯（標「自譯」，非官方譯名，以德文校名為準）。</li>
+            <li>科系領域由程式讀取各校官網的院系與課程連結標題，點領域名稱可看出處；只代表官網上看得到該領域，不等於完整開課清單，查無者標「待補」。</li>
+            <li>學制只標示是否有博士授予權；學士、碩士開設情形無逐校資料，未列入。</li>
+            <li>招生條件與學費請以學校官網為準。</li>
+          </ul>
+        </details>
       </div>
 
       {/* Route lookup: the same tools as 留德資源「查找」, read from lookup.json so there is one source. */}
-      <div className="card text-sm space-y-2">
-        <div className="font-medium text-content-primary">找到學校後，下一步查這些</div>
-        <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs">
+      <details className="card text-sm">
+        <summary className="cursor-pointer font-medium text-content-primary min-h-11 flex items-center">找到學校後，下一步查這些</summary>
+        <ul className="mt-2 grid gap-x-6 gap-y-1 text-xs sm:grid-cols-2">
           {lookupData.map((r) => (
             <li key={r.id}>
               <a href={r.url} target="_blank" rel="noopener noreferrer" className="text-brand-burgundy hover:text-brand-burgundy-hover">
@@ -79,64 +93,64 @@ export default function Universities() {
             </li>
           ))}
         </ul>
-        <Link to="/recommendation/lookup/" className="text-xs text-brand-burgundy hover:text-brand-burgundy-hover">
+        <Link to="/recommendation/lookup/" className="mt-2 inline-block text-xs text-brand-burgundy hover:text-brand-burgundy-hover">
           查看完整路線查找說明 →
         </Link>
-      </div>
+      </details>
 
-      <div className="flex flex-wrap items-center gap-3">
-        <input
-          type="search"
-          value={q}
-          onChange={(e) => { setQ(e.target.value); reset(); }}
-          placeholder="搜尋校名或城市"
-          aria-label="搜尋校名或城市"
-          className={selectClass}
-        />
-        <select value={land} onChange={(e) => { setLand(e.target.value); reset(); }} className={selectClass} aria-label="邦">
-          <option value="all">所有邦</option>
-          {lands.map((l) => <option key={l} value={l}>{l}</option>)}
-        </select>
-        <select value={kind} onChange={(e) => { setKind(e.target.value as 'all' | UniKind); reset(); }} className={selectClass} aria-label="類型">
-          <option value="all">類型：全部</option>
-          {(Object.keys(KIND_LABEL) as UniKind[]).filter((k) => kindCounts.get(k)).map((k) => (
-            <option key={k} value={k}>{KIND_LABEL[k]}（{kindCounts.get(k)}）</option>
-          ))}
-        </select>
-        <select value={carrier} onChange={(e) => { setCarrier(e.target.value as 'all' | CarrierKey); reset(); }} className={selectClass} aria-label="辦學性質">
-          <option value="all">辦學性質：全部</option>
-          {(Object.keys(CARRIER_LABEL) as CarrierKey[]).map((c) => <option key={c} value={c}>{CARRIER_LABEL[c]}</option>)}
-        </select>
-        <select value={tuition} onChange={(e) => { setTuition(e.target.value as 'all' | TuitionKey); reset(); }} className={selectClass} aria-label="學費">
-          <option value="all">學費：全部</option>
-          {(Object.keys(TUITION_LABEL) as TuitionKey[]).map((t) => <option key={t} value={t}>{TUITION_LABEL[t]}</option>)}
-        </select>
-        <span className="text-xs text-content-muted ml-auto">共 {filtered.length} 所</span>
-      </div>
+      <div className="card space-y-3">
+        <div className="flex flex-wrap items-center gap-3">
+          <input
+            type="search"
+            value={f.q}
+            onChange={(e) => set({ q: e.target.value })}
+            placeholder="搜尋校名或城市"
+            aria-label="搜尋校名或城市"
+            className={selectClass}
+          />
+          {FACETS.map((x) => {
+            const opts = x.options
+              .map(([value, label]) => ({ value, label, n: countWith({ [x.key]: value }) }))
+              .filter((o) => o.n > 0 || o.value === f[x.key]);
+            return (
+              <select key={x.key} value={f[x.key]} onChange={(e) => set({ [x.key]: e.target.value })} className={selectClass} aria-label={x.aria}>
+                <option value="all">{x.all}</option>
+                {opts.map((o) => <option key={o.value} value={o.value}>{o.label}（{o.n}）</option>)}
+              </select>
+            );
+          })}
+        </div>
 
-      <div className="flex flex-wrap items-center gap-2 text-xs">
-        <span className="text-content-muted w-20 shrink-0">標籤</span>
-        {UNI_TAG_RULES.filter((r) => tagCounts.get(r.id)).map((r) => {
-          const on = tags.includes(r.id);
-          return (
-            <button
-              key={r.id}
-              type="button"
-              aria-pressed={on}
-              onClick={() => { setTags((c) => (on ? c.filter((t) => t !== r.id) : [...c, r.id])); reset(); }}
-              className={`px-2.5 py-1 min-h-11 inline-flex items-center rounded-lg border transition-colors ${on
-                ? 'border-brand-burgundy text-brand-burgundy font-medium'
-                : 'border-border-subtle text-content-secondary hover:border-brand-gold'}`}
-            >
-              {r.label}<span className="ml-1 text-content-muted">{tagCounts.get(r.id)}</span>
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <span className="text-content-muted w-10 shrink-0">標籤</span>
+          {UNI_TAG_RULES.map((r) => {
+            const on = f.tags.includes(r.id);
+            const n = on ? filtered.length : countWith({ tags: [...f.tags, r.id] });
+            if (n === 0 && !on) return null;
+            return (
+              <button
+                key={r.id}
+                type="button"
+                aria-pressed={on}
+                onClick={() => set({ tags: on ? f.tags.filter((t) => t !== r.id) : [...f.tags, r.id] })}
+                className={`px-2.5 py-1 min-h-11 inline-flex items-center rounded-lg border transition-colors ${on
+                  ? 'border-brand-burgundy text-brand-burgundy font-medium'
+                  : 'border-border-subtle text-content-secondary hover:border-brand-gold'}`}
+              >
+                {r.label}<span className="ml-1 text-content-muted">{n}</span>
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border-subtle pt-3 text-xs text-content-muted">
+          <span>符合 <span className="text-content-primary font-medium">{filtered.length}</span> / {universities.length} 所</span>
+          {active > 0 && (
+            <button type="button" onClick={() => set(NO_FILTERS)} className="min-h-11 text-brand-burgundy hover:text-brand-burgundy-hover">
+              清除全部篩選（{active}）
             </button>
-          );
-        })}
-        {tags.length > 0 && (
-          <button type="button" onClick={() => { setTags([]); reset(); }} className="text-brand-burgundy hover:text-brand-burgundy-hover">
-            清除標籤
-          </button>
-        )}
+          )}
+        </div>
       </div>
 
       {filtered.length === 0 ? (
@@ -146,30 +160,46 @@ export default function Universities() {
           {filtered.slice(0, shown).map((u) => {
             const d = derived.get(u.id)!;
             return (
-              <div key={u.id} className="card">
-                <div className="text-sm text-content-muted mb-1">{[u.city, u.land].filter(Boolean).join('・')}</div>
-                <div className="font-semibold text-content-primary">{u.name_zh ?? u.name_de}
-                  {u.name_zh_src === 'self' && <span className="ml-1.5 text-xs font-normal text-content-muted">自譯</span>}
+              <div key={u.id} className="card flex flex-col gap-3">
+                <div>
+                  <div className="text-xs text-content-muted">{[u.city, u.land].filter(Boolean).join('・')}</div>
+                  <div className="font-semibold text-content-primary">{u.name_zh ?? u.name_de}
+                    {u.name_zh_src === 'self' && <span className="ml-1.5 text-xs font-normal text-content-muted">自譯</span>}
+                  </div>
+                  {u.name_zh && <div className="text-xs text-content-secondary">{u.name_de}</div>}
                 </div>
-                {u.name_zh && <div className="text-xs text-content-secondary mt-0.5">{u.name_de}</div>}
-                <div className="mt-2 text-xs text-brand-gold-hover">
-                  {KIND_LABEL[d.kind]}・{CARRIER_LABEL[d.carrier]}
+
+                <div className="flex flex-wrap gap-1.5">
+                  <span className={chipClass}>{KIND_LABEL[d.kind]}</span>
+                  <span className={chipClass}>{CARRIER_LABEL[d.carrier]}</span>
+                  <span className={chipClass}>{DEGREE_LABEL[d.degree]}</span>
                 </div>
-                <div className="mt-1 text-xs text-content-secondary">學費：{TUITION_LABEL[d.tuition]}</div>
-                <div className="mt-1 text-xs text-content-secondary">
-                  {[
-                    u.founded_year ? `創校 ${u.founded_year}` : null,
-                    u.students ? `約 ${u.students.toLocaleString('en-US')} 名學生` : null,
-                    u.doctorate ? '可授博士學位' : null,
-                  ].filter(Boolean).join('・')}
+
+                <dl className="grid grid-cols-3 gap-2">
+                  <Fact label="學費" value={TUITION_SHORT[d.tuition]} title={TUITION_LABEL[d.tuition]} />
+                  <Fact label="學生數" value={u.students ? `約 ${u.students.toLocaleString('en-US')}` : '—'} />
+                  <Fact label="創校" value={u.founded_year ? String(u.founded_year) : '—'} />
+                </dl>
+
+                <div className="flex flex-wrap items-center gap-1.5 text-xs">
+                  <span className="text-content-muted">科系</span>
+                  {u.fields && u.fields.length > 0 ? (
+                    u.fields.map((k) => (
+                      <a key={k} href={u.fields_src?.[k]} target="_blank" rel="noopener noreferrer"
+                        className="rounded-md border border-border-subtle px-2 py-0.5 text-brand-burgundy hover:border-brand-gold">
+                        {FIELD_LABEL[k]}
+                      </a>
+                    ))
+                  ) : <span className="text-content-muted">待補</span>}
                 </div>
-                <div className="mt-3 flex items-center justify-between text-xs">
+
+                <div className="mt-auto flex items-center justify-between border-t border-border-subtle pt-2 text-xs">
                   {u.website ? (
                     <a href={u.website} target="_blank" rel="noopener noreferrer" className="text-brand-burgundy hover:text-brand-burgundy-hover">
                       學校官網 →
                     </a>
                   ) : <span className="text-content-muted">官網待補</span>}
-                  <span className="text-content-muted">更新於 {u.updated_at}</span>
+                  <span className="text-content-muted">更新 {u.updated_at}</span>
                 </div>
               </div>
             );

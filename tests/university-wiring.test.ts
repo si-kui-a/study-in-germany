@@ -28,7 +28,21 @@ describe('universities page wiring', () => {
 
   it('page filters by tuition from the single rule in universityTags', () => {
     const page = src('src/pages/Universities.tsx');
-    expect(page).toContain('uniTuition');
-    expect(page).toContain('aria-label="學費"');
+    expect(page).toContain('uniMatches'); // one shared filter rule, no inline copy
+    expect(page).toContain("aria: '學費'");
+  });
+
+  it('page filters by degree and subject area from the single rules in universityTags', () => {
+    const page = src('src/pages/Universities.tsx');
+    expect(page).toContain('uniDerive');
+    expect(page).toContain("aria: '學制'");
+    expect(page).toContain("aria: '科系領域'");
+    expect(page).toContain('fields_src'); // every area links to its evidence page
+  });
+
+  it('page hides filter options that would match no school (faceted counts)', () => {
+    const page = src('src/pages/Universities.tsx');
+    expect(page).toContain('countWith');
+    expect(page).toContain('o.n > 0');
   });
 });

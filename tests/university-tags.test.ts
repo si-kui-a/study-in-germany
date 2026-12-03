@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import universities from '../src/data/universities.json';
-import { uniCarrier, uniKind, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
+import { readFileSync } from 'node:fs';
+import { FIELD_LABEL, NO_FILTERS, uniDegree, uniCarrier, uniDerive, uniKind, uniMatches, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
 
 const all = universities as University[];
 
@@ -27,7 +28,28 @@ describe('university categories', () => {
 
   it('derives tags from fields only', () => {
     const u = { ...all[0], doctorate: true, students: 25000, founded_year: 1386, hrk_member: true };
-    expect(uniTagIds(u)).toEqual(['doctorate', 'large', 'old', 'hrk']);
+    expect(uniTagIds(u)).toEqual(['large', 'old', 'hrk']);
+  });
+
+  it('derives degree only from the doctorate-right field', () => {
+    expect(uniDegree({ doctorate: true })).toBe('phd');
+    expect(uniDegree({ doctorate: false })).toBe('nophd');
+  });
+
+  it('keeps subject-area ids identical between the build script and the labels', () => {
+    const py = readFileSync('scripts/data-build/build_university_fields.py', 'utf-8');
+    const ids = [...py.matchAll(/^ {4}"(\w+)": r"/gm)].map((m) => m[1]).sort();
+    expect(ids).toEqual(Object.keys(FIELD_LABEL).sort());
+  });
+
+  it('only records evidence that points to a page, and only for readable sites', () => {
+    for (const u of all) {
+      for (const f of u.fields ?? []) {
+        expect(FIELD_LABEL[f], u.id).toBeTruthy();
+        expect(u.fields_src?.[f], u.id).toMatch(/^https?:\/\//);
+      }
+      if (u.fields_status !== 'ok') expect(u.fields ?? [], u.id).toEqual([]);
+    }
   });
 
   it('derives tuition from carrier and state only', () => {
@@ -36,5 +58,35 @@ describe('university categories', () => {
     expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'BW' })).toBe('bw');
     expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'BY' })).toBe('check');
     expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'NW' })).toBe('free');
+  });
+});
+
+describe('faceted filtering (uniMatches)', () => {
+  const run = (f: Partial<typeof NO_FILTERS>, skip?: keyof typeof NO_FILTERS) =>
+    all.filter((u) => uniMatches(u, uniDerive(u), { ...NO_FILTERS, ...f }, skip));
+
+  it('no filters keeps every school', () => {
+    expect(run({}).length).toBe(all.length);
+  });
+
+  it('skip ignores only that facet, so option counts reflect the OTHER filters', () => {
+    const bw = run({ land: 'Baden-Württemberg' });
+    expect(bw.length).toBeGreaterThan(0);
+    expect(run({ land: 'Baden-Württemberg', kind: 'fh' }, 'land').length).toBe(run({ kind: 'fh' }).length);
+  });
+
+  it('every option that is offered after a selection matches at least one school, and hidden ones match none', () => {
+    const base = { carrier: 'private' } as const;
+    const kinds = Array.from(new Set(all.map((u) => uniDerive(u).kind)));
+    for (const k of kinds) {
+      const n = run({ ...base, kind: k }).length;
+      const real = all.filter((u) => uniDerive(u).carrier === 'private' && uniDerive(u).kind === k).length;
+      expect(n).toBe(real);
+    }
+  });
+
+  it("field 'none' matches only schools with no evidenced area", () => {
+    for (const u of run({ field: 'none' })) expect(u.fields_status === 'ok' && (u.fields?.length ?? 0) > 0).toBe(false);
+    for (const u of run({ field: 'cs' })) expect(u.fields).toContain('cs');
   });
 });
