@@ -68,3 +68,13 @@ export function schoolTagIds(s: TagSource): string[] {
 export function schoolTags(s: TagSource): TagRule[] {
   return TAG_RULES.filter((r) => r.test(s));
 }
+
+/**
+ * Ids used by the list filter. Owner rule (2026-12-03): a school with no age label is open to any
+ * age, so it matches every age filter. Cards still show only evidenced tags (schoolTags above).
+ */
+export function filterTagIds(s: TagSource): string[] {
+  const ids = schoolTagIds(s);
+  if (s.age_group && s.age_group.length > 0) return ids;
+  return [...ids, ...TAG_RULES.filter((r) => r.group === 'age').map((r) => r.id)];
+}
