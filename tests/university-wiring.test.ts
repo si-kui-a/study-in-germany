@@ -44,6 +44,7 @@ describe('universities page wiring', () => {
     const page = src('src/pages/Universities.tsx');
     for (const a of ['學士碩士', '授課語言', '獎學金']) expect(page).toContain(`aria: '${a}'`);
     expect(page).toContain('u.signals?.[k]');
+    expect(page).toContain('x.options.length === 1'); // single-option facets render as a toggle tag
   });
 
   it('the data build merges the scanned signals into universities.json', () => {

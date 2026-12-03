@@ -38,7 +38,7 @@ const FACETS: Facet[] = [
   { key: 'tuition', aria: '學費', all: '學費：全部', options: Object.entries(TUITION_LABEL) },
   { key: 'degree', aria: '學制', all: '學制：全部', options: Object.entries(DEGREE_LABEL) },
   { key: 'level', aria: '學士碩士', all: '學士／碩士：全部', options: [['bachelor', SIGNAL_LABEL.bachelor], ['master', SIGNAL_LABEL.master]] },
-  { key: 'lang', aria: '授課語言', all: '授課語言：全部', options: [['en', SIGNAL_LABEL.lang_en]] },
+  { key: 'lang', aria: '授課語言', all: '授課語言：全部', options: [['en', '英語授課']] },
   { key: 'grant', aria: '獎學金', all: '獎學金：全部', options: [['any', SIGNAL_LABEL.grant], ['intl', SIGNAL_LABEL.grant_intl], ['taiwan', SIGNAL_LABEL.taiwan]] },
   { key: 'field', aria: '科系領域', all: '科系領域：全部', options: [...Object.entries(FIELD_LABEL), ['none', '官網未查到／待補']] },
 ];
@@ -114,7 +114,7 @@ export default function Universities() {
             aria-label="搜尋校名或城市"
             className={selectClass}
           />
-          {FACETS.map((x) => {
+          {FACETS.filter((x) => x.options.length > 1).map((x) => {
             const opts = x.options
               .map(([value, label]) => ({ value, label, n: countWith({ [x.key]: value }) }))
               .filter((o) => o.n > 0 || o.value === f[x.key]);
@@ -129,6 +129,27 @@ export default function Universities() {
 
         <div className="flex flex-wrap items-center gap-2 text-xs">
           <span className="text-content-muted w-10 shrink-0">標籤</span>
+          {/* A facet with a single option is a toggle tag, not a one-item dropdown. */}
+          {FACETS.filter((x) => x.options.length === 1).map((x) => {
+            const [value, label] = x.options[0];
+            const on = f[x.key] === value;
+            const n = on ? filtered.length : countWith({ [x.key]: value });
+            if (n === 0 && !on) return null;
+            return (
+              <button
+                key={x.key}
+                type="button"
+                aria-pressed={on}
+                aria-label={x.aria}
+                onClick={() => set({ [x.key]: on ? 'all' : value })}
+                className={`px-2.5 py-1 min-h-11 inline-flex items-center rounded-lg border transition-colors ${on
+                  ? 'border-brand-burgundy text-brand-burgundy font-medium'
+                  : 'border-border-subtle text-content-secondary hover:border-brand-gold'}`}
+              >
+                {label}<span className="ml-1 text-content-muted">{n}</span>
+              </button>
+            );
+          })}
           {UNI_TAG_RULES.map((r) => {
             const on = f.tags.includes(r.id);
             const n = on ? filtered.length : countWith({ tags: [...f.tags, r.id] });
