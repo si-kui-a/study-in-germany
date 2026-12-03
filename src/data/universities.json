@@ -2806,7 +2806,7 @@
       "master": "https://www.evhn.de/",
       "lang_en": "https://www.evhn.de/"
     },
-    "uni_assist": false,
+    "uni_assist": true,
     "taiwan_partner": null
   },
   {
@@ -2905,7 +2905,7 @@
       "master": "https://www.hof-university.de/studium.html",
       "tuition": "https://www.hof-university.de/studium/dual-studieren.html"
     },
-    "uni_assist": false,
+    "uni_assist": true,
     "taiwan_partner": null
   },
   {
@@ -3324,7 +3324,7 @@
       "master": "http://hm.edu/",
       "lang_en": "http://hm.edu/"
     },
-    "uni_assist": false,
+    "uni_assist": true,
     "taiwan_partner": null
   },
   {
@@ -3348,7 +3348,7 @@
     "fields_src": {},
     "fields_status": "ok",
     "signals": {},
-    "uni_assist": false,
+    "uni_assist": true,
     "taiwan_partner": null
   },
   {
@@ -3372,7 +3372,7 @@
     "fields_src": {},
     "fields_status": "unreachable",
     "signals": {},
-    "uni_assist": false,
+    "uni_assist": true,
     "taiwan_partner": null
   },
   {
@@ -4770,6 +4770,30 @@
     "taiwan_partner": null
   },
   {
+    "id": "charite-universitaetsmedizin-berlin",
+    "name_zh": "柏林夏里特醫學院",
+    "name_zh_src": "self",
+    "name_de": "Charité – Universitätsmedizin Berlin",
+    "name_en": "Charité – Universitätsmedizin Berlin",
+    "city": "Berlin",
+    "land": "Berlin",
+    "land_key": "BE",
+    "type": "Universität",
+    "carrier": "öffentlich-rechtlich",
+    "doctorate": null,
+    "founded_year": null,
+    "students": null,
+    "hrk_member": null,
+    "website": "https://www.charite.de/",
+    "updated_at": "2026-12",
+    "fields": [],
+    "fields_src": {},
+    "fields_status": "unchecked",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
+  },
+  {
     "id": "dhgs-deutsche-hochschule-fuer-gesundheit-und-sport",
     "name_zh": "DHGS 德國健康與運動大學",
     "name_zh_src": "self",
@@ -6159,6 +6183,30 @@
     "taiwan_partner": null
   },
   {
+    "id": "medizinische-universitaet-lausitz-carl-thiem",
+    "name_zh": "盧薩蒂亞醫科大學",
+    "name_zh_src": "self",
+    "name_de": "Medizinische Universität Lausitz – Carl Thiem",
+    "name_en": "Lusatian Medical University – Carl Thiem",
+    "city": "Cottbus",
+    "land": "Brandenburg",
+    "land_key": "BB",
+    "type": "Universität",
+    "carrier": "öffentlich-rechtlich",
+    "doctorate": null,
+    "founded_year": 2024,
+    "students": null,
+    "hrk_member": null,
+    "website": "https://mul-ct.de/",
+    "updated_at": "2026-12",
+    "fields": [],
+    "fields_src": {},
+    "fields_status": "unchecked",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
+  },
+  {
     "id": "technische-hochschule-brandenburg",
     "name_zh": "勃蘭登堡應用科學大學（技術學院）",
     "name_zh_src": "self",
@@ -7160,7 +7208,7 @@
       "bachelor": "http://www.medicalschool-hamburg.de/",
       "master": "http://www.medicalschool-hamburg.de/"
     },
-    "uni_assist": false,
+    "uni_assist": true,
     "taiwan_partner": null
   },
   {
@@ -11206,6 +11254,30 @@
       "master": "https://www.hspv.nrw.de/"
     },
     "uni_assist": false,
+    "taiwan_partner": null
+  },
+  {
+    "id": "inu-innovative-university-of-applied-sciences",
+    "name_zh": "INU 創新應用科學大學",
+    "name_zh_src": "self",
+    "name_de": "INU – Innovative University of Applied Sciences",
+    "name_en": "INU – Innovative University of Applied Sciences",
+    "city": "Köln",
+    "land": "Nordrhein-Westfalen",
+    "land_key": "NW",
+    "type": "Fachhochschule / HAW",
+    "carrier": "privat",
+    "doctorate": null,
+    "founded_year": null,
+    "students": null,
+    "hrk_member": null,
+    "website": "https://www.inu.de/",
+    "updated_at": "2026-12",
+    "fields": [],
+    "fields_src": {},
+    "fields_status": "unchecked",
+    "signals": {},
+    "uni_assist": true,
     "taiwan_partner": null
   },
   {
