@@ -9,7 +9,17 @@
     ],
     "tags": ["銀行", "App"],
     "url": "https://n26.com/",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "facts": [
+      {
+        "label": "卡片與寄送費",
+        "value": "實體 Mastercard 一次性寄送費 10 歐元；N26 Standard 附 1 張免費虛擬卡，另可加購 5 張，每張 2.59 歐元",
+        "price_kind": "fixed",
+        "source_url": "https://n26.com/de-de/kostenloses-girokonto",
+        "source_type": "official",
+        "verified_at": "2026-12-03"
+      }
+    ]
   },
   {
     "id": "gen-revolut",
@@ -46,7 +56,25 @@
     ],
     "tags": ["限制提領帳戶", "Sperrkonto"],
     "url": "https://www.expatrio.com/",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "facts": [
+      {
+        "label": "月費",
+        "value": "官網「僅限 Sperrkonto」方案標示每月 9 歐元",
+        "price_kind": "fixed",
+        "source_url": "https://www.expatrio.com/de/sperrkonto",
+        "source_type": "official",
+        "verified_at": "2026-12-03"
+      },
+      {
+        "label": "一次性費用",
+        "value": "官網「僅限 Sperrkonto」方案標示 Sperrkonto 開設費 119 歐元",
+        "price_kind": "fixed",
+        "source_url": "https://www.expatrio.com/de/sperrkonto",
+        "source_type": "official",
+        "verified_at": "2026-12-03"
+      }
+    ]
   },
   {
     "id": "arr-schufa",
