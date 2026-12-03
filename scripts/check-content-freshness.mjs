@@ -20,7 +20,7 @@ async function sourceFiles(dir) {
 
 for (const file of await sourceFiles(dataRoot)) {
   const text = await readFile(file, 'utf8');
-  const matches = [...text.matchAll(/["']updated_at["']\s*:\s*["'](\d{4}-\d{2}(?:-\d{2})?)["']/g)];
+  const matches = [...text.matchAll(/["'](?:updated_at|verified_at)["']\s*:\s*["'](\d{4}-\d{2}(?:-\d{2})?)["']/g)];
   const maxAgeDays = file.includes(`${join('data', 'edu')}`) ? 90 : 180;
   for (const match of matches) {
     datedEntries += 1;
