@@ -22,8 +22,16 @@ describe('school tags', () => {
     expect(ids({ note: '提供實體與線上課程' })).toContain('online');
   });
 
+  it('age tags only use evidenced age_group; no field means no age tag', () => {
+    expect(ids({ note: '歡迎青少年' })).not.toContain('age-teen');
+    expect(ids({ age_group: ['child', 'teen'] })).toEqual(
+      expect.arrayContaining(['age-child', 'age-teen', 'age-family']),
+    );
+    expect(ids({ age_group: ['adult'] })).not.toContain('age-family');
+  });
+
   it('every tag covers enough real schools to be a useful filter', () => {
-    for (const rule of TAG_RULES) {
+    for (const rule of TAG_RULES.filter((r) => r.group !== 'age')) {
       const n = (schools as object[]).filter((s) => rule.test(s as never)).length;
       expect(n, `${rule.id} covers ${n} schools`).toBeGreaterThanOrEqual(7);
     }

@@ -11,6 +11,11 @@
       "url": "https://alpha-heidelberg.de",
       "fetched": "2026-12-02",
       "quote": "…betreuen wir seit 2003 Menschen aus der ganzen Welt dabei, Deutsch zu lernen"
+    },
+    "age_group": {
+      "url": "https://www.alpha-heidelberg.de/junges-lernen/uebersicht",
+      "fetched": "2026-12-03",
+      "quote": "Unsere Sommer-Jugendkurse sind für Jugendliche von 14 bis 18 Jahren. Bei den Schulvorbereitungskursen beraten wir dich gern persönlich, welches Programm zu dein"
     }
   },
   "did-berlin": {
@@ -23,6 +28,16 @@
       "url": "https://www.did.de/en/berlin",
       "fetched": "2026-12-02",
       "quote": "did deutsch-institut Berlin is a certified and accredited examination centre for telc in Berlin, telc Deutsch C1 Hochschule and TestDaF in Berlin."
+    },
+    "min_age": {
+      "url": "https://www.did.de/en/german-courses/adults/general-german",
+      "fetched": "2026-12-03",
+      "quote": "from 17 years"
+    },
+    "age_group": {
+      "url": "https://www.did.de/en/german-courses/adults/general-german",
+      "fetched": "2026-12-03",
+      "quote": "from 17 years"
     }
   },
   "neue-schule-berlin": {
@@ -44,6 +59,16 @@
       "url": "https://www.sprachcaffe-frankfurt.com/en/",
       "fetched": "2026-12-02",
       "quote": "We are now offering telc courses and exams!"
+    },
+    "min_age": {
+      "url": "https://www.sprachcaffe-frankfurt.com/en/language-courses/german.htm",
+      "fetched": "2026-12-03",
+      "quote": "Age: from 18 years"
+    },
+    "age_group": {
+      "url": "https://www.sprachcaffe-frankfurt.com/en/language-courses/german.htm",
+      "fetched": "2026-12-03",
+      "quote": "Age: from 18 years"
     }
   },
   "evolanguage-frankfurt": {
@@ -72,6 +97,103 @@
       "url": "https://www.sprachschule-aktiv-freiburg.de/wir-ueber-uns/",
       "fetched": "2026-12-02",
       "quote": "Als lizenziertes telc-Prüfungsinstitut bereiten wir Sie optimal auf Sprachprüfungen vor."
+    }
+  },
+  "humboldt-institut-berlin": {
+    "min_age": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/berlin-mitte/",
+      "fetched": "2026-12-03",
+      "quote": "ab 18 Jahren · A1-C2"
+    },
+    "age_group": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/berlin-mitte/",
+      "fetched": "2026-12-03",
+      "quote": "ab 18 Jahren · A1-C2"
+    },
+    "address": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/berlin-mitte/",
+      "fetched": "2026-12-03",
+      "quote": "Invalidenstraße 19 10115 Berlin"
+    }
+  },
+  "humboldt-institut-konstanz": {
+    "min_age": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/konstanz/",
+      "fetched": "2026-12-03",
+      "quote": "ab 18 Jahren · A1-C1"
+    },
+    "age_group": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/konstanz/",
+      "fetched": "2026-12-03",
+      "quote": "ab 18 Jahren · A1-C1"
+    },
+    "address": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/konstanz/",
+      "fetched": "2026-12-03",
+      "quote": "Mainaustraße 172 78464 Konstanz"
+    }
+  },
+  "did-frankfurt": {
+    "min_age": {
+      "url": "https://www.did.de/deutschkurse/erwachsene/allgemeine-deutschkurse",
+      "fetched": "2026-12-03",
+      "quote": "ab 17 Jahre"
+    },
+    "age_group": {
+      "url": "https://www.did.de/deutschkurse/erwachsene/allgemeine-deutschkurse",
+      "fetched": "2026-12-03",
+      "quote": "ab 17 Jahre"
+    }
+  },
+  "humboldt-institut-lindenberg": {
+    "age_group": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/lindenberg/",
+      "fetched": "2026-12-03",
+      "quote": "10-12 & 13-17 Jahre · A1-C2"
+    },
+    "min_age": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/lindenberg/",
+      "fetched": "2026-12-03",
+      "quote": "10-12 & 13-17 Jahre · A1-C2"
+    },
+    "address": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/lindenberg/",
+      "fetched": "2026-12-03",
+      "quote": "88161 Lindenberg im Allgäu"
+    }
+  },
+  "humboldt-institut-bad-schussenried": {
+    "age_group": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/bad-schussenried/",
+      "fetched": "2026-12-03",
+      "quote": "10-12 & 13-17 Jahre · A1-C1"
+    },
+    "min_age": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/bad-schussenried/",
+      "fetched": "2026-12-03",
+      "quote": "10-12 & 13-17 Jahre · A1-C1"
+    },
+    "address": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/bad-schussenried/",
+      "fetched": "2026-12-03",
+      "quote": "88427 Bad Schussenried"
+    }
+  },
+  "humboldt-institut-berlin-teenager": {
+    "age_group": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/berlin-teenager/",
+      "fetched": "2026-12-03",
+      "quote": "14-17 Jahre · A1-B2"
+    },
+    "min_age": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/berlin-teenager/",
+      "fetched": "2026-12-03",
+      "quote": "14-17 Jahre · A1-B2"
+    },
+    "address": {
+      "url": "https://www.humboldt-institut.org/deutschkurse-in/berlin-teenager/",
+      "fetched": "2026-12-03",
+      "quote": "Seydlitzstraße 20 10557 Berlin"
     }
   }
 }

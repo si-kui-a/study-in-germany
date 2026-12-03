@@ -88,16 +88,26 @@ export function routeMeta(siteUrl: string): RouteMeta[] {
     page('/privacy', '隱私政策', '留德華的隱私政策：Google 登入時經 Supabase 取得哪些資料、蒐集哪些類別與用途，以及怎麼申請查詢與刪除。'),
     page('/support', '支持本站', '留德華免費、免註冊即可瀏覽、不放廣告；說明主機網域與資料核對等營運成本由站長自付，以及目前的支持方式。'),
     page('/disclosure', '合作揭露', '留德華資源庫的聯盟連結規則：合作連結如何標示、收錄與排序只看實用不因回饋增減、每項標示最後核對月份，且不放廣告。'),
-    ...schools.map((s) =>
-      page(`/schools/${s.id}`, `${s.name_zh}（${s.city}）`, clip(`${s.name_zh}（${s.name_de}），位於${s.city}，課程等級 ${s.level}。${s.note ?? ''}`), {
+    ...schools.map((s) => {
+      // Optional fields exist only where the school's own site evidences them (school_sources.json).
+      const x = s as { address?: string; min_age?: number; verified_at?: string };
+      const street = x.address?.match(/^(.*?),?\s*(\d{5})\s+(.+)$/);
+      return page(`/schools/${s.id}`, `${s.name_zh}（${s.city}）`, clip(`${s.name_zh}（${s.name_de}），位於${s.city}，課程等級 ${s.level}${x.min_age ? `，收生年齡 ${x.min_age} 歲起` : ''}。${s.note ?? ''}`), {
         '@context': 'https://schema.org',
         '@type': 'EducationalOrganization',
         name: s.name_de,
         alternateName: s.name_zh,
-        address: { '@type': 'PostalAddress', addressLocality: s.city, addressCountry: 'DE' },
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: street ? street[3] : s.city,
+          addressCountry: 'DE',
+          ...(street?.[1] ? { streetAddress: street[1] } : {}),
+          ...(street ? { postalCode: street[2] } : {}),
+        },
+        ...(x.min_age ? { audience: { '@type': 'PeopleAudience', suggestedMinAge: x.min_age } } : {}),
         ...(s.website ? { url: s.website } : {}),
-      }, s.updated_at),
-    ),
+      }, x.verified_at ?? s.updated_at);
+    }),
     ...Object.entries(EDU_TOPICS).map(([slug, t]) =>
       page(`/edu/${slug}`, `${t.title}｜赴德指南`, topicDescription(t), undefined, topicDate(t))),
     ...RECOMMENDATION_CATEGORIES.filter((c) => DATA_MAP[c.key]).map((c) =>

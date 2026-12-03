@@ -46,7 +46,12 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": "€800–1,100 / 4 週密集班",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "min_age": 17,
+    "age_group": [
+      "adult"
+    ],
+    "verified_at": "2026-12-03"
   },
   {
     "id": "fu-sprachenzentrum",
@@ -61,7 +66,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": "€300–600 / 學期",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "carl-duisberg-koeln",
@@ -96,7 +102,12 @@
       "TestDaF考場"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "min_age": 17,
+    "age_group": [
+      "adult"
+    ],
+    "verified_at": "2026-12-03"
   },
   {
     "id": "goethe-frankfurt",
@@ -147,7 +158,8 @@
       "telc"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "inlingua-berlin",
@@ -166,7 +178,8 @@
       "DTZ"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "inlingua-munich",
@@ -181,7 +194,8 @@
     "founded_year": 1978,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "berlitz-berlin",
@@ -196,7 +210,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "fu-heidelberg",
@@ -211,7 +226,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "neue-schule-berlin",
@@ -228,7 +244,8 @@
       "telc"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachenatelier-berlin",
@@ -246,7 +263,8 @@
       "FaDaF"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "gls-berlin",
@@ -264,7 +282,8 @@
       "telc"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachcaffe-frankfurt",
@@ -281,7 +300,12 @@
       "telc"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "min_age": 18,
+    "age_group": [
+      "adult"
+    ],
+    "verified_at": "2026-12-03"
   },
   {
     "id": "evolanguage-frankfurt",
@@ -298,7 +322,8 @@
       "telc考場"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-stuttgart",
@@ -315,7 +340,8 @@
       "telc"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-koeln",
@@ -332,7 +358,8 @@
       "telc"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-bonn",
@@ -349,7 +376,8 @@
       "telc"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "humboldt-institut-berlin",
@@ -359,7 +387,7 @@
     "city_key": "berlin",
     "level": "A1–C2",
     "website": "https://www.humboldt-institut.org",
-    "note": "老牌語言學院，全德僅 Berlin/Konstanz 兩處為成人常年校區。",
+    "note": "老牌語言學院；成人校區在 Mitte（Invalidenstraße 19，18 歲以上），全德成人常年校區僅 Berlin、Konstanz 兩處。柏林另有 14–17 歲青少年校區（另列一筆）。",
     "accommodation": "校內住宿（單/雙人房、附衛浴、全食宿）、寄宿家庭",
     "founded_year": null,
     "accreditation": [
@@ -369,7 +397,13 @@
       "telc考場(A1-C1 Hochschule)"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "min_age": 18,
+    "age_group": [
+      "adult"
+    ],
+    "address": "Invalidenstraße 19, 10115 Berlin",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "alpadia-berlin",
@@ -386,7 +420,8 @@
       "telc"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "alpadia-freiburg",
@@ -403,7 +438,8 @@
       "telc"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "victoria-berlin",
@@ -425,7 +461,8 @@
       "AZAV"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "alpha-aktiv-heidelberg",
@@ -447,7 +484,11 @@
       "DIN EN ISO 9001"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "age_group": [
+      "teen"
+    ],
+    "verified_at": "2026-12-03"
   },
   {
     "id": "horizonte-regensburg",
@@ -479,7 +520,8 @@
       "telc官方授權考場(B1/B2)"
     ],
     "price_hint": "C1 線上密集班 309€ 起（其他班型與面授課程費用請洽官網）",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "deutschakademie-berlin",
@@ -496,7 +538,8 @@
       "telc官方授權考場(B1/B2)"
     ],
     "price_hint": "C1 線上密集班 309€ 起（其他班型與面授課程費用請洽官網）",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "deutschakademie-hamburg",
@@ -513,7 +556,8 @@
       "telc官方授權考場(B1/B2)"
     ],
     "price_hint": "C1 線上密集班 309€ 起（其他班型與面授課程費用請洽官網）",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "bws-germanlingua-muenchen",
@@ -573,7 +617,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-duesseldorf",
@@ -588,7 +633,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-nuernberg",
@@ -603,7 +649,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-leipzig",
@@ -618,7 +665,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-dresden",
@@ -633,7 +681,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-bremen",
@@ -650,7 +699,8 @@
       "telc考場"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-hannover",
@@ -665,7 +715,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-duisburg",
@@ -680,7 +731,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-dortmund",
@@ -695,7 +747,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-aachen",
@@ -710,7 +763,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-frankfurt-2",
@@ -725,7 +779,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-berlin-2",
@@ -740,7 +795,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-muenchen-2",
@@ -755,7 +811,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-hamburg-2",
@@ -770,7 +827,8 @@
     "founded_year": null,
     "accreditation": null,
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-mannheim",
@@ -787,7 +845,8 @@
       "telc官方授權考場"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-karlsruhe",
@@ -804,7 +863,8 @@
       "telc考場"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "sprachschule-aktiv-freiburg",
@@ -821,7 +881,8 @@
       "telc考場"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "tandem-koeln",
@@ -839,7 +900,8 @@
       "TestDaF官方考場"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "perfekt-deutsch-dortmund",
@@ -857,7 +919,8 @@
       "TestDaF官方考場"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "humboldt-institut-konstanz",
@@ -875,7 +938,13 @@
       "telc考場"
     ],
     "price_hint": null,
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "min_age": 18,
+    "age_group": [
+      "adult"
+    ],
+    "address": "Mainaustraße 172, 78464 Konstanz",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "deutschakademie-frankfurt",
@@ -890,7 +959,8 @@
     "founded_year": 1999,
     "accreditation": [],
     "price_hint": "C1 線上密集班 309€ 起（其他班型與面授課程費用請洽官網）",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "deutschakademie-stuttgart",
@@ -905,7 +975,8 @@
     "founded_year": 1999,
     "accreditation": [],
     "price_hint": "C1 線上密集班 309€ 起（其他班型與面授課程費用請洽官網）",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "deutschakademie-koeln",
@@ -920,7 +991,8 @@
     "founded_year": 1999,
     "accreditation": [],
     "price_hint": "C1 線上密集班 309€ 起（其他班型與面授課程費用請洽官網）",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
   },
   {
     "id": "deutschakademie-leipzig",
@@ -935,6 +1007,72 @@
     "founded_year": 1999,
     "accreditation": [],
     "price_hint": "C1 線上密集班 309€ 起（其他班型與面授課程費用請洽官網）",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "humboldt-institut-lindenberg",
+    "name_zh": "洪堡學院 Lindenberg（兒童與青少年）",
+    "name_de": "Humboldt-Institut Lindenberg",
+    "city": "Lindenberg im Allgäu",
+    "city_key": "lindenberg",
+    "level": "A1–C2",
+    "website": "https://www.humboldt-institut.org/deutschkurse-in/lindenberg/",
+    "note": "洪堡學院的兒童與青少年校區（10–12 歲、13–17 歲），不收成人；官網載明 Gastfamilie 住宿僅限 13–17 歲。成人請選柏林或 Konstanz 校區。",
+    "accommodation": "寄宿家庭（僅 13–17 歲）",
+    "founded_year": null,
+    "accreditation": [],
+    "price_hint": null,
+    "updated_at": "2026-12",
+    "age_group": [
+      "child",
+      "teen"
+    ],
+    "min_age": 10,
+    "address": "88161 Lindenberg im Allgäu",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "humboldt-institut-bad-schussenried",
+    "name_zh": "洪堡學院 Bad Schussenried（兒童與青少年）",
+    "name_de": "Humboldt-Institut Bad Schussenried",
+    "city": "Bad Schussenried",
+    "city_key": "bad-schussenried",
+    "level": "A1–C1",
+    "website": "https://www.humboldt-institut.org/deutschkurse-in/bad-schussenried/",
+    "note": "洪堡學院的兒童與青少年校區（10–12 歲、13–17 歲），不收成人。成人請選柏林或 Konstanz 校區。",
+    "accommodation": null,
+    "founded_year": null,
+    "accreditation": [],
+    "price_hint": null,
+    "updated_at": "2026-12",
+    "age_group": [
+      "child",
+      "teen"
+    ],
+    "min_age": 10,
+    "address": "88427 Bad Schussenried",
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "humboldt-institut-berlin-teenager",
+    "name_zh": "洪堡學院 柏林青少年校區",
+    "name_de": "Humboldt-Institut Berlin Teenager",
+    "city": "Berlin",
+    "city_key": "berlin",
+    "level": "A1–B2",
+    "website": "https://www.humboldt-institut.org/deutschkurse-in/berlin-teenager/",
+    "note": "洪堡學院在柏林另設的 14–17 歲青少年校區（Jugendgästehaus），與成人校區（Invalidenstraße 19）是不同地點。",
+    "accommodation": null,
+    "founded_year": null,
+    "accreditation": [],
+    "price_hint": null,
+    "updated_at": "2026-12",
+    "age_group": [
+      "teen"
+    ],
+    "min_age": 14,
+    "address": "Seydlitzstraße 20, 10557 Berlin",
+    "verified_at": "2026-12-03"
   }
 ]

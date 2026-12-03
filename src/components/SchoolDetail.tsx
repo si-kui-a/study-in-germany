@@ -175,6 +175,22 @@ export default function SchoolDetail() {
         </p>
       )}
 
+      {/* 官網查證欄位：只顯示有證據的；沒有就明講查無，不推測（證據見 school_sources.json） */}
+      <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm pt-3 border-t border-border-subtle">
+        <dt className="text-content-muted">地址</dt>
+        <dd className="text-content-primary">{(school as any).address ?? '查無（官網未明列或尚未核對）'}</dd>
+        <dt className="text-content-muted">收生年齡</dt>
+        <dd className="text-content-primary">
+          {(school as any).min_age ? `${(school as any).min_age} 歲起` : '查無（官網未明列或尚未核對）'}
+        </dd>
+        {(school as any).verified_at && (
+          <>
+            <dt className="text-content-muted">官網核對</dt>
+            <dd className="text-content-primary">{(school as any).verified_at}</dd>
+          </>
+        )}
+      </dl>
+
       {(school as any).accommodation && (
         <div className="pt-3 border-t border-border-subtle">
           <div className="text-xs font-medium text-content-muted uppercase tracking-wider mb-1">
