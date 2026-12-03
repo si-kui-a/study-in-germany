@@ -13,7 +13,7 @@ describe('school facts from official sites', () => {
   });
 
   it('a school without evidence gets no audience and no street', () => {
-    const meta = routeMeta('https://example.test').find((m) => m.path === '/schools/alpha-aktiv-heidelberg');
+    const meta = routeMeta('https://example.test').find((m) => m.path === '/schools/sprachschule-aktiv-essen');
     const ld = meta?.jsonLd as { address: Record<string, string>; audience?: unknown };
     expect(ld.audience).toBeUndefined();
     expect(ld.address.streetAddress).toBeUndefined();

@@ -16,6 +16,11 @@
       "url": "https://www.alpha-heidelberg.de/junges-lernen/uebersicht",
       "fetched": "2026-12-03",
       "quote": "Unsere Sommer-Jugendkurse sind für Jugendliche von 14 bis 18 Jahren. Bei den Schulvorbereitungskursen beraten wir dich gern persönlich, welches Programm zu dein"
+    },
+    "address": {
+      "url": "https://www.alpha-heidelberg.de/",
+      "fetched": "2026-12-03",
+      "quote": "Hans-Böckler-Straße 2 69115 Heidelberg"
     }
   },
   "did-berlin": {
@@ -194,6 +199,34 @@
       "url": "https://www.humboldt-institut.org/deutschkurse-in/berlin-teenager/",
       "fetched": "2026-12-03",
       "quote": "Seydlitzstraße 20 10557 Berlin"
+    }
+  },
+  "sprachenatelier-berlin": {
+    "address": {
+      "url": "https://www.sprachenatelier-berlin.de/en/",
+      "fetched": "2026-12-03",
+      "quote": "Frankfurter Allee 40 10247 Berlin"
+    }
+  },
+  "sprachschule-aktiv-duesseldorf": {
+    "address": {
+      "url": "https://www.sprachschule-aktiv-duesseldorf.de/kontakt/",
+      "fetched": "2026-12-03",
+      "quote": "Klosterstraße 112 40211 Düsseldorf"
+    }
+  },
+  "sprachschule-aktiv-hannover": {
+    "address": {
+      "url": "https://www.sprachschule-aktiv-hannover.de/kontakt/",
+      "fetched": "2026-12-03",
+      "quote": "Am Marstall 2, 30159 Hannover"
+    }
+  },
+  "tandem-koeln": {
+    "address": {
+      "url": "https://www.tandem-koeln.de",
+      "fetched": "2026-12-03",
+      "quote": "Rolandstr. 57 50677 Köln"
     }
   }
 }

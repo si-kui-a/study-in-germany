@@ -264,7 +264,8 @@
     ],
     "price_hint": null,
     "updated_at": "2026-07",
-    "verified_at": "2026-12-03"
+    "verified_at": "2026-12-03",
+    "address": "Frankfurter Allee 40, 10247 Berlin"
   },
   {
     "id": "gls-berlin",
@@ -488,7 +489,8 @@
     "age_group": [
       "teen"
     ],
-    "verified_at": "2026-12-03"
+    "verified_at": "2026-12-03",
+    "address": "Hans-Böckler-Straße 2, 69115 Heidelberg"
   },
   {
     "id": "horizonte-regensburg",
@@ -634,7 +636,8 @@
     "accreditation": null,
     "price_hint": null,
     "updated_at": "2026-07",
-    "verified_at": "2026-12-03"
+    "verified_at": "2026-12-03",
+    "address": "Klosterstraße 112, 40211 Düsseldorf"
   },
   {
     "id": "sprachschule-aktiv-nuernberg",
@@ -716,7 +719,8 @@
     "accreditation": null,
     "price_hint": null,
     "updated_at": "2026-07",
-    "verified_at": "2026-12-03"
+    "verified_at": "2026-12-03",
+    "address": "Am Marstall 2, 30159 Hannover"
   },
   {
     "id": "sprachschule-aktiv-duisburg",
@@ -901,7 +905,8 @@
     ],
     "price_hint": null,
     "updated_at": "2026-07",
-    "verified_at": "2026-12-03"
+    "verified_at": "2026-12-03",
+    "address": "Rolandstr. 57, 50677 Köln"
   },
   {
     "id": "perfekt-deutsch-dortmund",
