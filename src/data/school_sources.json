@@ -250,11 +250,20 @@
       "fetched": "2026-12-03",
       "quote": "Online telc B2/C1 Vorbereitungskurse"
     },
-    "accreditation": {
-      "url": "https://www.kapito.com/telc-pruefungen/",
-      "fetched": "2026-12-03",
-      "quote": "KAPITO führt telc-Prüfungen als offizielles Prüfungszentrum durch"
-    }
+    "accreditation": [
+      {
+        "url": "https://www.kapito.com/telc-pruefungen/",
+        "fetched": "2026-12-03",
+        "quote": "KAPITO führt telc-Prüfungen als offizielles Prüfungszentrum durch",
+        "label": "telc"
+      },
+      {
+        "url": "https://www.kapito.com/testdaf-pruefungen/",
+        "fetched": "2026-12-03",
+        "quote": "KAPITO führt TestDaF-Prüfungen als offizielles Prüfungszentrum durch.",
+        "label": "TestDaF"
+      }
+    ]
   },
   "berlitz-bochum": {
     "address": {

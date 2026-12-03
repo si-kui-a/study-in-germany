@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom';
 import schools from '../data/schools.json';
 import sources from '../data/school_sources.json';
-import { EVIDENCE_LABELS } from '../lib/evidenceLabels';
+import { evidenceLinks, type FieldEvidence } from '../lib/evidenceLabels';
 import recSources from '../data/recommendation_sources.json';
 import { ALL_RECOMMENDATIONS } from '../lib/recommendationIndex';
 
-type Ev = Record<string, { url: string; fetched: string }>;
+type Ev = Record<string, FieldEvidence>;
 const ev = sources as Record<string, Ev>;
 type RecEv = { status: number; fetched: string; host_changed: boolean };
 const recEv = recSources as Record<string, RecEv>;
@@ -42,9 +42,9 @@ export default function DataSources() {
               <td className="py-1 pr-3"><Link to={`/schools/${s.id}/`}>{s.name_zh}</Link></td>
               <td className="pr-3">{(s as { verified_at?: string }).verified_at ?? '尚未核對'}</td>
               <td>
-                {Object.entries(ev[s.id] ?? {}).map(([f, e]) => (
-                  <a key={f} href={e.url} rel="noopener noreferrer" target="_blank" className="mr-2">
-                    {EVIDENCE_LABELS[f] ?? f}
+                {evidenceLinks(ev[s.id]).map((e) => (
+                  <a key={e.key} href={e.url} rel="noopener noreferrer" target="_blank" className="mr-2">
+                    {e.text}
                   </a>
                 ))}
                 {!ev[s.id] && '—'}

@@ -66,12 +66,18 @@ const schoolSources = parsed.get(join(dataRoot, 'school_sources.json')) ?? {};
 for (const [id, fields] of Object.entries(schoolSources)) {
   const school = schools.find((s) => s.id === id);
   if (!school) { errors.push(`school_sources.json 引用不存在的學校：${id}`); continue; }
-  for (const [field, ev] of Object.entries(fields)) {
-    const label = `school_sources.json.${id}.${field}`;
-    if (!school[field]) errors.push(`${label} 有來源但 schools.json 該欄位是空的`);
-    validUrl(ev?.url, `${label}.url`);
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(ev?.fetched ?? '')) errors.push(`${label}.fetched 必須為 YYYY-MM-DD`);
-    requiredString(ev?.quote, `${label}.quote`);
+  for (const [field, entry] of Object.entries(fields)) {
+    if (!school[field]) errors.push(`school_sources.json.${id}.${field} 有來源但 schools.json 該欄位是空的`);
+    // A field holds one evidence page, or an array when several offers (telc, TestDaF) each need one.
+    const pages = Array.isArray(entry) ? entry : [entry];
+    if (pages.length === 0) errors.push(`school_sources.json.${id}.${field} 是空陣列`);
+    for (const [i, ev] of pages.entries()) {
+      const label = `school_sources.json.${id}.${field}${Array.isArray(entry) ? `[${i}]` : ''}`;
+      validUrl(ev?.url, `${label}.url`);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(ev?.fetched ?? '')) errors.push(`${label}.fetched 必須為 YYYY-MM-DD`);
+      requiredString(ev?.quote, `${label}.quote`);
+      if (Array.isArray(entry) && entry.length > 1) requiredString(ev?.label, `${label}.label`);
+    }
   }
 }
 
