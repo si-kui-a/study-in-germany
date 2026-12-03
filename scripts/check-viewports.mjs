@@ -51,7 +51,9 @@ const PORT = await new Promise((resolve) => {
 });
 const pages = routes();
 const base = BASE_PATH.replace(/\/$/, '');
-const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort'], {
+// --bypass-lock: a vite preview already open for this project (a hand-served preview) would otherwise
+// make this check fail with "沒起來"
+const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort', '--bypass-lock'], {
   stdio: 'ignore',
 });
 const stop = () => server.kill();
