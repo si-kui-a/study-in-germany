@@ -139,18 +139,9 @@ export default function GermanLearningBoard({ items }: Props) {
       {/* 「全部」＋ 9 子板塊 tab */}
       <div className="flex flex-wrap gap-2 border-b border-border-subtle pb-3">
         {BOARD_TAB_ORDER.map((b) => (
-          <button
-            key={b}
-            type="button"
-            onClick={() => handleBoardClick(b)}
-            className={`px-3 py-1.5 text-sm rounded-lg border transition-colors ${
-              board === b
-                ? 'border-brand-burgundy text-brand-burgundy bg-brand-burgundy/5'
-                : 'border-border-subtle text-content-secondary hover:border-border-strong'
-            }`}
-          >
+          <FilterChip key={b} on={board === b} onClick={() => handleBoardClick(b)}>
             {BOARD_TAB_LABEL[b]}
-          </button>
+          </FilterChip>
         ))}
       </div>
 
