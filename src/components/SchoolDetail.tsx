@@ -3,7 +3,7 @@ import { chainOfSchool } from '../lib/chains';
 import { useCallback, useEffect, useState } from 'react';
 import schools from '../data/schools.json';
 import sources from '../data/school_sources.json';
-import { EVIDENCE_LABELS } from '../lib/evidenceLabels';
+import { evidenceLinks, type FieldEvidence } from '../lib/evidenceLabels';
 import type { School, SchoolReview } from '../lib/types';
 import { attachProfiles } from '../lib/types';
 import { supabase } from '../lib/supabase';
@@ -81,9 +81,7 @@ export default function SchoolDetail() {
     );
   }
 
-  const evidence = Object.entries(
-    (sources as Record<string, Record<string, { url: string; fetched: string; quote: string }>>)[school.id] ?? {},
-  );
+  const evidence = evidenceLinks((sources as Record<string, Record<string, FieldEvidence>>)[school.id]);
   const sameCity = list.filter((s) => s.city_key === school.city_key && s.id !== school.id).slice(0, 8);
 
   const avgOverall =
@@ -219,10 +217,10 @@ export default function SchoolDetail() {
         <div className="pt-3 border-t border-border-subtle">
           <div className="text-xs font-medium text-content-muted uppercase tracking-wider mb-1">官網依據</div>
           <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
-            {evidence.map(([f, e]) => (
-              <li key={f}>
+            {evidence.map((e) => (
+              <li key={e.key}>
                 <a href={e.url} target="_blank" rel="noopener noreferrer" title={e.quote}>
-                  {EVIDENCE_LABELS[f] ?? f}（{e.fetched}）
+                  {e.text}（{e.fetched}）
                 </a>
               </li>
             ))}
