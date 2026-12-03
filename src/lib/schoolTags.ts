@@ -18,6 +18,8 @@ export interface TagRule {
   group: TagGroup;
   label: string;
   test: (s: TagSource) => boolean;
+  /** Filter chip only; not shown on cards (it would just repeat the housing tags). */
+  filterOnly?: boolean;
 }
 
 export const TAG_GROUP_LABEL: Record<TagGroup, string> = {
@@ -38,17 +40,11 @@ export const TAG_RULES: TagRule[] = [
   { id: 'age-adult', group: 'age', label: '成人班', test: (s) => ages(s).includes('adult') },
   { id: 'age-teen', group: 'age', label: '青少年', test: (s) => ages(s).includes('teen') },
   { id: 'age-child', group: 'age', label: '兒童', test: (s) => ages(s).includes('child') },
-  // 親子家庭 = the school runs minors' courses, so a family can book for the children too.
-  {
-    id: 'age-family',
-    group: 'age',
-    label: '親子家庭',
-    test: (s) => ages(s).some((a) => a === 'child' || a === 'teen' || a === 'family'),
-  },
   { id: 'telc', group: 'exam', label: 'telc', test: (s) => /telc/i.test(examText(s)) },
   { id: 'goethe', group: 'exam', label: 'Goethe', test: (s) => /Goethe/i.test(examText(s)) },
   { id: 'testdaf', group: 'exam', label: 'TestDaF／DSH', test: (s) => /TestDaF|DSH/i.test(examText(s)) },
   { id: 'exam-centre', group: 'exam', label: '官方考場', test: (s) => /考場/.test(examText(s)) },
+  { id: 'housing-any', group: 'housing', label: '提供住宿', filterOnly: true, test: (s) => housing(s).length > 0 },
   { id: 'host-family', group: 'housing', label: '寄宿家庭', test: (s) => /寄宿|Gastfamilie/i.test(housing(s)) },
   {
     id: 'dorm',
@@ -66,7 +62,7 @@ export function schoolTagIds(s: TagSource): string[] {
 }
 
 export function schoolTags(s: TagSource): TagRule[] {
-  return TAG_RULES.filter((r) => r.test(s));
+  return TAG_RULES.filter((r) => !r.filterOnly && r.test(s));
 }
 
 /**

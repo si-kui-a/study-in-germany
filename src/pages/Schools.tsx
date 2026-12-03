@@ -19,13 +19,7 @@ const tagGroups = (Object.keys(TAG_GROUP_LABEL) as TagGroup[]).map((g) => ({
   rules: TAG_RULES.filter((r) => r.group === g),
 }));
 
-type AccommodationFilter = 'all' | 'yes' | 'no';
-
 const ROW_LABEL = 'text-xs text-content-muted w-16 shrink-0';
-const accommodationCounts = {
-  yes: schools.filter((s) => Boolean((s as any).accommodation)).length,
-  no: schools.filter((s) => !(s as any).accommodation).length,
-};
 
 function FilterChip(props: { on: boolean; count: number; onClick: () => void; children: React.ReactNode }) {
   return (
@@ -46,15 +40,13 @@ function FilterChip(props: { on: boolean; count: number; onClick: () => void; ch
 
 export default function Schools() {
   const [cityFilter, setCityFilter] = useState<string>('all');
-  const [accommodationFilter, setAccommodationFilter] = useState<AccommodationFilter>('all');
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const toggleTag = (id: string) =>
     setSelectedTags((cur) => (cur.includes(id) ? cur.filter((t) => t !== id) : [...cur, id]));
 
-  const hasFilter = cityFilter !== 'all' || accommodationFilter !== 'all' || selectedTags.length > 0;
+  const hasFilter = cityFilter !== 'all' || selectedTags.length > 0;
   const clearAll = () => {
     setCityFilter('all');
-    setAccommodationFilter('all');
     setSelectedTags([]);
   };
 
@@ -66,13 +58,10 @@ export default function Schools() {
   const filtered = useMemo(() => {
     return schools.filter((s) => {
       if (cityFilter !== 'all' && s.city !== cityFilter) return false;
-      const hasAccommodation = Boolean((s as any).accommodation);
-      if (accommodationFilter === 'yes' && !hasAccommodation) return false;
-      if (accommodationFilter === 'no' && hasAccommodation) return false;
       const own = schoolTagMap.get(s.id)!;
       return selectedTags.every((t) => own.includes(t));
     });
-  }, [cityFilter, accommodationFilter, selectedTags]);
+  }, [cityFilter, selectedTags]);
 
   return (
     <div className="space-y-6">
@@ -104,25 +93,7 @@ export default function Schools() {
           </select>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <span className={ROW_LABEL}>住宿</span>
-          <FilterChip on={accommodationFilter === 'yes'} count={accommodationCounts.yes}
-            onClick={() => setAccommodationFilter(accommodationFilter === 'yes' ? 'all' : 'yes')}>
-            提供住宿
-          </FilterChip>
-          <FilterChip on={accommodationFilter === 'no'} count={accommodationCounts.no}
-            onClick={() => setAccommodationFilter(accommodationFilter === 'no' ? 'all' : 'no')}>
-            不提供住宿
-          </FilterChip>
-          {tagGroups.find((g) => g.group === 'housing')!.rules.map((r) => (
-            <FilterChip key={r.id} on={selectedTags.includes(r.id)} count={tagCounts.get(r.id)!}
-              onClick={() => toggleTag(r.id)}>
-              {r.label}
-            </FilterChip>
-          ))}
-        </div>
-
-        {tagGroups.filter((g) => g.group !== 'housing').map(({ group, rules }) => (
+        {tagGroups.map(({ group, rules }) => (
           <div key={group} className="flex flex-wrap items-center gap-2">
             <span className={ROW_LABEL}>{TAG_GROUP_LABEL[group]}</span>
             {rules.map((r) => (
