@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ECTS_PER_STUDY_YEAR, fmt, localToEcts, positive } from '../lib/creditConversion';
-import { AREAS, ORIGINS, SOURCES as ADMISSION_SOURCES, assess, UNI_OPTIONS, type UniStatus, type Area, type ExamEra, type Origin, type Verdict } from '../lib/admission';
+import { AREAS, ORIGINS, SOURCES as ADMISSION_SOURCES, assess, parseGrade, scoreCheck, SUBJECTS, type Scores, UNI_OPTIONS, type UniStatus, type Area, type ExamEra, type Origin, type Verdict } from '../lib/admission';
 
 /** Common rule of thumb (NTNU regulation, several German partner lists); reference only, not binding. */
 const REFERENCE_FACTOR = 2;
@@ -56,6 +56,8 @@ export default function QualificationCheck() {
   const [uni, setUni] = useState<UniStatus>('none');
   const [gsat, setGsat] = useState(false);
   const [fsp, setFsp] = useState(false);
+  const [grades, setGrades] = useState<Record<string, string>>({});
+  const scores: Scores = Object.fromEntries(SUBJECTS.map((x) => [x.id, parseGrade(grades[x.id] ?? '')]).filter(([, v]) => v !== undefined));
   // 就讀中 has no 'none' option, so a stale 'none' from another origin reads as 就讀中.
   const uniEff: UniStatus = origin === 'bachelor-ongoing' && uni === 'none' ? 'ongoing' : uni;
   const verdictInfo = assess({ origin, area, era, uni: uniEff, gsat, fsp });
@@ -117,6 +119,22 @@ export default function QualificationCheck() {
               <Choice name="qc-gsat" value="no" current={gsat ? 'yes' : 'no'} onPick={() => setGsat(false)} label="沒有" />
               <Choice name="qc-gsat" value="yes" current={gsat ? 'yes' : 'no'} onPick={() => setGsat(true)} label="有" />
             </div>
+          </fieldset>
+        )}
+        {(origin === 'senior-high' || origin === 'vocational') && gsat && (
+          <fieldset className="space-y-1.5">
+            <legend className="label">學測各科級分（0–15，沒考的科目留空）</legend>
+            <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
+              {SUBJECTS.map((x) => (
+                <label key={x.id} className="text-sm text-content-secondary">
+                  {x.label}
+                  <input className="input mt-1 w-full" inputMode="numeric" value={grades[x.id] ?? ''} onChange={(e) => setGrades({ ...grades, [x.id]: e.target.value })} />
+                </label>
+              ))}
+            </div>
+            <ul className="list-disc pl-5 space-y-1 text-xs text-content-muted leading-relaxed" aria-live="polite">
+              {scoreCheck(scores, area, era).map((l) => <li key={l}>{l}</li>)}
+            </ul>
           </fieldset>
         )}
         {origin === 'senior-high' && (

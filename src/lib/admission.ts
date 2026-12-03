@@ -197,3 +197,51 @@ export const SOURCES = [
   { name: '歌德學院台灣：德國留學條件須知（學歷、語言與申請重點）', url: 'https://www.goethe.de/ins/tw/cn/spr/blog/stinde.html' },
   { name: '大學入學考試中心（分科測驗、學測）', url: 'https://www.ceec.edu.tw/' },
 ];
+
+export type Subject = 'chinese' | 'english' | 'mathA' | 'social' | 'science';
+export const SUBJECTS: { id: Subject; label: string }[] = [
+  { id: 'chinese', label: '國文' },
+  { id: 'english', label: '英文' },
+  { id: 'mathA', label: '數學 A' },
+  { id: 'social', label: '社會' },
+  { id: 'science', label: '自然' },
+];
+export type Scores = Partial<Record<Subject, number>>;
+
+/** A 學測 級分 is a whole number 0–15; anything else (blank, text, out of range) counts as not entered. */
+export const parseGrade = (raw: string): number | undefined => {
+  const n = Number(raw.trim());
+  return raw.trim() !== '' && Number.isInteger(n) && n >= 0 && n <= 15 ? n : undefined;
+};
+
+const NEED: Record<Area, { all: Subject[]; either?: Subject[] }> = {
+  humanities: { all: ['social', 'chinese', 'english'] },
+  stem: { all: ['mathA', 'science'], either: ['chinese', 'english'] },
+  social: { all: ['mathA', 'social'], either: ['chinese', 'english'] },
+};
+const label = (s: Subject) => SUBJECTS.find((x) => x.id === s)!.label;
+
+/** Arithmetic on entered 級分 against the numbers the sources print; what the sources leave open is said, not guessed. */
+export function scoreCheck(scores: Scores, area: Area, era: ExamEra): string[] {
+  const vals = SUBJECTS.map((s) => scores[s.id]).filter((v): v is number => v !== undefined);
+  if (vals.length === 0) return ['填入學測各科級分後，這裡會對照規則算出差多少。'];
+  const out: string[] = [];
+  if (era === 'upto2021') {
+    const total = vals.reduce((a, b) => a + b, 0);
+    out.push(vals.length < 5 ? `已填 ${vals.length} 科，合計 ${total} 級分；規則是五科總級分至少 53，請補齊再判斷。`
+      : `五科總級分 ${total}，門檻 53：${total >= 53 ? '達標' : `差 ${53 - total} 級分`}。`);
+    return out;
+  }
+  const need = NEED[area];
+  const missing = need.all.filter((s) => scores[s] === undefined).map(label);
+  const eitherOk = !need.either || need.either.some((s) => scores[s] !== undefined);
+  const parts = [`${need.all.map(label).join('、')}${need.either ? '，加國文或英文其中一科' : ''}`];
+  out.push(`DAAD 寫法：${area === 'humanities' ? '人文' : area === 'stem' ? '理工、自然科學、醫學' : '社會、經濟、法律'}領域需有 ${parts[0]}。` +
+    (missing.length || !eitherOk ? `你還沒填：${[...missing, ...(eitherOk ? [] : ['國文或英文'])].join('、')}。` : '所需科目都已填；DAAD 引文沒有寫各科最低級分，查無。'));
+  const top4 = [...vals].sort((a, b) => b - a).slice(0, 4);
+  if (vals.length >= 4) {
+    const t = top4.reduce((a, b) => a + b, 0);
+    out.push(`Goethe 寫法：四科總分至少 40；來源沒寫是哪四科，這裡取你最高的四科 ${t}（推測算法）：${t >= 40 ? '達標' : `差 ${40 - t}`}。另需各科達當年均標，均標每年不同，請對照大考中心公布值。`);
+  } else out.push('Goethe 寫法：四科總分至少 40 且各科達均標；填滿四科後會算出總分。');
+  return out;
+}
