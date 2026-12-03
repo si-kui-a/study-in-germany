@@ -25,9 +25,16 @@ describe('chain pages', () => {
     }
   });
 
+  it('Goethe, inlingua and Humboldt branches fold into one chain page each', () => {
+    for (const [slug, id] of [['goethe', 'goethe-berlin'], ['inlingua', 'inlingua-berlin'], ['humboldt-institut', 'humboldt-institut-lindenberg']]) {
+      expect(chainOfSchool(id)?.slug, id).toBe(slug);
+      expect(meta.find((m) => m.path === `/schools/${id}`)?.canonicalPath, id).toBe(`/chains/${slug}`);
+    }
+  });
+
   it('a standalone school keeps its own canonical', () => {
-    const solo = meta.find((m) => m.path === '/schools/goethe-berlin');
-    expect(chainOfSchool('goethe-berlin')).toBeUndefined();
+    const solo = meta.find((m) => m.path === '/schools/fu-sprachenzentrum');
+    expect(chainOfSchool('fu-sprachenzentrum')).toBeUndefined();
     expect(solo?.canonicalPath).toBeUndefined();
   });
 

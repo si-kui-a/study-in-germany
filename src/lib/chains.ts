@@ -15,6 +15,9 @@ const DEFS: ChainDef[] = [
   { slug: 'alpadia', prefix: 'alpadia-', zh: 'Alpadia' },
   { slug: 'berlitz', prefix: 'berlitz-', zh: 'Berlitz' },
   { slug: 'bws-germanlingua', prefix: 'bws-germanlingua-', zh: 'BWS Germanlingua' },
+  { slug: 'goethe', prefix: 'goethe-', zh: '歌德學院 Goethe-Institut' },
+  { slug: 'inlingua', prefix: 'inlingua-', zh: 'inlingua' },
+  { slug: 'humboldt-institut', prefix: 'humboldt-institut-', zh: '洪堡學院 Humboldt-Institut' },
 ];
 
 export interface ChainGroup extends ChainDef {

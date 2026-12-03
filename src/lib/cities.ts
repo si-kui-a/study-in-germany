@@ -25,3 +25,16 @@ export const CITY_GROUPS: CityGroup[] = Object.values(
   .sort((a, b) => b.schools.length - a.schools.length);
 
 export const cityGroup = (key: string | undefined) => CITY_GROUPS.find((g) => g.key === key);
+
+type Facts = { accommodation?: string | null; accreditation?: unknown[] | null; age_group?: string[] };
+
+/** Per-city facts counted from schools.json, so each city page says something its neighbours don't. */
+export function cityFacts(g: CityGroup) {
+  const list = g.schools as Facts[];
+  const names = (pick: (s: Facts) => boolean) => g.schools.filter((_, i) => pick(list[i])).map((s) => s.name_zh);
+  return {
+    housing: names((s) => !!s.accommodation),
+    exam: names((s) => (s.accreditation?.length ?? 0) > 0),
+    youth: names((s) => !!s.age_group?.some((a) => a === 'teen' || a === 'child')),
+  };
+}
