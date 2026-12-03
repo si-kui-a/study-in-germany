@@ -106,6 +106,9 @@ export default function Edu() {
         <p className="mt-4 text-sm text-content-secondary">
           不確定該辦哪種簽證？先做<Link to="/edu/visa-matcher/">簽證快速配對</Link>，比對自身條件與各類簽證的要求。
         </p>
+        <p className="mt-2 text-sm text-content-secondary">
+          申請學程？用<Link to="/edu/uni-assist-timeline/">uni-assist 時程試算</Link>從截止日反推送件日，或用<Link to="/edu/credit-converter/">學分換算</Link>把台灣學分粗估成 ECTS。
+        </p>
       </section>
 
       <div className="pt-4 text-center">

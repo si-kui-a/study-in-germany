@@ -20,6 +20,8 @@ import Edu from './pages/Edu';
 import EduTopic from './pages/EduTopic';
 import VisaSelector from './pages/VisaSelector';
 import VisaMatcher from './pages/VisaMatcher';
+import UniAssistTimeline from './pages/UniAssistTimeline';
+import CreditConverter from './pages/CreditConverter';
 import Recommendation from './pages/Recommendation';
 import RecommendationCategory from './pages/RecommendationCategory';
 import PretripChallenge from './pages/PretripChallenge';
@@ -60,6 +62,8 @@ export default function App() {
                 <Route path="/edu" element={<Edu />} />
                 <Route path="/edu/visa-selector" element={<VisaSelector />} />
                 <Route path="/edu/visa-matcher" element={<VisaMatcher />} />
+                <Route path="/edu/uni-assist-timeline" element={<UniAssistTimeline />} />
+                <Route path="/edu/credit-converter" element={<CreditConverter />} />
                 <Route path="/edu/:slug" element={<EduTopic />} />
                 <Route path="/recommendation" element={<Recommendation />} />
                 <Route path="/recommendation/:slug" element={<RecommendationCategory />} />
