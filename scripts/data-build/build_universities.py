@@ -24,7 +24,8 @@ _FIELDS_CACHE = Path(__file__).with_name("university_fields_cache.json")
 FIELDS = json.loads(_FIELDS_CACHE.read_text(encoding="utf-8")) if _FIELDS_CACHE.exists() else {}
 _DIR = Path(__file__).parent
 TW_PARTNERS = json.loads((_DIR / "taiwan_partners.json").read_text(encoding="utf-8"))
-UNI_ASSIST_URL = "https://www.uni-assist.de/tools/uni-assist-hochschulen/"
+EXTRA = json.loads((_DIR / "extra_universities.json").read_text(encoding="utf-8"))
+UNI_ASSIST_URL ="https://www.uni-assist.de/tools/uni-assist-hochschulen/"
 # uni-assist names that differ from the Wikipedia names (member name -> our id); checked by hand 2026-12-03.
 UA_ALIAS = {
     "Hochschule Offenburg": "hochschule-fuer-technik-wirtschaft-und-medien-offenburg",
@@ -41,6 +42,17 @@ UA_ALIAS = {
     "Internationale Hochschule SDI München": "sprachen-dolmetscher-institut-muenchen",
     "Westfälische Hochschule": "westfaelische-hochschule-gelsenkirchen-bocholt-recklinghause",
     "Katholische Stiftungsfachhochschule München": "katholische-stiftungshochschule-muenchen",
+    "Hochschule Hof": "hochschule-fuer-angewandte-wissenschaften-hof",
+    "Hochschule München": "hochschule-fuer-angewandte-wissenschaften-muenchen",
+    "Hochschule Neu-Ulm": "hochschule-fuer-angewandte-wissenschaften-neu-ulm",
+    "Hochschule Weihenstephan-Triesdorf": "hochschule-fuer-angewandte-wissenschaften-weihenstephan-trie",
+    "Evangelische Hochschule Nürnberg": "evangelische-hochschule-nuernberg",
+    "Medical School Hamburg": "msh-medical-school-hamburg",
+    # HMU moved its seat from Potsdam to Erfurt; uni-assist lists both names, the school's website is the same one.
+    "Health and Medical University Erfurt": "health-and-medical-university-potsdam",
+    "Charité - Universitätsmedizin Berlin": "charite-universitaetsmedizin-berlin",
+    "Medizinische Universität Lausitz - Carl Thiem": "medizinische-universitaet-lausitz-carl-thiem",
+    "INU - Innovative University of Applied Sciences": "inu-innovative-university-of-applied-sciences",
 }
 UA = "sig-univ-data/0.1 (study-in-germany site data build)"
 
@@ -54,17 +66,20 @@ def uni_assist_ids(names):
     """ids of schools on the uni-assist member list: same name, or the member name as the start of ours."""
     members = [m.strip() for m in (_DIR / "uni_assist_members.txt").read_text(encoding="utf-8").splitlines()
                if m.strip() and not m.startswith("#")]
-    hit = set()
+    hit, missing = set(), []
     for m in members:
         if m in UA_ALIAS:
-            hit.add(UA_ALIAS[m])
+            if UA_ALIAS[m] in names:
+                hit.add(UA_ALIAS[m])
+            else:
+                missing.append(m)
             continue
         nm = _norm(m)
-        for sid, name in names.items():
-            n = _norm(name)
-            if n == nm or n.startswith(nm + " "):
-                hit.add(sid)
-    return hit
+        found = [sid for sid, name in names.items() if _norm(name) == nm or _norm(name).startswith(nm + " ")]
+        hit.update(found)
+        if not found:
+            missing.append(m)
+    return hit, missing
 OUT = Path(__file__).resolve().parents[2] / "src" / "data" / "universities.json"
 LAND = {"BW": "Baden-Württemberg", "BY": "Bayern", "BE": "Berlin", "BB": "Brandenburg", "HB": "Bremen",
         "HH": "Hamburg", "HE": "Hessen", "MV": "Mecklenburg-Vorpommern", "NI": "Niedersachsen",
@@ -217,7 +232,24 @@ def main():
         f = FIELDS.get(sid, {})
         out[-1].update({"fields": sorted(f.get("areas", {})), "fields_src": f.get("areas", {}),
                         "fields_status": f.get("status", "unchecked"), "signals": f.get("signals", {})})
-    ua_ids = uni_assist_ids({x["id"]: x["name_de"] for x in out})
+    for e in EXTRA["schools"]:
+        if e["id"] in seen:
+            continue
+        seen.add(e["id"])
+        f = FIELDS.get(e["id"], {})
+        out.append({
+            "id": e["id"], "name_zh": SELF_ZH.get(e["id"]), "name_zh_src": "self" if SELF_ZH.get(e["id"]) else None, "name_de": e["name_de"],
+            "name_en": e["name_en"], "city": e["city"], "land": LAND[e["land_key"]], "land_key": e["land_key"],
+            "type": e["type"], "carrier": e["carrier"], "doctorate": e["doctorate"],
+            "founded_year": e["founded_year"], "students": e["students"], "hrk_member": e["hrk_member"],
+            "website": e["website"], "updated_at": time.strftime("%Y-%m"),
+            "fields": sorted(f.get("areas", {})), "fields_src": f.get("areas", {}),
+            "fields_status": f.get("status", "unchecked"), "signals": f.get("signals", {}),
+        })
+    ua_ids, ua_missing = uni_assist_ids({x["id"]: x["name_de"] for x in out})
+    # Every uni-assist member must be a school on the site; add an alias or an extra_universities.json row.
+    if ua_missing:
+        sys.exit("uni-assist members without a school on the site: " + "; ".join(ua_missing))
     for x in out:
         x["uni_assist"] = x["id"] in ua_ids
         x["taiwan_partner"] = TW_PARTNERS.get(x["id"])

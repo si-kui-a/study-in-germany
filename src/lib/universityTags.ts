@@ -12,7 +12,7 @@ export interface University {
   land_key: string | null;
   type: string;
   carrier: string;
-  doctorate: boolean;
+  doctorate: boolean | null; // null = not checked yet (schools added by hand from the uni-assist list)
   founded_year: number | null;
   students: number | null;
   hrk_member: boolean | null;
@@ -65,14 +65,16 @@ export const FIELD_LABEL: Record<string, string> = {
 
 // Degree filter. Only what the source list states: whether the school may award doctorates.
 // Bachelor/master pages seen on the school's site are a separate `level` filter (evidence only).
-export type DegreeKey = 'phd' | 'nophd';
+export type DegreeKey = 'phd' | 'nophd' | 'unknown';
 
 export const DEGREE_LABEL: Record<DegreeKey, string> = {
   phd: '可授博士學位',
   nophd: '無博士授予權（學士／碩士為主）',
+  unknown: '博士授予權待補',
 };
 
 export function uniDegree(u: Pick<University, 'doctorate'>): DegreeKey {
+  if (u.doctorate === null) return 'unknown';
   return u.doctorate ? 'phd' : 'nophd';
 }
 
