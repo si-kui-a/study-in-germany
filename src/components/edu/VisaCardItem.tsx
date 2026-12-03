@@ -126,7 +126,7 @@ export default function VisaCardItem({
           onClick={onToggleBookmark}
           disabled={busy}
           title={bookmarked ? '取消收藏' : '收藏'}
-          className="shrink-0 p-1 text-brand-gold-hover hover:text-brand-gold-hover
+          className="shrink-0 p-3 -m-2 text-brand-gold-hover hover:text-brand-gold-hover
                      disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {bookmarked ? (
@@ -166,7 +166,7 @@ export default function VisaCardItem({
         type="button"
         onClick={() => setOpen(!open)}
         aria-expanded={open}
-        className="w-full flex items-center justify-between mt-2 pt-2 border-t border-border-subtle
+        className="w-full flex items-center justify-between mt-2 pt-2 min-h-11 border-t border-border-subtle
                    text-sm text-brand-burgundy hover:text-brand-burgundy-hover transition-colors"
       >
         <span>{open ? '收起詳細' : '查看詳細條件'}</span>

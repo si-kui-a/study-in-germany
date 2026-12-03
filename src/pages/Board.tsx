@@ -225,7 +225,7 @@ export default function Board() {
       <div className="flex gap-2 border-b border-border-subtle overflow-x-auto">
         <button
           onClick={() => setViewMode('all')}
-          className={`px-4 py-2 text-sm font-medium border-b-2 transition-colors whitespace-nowrap ${
+          className={`px-4 py-2 min-h-11 text-sm font-medium border-b-2 transition-colors whitespace-nowrap ${
             viewMode === 'all'
               ? 'border-brand-burgundy text-brand-burgundy'
               : 'border-transparent text-content-muted hover:text-content-secondary'
@@ -235,7 +235,7 @@ export default function Board() {
         </button>
         <button
           onClick={() => setViewMode('following')}
-          className={`px-4 py-2 text-sm font-medium border-b-2 transition-colors whitespace-nowrap ${
+          className={`px-4 py-2 min-h-11 text-sm font-medium border-b-2 transition-colors whitespace-nowrap ${
             viewMode === 'following'
               ? 'border-brand-burgundy text-brand-burgundy'
               : 'border-transparent text-content-muted hover:text-content-secondary'
@@ -245,7 +245,7 @@ export default function Board() {
         </button>
         <button
           onClick={() => setViewMode('mine')}
-          className={`px-4 py-2 text-sm font-medium border-b-2 transition-colors whitespace-nowrap ${
+          className={`px-4 py-2 min-h-11 text-sm font-medium border-b-2 transition-colors whitespace-nowrap ${
             viewMode === 'mine'
               ? 'border-brand-burgundy text-brand-burgundy'
               : 'border-transparent text-content-muted hover:text-content-secondary'
@@ -260,7 +260,7 @@ export default function Board() {
         <div className="pl-4 border-l-2 border-brand-gold/30 flex flex-wrap gap-2">
           <button
             onClick={() => setMineSubTab('reviews')}
-            className={`text-xs px-2.5 py-1 rounded transition-colors ${
+            className={`text-xs px-2.5 py-1 min-h-11 rounded transition-colors ${
               mineSubTab === 'reviews'
                 ? 'text-brand-burgundy font-medium'
                 : 'text-content-muted hover:text-content-secondary'
@@ -270,7 +270,7 @@ export default function Board() {
           </button>
           <button
             onClick={() => setMineSubTab('posts')}
-            className={`text-xs px-2.5 py-1 rounded transition-colors ${
+            className={`text-xs px-2.5 py-1 min-h-11 rounded transition-colors ${
               mineSubTab === 'posts'
                 ? 'text-brand-burgundy font-medium'
                 : 'text-content-muted hover:text-content-secondary'
@@ -296,7 +296,7 @@ export default function Board() {
               <button
                 key={f.key}
                 onClick={() => handleMainFilterClick(f.key)}
-                className={`px-3 py-1.5 rounded-lg border transition-colors ${
+                className={`px-3 py-1.5 min-h-11 rounded-lg border transition-colors ${
                   mainFilter === f.key
                     ? 'border-brand-burgundy text-brand-burgundy bg-brand-burgundy/5'
                     : 'border-border-subtle text-content-secondary hover:border-border-strong'
@@ -313,7 +313,7 @@ export default function Board() {
                 <button
                   key={f.key}
                   onClick={() => setSubFilter(f.key)}
-                  className={`text-xs px-2.5 py-1 rounded transition-colors ${
+                  className={`text-xs px-2.5 py-1 min-h-11 rounded transition-colors ${
                     subFilter === f.key
                       ? 'text-brand-burgundy font-medium'
                       : 'text-content-muted hover:text-content-secondary'

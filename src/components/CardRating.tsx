@@ -75,11 +75,11 @@ export default function CardRating({ category, cardTitle, cardUrl, stats, onRate
               type="button"
               onClick={() => onRate(n)}
               aria-label={`評 ${n} 顆星`}
-              className={`text-base leading-none transition-colors ${
+              className={`inline-flex items-center justify-center min-h-11 min-w-11 text-base leading-none transition-colors ${
                 n <= filledStars ? 'text-brand-gold-hover' : 'text-content-muted hover:text-brand-gold/60'
               }`}
             >
-              <Icon name="star" filled className="mr-1" />
+              <Icon name="star" filled />
             </button>
           ))}
         </div>

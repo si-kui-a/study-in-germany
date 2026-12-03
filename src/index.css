@@ -226,6 +226,11 @@
   header button {
     min-width: 44px;
   }
+  /* 摺疊標題整列可點；內容垂直置中，保留原本的三角標記 */
+  summary {
+    min-height: 44px;
+    align-content: center;
+  }
 }
 h1,
 h2,
