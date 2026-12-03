@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import schools from '../data/schools.json';
 import sources from '../data/school_sources.json';
+import { EVIDENCE_LABELS } from '../lib/evidenceLabels';
 
 type Ev = Record<string, { url: string; fetched: string }>;
 const ev = sources as Record<string, Ev>;
@@ -33,7 +34,7 @@ export default function DataSources() {
               <td>
                 {Object.entries(ev[s.id] ?? {}).map(([f, e]) => (
                   <a key={f} href={e.url} rel="noopener noreferrer" target="_blank" className="mr-2">
-                    {f === 'address' ? '地址' : f === 'min_age' ? '最低年齡' : f === 'age_group' ? '年齡層' : f}
+                    {EVIDENCE_LABELS[f] ?? f}
                   </a>
                 ))}
                 {!ev[s.id] && '—'}

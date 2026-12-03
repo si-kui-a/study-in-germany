@@ -13,6 +13,7 @@ const DEFS: ChainDef[] = [
   { slug: 'sprachschule-aktiv', prefix: 'sprachschule-aktiv-', zh: 'Sprachschule Aktiv' },
   { slug: 'deutschakademie', prefix: 'deutschakademie-', zh: 'DeutschAkademie' },
   { slug: 'alpadia', prefix: 'alpadia-', zh: 'Alpadia' },
+  { slug: 'berlitz', prefix: 'berlitz-', zh: 'Berlitz' },
   { slug: 'bws-germanlingua', prefix: 'bws-germanlingua-', zh: 'BWS Germanlingua' },
 ];
 

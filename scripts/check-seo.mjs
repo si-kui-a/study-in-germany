@@ -30,6 +30,8 @@ const ASSET_EXT = /\.(?:js|mjs|css|png|jpe?g|gif|svg|webp|avif|ico|woff2?|ttf|tx
 const errors = [];
 const fail = (msg) => errors.push(msg);
 const read = (p) => readFileSync(p, 'utf8');
+// Single source: chain slugs are declared in src/lib/chains.ts (a .ts file, so read it as text).
+const CHAIN_SLUGS = [...read(fileURLToPath(new URL('../src/lib/chains.ts', import.meta.url))).matchAll(/slug: '([a-z-]+)', prefix/g)].map((m) => m[1]);
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#x27;|&#39;/g, "'");
 
 /** Site path (BASE_PATH-relative, e.g. "/faq/") -> the file GitHub Pages serves. */
@@ -94,7 +96,7 @@ for (const file of walkHtml(dist)) {
   else if ([...description].length < MIN_DESCRIPTION_CHARS) fail(`${where}：meta description 只有 ${[...description].length} 字（門檻 ${MIN_DESCRIPTION_CHARS}）`);
   const canonical = decode(html.match(/<link rel="canonical" href="([^"]*)"/)?.[1] ?? '');
   // Chain branch pages (/schools/<chain>-<city>/) defer to /chains/<chain>/ and stay out of the sitemap.
-  const chain = sitePath.match(/^\/schools\/(sprachschule-aktiv|deutschakademie|alpadia|bws-germanlingua)-/)?.[1];
+  const chain = sitePath.match(new RegExp(`^/schools/(${CHAIN_SLUGS.join('|')})-`))?.[1];
   const expected = chain ? `${SITE_URL}chains/${chain}/` : url;
   if (canonical !== expected) fail(`${where}：canonical 應為 ${expected}，實際為 ${canonical || '（無）'}`);
   const ogUrl = decode(html.match(/<meta property="og:url" content="([^"]*)"/)?.[1] ?? '');
