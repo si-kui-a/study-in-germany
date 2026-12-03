@@ -6,6 +6,7 @@ import schoolsData from '../data/schools.json';
 import type { School } from '../lib/types';
 import { filterTagIds, TAG_GROUP_LABEL, TAG_RULES, type TagGroup } from '../lib/schoolTags';
 import { Icon } from '../components/Icon';
+import FilterChip from '../components/FilterChip';
 import { Link } from 'react-router-dom';
 import { CITY_GROUPS } from '../lib/cities';
 
@@ -20,23 +21,6 @@ const tagGroups = (Object.keys(TAG_GROUP_LABEL) as TagGroup[]).map((g) => ({
 }));
 
 const ROW_LABEL = 'text-xs text-content-muted w-16 shrink-0';
-
-function FilterChip(props: { on: boolean; count: number; onClick: () => void; children: React.ReactNode }) {
-  return (
-    <button
-      type="button"
-      aria-pressed={props.on}
-      onClick={props.onClick}
-      className={`text-xs px-2.5 py-1 min-h-11 inline-flex items-center rounded-lg border transition-colors
-        ${props.on
-          ? 'border-brand-burgundy text-brand-burgundy font-medium'
-          : 'border-border-subtle text-content-secondary hover:border-brand-gold'}`}
-    >
-      {props.children}
-      <span className="ml-1 text-content-muted">{props.count}</span>
-    </button>
-  );
-}
 
 export default function Schools() {
   const [cityFilter, setCityFilter] = useState<string>('all');
