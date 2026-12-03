@@ -9,6 +9,7 @@ import { Icon } from '../components/Icon';
 import FilterChip from '../components/FilterChip';
 import { Link } from 'react-router-dom';
 import { CITY_GROUPS } from '../lib/cities';
+import { CHAIN_GROUPS } from '../lib/chains';
 
 const schools = schoolsData as School[];
 const schoolTagMap = new Map(schools.map((s) => [s.id, filterTagIds(s as any)]));
@@ -113,6 +114,16 @@ export default function Schools() {
         {CITY_GROUPS.map((g) => (
           <Link key={g.key} to={`/cities/${g.key}/`} className="mr-3">
             {g.zh}（{g.schools.length}）
+          </Link>
+        ))}
+      </nav>
+
+      {/* Chain pages are the sitemap's only entry for multi-branch brands; link them straight from the hub. */}
+      <nav className="text-sm text-content-muted" aria-label="依連鎖品牌瀏覽">
+        依連鎖品牌瀏覽：
+        {CHAIN_GROUPS.map((g) => (
+          <Link key={g.slug} to={`/chains/${g.slug}/`} className="mr-3">
+            {g.zh}（{g.branches.length}）
           </Link>
         ))}
       </nav>

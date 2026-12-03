@@ -38,6 +38,11 @@ describe('chain pages', () => {
     expect(solo?.canonicalPath).toBeUndefined();
   });
 
+  it('the schools hub links every chain page directly (sitemap lists chains, not branches)', () => {
+    const html = render('/schools', '/');
+    for (const g of CHAIN_GROUPS) expect(html).toContain(`/chains/${g.slug}/`);
+  });
+
   it('the chain page renders every branch city', () => {
     const g = CHAIN_GROUPS[0];
     const html = render(`/chains/${g.slug}`, '/');
