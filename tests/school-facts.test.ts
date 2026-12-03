@@ -23,6 +23,10 @@ describe('school facts from official sites', () => {
     expect(read('src/components/SchoolDetail.tsx')).toMatch(/查無（官網未明列或尚未核對）/);
   });
 
+  it('a school with no stated minimum age is shown as age-unrestricted (owner rule)', () => {
+    expect(read('src/components/SchoolDetail.tsx')).toMatch(/年齡不限（官網未特別標示）/);
+  });
+
   it('visa guide does not present 18 hours/week as statute', () => {
     const src = read('src/data/edu/visa.ts');
     expect(src).not.toMatch(/每週 ≥ 18 小時/);

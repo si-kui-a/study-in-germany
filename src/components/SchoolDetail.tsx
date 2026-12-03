@@ -181,7 +181,7 @@ export default function SchoolDetail() {
         <dd className="text-content-primary">{(school as any).address ?? '查無（官網未明列或尚未核對）'}</dd>
         <dt className="text-content-muted">收生年齡</dt>
         <dd className="text-content-primary">
-          {(school as any).min_age ? `${(school as any).min_age} 歲起` : '查無（官網未明列或尚未核對）'}
+          {(school as any).min_age ? `${(school as any).min_age} 歲起` : '年齡不限（官網未特別標示）'}
         </dd>
         {(school as any).verified_at && (
           <>
