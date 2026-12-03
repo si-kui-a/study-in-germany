@@ -29,7 +29,7 @@ const TOPICS: { slug: string; title: string; subtitle: string }[] = [
   renewalWorkflow,
   applicationWorkflow,
   { slug: 'uni-assist-timeline', title: 'uni-assist 時程試算', subtitle: '從截止日反推送件日' },
-  { slug: 'credit-converter', title: '學分換算', subtitle: '台灣學分粗估 ECTS' },
+  { slug: 'qualification-check', title: '學力與學分檢查', subtitle: '學歷資格與學分換算' },
   scholarshipWorkflow,
   policyWorkflow,
   exitWorkflow,

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ECTS_PER_STUDY_YEAR, fmt, localToEcts, positive } from '../lib/creditConversion';
+import { AREAS, ORIGINS, SOURCES as ADMISSION_SOURCES, assess, type Area, type ExamEra, type Origin, type Verdict } from '../lib/admission';
 
 /** Common rule of thumb (NTNU regulation, several German partner lists); reference only, not binding. */
 const REFERENCE_FACTOR = 2;
@@ -30,7 +31,29 @@ const SOURCES = [
   { name: 'DAAD 課程資料庫（各學程的入學條件）', url: 'https://www2.daad.de/deutschland/studienangebote/international-programmes/en/' },
 ];
 
-export default function CreditConverter() {
+const VERDICT_LABEL: Record<Verdict, string> = {
+  direct: '可直接申請',
+  conditional: '有條件可申請',
+  bridge: '需先補學歷',
+  master: '可申請碩士',
+};
+
+function Choice({ name, value, current, onPick, label, hint }: { name: string; value: string; current: string; onPick: (v: string) => void; label: string; hint?: string }) {
+  const on = value === current;
+  return (
+    <label className={`cursor-pointer rounded-lg border p-2.5 text-sm ${on ? 'border-content-primary bg-surface-hover' : 'border-border-subtle bg-surface-section'}`}>
+      <input type="radio" className="sr-only" name={name} value={value} checked={on} onChange={() => onPick(value)} />
+      <span className="font-semibold text-content-primary">{label}</span>
+      {hint && <span className="block text-xs text-content-muted">{hint}</span>}
+    </label>
+  );
+}
+
+export default function QualificationCheck() {
+  const [origin, setOrigin] = useState<Origin>('senior-high');
+  const [area, setArea] = useState<Area>('stem');
+  const [era, setEra] = useState<ExamEra>('from2022');
+  const verdictInfo = assess(origin, area, era);
   const [perYear, setPerYear] = useState('');
   const [credits, setCredits] = useState('');
   const year = positive(perYear);
@@ -47,14 +70,56 @@ export default function CreditConverter() {
       </div>
 
       <header>
-        <h1 className="text-2xl sm:text-3xl font-semibold text-content-primary">學分換算（台灣學分 → ECTS／LP）</h1>
+        <h1 className="text-2xl sm:text-3xl font-semibold text-content-primary">學力與學分檢查</h1>
         <p className="text-sm text-content-secondary mt-2 max-w-2xl leading-relaxed">
-          德國學程用 ECTS（德文常寫 LP／CP）計算學分，學校不會公開哪些課程算數，只在收件後個案評估。這裡幫你把自己的學分粗估成 ECTS，方便對照學程要求的學分門檻，結果只是估算，不代表學校會這樣認列。
+          先看你的台灣學歷在德國算不算符合入學資格，再把學分粗估成 ECTS 對照學程門檻。兩者都只是整理公開規則與估算，不代表學校會這樣認列。
         </p>
       </header>
 
+      <section className="space-y-3 max-w-2xl">
+        <h2 className="text-base font-semibold text-content-primary">一、學歷符合入學資格嗎</h2>
+        <fieldset className="space-y-1.5">
+          <legend className="label">你的出身</legend>
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+            {ORIGINS.map((o) => (
+              <Choice key={o.id} name="qc-origin" value={o.id} current={origin} onPick={(v) => setOrigin(v as Origin)} label={o.label} hint={o.hint} />
+            ))}
+          </div>
+        </fieldset>
+        {origin === 'senior-high' && (
+          <>
+            <fieldset className="space-y-1.5">
+              <legend className="label">學測年度</legend>
+              <div className="grid grid-cols-2 gap-2">
+                <Choice name="qc-era" value="from2022" current={era} onPick={(v) => setEra(v as ExamEra)} label="2022 年起" />
+                <Choice name="qc-era" value="upto2021" current={era} onPick={(v) => setEra(v as ExamEra)} label="2021 年（含）以前" />
+              </div>
+            </fieldset>
+            <fieldset className="space-y-1.5">
+              <legend className="label">想申請的領域</legend>
+              <div className="grid sm:grid-cols-3 gap-2">
+                {AREAS.map((a) => (
+                  <Choice key={a.id} name="qc-area" value={a.id} current={area} onPick={(v) => setArea(v as Area)} label={a.label} hint={a.subjects} />
+                ))}
+              </div>
+            </fieldset>
+          </>
+        )}
+        <div className="border border-border-subtle rounded-lg p-4 bg-surface-section space-y-2" aria-live="polite">
+          <div className="text-xs text-content-muted">{VERDICT_LABEL[verdictInfo.verdict]}</div>
+          <div className="text-base font-semibold text-content-primary">{verdictInfo.headline}</div>
+          <ol className="list-decimal pl-5 space-y-1 text-sm text-content-secondary leading-relaxed">
+            {verdictInfo.steps.map((s) => <li key={s}>{s}</li>)}
+          </ol>
+          <ul className="list-disc pl-5 space-y-1 text-xs text-content-muted leading-relaxed pt-1 border-t border-border-subtle">
+            {verdictInfo.caveats.map((c) => <li key={c}>{c}</li>)}
+          </ul>
+        </div>
+        <p className="text-xs text-content-muted">規則整理自下方來源（2026-12-03 核對）；選好之後可到<Link to="/universities/">德國大學一覽</Link>依領域與學制篩選學校。</p>
+      </section>
+
       <section className="border border-border-subtle rounded-lg p-4 space-y-3 bg-surface-section max-w-xl">
-        <h2 className="text-base font-semibold text-content-primary">估算</h2>
+        <h2 className="text-base font-semibold text-content-primary">二、學分換算（台灣學分 → ECTS）</h2>
         <div>
           <label className="label" htmlFor="cc-year">你的學校一個學年正常修習的學分數</label>
           <input id="cc-year" inputMode="decimal" className="input" value={perYear} onChange={(e) => setPerYear(e.target.value)} placeholder="查你系上的修業規定後填入" />
@@ -106,7 +171,7 @@ export default function CreditConverter() {
       <section className="space-y-2 max-w-2xl">
         <h2 className="text-base font-semibold text-content-primary">官方來源</h2>
         <ul className="list-disc pl-5 space-y-1 text-sm">
-          {SOURCES.map((s) => (
+          {[...ADMISSION_SOURCES, ...SOURCES].map((s) => (
             <li key={s.url}>
               <a href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</a>
             </li>

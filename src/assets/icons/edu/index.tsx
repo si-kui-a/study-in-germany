@@ -22,7 +22,7 @@ const REGISTRY: Record<string, TablerIcon> = {
   policy: IconFileText,
   exit: IconDoorExit,
   'uni-assist-timeline': IconCalendarTime,
-  'credit-converter': IconArrowsExchange,
+  'qualification-check': IconArrowsExchange,
 };
 
 export function EduTopicIcon({

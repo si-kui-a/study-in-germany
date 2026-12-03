@@ -86,7 +86,7 @@ describe('入口頁卡片', () => {
   it('兩個工具以卡片列在 /edu 且有圖示', () => {
     const edu = readFileSync('src/pages/Edu.tsx', 'utf8');
     const icons = readFileSync('src/assets/icons/edu/index.tsx', 'utf8');
-    for (const slug of ['uni-assist-timeline', 'credit-converter']) {
+    for (const slug of ['uni-assist-timeline', 'qualification-check']) {
       expect(edu).toContain(`slug: '${slug}'`);
       expect(icons).toContain(`'${slug}'`);
     }
@@ -95,7 +95,7 @@ describe('入口頁卡片', () => {
 
 describe('學分換算頁對照經驗值', () => {
   it('顯示 1 學分＝2 ECTS 對照並引用大學法施行細則', () => {
-    const src = readFileSync('src/pages/CreditConverter.tsx', 'utf8');
+    const src = readFileSync('src/pages/QualificationCheck.tsx', 'utf8');
     expect(src).toContain('REFERENCE_FACTOR = 2');
     expect(src).toContain('PCode=H0030028');
   });

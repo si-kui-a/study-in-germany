@@ -106,7 +106,7 @@ export default function UniAssistTimeline() {
           ))}
         </ul>
         <p className="text-sm text-content-secondary">
-          還在選校？回到<Link to="/universities/">德國大學一覽</Link>用 uni-assist 標籤篩選；學分是否足夠見<Link to="/edu/credit-converter/">學分換算</Link>。
+          還在選校？回到<Link to="/universities/">德國大學一覽</Link>用 uni-assist 標籤篩選；學分是否足夠見<Link to="/edu/qualification-check/">學力與學分檢查</Link>。
         </p>
       </section>
     </div>
