@@ -12,6 +12,7 @@ import {
 import { useCardRatingsMap } from '../lib/useCardRatings';
 import CardRating from './CardRating';
 import { Icon } from './Icon';
+import FilterChip from './FilterChip';
 
 type LevelFilter = 'all' | GermanLearningLevel;
 type FeeFilter = 'all' | GermanLearningFee;
@@ -124,6 +125,15 @@ export default function GermanLearningBoard({ items }: Props) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [items, board, levelFilter, feeFilter, audienceFilter]);
 
+  // Chip counts: items in this tab that pass the other filters and carry that audience.
+  const audienceCounts = useMemo(() => {
+    const base = items.filter((item) =>
+      (board === 'all' || item.board?.includes(board))
+      && (levelFilter === 'all' || item.level?.includes(levelFilter))
+      && (feeFilter === 'all' || item.fee === feeFilter));
+    return new Map(AUDIENCE_OPTIONS.map((a) => [a, base.filter((i) => i.audience?.includes(a)).length]));
+  }, [items, board, levelFilter, feeFilter]);
+
   return (
     <div className="space-y-4">
       {/* 「全部」＋ 9 子板塊 tab */}
@@ -178,18 +188,10 @@ export default function GermanLearningBoard({ items }: Props) {
 
         <div className="flex flex-wrap gap-2">
           {AUDIENCE_OPTIONS.map((a) => (
-            <button
-              key={a}
-              type="button"
-              onClick={() => toggleAudience(a)}
-              className={`px-3 py-1.5 text-xs rounded-lg border transition-colors ${
-                audienceFilter.includes(a)
-                  ? 'border-brand-burgundy text-brand-burgundy bg-brand-burgundy/5'
-                  : 'border-border-subtle text-content-secondary hover:border-border-strong'
-              }`}
-            >
+            <FilterChip key={a} on={audienceFilter.includes(a)} count={audienceCounts.get(a) ?? 0}
+              onClick={() => toggleAudience(a)}>
               {GERMAN_LEARNING_AUDIENCE_LABEL[a]}
-            </button>
+            </FilterChip>
           ))}
         </div>
 
