@@ -35,14 +35,16 @@ describe('universities page wiring', () => {
   it('page filters by degree and subject area from the single rules in universityTags', () => {
     const page = src('src/pages/Universities.tsx');
     expect(page).toContain('uniDerive');
-    expect(page).toContain("aria: '學制'");
+    expect(page).toContain("aria: '學位'"); // bachelor, master and doctorate share one select
+    expect(page).not.toContain("aria: '學制'"); // replaced by 學位; keeps the two overlapping selects from coming back
+    expect(page).not.toContain("aria: '學士碩士'");
     expect(page).toContain("aria: '科系領域'");
     expect(page).toContain('fields_src'); // every area links to its evidence page
   });
 
   it('page offers level, teaching-language, Taiwan-partner and uni-assist filters, and no scholarship filter', () => {
     const page = src('src/pages/Universities.tsx');
-    for (const a of ['學士碩士', '授課語言', '台灣姊妹校', 'uni-assist']) expect(page).toContain(`aria: '${a}'`);
+    for (const a of ['學位', '授課語言', '台灣姊妹校', 'uni-assist']) expect(page).toContain(`aria: '${a}'`);
     expect(page).not.toContain("aria: '獎學金'");
     expect(page).toContain('u.taiwan_partner.url'); // the partner tag links to its evidence page
     expect(page).toContain('u.signals?.[k]');
