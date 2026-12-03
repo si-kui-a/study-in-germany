@@ -9,6 +9,7 @@ import {
   IconMessageQuestion,
   IconUserCircle,
   IconDeviceGamepad2,
+  IconLanguage,
 } from '@tabler/icons-react';
 import HeroSection from '../components/HeroSection';
 import HotSchoolsCarousel from '../components/HotSchoolsCarousel';
@@ -74,6 +75,10 @@ const PORTAL_ITEMS = [
   {
     to: '/recommendation/', title: '資源', description: '德國好物、方案、優惠',
     Icon: IconStar,
+  },
+  {
+    to: '/recommendation/german_learning/', title: '德文學習', description: '文法、詞彙、字典、聽說讀寫、檢定',
+    Icon: IconLanguage,
   },
   {
     to: '/faq/', title: '常見問答', description: '簽證、健保、限制提領帳戶、生活疑問',
