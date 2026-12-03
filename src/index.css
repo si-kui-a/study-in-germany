@@ -237,6 +237,15 @@ h2,
 h3 {
   text-wrap: balance;
 }
+/* 內文、清單、摺疊標題用 pretty：避免末行只剩一兩個字（實測 Chrome 147：「理。」獨佔一行 → 「受理。」）。
+   auto-phrase 實測對繁中無效（只支援日文），不加；dd 不套：值欄「€1,500／學期」會被拆成兩行 */
+p,
+li,
+summary,
+figcaption,
+blockquote {
+  text-wrap: pretty;
+}
 
 @media print {
   /* 隱藏互動元素 */
