@@ -123,6 +123,8 @@ for (const file of walkHtml(dist)) {
   if (sitePath !== '/' && !ldTypes.includes('BreadcrumbList')) fail(`${where}：缺 BreadcrumbList 結構化資料`);
   // Category pages are lists of official sites: crawlers should get them as an ItemList, not just prose.
   if (/^\/recommendation\/[^/]+\/$/.test(sitePath) && !ldTypes.includes('ItemList')) fail(`${where}：資源分類頁缺 ItemList 結構化資料`);
+  // Plan facts are rendered into the static HTML so crawlers see the dated price block.
+  if (/^\/recommendation\/(finance|expense)\/$/.test(sitePath) && !body.includes('方案與價格')) fail(`${where}：有方案價格資料的分類頁靜態 HTML 沒有「方案與價格」區塊`);
   if (sitePath === '/data-sources/' && !body.includes('資源清單的連結檢查')) fail(`${where}：資料來源頁缺資源清單的連結檢查段落`);
   if (sitePath.startsWith(YMYL_PREFIX) && !YMYL_EXEMPT.has(sitePath)
       && !SOURCE_LINK.test(body)) {

@@ -13,6 +13,8 @@ import CardRating from '../components/CardRating';
 import { useCardRatingsMap } from '../lib/useCardRatings';
 import { DATA_MAP } from '../lib/recommendationIndex';
 import { Icon } from '../components/Icon';
+import FilterChip from '../components/FilterChip';
+import { isPlanFactStale, PLAN_FACT_STALE_DAYS } from '../lib/planFacts';
 
 
 type FeeStatusFilter = 'all' | HousingFeeStatus;
@@ -81,6 +83,14 @@ export default function RecommendationCategory() {
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [items, isHousing, feeStatusFilter, termFilter, targetFilter]);
+
+  // Chip counts: items that pass the other filters and carry that target (same meaning as the school bars).
+  const targetCounts = useMemo(() => {
+    const base = (items ?? []).filter((item) =>
+      (feeStatusFilter === 'all' || item.fee_status === feeStatusFilter)
+      && (termFilter === 'all' || item.term?.includes(termFilter)));
+    return new Map(TARGET_OPTIONS.map((t) => [t, base.filter((i) => i.target?.includes(t)).length]));
+  }, [items, feeStatusFilter, termFilter]);
 
   if (!meta || !items) {
     return (
@@ -180,18 +190,10 @@ export default function RecommendationCategory() {
 
           <div className="flex flex-wrap gap-2">
             {TARGET_OPTIONS.map((t) => (
-              <button
-                key={t}
-                type="button"
-                onClick={() => toggleTarget(t)}
-                className={`px-3 py-1.5 text-xs rounded-lg border transition-colors ${
-                  targetFilter.includes(t)
-                    ? 'border-brand-burgundy text-brand-burgundy bg-brand-burgundy/5'
-                    : 'border-border-subtle text-content-secondary hover:border-border-strong'
-                }`}
-              >
+              <FilterChip key={t} on={targetFilter.includes(t)} count={targetCounts.get(t) ?? 0}
+                onClick={() => toggleTarget(t)}>
                 {HOUSING_TARGET_LABEL[t]}
-              </button>
+              </FilterChip>
             ))}
           </div>
 
@@ -251,6 +253,30 @@ export default function RecommendationCategory() {
               </>
             ) : (
               <p className="text-sm text-content-secondary leading-relaxed">{item.description}</p>
+            )}
+
+            {item.facts && item.facts.length > 0 && (
+              <div className="rounded border border-border-subtle p-2 space-y-1">
+                <p className="text-xs font-semibold text-content-primary">方案與價格（公開標價，不含促銷）</p>
+                <ul className="space-y-1 text-xs text-content-secondary">
+                  {item.facts.map((f, i) => {
+                    const stale = isPlanFactStale(f, new Date());
+                    return (
+                      <li key={i} className="leading-relaxed">
+                        <span className="text-content-muted">{f.label}：</span>
+                        {stale
+                          ? `已超過 ${PLAN_FACT_STALE_DAYS} 天未複查，數字暫不顯示，請至官網確認`
+                          : `${f.price_kind === 'from' ? '起價 ' : ''}${f.value}`}
+                        <span className="text-content-muted">
+                          {' '}（{f.verified_at} {f.source_type === 'archive' ? '網頁存檔' : '官網'}，
+                          <a href={f.source_url} target="_blank" rel="noopener noreferrer" className="text-brand-burgundy">來源</a>）
+                        </span>
+                      </li>
+                    );
+                  })}
+                </ul>
+                <p className="text-xs text-content-muted">實際以官網為準；價格會變動，請看各項標註的日期。</p>
+              </div>
             )}
 
             <div className="flex flex-wrap items-center gap-1 pt-1">

@@ -9,7 +9,24 @@
     ],
     "tags": ["保險", "醫療"],
     "url": "https://www.mawista.com/",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "facts": [
+      {
+        "label": "起價",
+        "value": "MAWISTA Student 每月 28 歐元起（對象：學士、碩士、博士生與實習生）",
+        "price_kind": "from",
+        "source_url": "http://web.archive.org/web/20261030041606/https://www.mawista.com/en/",
+        "source_type": "archive",
+        "verified_at": "2026-10-30"
+      },
+      {
+        "label": "承保條件",
+        "value": "Student 方案：最長可投保 5 年、可投保至 40 歲、可按月解約",
+        "source_url": "http://web.archive.org/web/20261030041606/https://www.mawista.com/en/",
+        "source_type": "archive",
+        "verified_at": "2026-10-30"
+      }
+    ]
   },
   {
     "id": "visa-care-concept",

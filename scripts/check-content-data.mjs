@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dataRoot = join(root, 'src', 'data');
 const errors = [];
+const planFactRules = JSON.parse(await readFile(join(dataRoot, 'planFactRules.json'), 'utf8'));
 
 async function jsonFiles(dir) {
   const entries = await readdir(dir, { withFileTypes: true });
@@ -118,6 +119,29 @@ for (const [file, items] of parsed.entries()) {
     validUrl(item.url, `${label}.url`);
     if (!/^\d{4}-\d{2}(?:-\d{2})?$/.test(item.updated_at ?? '')) errors.push(`${label}.updated_at 格式錯誤`);
     if (item.affiliate !== undefined && typeof item.affiliate !== 'boolean') errors.push(`${label}.affiliate 必須是 true/false（聯盟連結要能被標示，見 /disclosure）`);
+    checkPlanFacts(item, label);
+  }
+}
+
+// Plan/price facts (rules: src/data/planFactRules.json, the single owner shared with the page).
+// Only the listed categories may carry facts; every fact needs a date + source, no promo/ranking wording.
+function checkPlanFacts(item, label) {
+  if (item.facts === undefined) return;
+  const allowed = planFactRules.labelsByCategory[item.category];
+  if (!allowed) { errors.push(`${label}.facts 此分類（${item.category}）不得寫價格或方案事實`); return; }
+  if (!Array.isArray(item.facts) || item.facts.length === 0) { errors.push(`${label}.facts 必須是非空陣列`); return; }
+  const banned = new RegExp(planFactRules.bannedPattern, 'i');
+  for (const [i, f] of item.facts.entries()) {
+    const fl = `${label}.facts[${i}]`;
+    if (!allowed.includes(f?.label)) errors.push(`${fl}.label「${f?.label}」不在 ${item.category} 允許的標籤：${allowed.join('、')}`);
+    requiredString(f?.value, `${fl}.value`);
+    if (banned.test(`${f?.label ?? ''} ${f?.value ?? ''}`)) errors.push(`${fl} 含促銷或評比字樣（只收非促銷的公開標價）：${f?.value}`);
+    if (f?.price_kind !== undefined && !['fixed', 'from'].includes(f.price_kind)) errors.push(`${fl}.price_kind 只能是 fixed 或 from`);
+    validUrl(f?.source_url, `${fl}.source_url`);
+    if (!['official', 'archive'].includes(f?.source_type)) errors.push(`${fl}.source_type 只能是 official 或 archive`);
+    else if (f.source_type === 'archive' && !/^https?:\/\/web\.archive\.org\//.test(f.source_url ?? '')) errors.push(`${fl} 存檔來源網址必須是 web.archive.org`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(f?.verified_at ?? '')) errors.push(`${fl}.verified_at 必須為 YYYY-MM-DD（撰寫日期）`);
+    else if (new Date(`${f.verified_at}T00:00:00Z`) > new Date()) errors.push(`${fl}.verified_at 不可是未來日期`);
   }
 }
 
