@@ -80,6 +80,8 @@ export function routeMeta(siteUrl: string): RouteMeta[] {
       newest(Object.values(EDU_TOPICS).map(topicDate))),
     page('/edu/visa-selector', VISA_SELECTOR_TITLE, '用比較卡並列德國各類簽證的適用對象、財力要求信心分級與常見錯誤，挑出適合自己申請的簽證類型。'),
     page('/edu/visa-matcher', '簽證快速配對', '回答赴德目的等幾個問題（工作、已獲大學入學許可、純學語言、依親、打工度假、Au-Pair 等），快速篩出可能適用的德國簽證類型。'),
+    page('/edu/uni-assist-timeline', 'uni-assist 時程試算', '輸入學程申請截止日，依 uni-assist 官方建議的至少提前 8 週送件與 4–6 週初審，反推最晚送件日與預計出結果區間，並試算預審文件 VPD 的一年有效期。'),
+    page('/edu/qualification-check', '學力與學分檢查（台灣學歷與學分對照德國）', '依出身（普通高中、高職、五專、大學）對照 DAAD 與歌德學院的入學資格規則，並以歐盟「60 ECTS 等於一學年」的定義，依你學校一學年的正常學分數，把台灣學分粗估成德國學程使用的 ECTS，並說明學校個案認列的限制。'),
     page('/recommendation', '留德資源', `${ALL_RECOMMENDATIONS.length} 項留德資源，分金融、交通、電信、找房與獎學金等類別，每項標示最後核對月份與是否為聯盟連結。`, undefined,
       newest(ALL_RECOMMENDATIONS.map((r) => r.updated_at))),
     page('/pretrip-challenge', '行前生存挑戰', '出發去德國前的行前生存挑戰：用「留德生存牌局」情境模擬，檢查自己是否準備好在德國生活，免登入即可玩。'),

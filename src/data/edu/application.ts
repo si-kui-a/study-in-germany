@@ -151,7 +151,7 @@ export const applicationWorkflow: WorkflowTopic = {
         ],
         procedure: [
           '在 DAAD/uni-assist 搜索目標學程',
-          '確認申請截止(多數冬季學期 7 月中)',
+          '確認申請截止(各校自訂，以目標學程頁為準)',
           '準備各校要求的獨特文件',
           '動機信客製化每所學校',
         ],
@@ -166,7 +166,7 @@ export const applicationWorkflow: WorkflowTopic = {
       references: [
         'DAAD 課程資料庫 官方資訊',
       ],
-      updated_at: '2026-07-11',
+      updated_at: '2026-12-03',
     },
     {
       step: 5,
@@ -179,22 +179,22 @@ export const applicationWorkflow: WorkflowTopic = {
           '註冊 uni-assist 帳號',
           '選擇學校與學程',
           '上傳所有文件',
-          '繳費(每個學程 €75)',
-          '寄實體副本到 uni-assist',
-          '等 uni-assist 初審 → 轉學校',
+          '繳費(同學期第一志願 €75，每增加一個志願 €30)',
+          '等 uni-assist 初審(約 4-6 週) → 轉學校',
         ],
         common_mistakes: [
           '文件掃描品質差被要求重上傳',
-          '截止日前才動作 · 來不及寄實體件',
+          '截止日前才動作 · 官方建議至少提前 8 週送出',
         ],
         official_sources: [
           { name: 'uni-assist', url: 'https://www.uni-assist.de/' },
+          { name: 'uni-assist 標準流程與提前量', url: 'https://www.uni-assist.de/bewerben/bewerbung-planen/standard-verfahren/' },
         ],
       },
       references: [
         'uni-assist 官方資訊',
       ],
-      updated_at: '2026-07-11',
+      updated_at: '2026-12-03',
     },
     {
       step: 6,
@@ -244,6 +244,6 @@ export const applicationWorkflow: WorkflowTopic = {
   general_notes: [
     'uni-assist 為多數學校統一遞件平台 · 少數學校自辦',
     '各校招生辦要求略有差異 · 最終以目標校官網為準',
-    '冬季學期截止多在 7 月中 · 夏季學期截止多在 1 月中',
+    '截止日由各校自訂 · 可用「uni-assist 時程試算」從截止日反推最晚送件日',
   ],
 };
