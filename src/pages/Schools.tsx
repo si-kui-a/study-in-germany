@@ -4,13 +4,13 @@ import SubmissionForm from '../components/SubmissionForm';
 import UserSubmissionsList from '../components/UserSubmissionsList';
 import schoolsData from '../data/schools.json';
 import type { School } from '../lib/types';
-import { schoolTagIds, TAG_GROUP_LABEL, TAG_RULES, type TagGroup } from '../lib/schoolTags';
+import { filterTagIds, TAG_GROUP_LABEL, TAG_RULES, type TagGroup } from '../lib/schoolTags';
 import { Icon } from '../components/Icon';
 import { Link } from 'react-router-dom';
 import { CITY_GROUPS } from '../lib/cities';
 
 const schools = schoolsData as School[];
-const schoolTagMap = new Map(schools.map((s) => [s.id, schoolTagIds(s as any)]));
+const schoolTagMap = new Map(schools.map((s) => [s.id, filterTagIds(s as any)]));
 const tagCounts = new Map(
   TAG_RULES.map((r) => [r.id, schools.filter((s) => schoolTagMap.get(s.id)!.includes(r.id)).length]),
 );

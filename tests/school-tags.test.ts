@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import schools from '../src/data/schools.json';
-import { schoolTagIds, TAG_RULES } from '../src/lib/schoolTags';
+import { filterTagIds, schoolTagIds, TAG_RULES } from '../src/lib/schoolTags';
 
 const ids = (s: object) => schoolTagIds(s as never);
 
@@ -30,6 +30,14 @@ describe('school tags', () => {
     expect(ids({ age_group: ['adult'] })).not.toContain('age-family');
   });
 
+  it('a school with no age label matches every age filter but shows no age tag on its card', () => {
+    expect(ids({ note: 'x' })).not.toContain('age-teen');
+    expect(filterTagIds({ note: 'x' } as never)).toEqual(
+      expect.arrayContaining(['age-adult', 'age-teen', 'age-child', 'age-family']),
+    );
+    expect(filterTagIds({ age_group: ['adult'] } as never)).not.toContain('age-teen');
+  });
+
   it('every tag covers enough real schools to be a useful filter', () => {
     for (const rule of TAG_RULES.filter((r) => r.group !== 'age')) {
       const n = (schools as object[]).filter((s) => rule.test(s as never)).length;
@@ -43,6 +51,7 @@ import { readFileSync } from 'node:fs';
 describe('school tags wiring', () => {
   it('Schools page filters by selected tags with AND semantics', () => {
     const src = readFileSync(new URL('../src/pages/Schools.tsx', import.meta.url), 'utf8');
+    expect(src).toMatch(/filterTagIds\(s as any\)/);
     expect(src).toMatch(/selectedTags\.every\(/);
     expect(src).toMatch(/aria-pressed=\{props\.on\}/);
   });
