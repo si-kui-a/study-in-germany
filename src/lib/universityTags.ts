@@ -76,3 +76,25 @@ export const UNI_TAG_RULES: UniTagRule[] = [
 export function uniTagIds(u: University): string[] {
   return UNI_TAG_RULES.filter((r) => r.test(u)).map((r) => r.id);
 }
+
+// Tuition for non-EU students, derived by rule from carrier + state only (no per-school scraping).
+// Sources (checked 2026-12): BW charges non-EU students EUR 1,500 per semester since WS 2017/18
+// (baden-wuerttemberg.de); NRW dropped plans for fees in 2021; Bavaria (e.g. TUM) and Saxony have
+// introduced or are legislating non-EU fees, so those states stay "check the school" instead of a guessed amount.
+export type TuitionKey = 'free' | 'bw' | 'check' | 'private';
+
+export const TUITION_LABEL: Record<TuitionKey, string> = {
+  free: '公立免學費（僅學期費）',
+  bw: '巴登-符騰堡：非歐盟每學期 €1,500',
+  check: '收費規定有變動，請查學校官網',
+  private: '私立：各校自訂學費',
+};
+
+export function uniTuition(u: Pick<University, 'carrier' | 'land_key'>): TuitionKey {
+  const c = uniCarrier(u.carrier);
+  if (c === 'private') return 'private';
+  if (c === 'church') return 'check';
+  if (u.land_key === 'BW') return 'bw';
+  if (u.land_key === 'BY' || u.land_key === 'SN') return 'check';
+  return 'free';
+}

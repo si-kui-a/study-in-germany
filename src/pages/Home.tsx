@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import {
   IconBuildingArch,
+  IconSchool,
   IconSpeakerphone,
   IconNotebook,
   IconStar,
@@ -61,6 +62,10 @@ const PORTAL_ITEMS = [
   {
     to: '/schools/', title: '語言學校', description: '查看語校資料、學生評價、學費資訊',
     Icon: IconBuildingArch,
+  },
+  {
+    to: '/universities/', title: '德國大學', description: '依邦、類型、辦學性質篩選高校',
+    Icon: IconSchool,
   },
   {
     to: '/edu/', title: '赴德指南', description: '簽證、落地、延簽、獎學金、政策',

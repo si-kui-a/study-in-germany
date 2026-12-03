@@ -71,6 +71,9 @@ export default function Header() {
           <nav className="hidden sm:flex items-center gap-1">
             <NavLink to="/faq/" className={navClass}>常見問答</NavLink>
             <NavLink to="/board/" className={navClass}>佈告欄</NavLink>
+            {/* 語校與大學並列為頂層入口（使用者 2026-12-03 要求大學比照語校），不再收在「探索」下拉 */}
+            <NavLink to="/schools/" className={navClass}>語校</NavLink>
+            <NavLink to="/universities/" className={navClass}>大學</NavLink>
 
             {/* Phase AY：「探索」dropdown（資源 + 語校 + 作戰手冊 收合，PAT-159）
                 原本「資源」dropdown 標籤（PAT-141）與 Phase AW 把「加油站」
@@ -84,8 +87,6 @@ export default function Header() {
                 <div className="min-w-[10rem] rounded-lg border border-border-subtle
                                 bg-surface-card shadow-lg p-1.5">
                   <NavLink to="/recommendation/" className={dropdownLinkClass}>資源</NavLink>
-                  <NavLink to="/schools/" className={dropdownLinkClass}>語校</NavLink>
-                  <NavLink to="/universities/" className={dropdownLinkClass}>大學</NavLink>
                   <NavLink to="/edu/" className={dropdownLinkClass}>赴德指南</NavLink>
                 </div>
               </div>

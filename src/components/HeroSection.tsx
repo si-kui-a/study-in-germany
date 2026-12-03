@@ -44,6 +44,9 @@ export default function HeroSection() {
           <Link to="/schools/" className="btn-primary no-underline">
             瀏覽語校評價
           </Link>
+          <Link to="/universities/" className="btn-ghost no-underline">
+            找德國大學
+          </Link>
           <Link to="/edu/" className="btn-ghost no-underline">
             看赴德指南
           </Link>

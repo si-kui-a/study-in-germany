@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import universities from '../src/data/universities.json';
-import { uniCarrier, uniKind, uniTagIds, type University } from '../src/lib/universityTags';
+import { uniCarrier, uniKind, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
 
 const all = universities as University[];
 
@@ -28,5 +28,13 @@ describe('university categories', () => {
   it('derives tags from fields only', () => {
     const u = { ...all[0], doctorate: true, students: 25000, founded_year: 1386, hrk_member: true };
     expect(uniTagIds(u)).toEqual(['doctorate', 'large', 'old', 'hrk']);
+  });
+
+  it('derives tuition from carrier and state only', () => {
+    expect(uniTuition({ carrier: 'privat', land_key: 'BW' })).toBe('private');
+    expect(uniTuition({ carrier: 'kirchlich', land_key: 'NW' })).toBe('check');
+    expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'BW' })).toBe('bw');
+    expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'BY' })).toBe('check');
+    expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'NW' })).toBe('free');
   });
 });
