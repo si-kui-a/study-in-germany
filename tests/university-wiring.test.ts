@@ -31,4 +31,12 @@ describe('universities page wiring', () => {
     expect(page).toContain('uniTuition');
     expect(page).toContain('aria-label="學費"');
   });
+
+  it('page filters by degree and subject area from the single rules in universityTags', () => {
+    const page = src('src/pages/Universities.tsx');
+    expect(page).toContain('uniDegree');
+    expect(page).toContain('aria-label="學制"');
+    expect(page).toContain('aria-label="科系領域"');
+    expect(page).toContain('fields_src'); // every area links to its evidence page
+  });
 });

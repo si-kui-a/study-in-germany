@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import universities from '../src/data/universities.json';
-import { uniCarrier, uniKind, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
+import { readFileSync } from 'node:fs';
+import { FIELD_LABEL, uniDegree, uniCarrier, uniKind, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
 
 const all = universities as University[];
 
@@ -27,7 +28,28 @@ describe('university categories', () => {
 
   it('derives tags from fields only', () => {
     const u = { ...all[0], doctorate: true, students: 25000, founded_year: 1386, hrk_member: true };
-    expect(uniTagIds(u)).toEqual(['doctorate', 'large', 'old', 'hrk']);
+    expect(uniTagIds(u)).toEqual(['large', 'old', 'hrk']);
+  });
+
+  it('derives degree only from the doctorate-right field', () => {
+    expect(uniDegree({ doctorate: true })).toBe('phd');
+    expect(uniDegree({ doctorate: false })).toBe('nophd');
+  });
+
+  it('keeps subject-area ids identical between the build script and the labels', () => {
+    const py = readFileSync('scripts/data-build/build_university_fields.py', 'utf-8');
+    const ids = [...py.matchAll(/^ {4}"(\w+)": r"/gm)].map((m) => m[1]).sort();
+    expect(ids).toEqual(Object.keys(FIELD_LABEL).sort());
+  });
+
+  it('only records evidence that points to a page, and only for readable sites', () => {
+    for (const u of all) {
+      for (const f of u.fields ?? []) {
+        expect(FIELD_LABEL[f], u.id).toBeTruthy();
+        expect(u.fields_src?.[f], u.id).toMatch(/^https?:\/\//);
+      }
+      if (u.fields_status !== 'ok') expect(u.fields ?? [], u.id).toEqual([]);
+    }
   });
 
   it('derives tuition from carrier and state only', () => {

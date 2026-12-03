@@ -19,6 +19,8 @@ from pathlib import Path
 # was made once with OpenCC s2t and is applied over the Wikidata label so a rebuild keeps it.
 TRAD_ZH = json.loads((Path(__file__).with_name("universities_zh_trad.json")).read_text(encoding="utf-8"))
 SELF_ZH = json.loads((Path(__file__).with_name("universities_zh.json")).read_text(encoding="utf-8"))
+_FIELDS_CACHE = Path(__file__).with_name("university_fields_cache.json")
+FIELDS = json.loads(_FIELDS_CACHE.read_text(encoding="utf-8")) if _FIELDS_CACHE.exists() else {}
 UA = "sig-univ-data/0.1 (study-in-germany site data build)"
 OUT = Path(__file__).resolve().parents[2] / "src" / "data" / "universities.json"
 LAND = {"BW": "Baden-Württemberg", "BY": "Bayern", "BE": "Berlin", "BB": "Brandenburg", "HB": "Bremen",
@@ -167,6 +169,11 @@ def main():
             "founded_year": r["founded_year"], "students": r["students"], "hrk_member": r["hrk_member"],
             "website": d.get("website"), "updated_at": time.strftime("%Y-%m"),
         })
+        # Subject areas come from each school's own site (build_university_fields.py cache);
+        # no cache entry or an unreadable site stays empty and the page shows "待補".
+        f = FIELDS.get(sid, {})
+        out[-1].update({"fields": sorted(f.get("areas", {})), "fields_src": f.get("areas", {}),
+                        "fields_status": f.get("status", "unchecked")})
     out.sort(key=lambda x: (x["land"] or "", x["name_de"]))
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     miss = {k: sum(1 for x in out if not x[k]) for k in ("city", "website", "name_zh", "land", "students")}

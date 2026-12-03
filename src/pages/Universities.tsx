@@ -10,7 +10,11 @@ import {
   uniKind,
   uniTagIds,
   uniTuition,
+  uniDegree,
   TUITION_LABEL,
+  DEGREE_LABEL,
+  FIELD_LABEL,
+  type DegreeKey,
   type TuitionKey,
   type CarrierKey,
   type UniKind,
@@ -19,7 +23,7 @@ import {
 
 const universities = universitiesData as University[];
 const derived = new Map(
-  universities.map((u) => [u.id, { kind: uniKind(u.type, u.name_de), carrier: uniCarrier(u.carrier), tags: uniTagIds(u), tuition: uniTuition(u) }]),
+  universities.map((u) => [u.id, { kind: uniKind(u.type, u.name_de), carrier: uniCarrier(u.carrier), tags: uniTagIds(u), tuition: uniTuition(u), degree: uniDegree(u) }]),
 );
 const count = (pred: (id: string) => boolean) => universities.filter((u) => pred(u.id)).length;
 const kindCounts = new Map(
@@ -27,6 +31,10 @@ const kindCounts = new Map(
 );
 const tagCounts = new Map(UNI_TAG_RULES.map((r) => [r.id, count((id) => derived.get(id)!.tags.includes(r.id))]));
 const lands = Array.from(new Set(universities.map((u) => u.land).filter(Boolean) as string[])).sort();
+// Only areas that at least one school has evidence for are offered as filter options.
+const fieldCounts = new Map(
+  Object.keys(FIELD_LABEL).map((f) => [f, universities.filter((u) => u.fields?.includes(f)).length]),
+);
 const PAGE = 60;
 
 const selectClass = `text-sm px-3 py-2 rounded-lg border border-border-subtle bg-surface-canvas
@@ -37,6 +45,8 @@ export default function Universities() {
   const [kind, setKind] = useState<'all' | UniKind>('all');
   const [carrier, setCarrier] = useState<'all' | CarrierKey>('all');
   const [tuition, setTuition] = useState<'all' | TuitionKey>('all');
+  const [degree, setDegree] = useState<'all' | DegreeKey>('all');
+  const [field, setField] = useState('all');
   const [tags, setTags] = useState<string[]>([]);
   const [q, setQ] = useState('');
   const [shown, setShown] = useState(PAGE);
@@ -50,18 +60,20 @@ export default function Universities() {
       if (kind !== 'all' && d.kind !== kind) return false;
       if (carrier !== 'all' && d.carrier !== carrier) return false;
       if (tuition !== 'all' && d.tuition !== tuition) return false;
+      if (degree !== 'all' && d.degree !== degree) return false;
+      if (field === 'none' ? u.fields_status === 'ok' && (u.fields?.length ?? 0) > 0 : field !== 'all' && !u.fields?.includes(field)) return false;
       if (!tags.every((t) => d.tags.includes(t))) return false;
       if (!needle) return true;
       return [u.name_zh, u.name_de, u.name_en, u.city].some((v) => v?.toLowerCase().includes(needle));
     });
-  }, [land, kind, carrier, tuition, tags, q]);
+  }, [land, kind, carrier, tuition, degree, field, tags, q]);
 
   return (
     <div className="space-y-6">
       <div>
         <h1 className="text-2xl font-semibold text-content-primary">德國大學</h1>
         <p className="mt-1 text-sm text-content-secondary">
-          收錄德國各類高校 {universities.length} 所（綜合大學、應用科學大學、藝術音樂學院、師範、神學等），可依邦、類型與辦學性質篩選。
+          收錄德國各類高校 {universities.length} 所（綜合大學、應用科學大學、藝術音樂學院、師範、神學等），可依邦、類型、辦學性質、學費、學制與科系領域篩選。科系領域由程式讀取各校官網的院系與課程連結標題整理，點領域名稱可看出處頁面；只代表官網上看得到該領域，不等於完整開課清單，查無者標「待補」。
           資料整理自維基百科高校列表與 Wikidata，中文校名取自 Wikidata，查無者由本站自譯（標「自譯」，非官方譯名，請以德文校名為準）。各校實際招生條件請以學校官網為準。
         </p>
       </div>
@@ -110,6 +122,15 @@ export default function Universities() {
         <select value={tuition} onChange={(e) => { setTuition(e.target.value as 'all' | TuitionKey); reset(); }} className={selectClass} aria-label="學費">
           <option value="all">學費：全部</option>
           {(Object.keys(TUITION_LABEL) as TuitionKey[]).map((t) => <option key={t} value={t}>{TUITION_LABEL[t]}</option>)}
+        </select>
+        <select value={degree} onChange={(e) => { setDegree(e.target.value as 'all' | DegreeKey); reset(); }} className={selectClass} aria-label="學制">
+          <option value="all">學制：全部</option>
+          {(Object.keys(DEGREE_LABEL) as DegreeKey[]).map((k) => <option key={k} value={k}>{DEGREE_LABEL[k]}</option>)}
+        </select>
+        <select value={field} onChange={(e) => { setField(e.target.value); reset(); }} className={selectClass} aria-label="科系領域">
+          <option value="all">科系領域：全部</option>
+          {Object.keys(FIELD_LABEL).filter((f) => fieldCounts.get(f)).map((f) => <option key={f} value={f}>{FIELD_LABEL[f]}（{fieldCounts.get(f)}）</option>)}
+          <option value="none">官網未查到／待補</option>
         </select>
         <span className="text-xs text-content-muted ml-auto">共 {filtered.length} 所</span>
       </div>
@@ -160,8 +181,21 @@ export default function Universities() {
                   {[
                     u.founded_year ? `創校 ${u.founded_year}` : null,
                     u.students ? `約 ${u.students.toLocaleString('en-US')} 名學生` : null,
-                    u.doctorate ? '可授博士學位' : null,
+                    DEGREE_LABEL[d.degree],
                   ].filter(Boolean).join('・')}
+                </div>
+                <div className="mt-1 text-xs text-content-secondary">
+                  科系領域：
+                  {u.fields && u.fields.length > 0 ? (
+                    u.fields.map((f, i) => (
+                      <span key={f}>
+                        {i > 0 && '、'}
+                        <a href={u.fields_src?.[f]} target="_blank" rel="noopener noreferrer" className="text-brand-burgundy hover:text-brand-burgundy-hover">
+                          {FIELD_LABEL[f]}
+                        </a>
+                      </span>
+                    ))
+                  ) : <span className="text-content-muted">待補</span>}
                 </div>
                 <div className="mt-3 flex items-center justify-between text-xs">
                   {u.website ? (

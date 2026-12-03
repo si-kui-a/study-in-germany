@@ -18,6 +18,39 @@ export interface University {
   hrk_member: boolean | null;
   website: string | null;
   updated_at: string;
+  // Subject areas seen on the school's own website (build_university_fields.py); area id -> page URL.
+  // fields_status !== 'ok' (robots, unreachable, no website) means "待補", never a guess.
+  fields?: string[];
+  fields_src?: Record<string, string>;
+  fields_status?: string;
+}
+
+// Subject-area labels. Ids must match AREAS in scripts/data-build/build_university_fields.py (test-checked).
+export const FIELD_LABEL: Record<string, string> = {
+  eng: '工程技術',
+  cs: '資訊',
+  nat: '自然科學與數學',
+  med: '醫學與健康',
+  soc: '社會科學與心理',
+  biz: '經濟管理與法律',
+  hum: '人文語言',
+  art: '藝術設計音樂建築',
+  edu: '教育與師資',
+  theo: '神學',
+  agri: '農林、環境與營養',
+};
+
+// Degree filter. Only what the source list states: whether the school may award doctorates.
+// Bachelor/master offerings are NOT recorded per school, so they are deliberately not claimed.
+export type DegreeKey = 'phd' | 'nophd';
+
+export const DEGREE_LABEL: Record<DegreeKey, string> = {
+  phd: '可授博士學位',
+  nophd: '無博士授予權（學士／碩士為主）',
+};
+
+export function uniDegree(u: Pick<University, 'doctorate'>): DegreeKey {
+  return u.doctorate ? 'phd' : 'nophd';
 }
 
 export type UniKind = 'uni' | 'fh' | 'art' | 'edu' | 'theo' | 'admin' | 'other';
@@ -66,7 +99,6 @@ export interface UniTagRule {
 }
 
 export const UNI_TAG_RULES: UniTagRule[] = [
-  { id: 'doctorate', label: '可授博士學位', test: (u) => u.doctorate },
   { id: 'large', label: '大型（2 萬人以上）', test: (u) => (u.students ?? 0) >= 20000 },
   { id: 'small', label: '小型（3,000 人以下）', test: (u) => u.students !== null && u.students <= 3000 },
   { id: 'old', label: '1800 年前創校', test: (u) => u.founded_year !== null && u.founded_year < 1800 },
