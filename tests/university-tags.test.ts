@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import universities from '../src/data/universities.json';
 import { readFileSync } from 'node:fs';
-import { FIELD_LABEL, NO_FILTERS, SIGNAL_LABEL, SIGNAL_SHORT, uniDegree, uniCarrier, uniDerive, uniKind, uniMatches, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
+import { FIELD_LABEL, LEVEL_LABEL, NO_FILTERS, TUITION_FILTER_KEYS, SIGNAL_LABEL, SIGNAL_SHORT, uniDegree, uniCarrier, uniDerive, uniKind, uniMatches, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
 
 const all = universities as University[];
 
@@ -80,6 +80,15 @@ describe('university categories', () => {
       }
       if (u.fields_status !== 'ok') expect(u.fields ?? [], u.id).toEqual([]);
     }
+  });
+
+  it('one degree facet covers bachelor, master and doctorate; tuition select leaves private/church to the carrier select', () => {
+    const phd = all.filter((u) => u.doctorate === true);
+    expect(phd.length).toBeGreaterThan(0);
+    expect(all.filter((u) => uniDerive(u).level.includes('phd'))).toEqual(phd);
+    expect(Object.keys(LEVEL_LABEL)).toEqual(['bachelor', 'master', 'phd']);
+    expect(TUITION_FILTER_KEYS).not.toContain('private');
+    expect(TUITION_FILTER_KEYS).not.toContain('check');
   });
 
   it('derives tuition from carrier and state only', () => {

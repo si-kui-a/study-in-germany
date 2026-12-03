@@ -175,20 +175,29 @@ export interface UniDerived {
   tags: string[];
   tuition: TuitionKey;
   degree: DegreeKey;
-  level: string[]; // 'bachelor' | 'master' seen on the school's site
+  level: string[]; // one degree facet: 'bachelor' | 'master' seen on the school's site, 'phd' = may award doctorates
 }
 
 export function uniDerive(u: University): UniDerived {
-  return { kind: uniKind(u.type, u.name_de), carrier: uniCarrier(u.carrier), tags: uniTagIds(u), tuition: uniTuition(u), degree: uniDegree(u), level: ['bachelor', 'master'].filter((k) => hasSignal(u, k)) };
+  const degree = uniDegree(u);
+  return {
+    kind: uniKind(u.type, u.name_de), carrier: uniCarrier(u.carrier), tags: uniTagIds(u), tuition: uniTuition(u), degree,
+    level: [...['bachelor', 'master'].filter((k) => hasSignal(u, k)), ...(degree === 'phd' ? ['phd'] : [])],
+  };
 }
+
+// Options of the single degree select. Evidence differs per option (site pages vs. the source list), the card chips keep saying which.
+export const LEVEL_LABEL: Record<string, string> = { bachelor: SIGNAL_LABEL.bachelor, master: SIGNAL_LABEL.master, phd: DEGREE_LABEL.phd };
+
+// Tuition select offers only the public-school fee rules; private and church schools are already the 辦學性質 select.
+export const TUITION_FILTER_KEYS: TuitionKey[] = ['free', 'bw', 'by', 'sn'];
 
 export interface UniFilters {
   land: string;
   kind: string;
   carrier: string;
   tuition: string;
-  degree: string;
-  level: string; // 'bachelor' | 'master' | 'all'
+  level: string; // 'bachelor' | 'master' | 'phd' | 'all'
   lang: string; // 'en' | 'all'
   tw: string; // 'yes' | 'all': a Taiwanese partner university is named on the school's own page
   ua: string; // 'yes' | 'all': on the uni-assist member list
@@ -197,7 +206,7 @@ export interface UniFilters {
   q: string;
 }
 
-export const NO_FILTERS: UniFilters = { land: 'all', kind: 'all', carrier: 'all', tuition: 'all', degree: 'all', level: 'all', lang: 'all', tw: 'all', ua: 'all', field: 'all', tags: [], q: '' };
+export const NO_FILTERS: UniFilters = { land: 'all', kind: 'all', carrier: 'all', tuition: 'all', level: 'all', lang: 'all', tw: 'all', ua: 'all', field: 'all', tags: [], q: '' };
 
 // Single filter rule. `skip` ignores one facet, which is how each option's count is computed:
 // "how many schools would remain if this option were chosen, with every OTHER filter kept".
@@ -207,7 +216,6 @@ export function uniMatches(u: University, d: UniDerived, f: UniFilters, skip?: k
   if (on('kind') && f.kind !== 'all' && d.kind !== f.kind) return false;
   if (on('carrier') && f.carrier !== 'all' && d.carrier !== f.carrier) return false;
   if (on('tuition') && f.tuition !== 'all' && d.tuition !== f.tuition) return false;
-  if (on('degree') && f.degree !== 'all' && d.degree !== f.degree) return false;
   if (on('level') && f.level !== 'all' && !d.level.includes(f.level)) return false;
   if (on('lang') && f.lang !== 'all' && !hasSignal(u, 'lang_' + f.lang)) return false;
   if (on('tw') && f.tw !== 'all' && !u.taiwan_partner) return false;
