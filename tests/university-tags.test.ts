@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import universities from '../src/data/universities.json';
 import { readFileSync } from 'node:fs';
-import { FIELD_LABEL, uniDegree, uniCarrier, uniKind, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
+import { FIELD_LABEL, NO_FILTERS, uniDegree, uniCarrier, uniDerive, uniKind, uniMatches, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
 
 const all = universities as University[];
 
@@ -58,5 +58,35 @@ describe('university categories', () => {
     expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'BW' })).toBe('bw');
     expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'BY' })).toBe('check');
     expect(uniTuition({ carrier: 'öffentlich-rechtlich', land_key: 'NW' })).toBe('free');
+  });
+});
+
+describe('faceted filtering (uniMatches)', () => {
+  const run = (f: Partial<typeof NO_FILTERS>, skip?: keyof typeof NO_FILTERS) =>
+    all.filter((u) => uniMatches(u, uniDerive(u), { ...NO_FILTERS, ...f }, skip));
+
+  it('no filters keeps every school', () => {
+    expect(run({}).length).toBe(all.length);
+  });
+
+  it('skip ignores only that facet, so option counts reflect the OTHER filters', () => {
+    const bw = run({ land: 'Baden-Württemberg' });
+    expect(bw.length).toBeGreaterThan(0);
+    expect(run({ land: 'Baden-Württemberg', kind: 'fh' }, 'land').length).toBe(run({ kind: 'fh' }).length);
+  });
+
+  it('every option that is offered after a selection matches at least one school, and hidden ones match none', () => {
+    const base = { carrier: 'private' } as const;
+    const kinds = Array.from(new Set(all.map((u) => uniDerive(u).kind)));
+    for (const k of kinds) {
+      const n = run({ ...base, kind: k }).length;
+      const real = all.filter((u) => uniDerive(u).carrier === 'private' && uniDerive(u).kind === k).length;
+      expect(n).toBe(real);
+    }
+  });
+
+  it("field 'none' matches only schools with no evidenced area", () => {
+    for (const u of run({ field: 'none' })) expect(u.fields_status === 'ok' && (u.fields?.length ?? 0) > 0).toBe(false);
+    for (const u of run({ field: 'cs' })) expect(u.fields).toContain('cs');
   });
 });

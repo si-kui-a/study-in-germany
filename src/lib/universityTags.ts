@@ -130,3 +130,55 @@ export function uniTuition(u: Pick<University, 'carrier' | 'land_key'>): Tuition
   if (u.land_key === 'BY' || u.land_key === 'SN') return 'check';
   return 'free';
 }
+
+// Short tuition wording for cards; the long TUITION_LABEL stays in the select and the card tooltip.
+export const TUITION_SHORT: Record<TuitionKey, string> = {
+  free: '免學費',
+  bw: '€1,500／學期',
+  check: '請查官網',
+  private: '各校自訂',
+};
+
+export interface UniDerived {
+  kind: UniKind;
+  carrier: CarrierKey;
+  tags: string[];
+  tuition: TuitionKey;
+  degree: DegreeKey;
+}
+
+export function uniDerive(u: University): UniDerived {
+  return { kind: uniKind(u.type, u.name_de), carrier: uniCarrier(u.carrier), tags: uniTagIds(u), tuition: uniTuition(u), degree: uniDegree(u) };
+}
+
+export interface UniFilters {
+  land: string;
+  kind: string;
+  carrier: string;
+  tuition: string;
+  degree: string;
+  field: string; // an area id, 'none' (no area found / pending) or 'all'
+  tags: string[];
+  q: string;
+}
+
+export const NO_FILTERS: UniFilters = { land: 'all', kind: 'all', carrier: 'all', tuition: 'all', degree: 'all', field: 'all', tags: [], q: '' };
+
+// Single filter rule. `skip` ignores one facet, which is how each option's count is computed:
+// "how many schools would remain if this option were chosen, with every OTHER filter kept".
+export function uniMatches(u: University, d: UniDerived, f: UniFilters, skip?: keyof UniFilters): boolean {
+  const on = (k: keyof UniFilters) => k !== skip;
+  if (on('land') && f.land !== 'all' && u.land !== f.land) return false;
+  if (on('kind') && f.kind !== 'all' && d.kind !== f.kind) return false;
+  if (on('carrier') && f.carrier !== 'all' && d.carrier !== f.carrier) return false;
+  if (on('tuition') && f.tuition !== 'all' && d.tuition !== f.tuition) return false;
+  if (on('degree') && f.degree !== 'all' && d.degree !== f.degree) return false;
+  if (on('field') && f.field !== 'all') {
+    const known = u.fields_status === 'ok' && (u.fields?.length ?? 0) > 0;
+    if (f.field === 'none' ? known : !u.fields?.includes(f.field)) return false;
+  }
+  if (on('tags') && !f.tags.every((t) => d.tags.includes(t))) return false;
+  const needle = f.q.trim().toLowerCase();
+  if (on('q') && needle && ![u.name_zh, u.name_de, u.name_en, u.city].some((v) => v?.toLowerCase().includes(needle))) return false;
+  return true;
+}
