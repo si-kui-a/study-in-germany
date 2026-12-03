@@ -121,6 +121,9 @@ for (const file of walkHtml(dist)) {
     try { ldTypes.push(JSON.parse(m[1])['@type']); } catch { fail(`${where}：JSON-LD 不是合法 JSON`); }
   }
   if (sitePath !== '/' && !ldTypes.includes('BreadcrumbList')) fail(`${where}：缺 BreadcrumbList 結構化資料`);
+  // Category pages are lists of official sites: crawlers should get them as an ItemList, not just prose.
+  if (/^\/recommendation\/[^/]+\/$/.test(sitePath) && !ldTypes.includes('ItemList')) fail(`${where}：資源分類頁缺 ItemList 結構化資料`);
+  if (sitePath === '/data-sources/' && !body.includes('資源清單的連結檢查')) fail(`${where}：資料來源頁缺資源清單的連結檢查段落`);
   if (sitePath.startsWith(YMYL_PREFIX) && !YMYL_EXEMPT.has(sitePath)
       && !SOURCE_LINK.test(body)) {
     fail(`${where}：指南頁不跑 JS 時沒有任何官方／外部來源連結`);
