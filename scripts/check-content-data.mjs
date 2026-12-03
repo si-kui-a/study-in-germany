@@ -115,6 +115,12 @@ for (const [file, items] of parsed.entries()) {
   }
 }
 
+// Link-check evidence (scripts/verify_recommendation_sources.py) must cover exactly the live resource ids,
+// so a new or deleted card forces a re-run instead of silently going unchecked.
+const recSources = parsed.get(join(dataRoot, 'recommendation_sources.json')) ?? {};
+for (const id of recommendationIds) if (!recSources[id]) errors.push(`recommendation_sources.json 缺少資源 ${id} 的連結檢查紀錄（跑 scripts/verify_recommendation_sources.py --write）`);
+for (const id of Object.keys(recSources)) if (!recommendationIds.has(id)) errors.push(`recommendation_sources.json 含已不存在的資源 ${id}`);
+
 // Board community list may only point at already-verified resource entries.
 const community = parsed.get(join(dataRoot, 'community-links.json'));
 for (const id of community?.recommendation_ids ?? []) {

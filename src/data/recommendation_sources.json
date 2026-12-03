@@ -1,0 +1,1652 @@
+{
+  "career-zuhausejobs": {
+    "url": "https://zuhausejobs.com",
+    "final_url": "https://zuhausejobs.com",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Die besten Remote Jobs mit 100% Homeoffice",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-remotedach": {
+    "url": "https://remotedach.de",
+    "final_url": "https://remotedach.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Remote- und Homeoffice-Jobs in DACH | RemoteDACH",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-indeed": {
+    "url": "https://de.indeed.com",
+    "final_url": "https://de.indeed.com",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-linkedin-jobs": {
+    "url": "https://www.linkedin.com/jobs",
+    "final_url": "https://www.linkedin.com/jobs",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "LinkedIn Jobsuche: Finde Jobangebote und Praktikumsplätze in US.",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-stepstone-monster-jobware": {
+    "url": "https://www.stepstone.de",
+    "final_url": "https://www.stepstone.de",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-arbeitnow": {
+    "url": "https://www.arbeitnow.com",
+    "final_url": "https://www.arbeitnow.com",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Jobs in Germany: Remote, Visa Sponsorship & English Speaking - December 2026",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-englishjobs-de": {
+    "url": "https://www.englishjobs.de",
+    "final_url": "https://www.englishjobs.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "English-speaking jobs in Germany",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-englishjobsearch-ch": {
+    "url": "https://www.englishjobsearch.ch",
+    "final_url": "https://www.englishjobsearch.ch",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "English-speaking jobs in Switzerland",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-daad-rise": {
+    "url": "https://www.daad.de",
+    "final_url": "https://www.daad.de/de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Deutscher Akademischer Austauschdienst - DAAD",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-the-forage": {
+    "url": "https://www.theforage.com",
+    "final_url": "https://www.theforage.com",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Free virtual job simulations and career prep | Forage",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-aiesec": {
+    "url": "https://www.aiesec.org",
+    "final_url": "https://aiesec.org/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Develop your leadership | AIESEC",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-myinternshipabroad": {
+    "url": "https://www.myinternshipabroad.com",
+    "final_url": "https://www.myinternshipabroad.com",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Trouvez votre stage ou votre VIE à l’étranger - MyInternshipAbroad",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-piktalent": {
+    "url": "https://www.piktalent.com",
+    "final_url": "https://piktalent.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Piktalent — Erasmus+ Internship & Mobility Programs",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-ciee": {
+    "url": "https://www.ciee.org",
+    "final_url": "https://www.ciee.org",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "CIEE",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-iaeste": {
+    "url": "https://www.iaeste.org",
+    "final_url": "https://iaeste.org/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "IAESTE A.s.b.l.",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-ams": {
+    "url": "https://www.ams.at",
+    "final_url": "https://www.ams.at",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Service für Arbeitsuchende » online informieren | AMS",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-eures-austria": {
+    "url": "https://eures.europa.eu",
+    "final_url": "https://eures.europa.eu/select-language?destination=/node/1137",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Language selection | EURES (EURopean Employment Services)",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-advantage-austria": {
+    "url": "https://www.advantageaustria.org",
+    "final_url": "https://www.advantageaustria.org",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Connect with Austria's most innovative companies",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-arbeitsagentur": {
+    "url": "https://www.arbeitsagentur.de",
+    "final_url": "https://www.arbeitsagentur.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Startseite | Bundesagentur für Arbeit",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-sinojobs": {
+    "url": "https://www.sinojobs.com",
+    "final_url": "https://www.sinojobs.com",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "SinoJobs: Täglich aktuelle Stellenangebote",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-studentjob": {
+    "url": "https://www.studentjob.de",
+    "final_url": "https://www.studentjob.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "StudentJob.de – die Jobbörse für Studenten und Absolventen! | StudentJob DE",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-berufsstart": {
+    "url": "https://www.berufsstart.de",
+    "final_url": "https://www.berufsstart.de/liquidation.php",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Berufsstart - Liquidation",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-make-it-in-germany": {
+    "url": "https://www.make-it-in-germany.com",
+    "final_url": "https://www.make-it-in-germany.com/de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Radware Page",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-truffls": {
+    "url": "https://www.truffls.de",
+    "final_url": "https://www.truffls.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Jobs & Stellenangebote: Dein Portal für alle Jobs | truffls",
+    "host_changed": false,
+    "missing_numbers": [
+      "899"
+    ]
+  },
+  "career-talentcube": {
+    "url": "https://www.talentcube.de",
+    "final_url": "https://www.talentcube.de",
+    "status": 0,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-workingstudentjobs": {
+    "url": "https://www.workingstudentjobs.de",
+    "final_url": "https://www.workingstudentjobs.de",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-nodesk": {
+    "url": "https://www.nodesk.co",
+    "final_url": "https://nodesk.co/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "NoDesk - Where Everyone Works Remote",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-meetfrank": {
+    "url": "https://www.meetfrank.com",
+    "final_url": "https://www.meetfrank.com",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-remotely-de": {
+    "url": "https://www.remotely.de",
+    "final_url": "https://www.remotely.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Finde Remote & Homeoffice Jobs - Jetzt ortsunabhängig arbeiten!",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-referry": {
+    "url": "https://www.referry.io",
+    "final_url": "https://referry.io/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "referry - High-Paying Remote Jobs | No Sign-up | Smart Alerts",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-careervault": {
+    "url": "https://www.careervault.io",
+    "final_url": "https://careervault.io/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Career Vault - Remote jobs in Programming, Design, Marketing, and more. | Career Vault",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-flexjobs": {
+    "url": "https://www.flexjobs.com",
+    "final_url": "https://www.flexjobs.com",
+    "status": 0,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-upwork": {
+    "url": "https://www.upwork.com",
+    "final_url": "https://www.upwork.com",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-xing": {
+    "url": "https://www.xing.com",
+    "final_url": "https://www.xing.com",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "XING - Finde den Job, der zu Dir passt. Oder lass Dich finden!",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-monster-germany": {
+    "url": "https://www.monster.de",
+    "final_url": "https://www.monster.de",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-jobleads": {
+    "url": "https://www.jobleads.com",
+    "final_url": "https://www.jobleads.com",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-glassdoor": {
+    "url": "https://www.glassdoor.com",
+    "final_url": "https://www.glassdoor.com",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-the-local": {
+    "url": "https://www.thelocal.de",
+    "final_url": "https://www.thelocal.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "The Local Germany - News and practical guides in English",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-der-standard": {
+    "url": "https://karriere.derstandard.at",
+    "final_url": "https://karriere.derstandard.at",
+    "status": 0,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-yellowshark": {
+    "url": "https://www.yellowshark.com",
+    "final_url": "https://yellowshark.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "yellowshark | Jobs genau für Sie | Jetzt Traumjob finden",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-jobscout24": {
+    "url": "https://www.jobscout24.ch",
+    "final_url": "https://www.jobscout24.ch",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-startupjobs-ch": {
+    "url": "https://www.startup.ch",
+    "final_url": "https://www.startup.ch",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "career-work-in-de": {
+    "url": "https://www.work-in-de.de",
+    "final_url": "https://www.work-in-de.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Die Jobbörse für chinesisch-deutsche Karrieren — Work-in-de",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-zenjob": {
+    "url": "https://www.zenjob.com",
+    "final_url": "https://www.zenjob.com/de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Zenjob | Flexible Nebenjobs für Studierende | Moderner Personaldienstleister",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-coursera": {
+    "url": "https://www.coursera.org",
+    "final_url": "https://www.coursera.org",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Coursera | Online Courses, Certificates, & Degrees",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-edx": {
+    "url": "https://www.edx.org",
+    "final_url": "https://www.edx.org",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "edX | Online Courses, Certificates & Degrees from Leading Institutions",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "career-udemy": {
+    "url": "https://www.udemy.com",
+    "final_url": "https://www.udemy.com",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "visa-mawista": {
+    "url": "https://www.mawista.com/",
+    "final_url": "https://www.mawista.com/",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "visa-care-concept": {
+    "url": "https://www.care-concept.de/",
+    "final_url": "https://www.care-concept.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Care Concept Auslandskrankenversicherung Reiseversicherung",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "tw-moe-scholarship": {
+    "url": "https://depart.moe.edu.tw/ed2500/Content_List.aspx?n=E0E936B8395696D7",
+    "final_url": "https://depart.moe.edu.tw/ed2500/Content_List.aspx?n=E0E936B8395696D7",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "教育部國際及兩岸教育司-留學貸款專區",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "arr-rundfunkbeitrag": {
+    "url": "https://www.rundfunkbeitrag.de/",
+    "final_url": "https://www.rundfunkbeitrag.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Startseite - Der Rundfunkbeitrag",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gen-n26": {
+    "url": "https://n26.com/",
+    "final_url": "https://n26.com/en-eu",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Love your bank | Spend, save, and invest in one app",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gen-revolut": {
+    "url": "https://www.revolut.com/",
+    "final_url": "https://www.revolut.com/",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "visa-fintiba": {
+    "url": "https://www.fintiba.com/",
+    "final_url": "https://www.fintiba.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Blocked Account + Health Insurance for Your German Visa",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "visa-expatrio": {
+    "url": "https://www.expatrio.com/",
+    "final_url": "https://www.expatrio.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Blocked Account, Health Insurance & Bank Account for Germany",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "arr-schufa": {
+    "url": "https://www.schufa.de/",
+    "final_url": "https://www.schufa.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Link11 - CAPTCHA",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "wise-transfer": {
+    "url": "https://wise.com/",
+    "final_url": "https://wise.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Wise: dein internationales Konto | Geld ohne Grenzen | Wise Großbritannien",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "tw-esunbank": {
+    "url": "https://www.esunbank.com.tw/",
+    "final_url": "https://www.esunbank.com/zh-tw/personal",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "個人金融 - 玉山銀行",
+    "host_changed": true,
+    "missing_numbers": []
+  },
+  "tw-taishinbank": {
+    "url": "https://www.taishinbank.com.tw/",
+    "final_url": "https://www.taishinbank.com.tw/TSB/personal/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "個人金融 - 台新銀行",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gen-reddit-germany": {
+    "url": "https://www.reddit.com/r/germany/",
+    "final_url": "https://www.reddit.com/r/germany/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Reddit",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gen-reddit-de": {
+    "url": "https://www.reddit.com/r/de/",
+    "final_url": "https://www.reddit.com/r/de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Reddit",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gen-lieferando": {
+    "url": "https://www.lieferando.de/",
+    "final_url": "https://www.lieferando.de/",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "visa-auswaertiges-amt": {
+    "url": "https://www.auswaertiges-amt.de/en/visa-service",
+    "final_url": "https://www.auswaertiges-amt.de/en/visa-service",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Visa & Service - Federal Foreign Office",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "visa-taipei-diplo": {
+    "url": "https://taipei.diplo.de/",
+    "final_url": "https://taipei.diplo.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "德國在台協會 - 德國外交部",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "tw-taipei-office-berlin": {
+    "url": "https://www.roc-taiwan.org/de/",
+    "final_url": "https://www.roc-taiwan.org/de/index.html",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "首頁 - 駐德國台北代表處 Taipeh Vertretung in der Bundesrepublik Deutschland",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "tw-student-association-de-facebook": {
+    "url": "https://www.facebook.com/groups/178218261881/",
+    "final_url": "https://www.facebook.com/groups/178218261881/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "德國台灣同學會",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-goethe-tw": {
+    "url": "https://www.goethe.de/ins/tw/cn/spr/ueb.html",
+    "final_url": "https://www.goethe.de/ins/tw/cn/spr/ueb.html",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gl-dw-learn-german": {
+    "url": "https://learngerman.dw.com",
+    "final_url": "https://learngerman.dw.com/de/deutsch-lernen/s-9095",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "DEUTSCH LERNEN",
+    "host_changed": false,
+    "missing_numbers": [
+      "330"
+    ]
+  },
+  "gl-deutsch-info": {
+    "url": "https://deutsch.info/?hl=zh-cn",
+    "final_url": "https://deutsch.info/?hl=zh-cn",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "在线免费学习德语 - deutsch.info",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-duolingo": {
+    "url": "https://www.duolingo.com/course/de",
+    "final_url": "https://www.duolingo.com/course/de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Duolingo",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-scu-deutsch": {
+    "url": "https://www.scu.edu.tw/deutsch/lernmaterial/lernen.htm",
+    "final_url": "https://www.scu.edu.tw/deutsch/lernmaterial/lernen.htm",
+    "status": 0,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gl-busuu": {
+    "url": "https://www.busuu.com",
+    "final_url": "https://www.busuu.com/de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Online Sprachen lernen: kostenlos mit dem Lernen loslegen - Busuu",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-lingoda": {
+    "url": "https://www.lingoda.com",
+    "final_url": "https://www.lingoda.com/de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Live-Online-Sprachkurse mit zertifizierten Lehrkräften – Spare 40% + kostenlose Probestunde | Lingoda",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-grammatiktraining": {
+    "url": "https://www.grammatiktraining.de",
+    "final_url": "https://grammatiktraining.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Deutsche Grammatik lernen: Interaktive Übungen für alle Niveaus | Grammatiktraining",
+    "host_changed": false,
+    "missing_numbers": [
+      "600"
+    ]
+  },
+  "gl-lerngrammatik": {
+    "url": "http://lerngrammatik.de/index.htm",
+    "final_url": "http://lerngrammatik.de/index.htm",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Lerngrammatik Deutsch als Fremdsprache - Übungsgrammatik und Regeln für die Grund- und Mittelstufe",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-mein-deutschbuch": {
+    "url": "https://mein-deutschbuch.de",
+    "final_url": "https://mein-deutschbuch.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Deutsch lernen - Mein Deutschbuch.de",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-deutschlernerblog": {
+    "url": "https://deutschlernerblog.de",
+    "final_url": "https://deutschlernerblog.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Deutsch lernen mit Deutschlernerblog",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-leo": {
+    "url": "https://dict.leo.org/",
+    "final_url": "https://dict.leo.org/",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gl-dwds": {
+    "url": "https://www.dwds.de/",
+    "final_url": "https://www.dwds.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Digitales Wörterbuch der deutschen Sprache",
+    "host_changed": false,
+    "missing_numbers": [
+      "27"
+    ]
+  },
+  "gl-pons": {
+    "url": "https://en.pons.com/",
+    "final_url": "https://en.pons.com/translate",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "PONS dictionary | Definitions, Translations and Vocabulary",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-duden": {
+    "url": "https://www.duden.de",
+    "final_url": "https://www.duden.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Duden | Sprache sagt alles.",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-wortschatz-leipzig": {
+    "url": "https://wortschatz.uni-leipzig.de/",
+    "final_url": "https://wortschatz.uni-leipzig.de/",
+    "status": 503,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gl-deepl": {
+    "url": "https://www.deepl.com",
+    "final_url": "https://www.deepl.com/de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "KI-Plattform von DeepL: Übersetzung, Voice und API",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-languagetool": {
+    "url": "https://languagetool.org",
+    "final_url": "https://languagetool.org/de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Kostenlose KI-Rechtschreibprüfung - LanguageTool",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-vorleser": {
+    "url": "https://www.vorleser.net/",
+    "final_url": "https://www.vorleser.net/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "vorleser.net • Hörbücher, die zu dir passen! | vorleser.net",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-tagesschau": {
+    "url": "https://www.tagesschau.de",
+    "final_url": "https://www.tagesschau.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "tagesschau.de - die erste Adresse für Nachrichten und Information | tagesschau.de",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-zeit-online": {
+    "url": "https://www.zeit.de",
+    "final_url": "https://www.zeit.de",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gl-euronews-de": {
+    "url": "https://de.euronews.com",
+    "final_url": "https://de.euronews.com",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Aktuelle Nachrichten kostenlos per Video-on-Demand | Euronews",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-kindernetz": {
+    "url": "https://www.kindernetz.de",
+    "final_url": "https://www.kindernetz.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Startseite SWR Kindernetz",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-grimmstories": {
+    "url": "https://www.grimmstories.com",
+    "final_url": "https://www.grimmstories.com",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Grimmstories.com - Grimms Märchen",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-languageguide": {
+    "url": "https://www.languageguide.org",
+    "final_url": "https://www.languageguide.org",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Learn Languages Through Images and Audio - LanguageGuide.org - LanguageGuide.org",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-easy-german": {
+    "url": "https://www.youtube.com/@EasyGerman",
+    "final_url": "https://www.youtube.com/@EasyGerman",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Easy German - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-slow-german": {
+    "url": "https://slowgerman.com",
+    "final_url": "https://slowgerman.com",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Slow German - der Podcast zum Deutschlernen mit Annik Rubens",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-anja": {
+    "url": "https://www.youtube.com/@LearnGermanwithAnja",
+    "final_url": "https://www.youtube.com/@LearnGermanwithAnja",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Learn German with Anja - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-deutsch-dianxin": {
+    "url": "https://open.spotify.com/show/6Txpnrve5QYjCd6IsYgsmx",
+    "final_url": "https://open.spotify.com/show/6Txpnrve5QYjCd6IsYgsmx",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "德語點心 | Listen to the Podcast on Spotify",
+    "host_changed": false,
+    "missing_numbers": [
+      "10",
+      "16",
+      "2021"
+    ]
+  },
+  "gl-anki": {
+    "url": "https://apps.ankiweb.net",
+    "final_url": "https://apps.ankiweb.net",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Anki - powerful, intelligent flashcards",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-memrise": {
+    "url": "https://www.memrise.com",
+    "final_url": "https://www.memrise.com",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Learn a language. Memrise is authentic, useful & personalised.",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-hinative": {
+    "url": "https://hinative.com/",
+    "final_url": "https://hinative.com/",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gl-conversationexchange": {
+    "url": "https://www.conversationexchange.com/",
+    "final_url": "https://www.conversationexchange.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Conversation Exchange - Language learning with native speakers",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-italki": {
+    "url": "https://www.italki.com",
+    "final_url": "https://www.italki.com",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "🌐 italki - Best Language Learning with Certified Tutors & Group Courses",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-hellotalk": {
+    "url": "https://www.hellotalk.com",
+    "final_url": "https://www.hellotalk.com",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "HelloTalk | Learn Languages Through Language Exchange",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-tandem-app": {
+    "url": "https://www.tandem.net",
+    "final_url": "https://tandem.net/de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Tandem | Tandempartner online finden | The #1 Language Exchange App",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-amazingtalker": {
+    "url": "https://www.amazingtalker.com",
+    "final_url": "https://de.amazingtalker.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "AmazingTalker ｜ Finden Sie professionelle Online-Sprachlehrer:innen und Tutor:innen",
+    "host_changed": true,
+    "missing_numbers": []
+  },
+  "gl-deutsch-mit-marija": {
+    "url": "https://deutsch-mit-marija.de/",
+    "final_url": "https://myablefy.com/s/deutschmitmarija",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Deutsch mit Marija",
+    "host_changed": true,
+    "missing_numbers": []
+  },
+  "gl-lingoni-german": {
+    "url": "https://lingoni.com/german/",
+    "final_url": "https://lingoni.com/program/german-course-a1-b2",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "German Course A1-B2",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-germanskills": {
+    "url": "https://www.germanskills.com/",
+    "final_url": "https://www.germanskills.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "GermanSkills.com | Selbstbewusst Deutsch sprechen",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-goethe-zertifikat": {
+    "url": "https://www.goethe.de/ins/tw/cn/spr/prf.html",
+    "final_url": "https://www.goethe.de/ins/tw/cn/spr/prf.html",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gl-osd": {
+    "url": "https://www.osd.at/",
+    "final_url": "https://osd.at/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Home - ÖSD",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-testdaf": {
+    "url": "https://www.testdaf.de/",
+    "final_url": "https://www.testdaf.de/de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Test Deutsch als Fremdsprache",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-viki": {
+    "url": "https://www.viki.com/",
+    "final_url": "https://www.viki.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Korean Drama & Chinese Drama: Gratis auf Deutsch ansehen | Viki",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-allango": {
+    "url": "https://www.klett-sprachen.de/digitales/allango/c-4499",
+    "final_url": "https://www.klett-sprachen.de/digitales/allango/c-4499",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "allango – Alles zur Lernplattform für Sprachen!",
+    "host_changed": false,
+    "missing_numbers": [
+      "08",
+      "2024",
+      "31"
+    ]
+  },
+  "gl-uebungsgrammatik-grundstufe": {
+    "url": "https://shop.hueber.de/de/",
+    "final_url": "https://www.hueber.de/de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Startseite | Hueber Verlag",
+    "host_changed": true,
+    "missing_numbers": []
+  },
+  "gl-uebungsgrammatik-mittelstufe": {
+    "url": "https://shop.hueber.de/de/",
+    "final_url": "https://www.hueber.de/de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Startseite | Hueber Verlag",
+    "host_changed": true,
+    "missing_numbers": []
+  },
+  "gl-deutsches-geplapper": {
+    "url": "https://www.naturalfluentgerman.com/",
+    "final_url": "https://naturalfluentgerman.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Natural. Fluent. German – Natural. Fluent. German",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-vhb": {
+    "url": "https://www.vhb.org/open-vhb/",
+    "final_url": "https://www.vhb.org/open-vhb/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "OPEN vhb: offene Online-Kurse – vhb",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-goethe-24h-uebung": {
+    "url": "https://www.goethe.de/de/spr/ueb/24h.html",
+    "final_url": "https://www.goethe.de/de/spr/ueb/24h.html",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gl-goethe-dlb": {
+    "url": "https://www.goethe.de/de/spr/ueb/dlb.html",
+    "final_url": "https://www.goethe.de/de/spr/ueb/dlb.html",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gl-germanet-rover": {
+    "url": "https://weblicht.sfs.uni-tuebingen.de/rover/",
+    "final_url": "https://weblicht.sfs.uni-tuebingen.de/rover/",
+    "status": 0,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gl-reverso-context": {
+    "url": "https://context.reverso.net/translation/",
+    "final_url": "https://context.reverso.net/translation/",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gl-meiri-deyu-tingli": {
+    "url": "https://play.google.com/store/apps/details?id=com.qianyan2.ting.de",
+    "final_url": "https://play.google.com/store/apps/details?id=com.qianyan2.ting.de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "每日德语听力 -提高德语听力的最佳途径 – Apps bei Google Play",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-klett-dafleicht-audio": {
+    "url": "https://www.klett-sprachen.de/dafleicht-online/_1/audios.html",
+    "final_url": "https://www.klett-sprachen.de/dafleicht-online/_1/audios.html",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Audios",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-spoken-german-transcripts": {
+    "url": "https://spoken-german.jimdosite.com/resources/podcast/",
+    "final_url": "https://spoken-german.jimdosite.com/resources/podcast/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Podcast - Resources | spoken german",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-nachrichten-leicht": {
+    "url": "https://www.nachrichtenleicht.de/",
+    "final_url": "https://www.nachrichtenleicht.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Nachrichten in Einfacher Sprache vom Deutschlandfunk",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-deutsch-perfekt": {
+    "url": "https://www.deutsch-perfekt.com/deutsch-lesen",
+    "final_url": "https://www.deutsch-perfekt.com/deutsch-lesen",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Deutsch lesen: interessante Texte für Deutsch-Lerner | Deutsch perfekt",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-lingvist": {
+    "url": "https://lingvist.com/",
+    "final_url": "https://lingvist.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Learn a New Language Smarter and Faster Online | Lingvist",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-monkeytype": {
+    "url": "https://monkeytype.com/",
+    "final_url": "https://monkeytype.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Monkeytype | A minimalistic, customizable typing test",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-typelit": {
+    "url": "https://www.typelit.io/",
+    "final_url": "https://www.typelit.io/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Practice typing by retyping ENTIRE books — TypeLit.io",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-little-language-lessons": {
+    "url": "https://labs.google/lll/en",
+    "final_url": "https://labs.google/lll/en",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Little Language Lessons",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-slowly-app": {
+    "url": "https://slowly.app/",
+    "final_url": "https://slowly.app/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Slowly - Penpal Reimagined",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-tagesschau-youtube": {
+    "url": "https://www.youtube.com/@tagesschau",
+    "final_url": "https://www.youtube.com/@tagesschau",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "tagesschau - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-arte-de": {
+    "url": "https://www.youtube.com/@ARTEde",
+    "final_url": "https://www.youtube.com/@ARTEde",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "ARTEde - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-br24": {
+    "url": "https://www.youtube.com/br24",
+    "final_url": "https://www.youtube.com/br24",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "BR24 - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-welt": {
+    "url": "https://www.youtube.com/WELTVideoTV",
+    "final_url": "https://www.youtube.com/WELTVideoTV",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "WELT Nachrichtensender - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-y-kollektiv": {
+    "url": "https://www.youtube.com/@ykollektiv",
+    "final_url": "https://www.youtube.com/@ykollektiv",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Y-Kollektiv - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-benjamin-der-deutschlehrer": {
+    "url": "https://www.youtube.com/@BenjaminDerDeutschlehrer",
+    "final_url": "https://www.youtube.com/@BenjaminDerDeutschlehrer",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Benjamin - Der Deutschlehrer - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-zeit-youtube": {
+    "url": "https://www.youtube.com/@zeit",
+    "final_url": "https://www.youtube.com/@zeit",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "DIE ZEIT - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-german-speaking-test": {
+    "url": "https://www.youtube.com/@germanspeakingtest7387",
+    "final_url": "https://www.youtube.com/@germanspeakingtest7387",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "German Speaking Test - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-die-da-oben": {
+    "url": "https://www.youtube.com/c/DieDaOben",
+    "final_url": "https://www.youtube.com/c/DieDaOben",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "DIE DA OBEN! - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-24deutsch": {
+    "url": "https://www.youtube.com/@24Deutsch",
+    "final_url": "https://www.youtube.com/@24Deutsch",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "24h Deutsch - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-learn-germann": {
+    "url": "https://www.youtube.com/@LearnGermann",
+    "final_url": "https://www.youtube.com/@LearnGermann",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Learn German - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-my-german-short-stories": {
+    "url": "https://www.youtube.com/@MYGERMANSHORTSTORIES",
+    "final_url": "https://www.youtube.com/@MYGERMANSHORTSTORIES",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "MY GERMAN SHORT STORIES - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-kurzgesagt-de": {
+    "url": "https://www.youtube.com/@KurzgesagtDE",
+    "final_url": "https://www.youtube.com/@KurzgesagtDE",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Dinge Erklärt – Kurzgesagt - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-visualpolitik-de": {
+    "url": "https://www.youtube.com/@VisualPolitikDE",
+    "final_url": "https://www.youtube.com/@VisualPolitikDE",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "VisualPolitik DE - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-edel-kids-tv": {
+    "url": "https://www.youtube.com/EdelKidsTV",
+    "final_url": "https://www.youtube.com/EdelKidsTV",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Edel Kids TV - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-deutsch-mosaik": {
+    "url": "https://www.youtube.com/@DeutschMosaik",
+    "final_url": "https://www.youtube.com/@DeutschMosaik",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "DeutschMosaik - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-backspin": {
+    "url": "https://www.youtube.com/backspin",
+    "final_url": "https://www.youtube.com/backspin",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "BACKSPIN - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gl-einfach-deutsch": {
+    "url": "https://www.youtube.com/@einfachdeutsch960",
+    "final_url": "https://www.youtube.com/@einfachdeutsch960",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Einfach deutsch, easy deutsch. - YouTube",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "housing-wg-gesucht": {
+    "url": "https://www.wg-gesucht.de/",
+    "final_url": "https://www.wg-gesucht.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Die Nr.1 für WG-Zimmer - Der Marktplatz für Wohnungen und Zimmer. WG-Gesucht.de",
+    "host_changed": false,
+    "missing_numbers": [
+      "1999"
+    ]
+  },
+  "housing-studenten-wohnung": {
+    "url": "https://www.studenten-wohnung.de/",
+    "final_url": "https://www.studenten-wohnung.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Wohnung WG - Studenten-Wohnung : Wohnungen suchen mieten vermieten Wohngemeinschaft Zwischenmiete",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "housing-wg-welt": {
+    "url": "https://www.wg-welt.de/",
+    "final_url": "https://www.wg-welt.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "WG - Zimmer & Wohnungen bei WG-Welt.de suchen und finden",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "housing-immobilienscout24": {
+    "url": "https://www.immobilienscout24.de/",
+    "final_url": "https://www.immobilienscout24.de/",
+    "status": 401,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "housing-immowelt": {
+    "url": "https://www.immowelt.de/",
+    "final_url": "https://www.immowelt.de/",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "housing-housinganywhere": {
+    "url": "https://housinganywhere.com/",
+    "final_url": "https://housinganywhere.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "HousingAnywhere: Mid to Long-Term Rentals in 400+ cities",
+    "host_changed": false,
+    "missing_numbers": [
+      "2020"
+    ]
+  },
+  "housing-nestpick": {
+    "url": "https://www.nestpick.com/",
+    "final_url": "https://www.nestpick.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Furnished Apartments & Rooms - Search, Compare & Rent | Nestpick",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "housing-uhomes": {
+    "url": "https://www.uhomes.com/",
+    "final_url": "https://de.uhomes.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "uhomes.com | Studentische Unterkunft, Wohnen, Wohnungen zur Miete",
+    "host_changed": true,
+    "missing_numbers": [
+      "500"
+    ]
+  },
+  "housing-yugo": {
+    "url": "https://www.yugo.com/",
+    "final_url": "https://yugo.com/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Yugo",
+    "host_changed": false,
+    "missing_numbers": [
+      "76"
+    ]
+  },
+  "housing-dolc": {
+    "url": "https://www.dolc.de/",
+    "final_url": "https://www.dolc.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "德国热线-萍聚社区-德国实用信息网 - Powered by Discuz!",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "auslaenderbehoerde-berlin": {
+    "url": "https://www.berlin.de/einwanderung/",
+    "final_url": "https://www.berlin.de/einwanderung/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Landesamt für Einwanderung - Berlin.de",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "auslaenderbehoerde-muenchen": {
+    "url": "https://stadt.muenchen.de/service/info/servicestelle-fur-zuwanderung-und-einburgerung/10339026/",
+    "final_url": "https://stadt.muenchen.de/service/info/servicestelle-fur-zuwanderung-und-einburgerung/10339026/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Notfall-Hilfe Aufenthaltstitel – Beschäftigte, Angehörige - Servicestelle für Zuwanderung und Einbürgerung – Landeshaupt",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "edu-uni-assist": {
+    "url": "https://www.uni-assist.de/",
+    "final_url": "https://www.uni-assist.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Startseite | uni-assist",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "edu-daad-programs": {
+    "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/",
+    "final_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "DAAD - International Programmes - Homepage",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "edu-study-in-germany": {
+    "url": "https://www.study-in-germany.de/",
+    "final_url": "https://www.study-in-germany.com/de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Studieren in Deutschland - Land der Ideen",
+    "host_changed": true,
+    "missing_numbers": []
+  },
+  "edu-testdaf": {
+    "url": "https://www.testdaf.de/",
+    "final_url": "https://www.testdaf.de/de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Test Deutsch als Fremdsprache",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "edu-telc": {
+    "url": "https://www.telc.net/",
+    "final_url": "https://www.telc.net/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "telc Sprachprüfungen und Zertifikate 10+ Sprachen - telc",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "edu-anabin": {
+    "url": "https://anabin.kmk.org/anabin.html",
+    "final_url": "https://anabin.kmk.org/cms/public/startseite",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "anabin: Infoportal zu ausländischen Bildungsabschlüssen",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "sch-daad-scholarships": {
+    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+    "final_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Scholarship Database - DAAD - Deutscher Akademischer Austauschdienst",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "sch-erasmus": {
+    "url": "https://erasmus-plus.ec.europa.eu/",
+    "final_url": "https://erasmus-plus.ec.europa.eu/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Home - Erasmus+",
+    "host_changed": false,
+    "missing_numbers": [
+      "12"
+    ]
+  },
+  "sch-taiwan-moe": {
+    "url": "https://depart.moe.edu.tw/ed2500/Content_List.aspx?n=67BD8E03DCFE9837",
+    "final_url": "https://depart.moe.edu.tw/ed2500/Content_List.aspx?n=67BD8E03DCFE9837",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "教育部國際及兩岸教育司-公費留學與各項獎學金專區",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "sch-studienstiftung": {
+    "url": "https://www.studienstiftung.de/",
+    "final_url": "https://www.studienstiftung.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "www.studienstiftung.de | Studienstiftung des deutschen Volkes",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "sch-konrad-adenauer": {
+    "url": "https://www.kas.de/",
+    "final_url": "https://www.kas.de/de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Home - Konrad-Adenauer-Stiftung",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "sch-boell": {
+    "url": "https://www.boell.de/",
+    "final_url": "https://www.boell.de/de",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Heinrich-Böll-Stiftung",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "arr-alditalk": {
+    "url": "https://www.alditalk.de/",
+    "final_url": "https://www.alditalk.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "ALDI TALK | Unlimited on Demand ab 9,99€/4 Wo. bei ALDI TALK: endlos surfen, streamen & chatten. Jetzt buchen und unbegr",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "arr-lidl-connect": {
+    "url": "https://www.lidl-connect.de/",
+    "final_url": "https://www.lidl.de/c/lidl-connect/s10007717",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "LIDL Connect Handy-Tarife günstig online - Lidl.de",
+    "host_changed": true,
+    "missing_numbers": []
+  },
+  "telecom-telekom-prepaid": {
+    "url": "https://www.telekom.de/unterwegs/prepaid-tarife",
+    "final_url": "https://www.telekom.de/shop/tarife/prepaid-tarife",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Prepaid-Tarife mit 5G & ohne Vertragsbindung | Telekom",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "telecom-vodafone-callya": {
+    "url": "https://www.vodafone.de/privat/callya.html",
+    "final_url": "https://www.vodafone.de/privat/handys-tablets-tarife/prepaid-ohne-vertrag.html",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "CallYa- und Prepaid-Tarife ohne Vertrag bestellen | Vodafone",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "telecom-o2-prepaid": {
+    "url": "https://www.o2online.de/prepaid/",
+    "final_url": "https://www.o2online.de/mobilfunk/prepaid/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Prepaid Karte & Prepaid Tarife für Handy & Internet | o2 can do",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "telecom-congstar-prepaid": {
+    "url": "https://www.congstar.de/prepaid/",
+    "final_url": "https://www.congstar.de/prepaid/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Prepaid: Günstige Tarife mit 5G ohne Vertrag – congstar",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "telecom-ortel-mobile": {
+    "url": "https://www.ortelmobile.de/",
+    "final_url": "https://www.ortelmobile.de/",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Ortel Mobile - Günstig ins Ausland telefonieren",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "telecom-lebara": {
+    "url": "https://www.lebara.de/",
+    "final_url": "https://www.lebara.de/de/home.html",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Günstige Handyverträge & Prepaid-Tarife | LEBARA",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "tw-cht-overseas": {
+    "url": "https://www.cht.com.tw/",
+    "final_url": "https://www.cht.com.tw/home/consumer",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "中華電信首頁｜5G行動上網、HiNet光世代、Hami Video與精采生活+｜CHT.com.tw",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "tw-fet-overseas": {
+    "url": "https://www.fetnet.net/",
+    "final_url": "https://www.fetnet.net/content/cbu/tw/index.html",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "新網路世代 首選新遠傳-遠傳電信FETnet",
+    "host_changed": false,
+    "missing_numbers": []
+  },
+  "gen-db": {
+    "url": "https://www.bahn.de/service/mobile/db-navigator",
+    "final_url": "https://www.bahn.de/service/mobile/db-navigator",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gen-bahncard": {
+    "url": "https://www.bahn.de/angebot/bahncard",
+    "final_url": "https://www.bahn.de/angebot/bahncard",
+    "status": 403,
+    "fetched": "2026-12-03",
+    "title": "",
+    "host_changed": false
+  },
+  "gen-google-maps": {
+    "url": "https://maps.google.com/",
+    "final_url": "https://www.google.com/maps",
+    "status": 200,
+    "fetched": "2026-12-03",
+    "title": "Google Maps",
+    "host_changed": true,
+    "missing_numbers": []
+  }
+}

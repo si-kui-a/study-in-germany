@@ -9,6 +9,7 @@
 | `install_hooks.py` | 安裝 pre-commit + pre-push hook。 |
 | `pre_commit_guard.py` | git commit前的強制檢查，安裝於 .git/hooks/pre-commit（見 scripts/install_hooks.py）。 |
 | `pre_push_guard.py` | git push前的強制檢查，安裝於 .git/hooks/pre-push（見 scripts/install_hooks.py / install_hooks_full.py）。 |
+| `verify_recommendation_sources.py` | Usage: python -I -X utf8 scripts/verify_recommendation_sources.py [--write] [category ...] Why: every recommendation … |
 | `verify_school_sources.py` | Usage: python -I -X utf8 scripts/verify_school_sources.py OUT.json Why: schools.json claims (site, address, minimum a… |
 
 ## 呼叫方式
@@ -36,6 +37,12 @@ python scripts/pre_commit_guard.py   手動對目前暫存區跑一次同樣的�
 
 ```
 由 .git/hooks/pre-push 自動呼叫（python scripts/install_hooks.py 安裝），git傳入remote名稱與URL
+```
+
+### `verify_recommendation_sources.py`
+
+```
+python -I -X utf8 scripts/verify_recommendation_sources.py [--write] [category ...]
 ```
 
 ### `verify_school_sources.py`

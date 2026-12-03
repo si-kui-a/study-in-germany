@@ -132,8 +132,12 @@ export function routeMeta(siteUrl: string): RouteMeta[] {
     ...Object.entries(EDU_TOPICS).map(([slug, t]) =>
       page(`/edu/${slug}`, `${t.title}｜赴德指南`, topicDescription(t), undefined, topicDate(t))),
     ...RECOMMENDATION_CATEGORIES.filter((c) => DATA_MAP[c.key]).map((c) =>
-      page(`/recommendation/${c.key}`, `${c.title}｜留德資源`, categoryDescription(c), undefined,
-        newest(DATA_MAP[c.key].map((r) => r.updated_at))),
+      page(`/recommendation/${c.key}`, `${c.title}｜留德資源`, categoryDescription(c), {
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: `${c.title}：${c.subtitle}`,
+        itemListElement: DATA_MAP[c.key].map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.title, url: r.url })),
+      }, newest(DATA_MAP[c.key].map((r) => r.updated_at))),
     ),
     // Only answers long enough to stand alone get a page (faqHasOwnPage); the rest stay on /faq/.
     ...faqPages.map((f) =>
