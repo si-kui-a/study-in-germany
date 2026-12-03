@@ -15,6 +15,7 @@
     "check:content": "node scripts/check-content-freshness.mjs",
     "check:style": "node scripts/check-content-style.mjs",
     "check:knowledge": "node scripts/check-dev-knowledge.mjs",
+    "indexnow": "node scripts/indexnow.mjs",
     "check:links": "node scripts/check-external-links.mjs",
     "check:sources": "node scripts/monitor-sources.mjs",
     "check:viewports": "node scripts/check-viewports.mjs",

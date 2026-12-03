@@ -6,6 +6,8 @@ import schoolsData from '../data/schools.json';
 import type { School } from '../lib/types';
 import { schoolTagIds, TAG_GROUP_LABEL, TAG_RULES, type TagGroup } from '../lib/schoolTags';
 import { Icon } from '../components/Icon';
+import { Link } from 'react-router-dom';
+import { CITY_GROUPS } from '../lib/cities';
 
 const schools = schoolsData as School[];
 const schoolTagMap = new Map(schools.map((s) => [s.id, schoolTagIds(s as any)]));
@@ -150,6 +152,15 @@ export default function Schools() {
       ) : (
         <SchoolList schools={filtered} />
       )}
+
+      <nav className="text-sm text-content-muted" aria-label="依城市瀏覽">
+        依城市瀏覽：
+        {CITY_GROUPS.map((g) => (
+          <Link key={g.key} to={`/cities/${g.key}/`} className="mr-3">
+            {g.zh}（{g.schools.length}）
+          </Link>
+        ))}
+      </nav>
 
       {/* 提交新學校 · user_submissions form（PAT-67/68/69） */}
       <details className="text-sm">

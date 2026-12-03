@@ -11,6 +11,7 @@ import { RECOMMENDATION_CATEGORIES } from './lib/recommendation';
 import { ALL_RECOMMENDATIONS, DATA_MAP } from './lib/recommendationIndex';
 import { VISA_SELECTOR_TITLE } from './data/edu/visaCards';
 import schools from './data/schools.json';
+import { CITY_GROUPS } from './lib/cities';
 import universities from './data/universities.json';
 
 /**
@@ -108,6 +109,16 @@ export function routeMeta(siteUrl: string): RouteMeta[] {
         ...(s.website ? { url: s.website } : {}),
       }, x.verified_at ?? s.updated_at);
     }),
+    page('/data-sources', '資料來源與核對日期', `${schools.length} 所語校的官網核對日期與原文引述來源；官網沒寫的欄位標示查無，不推測，並說明本站為非官方整理。`, undefined,
+      newest(schools.map((s) => (s as { verified_at?: string }).verified_at))),
+    ...CITY_GROUPS.map((g) =>
+      page(`/cities/${g.key}`, `${g.zh}的德國語言學校（${g.city}）`,
+        clip(`${g.city}的 ${g.schools.length} 所語言學校：${g.schools.slice(0, 4).map((s) => s.name_zh).join('、')}等，列出課程等級、住宿、考試標籤與官網核對資訊。`), {
+          '@context': 'https://schema.org',
+          '@type': 'ItemList',
+          name: `${g.zh}的德國語言學校`,
+          itemListElement: g.schools.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name_de, url: `${siteUrl}schools/${s.id}/` })),
+        }, newest(g.schools.map((s) => (s as { verified_at?: string }).verified_at ?? s.updated_at)))),
     ...Object.entries(EDU_TOPICS).map(([slug, t]) =>
       page(`/edu/${slug}`, `${t.title}｜赴德指南`, topicDescription(t), undefined, topicDate(t))),
     ...RECOMMENDATION_CATEGORIES.filter((c) => DATA_MAP[c.key]).map((c) =>
