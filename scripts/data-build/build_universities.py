@@ -12,6 +12,7 @@ import re
 import sys
 import time
 import urllib.parse
+import unicodedata
 import urllib.request
 from pathlib import Path
 
@@ -21,7 +22,49 @@ TRAD_ZH = json.loads((Path(__file__).with_name("universities_zh_trad.json")).rea
 SELF_ZH = json.loads((Path(__file__).with_name("universities_zh.json")).read_text(encoding="utf-8"))
 _FIELDS_CACHE = Path(__file__).with_name("university_fields_cache.json")
 FIELDS = json.loads(_FIELDS_CACHE.read_text(encoding="utf-8")) if _FIELDS_CACHE.exists() else {}
+_DIR = Path(__file__).parent
+TW_PARTNERS = json.loads((_DIR / "taiwan_partners.json").read_text(encoding="utf-8"))
+UNI_ASSIST_URL = "https://www.uni-assist.de/tools/uni-assist-hochschulen/"
+# uni-assist names that differ from the Wikipedia names (member name -> our id); checked by hand 2026-12-03.
+UA_ALIAS = {
+    "Hochschule Offenburg": "hochschule-fuer-technik-wirtschaft-und-medien-offenburg",
+    "Hochschule Ansbach": "hochschule-fuer-angewandte-wissenschaften-ansbach",
+    "Hochschule Coburg": "hochschule-fuer-angewandte-wissenschaften-coburg",
+    "Hochschule Kempten": "hochschule-fuer-angewandte-wissenschaften-kempten",
+    "Hochschule Landshut": "hochschule-fuer-angewandte-wissenschaften-landshut",
+    "Hochschule Kiel": "hochschule-fuer-angewandte-wissenschaften-kiel",
+    "Stiftung Universität Hildesheim": "universitaet-hildesheim",
+    "Goethe-Universität Frankfurt am Main": "johann-wolfgang-goethe-universitaet-frankfurt-am-main",
+    "Leibniz Universität Hannover": "gottfried-wilhelm-leibniz-universitaet-hannover",
+    "Tierärztliche Hochschule Hannover": "stiftung-tieraerztliche-hochschule-hannover",
+    "Ostfalia Hochschule für angewandte Wissenschaften": "hochschule-braunschweig-wolfenbuettel-ostfalia-hochschule-fu",
+    "Internationale Hochschule SDI München": "sprachen-dolmetscher-institut-muenchen",
+    "Westfälische Hochschule": "westfaelische-hochschule-gelsenkirchen-bocholt-recklinghause",
+    "Katholische Stiftungsfachhochschule München": "katholische-stiftungshochschule-muenchen",
+}
 UA = "sig-univ-data/0.1 (study-in-germany site data build)"
+
+
+def _norm(s):
+    s = unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode()
+    return " ".join(re.sub(r"[^a-z0-9 ]", " ", re.sub(r"\(.*?\)", "", s)).split())
+
+
+def uni_assist_ids(names):
+    """ids of schools on the uni-assist member list: same name, or the member name as the start of ours."""
+    members = [m.strip() for m in (_DIR / "uni_assist_members.txt").read_text(encoding="utf-8").splitlines()
+               if m.strip() and not m.startswith("#")]
+    hit = set()
+    for m in members:
+        if m in UA_ALIAS:
+            hit.add(UA_ALIAS[m])
+            continue
+        nm = _norm(m)
+        for sid, name in names.items():
+            n = _norm(name)
+            if n == nm or n.startswith(nm + " "):
+                hit.add(sid)
+    return hit
 OUT = Path(__file__).resolve().parents[2] / "src" / "data" / "universities.json"
 LAND = {"BW": "Baden-Württemberg", "BY": "Bayern", "BE": "Berlin", "BB": "Brandenburg", "HB": "Bremen",
         "HH": "Hamburg", "HE": "Hessen", "MV": "Mecklenburg-Vorpommern", "NI": "Niedersachsen",
@@ -174,6 +217,10 @@ def main():
         f = FIELDS.get(sid, {})
         out[-1].update({"fields": sorted(f.get("areas", {})), "fields_src": f.get("areas", {}),
                         "fields_status": f.get("status", "unchecked"), "signals": f.get("signals", {})})
+    ua_ids = uni_assist_ids({x["id"]: x["name_de"] for x in out})
+    for x in out:
+        x["uni_assist"] = x["id"] in ua_ids
+        x["taiwan_partner"] = TW_PARTNERS.get(x["id"])
     out.sort(key=lambda x: (x["land"] or "", x["name_de"]))
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     miss = {k: sum(1 for x in out if not x[k]) for k in ("city", "website", "name_zh", "land", "students")}

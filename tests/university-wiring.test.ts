@@ -40,15 +40,20 @@ describe('universities page wiring', () => {
     expect(page).toContain('fields_src'); // every area links to its evidence page
   });
 
-  it('page offers level, teaching-language and scholarship filters with evidence links', () => {
+  it('page offers level, teaching-language, Taiwan-partner and uni-assist filters, and no scholarship filter', () => {
     const page = src('src/pages/Universities.tsx');
-    for (const a of ['學士碩士', '授課語言', '獎學金']) expect(page).toContain(`aria: '${a}'`);
+    for (const a of ['學士碩士', '授課語言', '台灣姊妹校', 'uni-assist']) expect(page).toContain(`aria: '${a}'`);
+    expect(page).not.toContain("aria: '獎學金'");
+    expect(page).toContain('u.taiwan_partner.url'); // the partner tag links to its evidence page
     expect(page).toContain('u.signals?.[k]');
     expect(page).toContain('x.options.length === 1'); // single-option facets render as a toggle tag
   });
 
   it('the data build merges the scanned signals into universities.json', () => {
-    expect(src('scripts/data-build/build_universities.py')).toContain('"signals": f.get("signals", {})');
+    const py = src('scripts/data-build/build_universities.py');
+    expect(py).toContain('"signals": f.get("signals", {})');
+    expect(py).toContain('x["uni_assist"] = x["id"] in ua_ids');
+    expect(py).toContain('x["taiwan_partner"] = TW_PARTNERS.get(x["id"])');
   });
 
   it('page hides filter options that would match no school (faceted counts)', () => {

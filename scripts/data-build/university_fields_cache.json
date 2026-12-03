@@ -13,7 +13,6 @@
    "bachelor": "http://www.accadis.com/",
    "master": "http://www.accadis.com/",
    "tuition": "http://www.accadis.com/live/Bachelorvollzeitstudium/ba-vz.aspx",
-   "grant": "http://www.accadis.com/live/International-Sports-Management/ba-spm.aspx",
    "lang_en": "http://www.accadis.com/live/International-Sports-Management/ba-spm.aspx"
   },
   "checked": "2026-12-03"
@@ -33,8 +32,7 @@
   "signals": {
    "bachelor": "http://www.akad.de/",
    "master": "http://www.akad.de/",
-   "tuition": "https://www.akad.de/abschluss/bachelor/international-business-communication-ba/",
-   "grant": "https://www.akad.de/finanzierung/"
+   "tuition": "https://www.akad.de/abschluss/bachelor/international-business-communication-ba/"
   },
   "checked": "2026-12-03"
  },
@@ -47,7 +45,6 @@
   },
   "signals": {
    "master": "https://www.adbk.de/",
-   "grant": "https://www.adbk.de/de/studium.html",
    "bachelor": "https://www.adbk.de/de/studium/lehrangebot.html"
   },
   "checked": "2026-12-03"
@@ -59,7 +56,6 @@
    "art": "https://adbk-nuernberg.de"
   },
   "signals": {
-   "grant": "https://adbk-nuernberg.de",
    "bachelor": "https://adbk-nuernberg.de",
    "master": "https://adbk-nuernberg.de"
   },
@@ -98,7 +94,6 @@
    "bachelor": "http://www.alanus.edu/",
    "master": "http://www.alanus.edu/",
    "lang_en": "http://www.alanus.edu/",
-   "grant": "http://www.alanus.edu/",
    "tuition": "https://www.alanus.edu/studium/studienfinanzierung/"
   },
   "checked": "2026-12-03"
@@ -119,8 +114,6 @@
   "signals": {
    "bachelor": "https://uni-freiburg.de/studium/orientieren/",
    "master": "https://uni-freiburg.de/studium/orientieren/",
-   "grant": "https://uni-freiburg.de/studium/orientieren/",
-   "grant_intl": "https://uni-freiburg.de/studium/orientieren/",
    "tuition": "https://uni-freiburg.de/studium/orientieren/"
   },
   "checked": "2026-12-03"
@@ -135,8 +128,7 @@
   },
   "signals": {
    "master": "https://www.ash-berlin.eu/",
-   "bachelor": "https://www.ash-berlin.eu/studium/studiengaenge/",
-   "grant": "https://www.ash-berlin.eu/studium/studierendenverwaltung/"
+   "bachelor": "https://www.ash-berlin.eu/studium/studiengaenge/"
   },
   "checked": "2026-12-03"
  },
@@ -153,7 +145,6 @@
    "bachelor": "http://www.allensbach-hochschule.de",
    "master": "http://www.allensbach-hochschule.de",
    "lang_en": "http://www.allensbach-hochschule.de",
-   "grant": "http://www.allensbach-hochschule.de",
    "tuition": "https://www.allensbach-hochschule.de/studium/studienfinanzierung/"
   },
   "checked": "2026-12-03"
@@ -170,8 +161,7 @@
   },
   "signals": {
    "bachelor": "https://www.apollon-hochschule.de/",
-   "master": "https://www.apollon-hochschule.de/",
-   "grant": "https://www.apollon-hochschule.de/studienservice/finanzierung-und-foerderung/"
+   "master": "https://www.apollon-hochschule.de/"
   },
   "checked": "2026-12-03"
  },
@@ -188,9 +178,7 @@
    "hum": "http://www.augustana.de",
    "art": "http://www.augustana.de"
   },
-  "signals": {
-   "grant": "http://www.augustana.de"
-  },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "bard-college-berlin-a-liberal-arts-university": {
@@ -200,8 +188,7 @@
    "hum": "http://www.berlin.bard.edu"
   },
   "signals": {
-   "master": "http://www.berlin.bard.edu",
-   "grant": "http://www.berlin.bard.edu"
+   "master": "http://www.berlin.bard.edu"
   },
   "checked": "2026-12-03"
  },
@@ -213,9 +200,7 @@
   },
   "signals": {
    "bachelor": "https://barenboimsaid.de",
-   "master": "https://barenboimsaid.de",
-   "grant": "https://barenboimsaid.de/en/admissions/find-your-program",
-   "grant_intl": "https://barenboimsaid.de/en/admissions/find-your-program"
+   "master": "https://barenboimsaid.de"
   },
   "checked": "2026-12-03"
  },
@@ -229,8 +214,7 @@
    "edu": "http://www.uni-weimar.de/de/studium/studiengaenge/"
   },
   "signals": {
-   "lang_en": "http://www.uni-weimar.de/de/studium/studiengaenge/",
-   "grant": "http://www.uni-weimar.de/de/studium/studienstart/"
+   "lang_en": "http://www.uni-weimar.de/de/studium/studiengaenge/"
   },
   "checked": "2026-12-03"
  },
@@ -260,7 +244,6 @@
    "edu": "https://www.uni-wuppertal.de/de/studium/"
   },
   "signals": {
-   "grant": "https://www.uni-wuppertal.de",
    "bachelor": "https://www.uni-wuppertal.de/de/universitaet/nachhaltigkeit/studium-und-lehre/",
    "lang_en": "https://www.uni-wuppertal.de/de/universitaet/nachhaltigkeit/studium-und-lehre/",
    "master": "https://www.uni-wuppertal.de/de/universitaet/nachhaltigkeit/studium-und-lehre/"
@@ -275,8 +258,6 @@
   },
   "signals": {
    "master": "https://www.berlin-international.de",
-   "grant": "https://www.berlin-international.de",
-   "grant_intl": "https://www.berlin-international.de",
    "lang_en": "https://www.berlin-international.de"
   },
   "checked": "2026-12-03"
@@ -296,8 +277,6 @@
   "signals": {
    "bachelor": "https://www.bht-berlin.de/",
    "master": "https://www.bht-berlin.de/",
-   "grant": "https://www.bht-berlin.de/",
-   "grant_intl": "https://www.bht-berlin.de/",
    "lang_en": "https://www.bht-berlin.de/",
    "tuition": "https://www.bht-berlin.de/"
   },
@@ -337,8 +316,7 @@
   "signals": {
    "bachelor": "https://www.b-tu.de/",
    "master": "https://www.b-tu.de/",
-   "lang_en": "https://www.b-tu.de/international/aus-dem-ausland-an-die-btu/studium-mit-abschluss",
-   "grant": "https://www.b-tu.de/universitaet/stiften-und-foerdern"
+   "lang_en": "https://www.b-tu.de/international/aus-dem-ausland-an-die-btu/studium-mit-abschluss"
   },
   "checked": "2026-12-03"
  },
@@ -363,7 +341,6 @@
    "med": "http://www.law-school.de/"
   },
   "signals": {
-   "grant": "http://www.law-school.de/",
    "master": "http://www.law-school.de/",
    "bachelor": "http://www.law-school.de/studium/recht-digitale-transformation"
   },
@@ -376,7 +353,6 @@
    "edu": "https://www.burg-halle.de/"
   },
   "signals": {
-   "grant": "https://www.burg-halle.de/",
    "master": "https://www.burg-halle.de/"
   },
   "checked": "2026-12-03"
@@ -395,10 +371,8 @@
    "theo": "https://uol.de/fakultaeten"
   },
   "signals": {
-   "grant": "https://uol.de/",
    "master": "https://uol.de/fk3",
-   "tuition": "https://uol.de/studium/finanzierung",
-   "grant_intl": "https://uol.de/studium/finanzierung"
+   "tuition": "https://uol.de/studium/finanzierung"
   },
   "checked": "2026-12-03"
  },
@@ -424,7 +398,6 @@
    "cs": "https://www.uni-kiel.de/de/universitaet/einrichtungen-fakultaeten"
   },
   "signals": {
-   "grant": "https://www.uni-kiel.de/de/",
    "master": "https://www.uni-kiel.de/de/"
   },
   "checked": "2026-12-03"
@@ -437,8 +410,6 @@
   },
   "signals": {
    "bachelor": "https://code.berlin",
-   "grant": "https://code.berlin",
-   "grant_intl": "https://code.berlin",
    "master": "https://code.berlin",
    "tuition": "https://code.berlin/en/study/bachelor/financing/tuition",
    "lang_en": "https://code.berlin/en/study/master/tuition"
@@ -456,8 +427,6 @@
   "signals": {
    "bachelor": "https://escp.eu/",
    "master": "https://escp.eu/",
-   "taiwan": "https://escp.eu/programmes/bachelor-in-management-BSc",
-   "grant": "https://escp.eu/programmes/bachelor-in-management-BSc",
    "tuition": "https://escp.eu/programmes/bachelor-in-politics-economics-and-management",
    "lang_en": "https://escp.eu/programmes/master-in-management"
   },
@@ -474,9 +443,7 @@
   },
   "signals": {
    "bachelor": "https://constructor.university/",
-   "master": "https://constructor.university/",
-   "grant": "https://constructor.university/",
-   "taiwan": "https://constructor.university/programs/undergraduate-education"
+   "master": "https://constructor.university/"
   },
   "checked": "2026-12-03"
  },
@@ -534,7 +501,6 @@
    "art": "https://www.dshs-koeln.de/"
   },
   "signals": {
-   "grant": "https://www.dshs-koeln.de/",
    "master": "https://www.dshs-koeln.de/",
    "bachelor": "https://www.dshs-koeln.de/"
   },
@@ -567,8 +533,7 @@
   "signals": {
    "bachelor": "https://dbuas.de/",
    "master": "https://dbuas.de/",
-   "tuition": "https://dbuas.de/",
-   "grant": "https://dbuas.de/"
+   "tuition": "https://dbuas.de/"
   },
   "checked": "2026-12-03"
  },
@@ -586,8 +551,7 @@
   "signals": {
    "bachelor": "http://diploma.de/",
    "master": "http://diploma.de/",
-   "tuition": "http://diploma.de/",
-   "grant": "http://diploma.de/kosten-und-finanzierung"
+   "tuition": "http://diploma.de/"
   },
   "checked": "2026-12-03"
  },
@@ -602,9 +566,7 @@
   "signals": {
    "bachelor": "http://www.di-uni.de/",
    "master": "http://www.di-uni.de/",
-   "grant": "http://www.di-uni.de/",
-   "lang_en": "http://www.di-uni.de/",
-   "grant_intl": "http://www.di-uni.de/studienberatung/studienfinanzierung"
+   "lang_en": "http://www.di-uni.de/"
   },
   "checked": "2026-12-03"
  },
@@ -667,9 +629,7 @@
   },
   "signals": {
    "master": "https://uni-tuebingen.de/",
-   "bachelor": "https://uni-tuebingen.de/",
-   "grant": "https://uni-tuebingen.de/",
-   "taiwan": "https://uni-tuebingen.de/"
+   "bachelor": "https://uni-tuebingen.de/"
   },
   "checked": "2026-12-03"
  },
@@ -680,8 +640,7 @@
   },
   "signals": {
    "bachelor": "http://www.ebs.edu/",
-   "master": "http://www.ebs.edu/",
-   "grant": "http://www.ebs.edu/"
+   "master": "http://www.ebs.edu/"
   },
   "checked": "2026-12-03"
  },
@@ -703,11 +662,9 @@
   },
   "signals": {
    "master": "https://www.eah-jena.de/",
-   "grant": "https://www.eah-jena.de/",
    "tuition": "https://www.eah-jena.de/",
    "bachelor": "https://www.eah-jena.de/",
-   "lang_en": "https://www.eah-jena.de/",
-   "grant_intl": "https://www.eah-jena.de/"
+   "lang_en": "https://www.eah-jena.de/"
   },
   "checked": "2026-12-03"
  },
@@ -718,9 +675,7 @@
    "soc": "https://esmt.berlin/"
   },
   "signals": {
-   "master": "https://esmt.berlin/",
-   "grant": "https://esmt.berlin/",
-   "grant_intl": "https://esmt.berlin/mba-programs/full-time-mba"
+   "master": "https://esmt.berlin/"
   },
   "checked": "2026-12-03"
  },
@@ -737,10 +692,8 @@
    "eng": "https://www.uni-flensburg.de/die-universitaet/organisation-und-struktur/satzungen-und-ordnungen/dokumente-zum-studium"
   },
   "signals": {
-   "grant": "https://www.uni-flensburg.de/",
    "master": "https://www.uni-flensburg.de/",
-   "bachelor": "https://www.uni-flensburg.de?53390",
-   "grant_intl": "https://www.uni-flensburg.de/international"
+   "bachelor": "https://www.uni-flensburg.de?53390"
   },
   "checked": "2026-12-03"
  },
@@ -768,8 +721,7 @@
   "signals": {
    "bachelor": "http://www.eufh.de/",
    "master": "http://www.eufh.de/",
-   "tuition": "http://www.eufh.de/",
-   "grant": "http://www.eufh.de/"
+   "tuition": "http://www.eufh.de/"
   },
   "checked": "2026-12-03"
  },
@@ -787,9 +739,7 @@
   },
   "signals": {
    "bachelor": "https://www.euro-fh.de/",
-   "master": "https://www.euro-fh.de/",
-   "grant": "https://www.euro-fh.de/infos-zum-studium/foerdermoeglichkeiten/",
-   "grant_intl": "https://www.euro-fh.de/ueber-uns/partnerhochschulen/"
+   "master": "https://www.euro-fh.de/"
   },
   "checked": "2026-12-03"
  },
@@ -803,8 +753,7 @@
   },
   "signals": {
    "bachelor": "https://www.ehip.eu/",
-   "tuition": "https://www.ehip.eu/duales-studium/bachelor/business-administration/",
-   "grant": "https://www.ehip.eu/academy/deshalb-ehip-academy/"
+   "tuition": "https://www.ehip.eu/duales-studium/bachelor/business-administration/"
   },
   "checked": "2026-12-03"
  },
@@ -817,11 +766,9 @@
    "art": "https://www.eh-berlin.de"
   },
   "signals": {
-   "grant": "https://www.eh-berlin.de",
    "bachelor": "https://www.eh-berlin.de",
    "master": "https://www.eh-berlin.de",
-   "lang_en": "https://www.eh-berlin.de",
-   "grant_intl": "https://www.eh-berlin.de"
+   "lang_en": "https://www.eh-berlin.de"
   },
   "checked": "2026-12-03"
  },
@@ -841,8 +788,7 @@
   },
   "signals": {
    "bachelor": "http://www.eh-darmstadt.de/",
-   "master": "http://www.eh-darmstadt.de/",
-   "grant": "http://www.eh-darmstadt.de/"
+   "master": "http://www.eh-darmstadt.de/"
   },
   "checked": "2026-12-03"
  },
@@ -856,9 +802,7 @@
   },
   "signals": {
    "bachelor": "http://www.ehs-dresden.de/studium/studiengaenge",
-   "master": "http://www.ehs-dresden.de/studium/studiengaenge",
-   "grant": "http://www.ehs-dresden.de/international",
-   "grant_intl": "http://www.ehs-dresden.de/international"
+   "master": "http://www.ehs-dresden.de/studium/studiengaenge"
   },
   "checked": "2026-12-03"
  },
@@ -871,8 +815,7 @@
   },
   "signals": {
    "bachelor": "http://www.eh-freiburg.de",
-   "master": "http://www.eh-freiburg.de",
-   "grant": "https://www.eh-freiburg.de/studienservices/im-studium/"
+   "master": "http://www.eh-freiburg.de"
   },
   "checked": "2026-12-03"
  },
@@ -896,7 +839,6 @@
   "signals": {
    "bachelor": "http://www.ev-hochschule-hh.de/",
    "master": "http://www.ev-hochschule-hh.de/",
-   "grant": "http://www.ev-hochschule-hh.de/",
    "tuition": "http://www.ev-hochschule-hh.de/studienangebot/bachelor-soziale-arbeit-diakonie/"
   },
   "checked": "2026-12-03"
@@ -911,8 +853,6 @@
   },
   "signals": {
    "bachelor": "https://www.eh-ludwigsburg.de/",
-   "grant": "https://www.eh-ludwigsburg.de/",
-   "grant_intl": "https://www.eh-ludwigsburg.de/",
    "master": "https://www.eh-ludwigsburg.de/studium/studienangebot/bachelorstudiengaenge/bildung-und-erziehung-im-kindesalter-kindheitspaedagogik-ba"
   },
   "checked": "2026-12-03"
@@ -929,9 +869,7 @@
   "signals": {
    "bachelor": "https://www.evhn.de/",
    "master": "https://www.evhn.de/",
-   "lang_en": "https://www.evhn.de/",
-   "grant": "https://www.evhn.de/",
-   "grant_intl": "https://www.evhn.de/"
+   "lang_en": "https://www.evhn.de/"
   },
   "checked": "2026-12-03"
  },
@@ -945,7 +883,6 @@
   "signals": {
    "bachelor": "http://www.eh-tabor.de/",
    "tuition": "http://www.eh-tabor.de/",
-   "grant": "http://www.eh-tabor.de/",
    "master": "http://www.eh-tabor.de/studieren"
   },
   "checked": "2026-12-03"
@@ -975,7 +912,6 @@
    "cs": "https://www.fhdw.de/"
   },
   "signals": {
-   "grant": "https://www.fhdw.de/",
    "bachelor": "https://www.fhdw.de/",
    "master": "https://www.fhdw.de/"
   },
@@ -993,8 +929,7 @@
   },
   "signals": {
    "bachelor": "http://www.fh-mittelstand.de/",
-   "master": "http://www.fh-mittelstand.de/",
-   "grant": "http://www.fh-mittelstand.de/"
+   "master": "http://www.fh-mittelstand.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1025,7 +960,6 @@
   "signals": {
    "bachelor": "http://www.fh-dresden.eu/",
    "master": "http://www.fh-dresden.eu/",
-   "grant": "http://www.fh-dresden.eu/",
    "tuition": "http://www.fh-dresden.eu/de/studienorientierung/finanzierung/"
   },
   "checked": "2026-12-03"
@@ -1059,7 +993,6 @@
   "signals": {
    "bachelor": "http://www.fhdw-hannover.de/",
    "master": "http://www.fhdw-hannover.de/",
-   "grant": "http://www.fhdw-hannover.de/",
    "tuition": "https://www.fhdw-hannover.de/finanzierung/"
   },
   "checked": "2026-12-03"
@@ -1107,7 +1040,6 @@
   "signals": {
    "bachelor": "https://www.fhsmp.de/",
    "master": "https://www.fhsmp.de/",
-   "grant": "https://www.fhsmp.de/studiengaenge-bachelor/finanzierung-ihres-bachelorstudium/",
    "tuition": "https://www.fhsmp.de/masterstudiengaenge-fhsmp/masterstudium-in-sporttherapie-und-bewegungstherapie-an-der-fhsmp/"
   },
   "checked": "2026-12-03"
@@ -1140,11 +1072,8 @@
    "soc": "http://www.fh-potsdam.de/studium-weiterbildung/studiengaenge"
   },
   "signals": {
-   "grant": "http://www.fh-potsdam.de/",
-   "taiwan": "http://www.fh-potsdam.de/",
    "bachelor": "http://www.fh-potsdam.de/",
-   "master": "http://www.fh-potsdam.de/studium-weiterbildung/studiengaenge",
-   "grant_intl": "http://www.fh-potsdam.de/studium-weiterbildung/studienberatung/studienfinanzierung"
+   "master": "http://www.fh-potsdam.de/studium-weiterbildung/studiengaenge"
   },
   "checked": "2026-12-03"
  },
@@ -1162,8 +1091,7 @@
   },
   "signals": {
    "bachelor": "https://www.fh-swf.de/",
-   "master": "https://www.fh-swf.de/",
-   "grant": "https://www.fh-swf.de/"
+   "master": "https://www.fh-swf.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1178,8 +1106,7 @@
   },
   "signals": {
    "bachelor": "http://www.fh-wedel.de",
-   "master": "http://www.fh-wedel.de",
-   "grant": "http://www.fh-wedel.de"
+   "master": "http://www.fh-wedel.de"
   },
   "checked": "2026-12-03"
  },
@@ -1187,9 +1114,7 @@
   "status": "ok",
   "areas": {},
   "signals": {
-   "grant": "http://www.fh-westkueste.de/studierende/",
-   "master": "http://www.fh-westkueste.de/international/",
-   "grant_intl": "http://www.fh-westkueste.de/international/incoming-studierende/"
+   "master": "http://www.fh-westkueste.de/international/"
   },
   "checked": "2026-12-03"
  },
@@ -1205,8 +1130,7 @@
   },
   "signals": {
    "bachelor": "https://www.fernuni-hagen.de/studium/studienangebot/index.shtml",
-   "master": "https://www.fernuni-hagen.de/studium/studienangebot/index.shtml",
-   "grant": "https://www.fernuni-hagen.de/studium/studienangebot/index.shtml"
+   "master": "https://www.fernuni-hagen.de/studium/studienangebot/index.shtml"
   },
   "checked": "2026-12-03"
  },
@@ -1225,9 +1149,7 @@
   "signals": {
    "bachelor": "http://www.filmuniversitaet.de/",
    "master": "http://www.filmuniversitaet.de/",
-   "lang_en": "http://www.filmuniversitaet.de/",
-   "grant": "http://www.filmuniversitaet.de/",
-   "grant_intl": "http://www.filmuniversitaet.de/"
+   "lang_en": "http://www.filmuniversitaet.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1240,9 +1162,7 @@
   },
   "signals": {
    "bachelor": "http://www.fliedner-fachhochschule.de",
-   "master": "http://www.fliedner-fachhochschule.de",
-   "grant": "http://www.fliedner-fachhochschule.de/studium/soziale-arbeit-b-a-vollzeit/",
-   "grant_intl": "https://www.fliedner-fachhochschule.de/rund-ums-studium/internationales/uebersicht/"
+   "master": "http://www.fliedner-fachhochschule.de"
   },
   "checked": "2026-12-03"
  },
@@ -1254,7 +1174,6 @@
    "med": "http://www.folkwang-uni.de/home/hochschule/studium/studienangebot"
   },
   "signals": {
-   "grant": "http://www.folkwang-uni.de/",
    "master": "http://www.folkwang-uni.de/",
    "bachelor": "http://www.folkwang-uni.de/"
   },
@@ -1270,8 +1189,6 @@
   "signals": {
    "bachelor": "https://www.fom-international.com/",
    "master": "https://www.fom-international.com/",
-   "grant": "https://www.fom-international.com/",
-   "grant_intl": "https://www.fom-international.com/",
    "lang_en": "https://www.fom-international.com/en/international-bachelor/preparation-course-for-bachelor-programmes.html"
   },
   "checked": "2026-12-03"
@@ -1302,8 +1219,7 @@
   },
   "signals": {
    "bachelor": "https://www.frankfurt-university.de/",
-   "master": "https://www.frankfurt-university.de/",
-   "grant": "https://www.frankfurt-university.de/studienorganisation/finanzierung"
+   "master": "https://www.frankfurt-university.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1318,7 +1234,6 @@
   "signals": {
    "master": "http://www.freie-hochschule-stuttgart.de/",
    "lang_en": "http://www.freie-hochschule-stuttgart.de/",
-   "grant": "http://www.freie-hochschule-stuttgart.de/",
    "bachelor": "http://www.freie-hochschule-stuttgart.de/",
    "tuition": "http://www.freie-hochschule-stuttgart.de/de/studierende/service/finanzierung"
   },
@@ -1332,8 +1247,7 @@
   "signals": {
    "bachelor": "http://www.fthgiessen.de/",
    "master": "http://www.fthgiessen.de/",
-   "tuition": "http://www.fthgiessen.de/international/en/?etcc_cu=onsite&etcc_cmp_onsite=socket&etcc_med_onsite=link",
-   "grant": "http://www.fthgiessen.de/international/en/?etcc_cu=onsite&etcc_cmp_onsite=socket&etcc_med_onsite=link"
+   "tuition": "http://www.fthgiessen.de/international/en/?etcc_cu=onsite&etcc_cmp_onsite=socket&etcc_med_onsite=link"
   },
   "checked": "2026-12-03"
  },
@@ -1380,8 +1294,7 @@
   "signals": {
    "bachelor": "https://www.uni-goettingen.de/de/46526.html",
    "master": "https://www.uni-goettingen.de/de/46526.html",
-   "lang_en": "https://www.uni-goettingen.de/de/studium/13.html",
-   "grant": "http://www.uni-goettingen.de/de/495657.html"
+   "lang_en": "https://www.uni-goettingen.de/de/studium/13.html"
   },
   "checked": "2026-12-03"
  },
@@ -1408,7 +1321,6 @@
    "tuition": "https://www.gisma.com/",
    "bachelor": "https://www.gisma.com/",
    "master": "https://www.gisma.com/",
-   "grant": "https://www.gisma.com/",
    "lang_en": "https://www.gisma.com/blog/cost-of-studying-in-germany-for-international-students"
   },
   "checked": "2026-12-03"
@@ -1426,9 +1338,7 @@
   "signals": {
    "lang_en": "https://www.uni-hannover.de/en/studium/studienangebot",
    "bachelor": "https://www.uni-hannover.de/en/studium/studienangebot",
-   "master": "https://www.uni-hannover.de/en/studium/studienangebot",
-   "grant": "https://www.uni-hannover.de/en/studium/finanzierung-foerderung",
-   "grant_intl": "https://www.uni-hannover.de/en/studium/finanzierung-foerderung"
+   "master": "https://www.uni-hannover.de/en/studium/studienangebot"
   },
   "checked": "2026-12-03"
  },
@@ -1441,9 +1351,7 @@
   },
   "signals": {
    "bachelor": "https://www.hcu-hamburg.de",
-   "master": "https://www.hcu-hamburg.de",
-   "grant": "https://www.hcu-hamburg.de",
-   "grant_intl": "https://www.hcu-hamburg.de"
+   "master": "https://www.hcu-hamburg.de"
   },
   "checked": "2026-12-03"
  },
@@ -1460,8 +1368,7 @@
   },
   "signals": {
    "bachelor": "https://www.hfh-fernstudium.de",
-   "master": "https://www.hfh-fernstudium.de",
-   "grant": "https://www.hfh-fernstudium.de"
+   "master": "https://www.hfh-fernstudium.de"
   },
   "checked": "2026-12-03"
  },
@@ -1478,8 +1385,7 @@
   },
   "signals": {
    "bachelor": "https://www.hawk.de/",
-   "master": "https://www.hawk.de/",
-   "grant": "https://www.hawk.de/de/studium/beratung-und-service/studium-finanzieren"
+   "master": "https://www.hawk.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1492,9 +1398,7 @@
   },
   "signals": {
    "bachelor": "https://www.health-and-medical-university.de/",
-   "master": "https://www.health-and-medical-university.de/",
-   "grant": "https://www.health-and-medical-university.de/",
-   "grant_intl": "https://www.health-and-medical-university.de/"
+   "master": "https://www.health-and-medical-university.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1516,8 +1420,6 @@
    "soc": "https://www.hhu.de/studium/studienangebot"
   },
   "signals": {
-   "grant": "https://www.hhu.de/",
-   "grant_intl": "https://www.hhu.de/",
    "master": "https://www.hhu.de/",
    "lang_en": "https://www.hhu.de/",
    "bachelor": "https://www.hhu.de/studium/studienangebot"
@@ -1533,8 +1435,7 @@
   },
   "signals": {
    "bachelor": "https://www.hsu-hh.de/studium/",
-   "master": "https://www.hsu-hh.de/studium/",
-   "grant": "https://www.hsu-hh.de/auslandsstud/"
+   "master": "https://www.hsu-hh.de/studium/"
   },
   "checked": "2026-12-03"
  },
@@ -1546,10 +1447,7 @@
   },
   "signals": {
    "master": "http://www.hertie-school.org/",
-   "tuition": "http://www.hertie-school.org/en/mia",
-   "grant": "http://www.hertie-school.org/en/mia",
-   "grant_intl": "http://www.hertie-school.org/en/mia",
-   "taiwan": "http://www.hertie-school.org/en/mia"
+   "tuition": "http://www.hertie-school.org/en/mia"
   },
   "checked": "2026-12-03"
  },
@@ -1570,11 +1468,8 @@
   },
   "signals": {
    "master": "https://www.hhl.de/",
-   "grant": "https://www.hhl.de/",
    "bachelor": "https://www.hhl.de/programs/master-programs/",
-   "taiwan": "https://www.hhl.de/programs/full-time-master-in-management/",
-   "tuition": "https://www.hhl.de/programs/full-time-master-in-management/",
-   "grant_intl": "https://www.hhl.de/programs/financing-options-scholarships/"
+   "tuition": "https://www.hhl.de/programs/full-time-master-in-management/"
   },
   "checked": "2026-12-03"
  },
@@ -1589,8 +1484,7 @@
   "signals": {
    "master": "http://www.hs21.de/",
    "bachelor": "http://www.hs21.de/fuer-bewerber/studiengaenge",
-   "tuition": "http://www.hs21.de/fuer-studierende/bibliothek",
-   "grant": "http://www.hs21.de/fuer-studierende/studieren-an-der-hs21"
+   "tuition": "http://www.hs21.de/fuer-studierende/bibliothek"
   },
   "checked": "2026-12-03"
  },
@@ -1605,11 +1499,9 @@
    "edu": "http://www.hs-aalen.de/"
   },
   "signals": {
-   "grant": "http://www.hs-aalen.de/",
    "bachelor": "http://www.hs-aalen.de/",
    "master": "http://www.hs-aalen.de/",
-   "lang_en": "http://www.hs-aalen.de/",
-   "grant_intl": "http://www.hs-aalen.de/international-center/sprachen-lernen/"
+   "lang_en": "http://www.hs-aalen.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1625,7 +1517,6 @@
    "bachelor": "https://www.hs-albsig.de/",
    "master": "https://www.hs-albsig.de/",
    "tuition": "https://www.hs-albsig.de/",
-   "grant": "https://www.hs-albsig.de/",
    "lang_en": "https://www.hs-albsig.de/"
   },
   "checked": "2026-12-03"
@@ -1643,8 +1534,6 @@
    "soc": "https://www.hs-anhalt.de/studieren/orientierung/studienangebot.html"
   },
   "signals": {
-   "grant": "https://www.hs-anhalt.de",
-   "grant_intl": "https://www.hs-anhalt.de",
    "master": "https://www.hs-anhalt.de",
    "bachelor": "https://www.hs-anhalt.de",
    "lang_en": "https://www.hs-anhalt.de/studieren/orientierung/studienangebot.html"
@@ -1664,9 +1553,7 @@
   "signals": {
    "bachelor": "http://www.hochschule-biberach.de/",
    "master": "http://www.hochschule-biberach.de/",
-   "lang_en": "http://www.hochschule-biberach.de/",
-   "grant": "http://www.hochschule-biberach.de/",
-   "grant_intl": "http://www.hochschule-biberach.de/"
+   "lang_en": "http://www.hochschule-biberach.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1682,10 +1569,8 @@
    "edu": "https://www.hsbi.de/fachbereiche"
   },
   "signals": {
-   "grant": "https://www.hsbi.de/",
    "master": "https://www.hsbi.de/",
-   "bachelor": "https://www.hsbi.de/",
-   "grant_intl": "https://www.hsbi.de/"
+   "bachelor": "https://www.hsbi.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1703,8 +1588,7 @@
   },
   "signals": {
    "bachelor": "https://www.hochschule-bochum.de/",
-   "master": "https://www.hochschule-bochum.de/",
-   "grant": "https://www.hochschule-bochum.de/"
+   "master": "https://www.hochschule-bochum.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1719,10 +1603,8 @@
    "soc": "http://www.h-brs.de/de/alle-studiengaenge"
   },
   "signals": {
-   "grant": "http://www.h-brs.de",
    "bachelor": "http://www.h-brs.de",
-   "master": "http://www.h-brs.de",
-   "grant_intl": "http://www.h-brs.de/de/d5/stipendien-und-foerderprogramme"
+   "master": "http://www.h-brs.de"
   },
   "checked": "2026-12-03"
  },
@@ -1738,7 +1620,6 @@
   },
   "signals": {
    "lang_en": "http://www.ostfalia.de",
-   "grant": "http://www.ostfalia.de",
    "master": "http://www.ostfalia.de",
    "bachelor": "http://www.ostfalia.de/studieren/studiengaenge"
   },
@@ -1757,7 +1638,6 @@
   "signals": {
    "bachelor": "http://www.hs-bremen.de/",
    "master": "http://www.hs-bremen.de/",
-   "grant": "http://www.hs-bremen.de/",
    "lang_en": "http://www.hs-bremen.de/die-hsb/fakultaeten/wirtschaftswissenschaften/"
   },
   "checked": "2026-12-03"
@@ -1786,9 +1666,7 @@
   "signals": {
    "bachelor": "http://www.h-da.de/",
    "master": "http://www.h-da.de/",
-   "grant": "http://www.h-da.de/",
-   "lang_en": "http://www.h-da.de/",
-   "grant_intl": "http://www.h-da.de/finanzierung"
+   "lang_en": "http://www.h-da.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1804,8 +1682,7 @@
    "bachelor": "http://hdbw-hochschule.de",
    "master": "http://hdbw-hochschule.de",
    "tuition": "http://hdbw-hochschule.de",
-   "lang_en": "http://hdbw-hochschule.de",
-   "grant": "http://hdbw-hochschule.de/studienberatung/studiengebuehren"
+   "lang_en": "http://hdbw-hochschule.de"
   },
   "checked": "2026-12-03"
  },
@@ -1815,8 +1692,7 @@
    "med": "http://www.hbk-essen.de/"
   },
   "signals": {
-   "bachelor": "http://www.hbk-essen.de/",
-   "grant": "http://www.hbk-essen.de/"
+   "bachelor": "http://www.hbk-essen.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1828,8 +1704,7 @@
    "edu": "http://www.hbksaar.de/projekte/masterstudiengaenge"
   },
   "signals": {
-   "master": "http://www.hbksaar.de",
-   "grant": "http://www.hbksaar.de"
+   "master": "http://www.hbksaar.de"
   },
   "checked": "2026-12-03"
  },
@@ -1859,8 +1734,7 @@
   },
   "signals": {
    "bachelor": "https://www.hdm-stuttgart.de",
-   "master": "https://www.hdm-stuttgart.de",
-   "grant": "https://www.hdm-stuttgart.de"
+   "master": "https://www.hdm-stuttgart.de"
   },
   "checked": "2026-12-03"
  },
@@ -1895,8 +1769,6 @@
    "soc": "http://www.hdwm.de/"
   },
   "signals": {
-   "grant": "http://www.hdwm.de/",
-   "grant_intl": "http://www.hdwm.de/",
    "bachelor": "http://www.hdwm.de/",
    "master": "http://www.hdwm.de/",
    "tuition": "http://www.hdwm.de/",
@@ -1924,7 +1796,6 @@
    "biz": "https://www.hs-duesseldorf.de/"
   },
   "signals": {
-   "grant": "https://www.hs-duesseldorf.de/",
    "master": "https://www.hs-duesseldorf.de/"
   },
   "checked": "2026-12-03"
@@ -1938,8 +1809,7 @@
   },
   "signals": {
    "bachelor": "http://www.hs-emden-leer.de/",
-   "master": "http://www.hs-emden-leer.de/",
-   "grant": "http://www.hs-emden-leer.de/"
+   "master": "http://www.hs-emden-leer.de/"
   },
   "checked": "2026-12-03"
  },
@@ -1958,7 +1828,6 @@
   "signals": {
    "bachelor": "http://www.hs-esslingen.de",
    "master": "http://www.hs-esslingen.de",
-   "grant": "http://www.hs-esslingen.de",
    "lang_en": "http://www.hs-esslingen.de",
    "tuition": "http://www.hs-esslingen.de/studium/beratung-und-unterstuetzung/finanzierung"
   },
@@ -2004,9 +1873,7 @@
   "signals": {
    "lang_en": "http://www.hs-ansbach.de",
    "bachelor": "http://www.hs-ansbach.de",
-   "master": "http://www.hs-ansbach.de",
-   "grant": "http://www.hs-ansbach.de",
-   "grant_intl": "http://www.hs-ansbach.de/infos/allgemeine-studienberatung/stipendien"
+   "master": "http://www.hs-ansbach.de"
   },
   "checked": "2026-12-03"
  },
@@ -2025,9 +1892,7 @@
    "bachelor": "http://www.hs-coburg.de/",
    "master": "http://www.hs-coburg.de/",
    "lang_en": "https://www.hs-coburg.de/studieren/bachelor/",
-   "tuition": "https://www.hs-coburg.de/studieren/anmelden-und-einschreiben/internationale-bewerberinnen/",
-   "grant": "https://www.hs-coburg.de/studieren/studium-finanzieren/",
-   "grant_intl": "https://www.hs-coburg.de/studieren/studium-finanzieren/"
+   "tuition": "https://www.hs-coburg.de/studieren/anmelden-und-einschreiben/internationale-bewerberinnen/"
   },
   "checked": "2026-12-03"
  },
@@ -2046,8 +1911,6 @@
   "signals": {
    "bachelor": "https://www.haw-hamburg.de/",
    "master": "https://www.haw-hamburg.de/",
-   "grant": "https://www.haw-hamburg.de/",
-   "grant_intl": "https://www.haw-hamburg.de/international/internationale-studierende/",
    "lang_en": "https://www.haw-hamburg.de/international/erasmus-gaststudierende/"
   },
   "checked": "2026-12-03"
@@ -2062,9 +1925,7 @@
   "signals": {
    "bachelor": "https://www.hof-university.de/ueber-die-hochschule/fakultaeten.html",
    "master": "https://www.hof-university.de/studium.html",
-   "grant": "https://www.hof-university.de/studium/studiengaenge-und-weiterbildungs-programme/beruf-plus-studium.html",
-   "tuition": "https://www.hof-university.de/studium/dual-studieren.html",
-   "grant_intl": "https://www.hof-university.de/studium/informationen/kosten-und-finanzierung.html"
+   "tuition": "https://www.hof-university.de/studium/dual-studieren.html"
   },
   "checked": "2026-12-03"
  },
@@ -2081,8 +1942,7 @@
   },
   "signals": {
    "bachelor": "http://www.hochschule-kempten.de/",
-   "master": "http://www.hochschule-kempten.de/",
-   "grant": "http://www.hochschule-kempten.de/"
+   "master": "http://www.hochschule-kempten.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2098,8 +1958,7 @@
   },
   "signals": {
    "bachelor": "https://www.fh-kiel.de/",
-   "master": "https://www.fh-kiel.de/",
-   "grant": "https://www.fh-kiel.de/"
+   "master": "https://www.fh-kiel.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2115,10 +1974,8 @@
    "art": "http://www.haw-landshut.de/studienangebot"
   },
   "signals": {
-   "grant": "http://www.haw-landshut.de/",
    "bachelor": "http://www.haw-landshut.de/studienangebot",
    "master": "http://www.haw-landshut.de/studienangebot",
-   "grant_intl": "http://www.haw-landshut.de/finanzierung-im-studium",
    "lang_en": "http://www.haw-landshut.de/internationales",
    "tuition": "http://www.haw-landshut.de/internationales"
   },
@@ -2136,8 +1993,7 @@
   "signals": {
    "bachelor": "http://hm.edu/",
    "master": "http://hm.edu/",
-   "lang_en": "http://hm.edu/",
-   "grant": "http://hm.edu/kooperationen_transfer/04_stiften_und_foerdern/stiften_und_foerdern.de.html"
+   "lang_en": "http://hm.edu/"
   },
   "checked": "2026-12-03"
  },
@@ -2166,9 +2022,7 @@
    "art": "http://www.hbk-bs.de/"
   },
   "signals": {
-   "grant": "http://www.hbk-bs.de/",
    "lang_en": "http://www.hbk-bs.de/",
-   "grant_intl": "http://www.hbk-bs.de/",
    "bachelor": "http://www.hbk-bs.de/studium/studienangebot/darstellendes-spiel/",
    "master": "http://www.hbk-bs.de/studium/studienangebot/darstellendes-spiel/"
   },
@@ -2181,9 +2035,7 @@
    "med": "http://www.hfbk-dresden.de",
    "hum": "http://www.hfbk-dresden.de"
   },
-  "signals": {
-   "grant": "http://www.hfbk-dresden.de"
-  },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-bildende-kuenste-hamburg": {
@@ -2194,9 +2046,7 @@
   },
   "signals": {
    "bachelor": "http://www.hfbk-hamburg.de/",
-   "master": "http://www.hfbk-hamburg.de/",
-   "grant": "http://www.hfbk-hamburg.de/",
-   "grant_intl": "http://www.hfbk-hamburg.de/"
+   "master": "http://www.hfbk-hamburg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2227,7 +2077,6 @@
   "signals": {
    "bachelor": "https://www.hfk-bayreuth.de/",
    "master": "https://www.hfk-bayreuth.de/",
-   "grant": "https://www.hfk-bayreuth.de/",
    "tuition": "https://www.hfk-bayreuth.de/studieren"
   },
   "checked": "2026-12-03"
@@ -2239,8 +2088,7 @@
   },
   "signals": {
    "bachelor": "https://www.hff-muenchen.de",
-   "master": "https://www.hff-muenchen.de",
-   "grant": "https://www.hff-muenchen.de/de_DE/international-office-neu"
+   "master": "https://www.hff-muenchen.de"
   },
   "checked": "2026-12-03"
  },
@@ -2266,7 +2114,6 @@
   "signals": {
    "bachelor": "http://www.s-hochschule.de/",
    "master": "http://www.s-hochschule.de/",
-   "grant": "http://www.s-hochschule.de/",
    "tuition": "http://www.s-hochschule.de/studium/business-management-bachelor"
   },
   "checked": "2026-12-03"
@@ -2281,8 +2128,7 @@
   "signals": {
    "bachelor": "http://www.hs-rottenburg.net",
    "master": "http://www.hs-rottenburg.net",
-   "tuition": "http://www.hs-rottenburg.net",
-   "grant": "http://www.hs-rottenburg.net/hochschule/einrichtungen-der-hfr/gleichstellung-und-chancengleichheit/karrierefoerderung-von-frauen/"
+   "tuition": "http://www.hs-rottenburg.net"
   },
   "checked": "2026-12-03"
  },
@@ -2293,7 +2139,6 @@
    "soc": "https://www.hfgg.de"
   },
   "signals": {
-   "grant": "https://www.hfgg.de",
    "bachelor": "https://www.hfgg.de",
    "master": "https://www.hfgg.de"
   },
@@ -2306,9 +2151,7 @@
   },
   "signals": {
    "bachelor": "http://www.hfg-offenbach.de/en/pages/studies",
-   "master": "http://www.hfg-offenbach.de/en/pages/studies",
-   "grant": "http://www.hfg-offenbach.de/en/pages/studies",
-   "grant_intl": "http://www.hfg-offenbach.de/en/pages/studies"
+   "master": "http://www.hfg-offenbach.de/en/pages/studies"
   },
   "checked": "2026-12-03"
  },
@@ -2320,8 +2163,7 @@
   "signals": {
    "bachelor": "http://www.hfg-gmuend.de/en/Latest_news.html",
    "master": "http://www.hfg-gmuend.de/en/Latest_news.html",
-   "lang_en": "http://www.hfg-gmuend.de/en/Latest_news.html",
-   "grant": "https://www.hfg-gmuend.de/en/studium/financial-aid-and-advisory-services"
+   "lang_en": "http://www.hfg-gmuend.de/en/Latest_news.html"
   },
   "checked": "2026-12-03"
  },
@@ -2341,9 +2183,7 @@
   },
   "signals": {
    "bachelor": "http://www.hfjs.eu/",
-   "master": "http://www.hfjs.eu/",
-   "grant": "http://www.hfjs.eu/",
-   "grant_intl": "http://www.hfjs.eu/studieren/im-studium/stipendien-und-foerderprogramme.html"
+   "master": "http://www.hfjs.eu/"
   },
   "checked": "2026-12-03"
  },
@@ -2366,7 +2206,6 @@
    "edu": "http://www.kirchenmusik-hochschule.org/"
   },
   "signals": {
-   "grant": "http://www.kirchenmusik-hochschule.org/",
    "bachelor": "http://www.kirchenmusik-hochschule.org/",
    "master": "http://www.kirchenmusik-hochschule.org/"
   },
@@ -2379,8 +2218,7 @@
    "edu": "http://www.kirchenmusik-dresden.de/"
   },
   "signals": {
-   "tuition": "http://www.kirchenmusik-dresden.de/",
-   "grant": "http://www.kirchenmusik-dresden.de/"
+   "tuition": "http://www.kirchenmusik-dresden.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2416,9 +2254,7 @@
    "edu": "https://www.hfk-bremen.de/"
   },
   "signals": {
-   "grant": "https://www.hfk-bremen.de/",
-   "master": "https://www.hfk-bremen.de/de/studium/musik",
-   "grant_intl": "https://www.hfk-bremen.de/de/ueber-die-hochschule/internationales"
+   "master": "https://www.hfk-bremen.de/de/studium/musik"
   },
   "checked": "2026-12-03"
  },
@@ -2434,7 +2270,6 @@
   "signals": {
    "bachelor": "http://www.hks-ottersberg.de//",
    "master": "http://www.hks-ottersberg.de//",
-   "grant": "http://www.hks-ottersberg.de//",
    "tuition": "http://www.hks-ottersberg.de/EN/study/chinese.php"
   },
   "checked": "2026-12-03"
@@ -2468,7 +2303,6 @@
    "edu": "http://www.hfm-weimar.de/"
   },
   "signals": {
-   "grant": "http://www.hfm-weimar.de/",
    "tuition": "http://www.hfm-weimar.de/",
    "master": "http://www.hfm-weimar.de/"
   },
@@ -2482,7 +2316,6 @@
    "edu": "http://www.mh-freiburg.de"
   },
   "signals": {
-   "grant": "http://www.mh-freiburg.de",
    "bachelor": "http://www.mh-freiburg.de",
    "master": "http://www.mh-freiburg.de",
    "tuition": "http://www.mh-freiburg.de"
@@ -2494,10 +2327,7 @@
   "areas": {
    "art": "https://www.hfm-berlin.de/en/"
   },
-  "signals": {
-   "grant": "https://www.hfm-berlin.de/en/",
-   "grant_intl": "https://www.hfm-berlin.de/en/"
-  },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-musik-karlsruhe": {
@@ -2509,10 +2339,8 @@
    "edu": "http://www.hfm-karlsruhe.de/studieren/studienangebote"
   },
   "signals": {
-   "grant": "http://www.hfm-karlsruhe.de",
    "bachelor": "http://www.hfm-karlsruhe.de/studieren/studienangebote",
    "master": "http://www.hfm-karlsruhe.de/studieren/studienangebote",
-   "grant_intl": "http://www.hfm-karlsruhe.de/studieren/internationale-studienangebote",
    "tuition": "http://www.hfm-karlsruhe.de/studieren"
   },
   "checked": "2026-12-03"
@@ -2524,8 +2352,6 @@
    "edu": "http://www.hfm-nuernberg.de/"
   },
   "signals": {
-   "grant": "http://www.hfm-nuernberg.de/",
-   "grant_intl": "http://www.hfm-nuernberg.de/",
    "bachelor": "http://www.hfm-nuernberg.de/",
    "master": "http://www.hfm-nuernberg.de/"
   },
@@ -2539,9 +2365,7 @@
   },
   "signals": {
    "bachelor": "https://www.hfmsaar.de/",
-   "master": "https://www.hfmsaar.de/",
-   "grant": "https://www.hfmsaar.de/",
-   "grant_intl": "https://www.hfmsaar.de/stellenportale-stipendien"
+   "master": "https://www.hfmsaar.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2569,8 +2393,7 @@
   },
   "signals": {
    "bachelor": "http://www.hfmt-koeln.de/musik/studiengaenge/",
-   "master": "http://www.hfmt-koeln.de/musik/studiengaenge/",
-   "grant": "http://www.hfmt-koeln.de/informationen-fuer/studierende/service-beratung/"
+   "master": "http://www.hfmt-koeln.de/musik/studiengaenge/"
   },
   "checked": "2026-12-03"
  },
@@ -2582,7 +2405,6 @@
    "med": "https://www.hmt-leipzig.de/"
   },
   "signals": {
-   "grant": "https://www.hmt-leipzig.de/",
    "tuition": "https://www.hmt-leipzig.de/"
   },
   "checked": "2026-12-03"
@@ -2595,9 +2417,7 @@
    "med": "https://www.hfmt-hamburg.de/"
   },
   "signals": {
-   "master": "https://www.hfmt-hamburg.de/",
-   "grant": "https://www.hfmt-hamburg.de/hochschule/service/internationales",
-   "grant_intl": "https://www.hfmt-hamburg.de/hochschule/service/internationales"
+   "master": "https://www.hfmt-hamburg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2611,9 +2431,7 @@
   },
   "signals": {
    "bachelor": "https://hmtm.de/",
-   "master": "https://hmtm.de/",
-   "grant": "https://hmtm.de/",
-   "grant_intl": "https://hmtm.de/"
+   "master": "https://hmtm.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2624,7 +2442,6 @@
    "edu": "https://www.hmt-rostock.de/"
   },
   "signals": {
-   "grant": "https://www.hmt-rostock.de/",
    "bachelor": "https://www.hmt-rostock.de/studium/studienangebot/musik/",
    "master": "https://www.hmt-rostock.de/studium/studienangebot/musik/"
   },
@@ -2639,7 +2456,6 @@
   },
   "signals": {
    "master": "https://www.hfm-wuerzburg.de",
-   "grant": "https://www.hfm-wuerzburg.de",
    "bachelor": "https://www.hfm-wuerzburg.de/studiengaenge"
   },
   "checked": "2026-12-03"
@@ -2651,7 +2467,6 @@
    "agri": "http://www.hnee.de/studium/studium-hnee/studiengaenge"
   },
   "signals": {
-   "grant": "http://www.hnee.de",
    "master": "http://www.hnee.de",
    "bachelor": "http://www.hnee.de/studium/studium-hnee/studiengaenge"
   },
@@ -2746,9 +2561,7 @@
   "areas": {
    "art": "https://www.hfs-berlin.de/"
   },
-  "signals": {
-   "grant": "https://www.hfs-berlin.de/"
-  },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "hochschule-fuer-soziale-arbeit-und-paedagogik": {
@@ -2776,7 +2589,6 @@
    "soc": "https://www.hft-stuttgart.de/"
   },
   "signals": {
-   "grant": "https://www.hft-stuttgart.de/",
    "bachelor": "https://www.hft-stuttgart.de/",
    "master": "https://www.hft-stuttgart.de/",
    "lang_en": "https://www.hft-stuttgart.de/",
@@ -2796,9 +2608,7 @@
   "signals": {
    "master": "https://www.htw-berlin.de/",
    "bachelor": "https://www.htw-berlin.de/",
-   "grant": "https://www.htw-berlin.de/studium/studiengaenge",
-   "lang_en": "https://www.htw-berlin.de/international",
-   "grant_intl": "https://www.htw-berlin.de/international"
+   "lang_en": "https://www.htw-berlin.de/international"
   },
   "checked": "2026-12-03"
  },
@@ -2820,8 +2630,7 @@
   },
   "signals": {
    "bachelor": "http://www.htw-dresden.de/studium/vor-dem-studium/studienangebot",
-   "master": "http://www.htw-dresden.de/studium/vor-dem-studium/studienangebot",
-   "grant": "http://www.htw-dresden.de/studium/vor-dem-studium/zukunft-studieren"
+   "master": "http://www.htw-dresden.de/studium/vor-dem-studium/studienangebot"
   },
   "checked": "2026-12-03"
  },
@@ -2835,8 +2644,6 @@
   },
   "signals": {
    "lang_en": "https://www.htwk-leipzig.de/en/htwk-leipzig/",
-   "grant": "https://www.htwk-leipzig.de/en/schnelleinstieg",
-   "grant_intl": "https://www.htwk-leipzig.de/en/schnelleinstieg",
    "bachelor": "https://www.htwk-leipzig.de/en/schnelleinstieg",
    "master": "https://www.htwk-leipzig.de/en/schnelleinstieg"
   },
@@ -2856,9 +2663,7 @@
   },
   "signals": {
    "bachelor": "https://www.hs-offenburg.de/",
-   "master": "https://www.hs-offenburg.de/",
-   "grant": "https://www.hs-offenburg.de/international/austauschstudierende",
-   "grant_intl": "https://www.hs-offenburg.de/international/austauschstudierende"
+   "master": "https://www.hs-offenburg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2873,8 +2678,7 @@
   },
   "signals": {
    "bachelor": "https://www.hwg-lu.de/",
-   "master": "https://www.hwg-lu.de/",
-   "grant": "https://www.hwg-lu.de/"
+   "master": "https://www.hwg-lu.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2889,8 +2693,6 @@
    "eng": "https://www.hwr-berlin.de/studium/studiengaenge"
   },
   "signals": {
-   "grant": "https://www.hwr-berlin.de/",
-   "grant_intl": "https://www.hwr-berlin.de/",
    "bachelor": "https://www.hwr-berlin.de/",
    "master": "https://www.hwr-berlin.de/"
   },
@@ -2910,9 +2712,7 @@
    "bachelor": "https://www.hfwu.de/",
    "master": "https://www.hfwu.de/",
    "tuition": "https://www.hfwu.de/",
-   "grant": "https://www.hfwu.de/",
-   "lang_en": "https://www.hfwu.de/studium/studienangebot/",
-   "grant_intl": "https://www.hfwu.de/hfwu-scout/anlaufstellen/angebote-zur-studienwahl/stipendien-und-foerderprogramme/stipendien-fuer-promotion/"
+   "lang_en": "https://www.hfwu.de/studium/studienangebot/"
   },
   "checked": "2026-12-03"
  },
@@ -2929,8 +2729,7 @@
   },
   "signals": {
    "bachelor": "http://www.hs-fulda.de/",
-   "master": "http://www.hs-fulda.de/",
-   "grant": "http://www.hs-fulda.de/"
+   "master": "http://www.hs-fulda.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2965,9 +2764,7 @@
   },
   "signals": {
    "bachelor": "http://www.hs-geisenheim.de/",
-   "master": "http://www.hs-geisenheim.de/",
-   "grant": "http://www.hs-geisenheim.de/",
-   "grant_intl": "http://www.hs-geisenheim.de/"
+   "master": "http://www.hs-geisenheim.de/"
   },
   "checked": "2026-12-03"
  },
@@ -2999,7 +2796,6 @@
   },
   "signals": {
    "master": "https://hs-hannover.de/",
-   "grant": "https://hs-hannover.de/",
    "bachelor": "https://hs-hannover.de/",
    "tuition": "https://hs-hannover.de/",
    "lang_en": "https://hs-hannover.de/"
@@ -3017,8 +2813,6 @@
   "signals": {
    "bachelor": "https://www.hs-harz.de/en/",
    "master": "https://www.hs-harz.de/en/",
-   "grant": "https://www.hs-harz.de/en/",
-   "grant_intl": "https://www.hs-harz.de/en/",
    "lang_en": "https://www.hs-harz.de/en/study/student-services/admission-and-registrars-office"
   },
   "checked": "2026-12-03"
@@ -3045,8 +2839,6 @@
    "nat": "https://www.hs-kl.de/en/"
   },
   "signals": {
-   "grant": "https://www.hs-kl.de/en/",
-   "grant_intl": "https://www.hs-kl.de/en/",
    "lang_en": "https://www.hs-kl.de/en/",
    "master": "https://www.hs-kl.de/en/university/departments/dezernat-fuer-studien-und-pruefungsangelegenheiten"
   },
@@ -3063,10 +2855,7 @@
   "signals": {
    "lang_en": "https://www.h-ka.de/en/",
    "bachelor": "https://www.h-ka.de/en/",
-   "master": "https://www.h-ka.de/en/",
-   "grant": "https://www.h-ka.de/en/",
-   "grant_intl": "https://www.h-ka.de/en/",
-   "taiwan": "https://www.h-ka.de/en/"
+   "master": "https://www.h-ka.de/en/"
   },
   "checked": "2026-12-03"
  },
@@ -3082,8 +2871,6 @@
    "biz": "http://www.hs-koblenz.de/"
   },
   "signals": {
-   "grant": "http://www.hs-koblenz.de/",
-   "grant_intl": "http://www.hs-koblenz.de/",
    "lang_en": "http://www.hs-koblenz.de/",
    "master": "http://www.hs-koblenz.de/",
    "bachelor": "http://www.hs-koblenz.de/",
@@ -3103,7 +2890,6 @@
    "bachelor": "http://www.htwg-konstanz.de/",
    "master": "http://www.htwg-konstanz.de/",
    "lang_en": "http://www.htwg-konstanz.de/informationen-fuer/internationale-studierende",
-   "grant": "http://www.htwg-konstanz.de/informationen-fuer/internationale-studierende",
    "tuition": "http://www.htwg-konstanz.de/informationen-fuer/internationale-studierende"
   },
   "checked": "2026-12-03"
@@ -3125,9 +2911,7 @@
   },
   "signals": {
    "bachelor": "http://www.hs-magdeburg.de/",
-   "master": "http://www.hs-magdeburg.de/",
-   "grant": "http://www.hs-magdeburg.de/",
-   "grant_intl": "http://www.hs-magdeburg.de/forschung/entwicklung-und-transfer/deutschlandstipendium.html"
+   "master": "http://www.hs-magdeburg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3141,10 +2925,8 @@
    "hum": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/"
   },
   "signals": {
-   "grant": "http://www.hs-mainz.de/",
    "bachelor": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/",
-   "master": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/",
-   "grant_intl": "http://www.hs-mainz.de/studium/im-studium/finanzierung-und-stipendien/"
+   "master": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/"
   },
   "checked": "2026-12-03"
  },
@@ -3163,7 +2945,6 @@
   "signals": {
    "bachelor": "https://www.hs-merseburg.de/",
    "master": "https://www.hs-merseburg.de/",
-   "grant": "https://www.hs-merseburg.de/",
    "lang_en": "https://www.hs-merseburg.de/international/"
   },
   "checked": "2026-12-03"
@@ -3181,8 +2962,7 @@
   },
   "signals": {
    "bachelor": "http://www.hs-mittweida.de/",
-   "master": "http://www.hs-mittweida.de/",
-   "grant": "http://www.hs-mittweida.de/"
+   "master": "http://www.hs-mittweida.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3199,7 +2979,6 @@
    "eng": "https://www.hs-nb.de/studium-weiterbildung/im-studium/studiengaenge/"
   },
   "signals": {
-   "grant": "https://www.hs-nb.de/",
    "master": "https://www.hs-nb.de/",
    "bachelor": "https://www.hs-nb.de/studium-weiterbildung/vor-dem-studium/studienangebot/",
    "tuition": "https://www.hs-nb.de/studium-weiterbildung/vor-dem-studium/finanzierung-und-stipendien/"
@@ -3219,10 +2998,8 @@
    "med": "https://www.hs-niederrhein.de/studienangebot/"
   },
   "signals": {
-   "grant": "https://www.hs-niederrhein.de/",
    "master": "https://www.hs-niederrhein.de/",
-   "bachelor": "https://www.hs-niederrhein.de/studienangebot/",
-   "grant_intl": "https://www.hs-niederrhein.de/internationales/gefluechtete/"
+   "bachelor": "https://www.hs-niederrhein.de/studienangebot/"
   },
   "checked": "2026-12-03"
  },
@@ -3256,8 +3033,6 @@
   "signals": {
    "bachelor": "https://www.hs-osnabrueck.de/",
    "master": "https://www.hs-osnabrueck.de/",
-   "grant": "https://www.hs-osnabrueck.de/",
-   "grant_intl": "https://www.hs-osnabrueck.de/studium/studienangebot/was-soll-ich-studieren/",
    "lang_en": "https://www.hs-osnabrueck.de/studium/studienangebot/studiengaenge-a-z/"
   },
   "checked": "2026-12-03"
@@ -3280,8 +3055,6 @@
    "nat": "https://www.rwu.de/studium/studiengaenge"
   },
   "signals": {
-   "grant": "https://www.rwu.de/",
-   "grant_intl": "https://www.rwu.de/",
    "master": "https://www.rwu.de/",
    "lang_en": "https://www.rwu.de/international/internationale-austauschstudierende/studienangebot",
    "tuition": "https://www.rwu.de/finde-dein-studium/studienorientierung"
@@ -3296,11 +3069,8 @@
    "art": "https://www.reutlingen-university.de/en/studies/study-orientation"
   },
   "signals": {
-   "grant": "https://www.reutlingen-university.de/en/",
-   "grant_intl": "https://www.reutlingen-university.de/en/",
    "bachelor": "https://www.reutlingen-university.de/en/",
-   "master": "https://www.reutlingen-university.de/en/",
-   "taiwan": "https://www.reutlingen-university.de/en/international"
+   "master": "https://www.reutlingen-university.de/en/"
   },
   "checked": "2026-12-03"
  },
@@ -3320,7 +3090,6 @@
   "signals": {
    "bachelor": "http://www.hochschule-rhein-waal.de/",
    "master": "http://www.hochschule-rhein-waal.de/",
-   "grant": "http://www.hochschule-rhein-waal.de/",
    "lang_en": "http://www.hochschule-rhein-waal.de/studieren/studiengaenge-und-modelle/studiengaenge"
   },
   "checked": "2026-12-03"
@@ -3337,7 +3106,6 @@
    "med": "https://www.hs-rm.de/"
   },
   "signals": {
-   "grant": "https://www.hs-rm.de/",
    "bachelor": "https://www.hs-rm.de/",
    "master": "https://www.hs-rm.de/"
   },
@@ -3352,8 +3120,6 @@
    "nat": "http://en.hochschule-ruhr-west.de/"
   },
   "signals": {
-   "grant": "http://en.hochschule-ruhr-west.de/",
-   "grant_intl": "http://en.hochschule-ruhr-west.de/",
    "bachelor": "http://en.hochschule-ruhr-west.de/",
    "master": "http://en.hochschule-ruhr-west.de/"
   },
@@ -3371,8 +3137,6 @@
   "signals": {
    "bachelor": "https://www.hs-schmalkalden.de/en.html",
    "master": "https://www.hs-schmalkalden.de/en.html",
-   "grant": "https://www.hs-schmalkalden.de/en.html",
-   "grant_intl": "https://www.hs-schmalkalden.de/en.html",
    "lang_en": "https://www.hs-schmalkalden.de/en/application/international-applicants"
   },
   "checked": "2026-12-03"
@@ -3389,10 +3153,7 @@
   },
   "signals": {
    "bachelor": "https://www.hochschule-stralsund.de/",
-   "master": "https://www.hochschule-stralsund.de/",
-   "grant": "https://www.hochschule-stralsund.de/",
-   "grant_intl": "https://www.hochschule-stralsund.de/",
-   "taiwan": "https://www.hochschule-stralsund.de/studium-und-lehre/international/news-events-scholarships/"
+   "master": "https://www.hochschule-stralsund.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3410,8 +3171,7 @@
   "signals": {
    "bachelor": "https://www.hochschule-trier.de/",
    "master": "https://www.hochschule-trier.de/",
-   "lang_en": "https://www.hochschule-trier.de/",
-   "grant": "https://www.hochschule-trier.de/"
+   "lang_en": "https://www.hochschule-trier.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3426,7 +3186,6 @@
    "agri": "https://www.hsw-hameln.de/"
   },
   "signals": {
-   "grant": "https://www.hsw-hameln.de/",
    "bachelor": "https://www.hsw-hameln.de/",
    "master": "https://www.hsw-hameln.de/"
   },
@@ -3443,9 +3202,7 @@
    "soc": "http://www.hs-wismar.de/studium/beratung-und-information/alle-studiengaenge/"
   },
   "signals": {
-   "grant": "http://www.hs-wismar.de",
    "master": "http://www.hs-wismar.de",
-   "grant_intl": "http://www.hs-wismar.de",
    "bachelor": "http://www.hs-wismar.de"
   },
   "checked": "2026-12-03"
@@ -3458,9 +3215,7 @@
   },
   "signals": {
    "bachelor": "https://www.hs-worms.de/",
-   "master": "https://www.hs-worms.de/",
-   "grant": "https://www.hs-worms.de/studium/studieren/finanzierung/",
-   "grant_intl": "https://www.hs-worms.de/studium/studieren/finanzierung/"
+   "master": "https://www.hs-worms.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3474,8 +3229,6 @@
    "biz": "https://www.hszg.de/en"
   },
   "signals": {
-   "grant": "https://www.hszg.de/en",
-   "grant_intl": "https://www.hszg.de/en",
    "bachelor": "https://www.hszg.de/en",
    "master": "https://www.hszg.de/en"
   },
@@ -3490,8 +3243,6 @@
   "signals": {
    "bachelor": "https://www.hsba.de/en/",
    "master": "https://www.hsba.de/en/",
-   "grant": "https://www.hsba.de/en/",
-   "grant_intl": "https://www.hsba.de/en/",
    "tuition": "https://www.hsba.de/en/studies/master/financing"
   },
   "checked": "2026-12-03"
@@ -3506,9 +3257,7 @@
   },
   "signals": {
    "bachelor": "https://www.hs-doepfer.de/",
-   "master": "https://www.hs-doepfer.de/",
-   "grant": "https://www.hs-doepfer.de/",
-   "grant_intl": "https://www.hs-doepfer.de/service/internationale-studierende"
+   "master": "https://www.hs-doepfer.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3528,12 +3277,10 @@
    "cs": "https://www.ipu-berlin.de/finanzierung-und-foerderung/deutschlandstipendium"
   },
   "signals": {
-   "grant": "https://www.ipu-berlin.de/",
    "master": "https://www.ipu-berlin.de/",
    "bachelor": "https://www.ipu-berlin.de/",
    "lang_en": "https://www.ipu-berlin.de/",
-   "tuition": "https://www.ipu-berlin.de/studium/downloads",
-   "grant_intl": "https://www.ipu-berlin.de/international-office"
+   "tuition": "https://www.ipu-berlin.de/studium/downloads"
   },
   "checked": "2026-12-03"
  },
@@ -3551,8 +3298,6 @@
    "edu": "http://www.ihl.eu/"
   },
   "signals": {
-   "grant": "http://www.ihl.eu/",
-   "grant_intl": "http://www.ihl.eu/",
    "bachelor": "http://www.ihl.eu/",
    "master": "http://www.ihl.eu/",
    "tuition": "https://www.ihl.eu/studium/kosten-und-gebuehren/"
@@ -3588,9 +3333,7 @@
   "signals": {
    "bachelor": "https://www.iu.de/",
    "master": "https://www.iu.de/",
-   "tuition": "https://www.iu.de/",
-   "grant": "https://www.iu.de/",
-   "grant_intl": "https://www.iu.de/finanzielles/stipendien/"
+   "tuition": "https://www.iu.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3604,7 +3347,6 @@
   "signals": {
    "bachelor": "http://www.jade-hs.de/studieren-weiterbilden/studieren/",
    "master": "http://www.jade-hs.de/studieren-weiterbilden/studieren/",
-   "grant": "http://www.jade-hs.de/studieren-weiterbilden/studieren/unterstuetzung-finanzierung/",
    "tuition": "http://www.jade-hs.de/studieren-weiterbilden/studieren/unterstuetzung-finanzierung/"
   },
   "checked": "2026-12-03"
@@ -3616,8 +3358,7 @@
   },
   "signals": {
    "bachelor": "https://www.uni-frankfurt.de/en/studium/bewerbung-einschreibung?mtm_campaign=bewerbung-sose2027-en&mtm_source=web-hinweis&mtm_medium=link&mtm_content=mit-nc",
-   "master": "https://www.uni-frankfurt.de/en/studium/bewerbung-einschreibung?mtm_campaign=bewerbung-sose2027-en&mtm_source=web-hinweis&mtm_medium=link&mtm_content=mit-nc",
-   "grant": "http://www.uni-frankfurt.de/en/transfer-austausch/foerdern"
+   "master": "https://www.uni-frankfurt.de/en/studium/bewerbung-einschreibung?mtm_campaign=bewerbung-sose2027-en&mtm_source=web-hinweis&mtm_medium=link&mtm_content=mit-nc"
   },
   "checked": "2026-12-03"
  },
@@ -3636,8 +3377,6 @@
    "biz": "http://www.uni-wuerzburg.de/en/"
   },
   "signals": {
-   "grant": "http://www.uni-wuerzburg.de/en/",
-   "grant_intl": "http://www.uni-wuerzburg.de/en/",
    "lang_en": "http://www.uni-wuerzburg.de/en/studying-at-jmu/prospective-students/"
   },
   "checked": "2026-12-03"
@@ -3657,7 +3396,6 @@
   "signals": {
    "master": "https://www.uni-giessen.de/de/studium/studienangebot/weiterbildung",
    "bachelor": "https://www.uni-giessen.de/de/studium/studienangebot/weiterbildung",
-   "grant": "https://www.uni-giessen.de/de/studium/studienangebot/weiterbildung",
    "lang_en": "https://www.uni-giessen.de/de/internationales"
   },
   "checked": "2026-12-03"
@@ -3688,8 +3426,7 @@
   "signals": {
    "master": "https://www.kit.edu/",
    "lang_en": "https://www.kit.edu/",
-   "bachelor": "https://www.kit.edu/",
-   "grant": "https://www.kit.edu/studieren/vor-dem-studium.php"
+   "bachelor": "https://www.kit.edu/"
   },
   "checked": "2026-12-03"
  },
@@ -3703,9 +3440,7 @@
   },
   "signals": {
    "bachelor": "http://www.kh-freiburg.de/",
-   "master": "http://www.kh-freiburg.de/",
-   "grant": "http://www.kh-freiburg.de/",
-   "grant_intl": "http://www.kh-freiburg.de/de/internationales"
+   "master": "http://www.kh-freiburg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3716,9 +3451,7 @@
    "edu": "https://www.khsb-berlin.de/hochschule/hochschulportrait/hochschulprofil/katholisches-profil.html",
    "theo": "https://www.khsb-berlin.de/hochschule/hochschulportrait/hochschulprofil/katholisches-profil.html"
   },
-  "signals": {
-   "grant": "https://www.khsb-berlin.de/"
-  },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "katholische-hochschule-mainz-catholic-university-of-applied-": {
@@ -3731,7 +3464,6 @@
    "hum": "https://www.kh-mz.de/international/internationale-kooperationen/fachbereich-soziale-arbeit-und-sozialwissenschaften"
   },
   "signals": {
-   "grant": "https://www.kh-mz.de/",
    "bachelor": "https://www.kh-mz.de/",
    "master": "https://www.kh-mz.de/"
   },
@@ -3790,7 +3522,6 @@
   },
   "signals": {
    "master": "http://www.kiho-wuppertal-bethel.de",
-   "grant": "http://www.kiho-wuppertal-bethel.de",
    "lang_en": "http://www.kiho-wuppertal-bethel.de"
   },
   "checked": "2026-12-03"
@@ -3803,9 +3534,7 @@
    "soc": "https://www.khkt.de/studium/lehrstuehle-mit-aktuellen-kursen"
   },
   "signals": {
-   "bachelor": "https://www.khkt.de/studium/studienangebot",
-   "grant": "https://www.khkt.de/studium",
-   "grant_intl": "https://www.khkt.de/campusleben/sprachenfoerderung"
+   "bachelor": "https://www.khkt.de/studium/studienangebot"
   },
   "checked": "2026-12-03"
  },
@@ -3819,8 +3548,7 @@
   "areas": {},
   "signals": {
    "bachelor": "https://www.nsi-hsvn.de/",
-   "master": "https://www.nsi-hsvn.de/",
-   "grant": "https://www.nsi-hsvn.de/hochschule/international-office.html"
+   "master": "https://www.nsi-hsvn.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3835,9 +3563,7 @@
   "areas": {
    "edu": "http://www.kunstakademie-duesseldorf.de/"
   },
-  "signals": {
-   "grant": "http://www.kunstakademie-duesseldorf.de/"
-  },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "kunstakademie-muenster-hochschule-fuer-bildende-kuenste": {
@@ -3846,10 +3572,7 @@
    "art": "http://www.kunstakademie-muenster.de/",
    "edu": "http://www.kunstakademie-muenster.de/infos-fuer-studierende/international-office"
   },
-  "signals": {
-   "grant": "http://www.kunstakademie-muenster.de/studium-und-lehre",
-   "grant_intl": "http://www.kunstakademie-muenster.de/infos-fuer-studierende/international-office"
-  },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "kunsthochschule-berlin-weissensee": {
@@ -3860,9 +3583,7 @@
    "cs": "https://www.kh-berlin.de/hochschule/profil/fachgebiete/ba/ma-produkt-design"
   },
   "signals": {
-   "grant": "https://www.kh-berlin.de/",
    "master": "https://www.kh-berlin.de/",
-   "grant_intl": "https://www.kh-berlin.de/",
    "bachelor": "https://www.kh-berlin.de/"
   },
   "checked": "2026-12-03"
@@ -3872,9 +3593,7 @@
   "areas": {
    "art": "https://en.khm.de/"
   },
-  "signals": {
-   "grant": "https://en.khm.de/"
-  },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "leibniz-fachhochschule": {
@@ -3897,9 +3616,7 @@
   },
   "signals": {
    "bachelor": "https://www.leuphana.de/",
-   "master": "https://www.leuphana.de/",
-   "grant": "https://www.leuphana.de/einrichtungen.html",
-   "grant_intl": "https://www.leuphana.de/einrichtungen.html"
+   "master": "https://www.leuphana.de/"
   },
   "checked": "2026-12-03"
  },
@@ -3927,9 +3644,7 @@
    "theo": "https://www.uni-halle.de/fakultaeten/",
    "biz": "https://www.uni-halle.de/fakultaeten/"
   },
-  "signals": {
-   "grant": "https://www.uni-halle.de/studium/"
-  },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "media-akademie-hochschule-stuttgart": {
@@ -3964,8 +3679,7 @@
   "signals": {
    "bachelor": "http://www.mediadesign.de",
    "master": "http://www.mediadesign.de",
-   "tuition": "http://www.mediadesign.de",
-   "grant": "http://www.mediadesign.de/en/mdh-international"
+   "tuition": "http://www.mediadesign.de"
   },
   "checked": "2026-12-03"
  },
@@ -3979,8 +3693,7 @@
   },
   "signals": {
    "bachelor": "http://www.mhb-fontane.de/",
-   "master": "http://www.mhb-fontane.de/",
-   "grant": "http://www.mhb-fontane.de/"
+   "master": "http://www.mhb-fontane.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4001,10 +3714,7 @@
   },
   "signals": {
    "bachelor": "http://www.merz-akademie.de/",
-   "master": "http://www.merz-akademie.de/",
-   "grant": "https://www.merz-akademie.de/international-office/",
-   "taiwan": "https://www.merz-akademie.de/international-office/",
-   "grant_intl": "https://www.merz-akademie.de/finanzierung/"
+   "master": "http://www.merz-akademie.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4019,9 +3729,7 @@
   },
   "signals": {
    "bachelor": "http://www.medicalschool-berlin.de/",
-   "master": "http://www.medicalschool-berlin.de/",
-   "grant": "http://www.medicalschool-berlin.de/",
-   "grant_intl": "http://www.medicalschool-berlin.de/"
+   "master": "http://www.medicalschool-berlin.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4035,8 +3743,7 @@
   },
   "signals": {
    "bachelor": "http://www.medicalschool-hamburg.de/",
-   "master": "http://www.medicalschool-hamburg.de/",
-   "grant": "http://www.medicalschool-hamburg.de/"
+   "master": "http://www.medicalschool-hamburg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4054,9 +3761,7 @@
   "signals": {
    "bachelor": "https://www.munich-business-school.de/",
    "master": "https://www.munich-business-school.de/",
-   "grant": "https://www.munich-business-school.de/",
    "tuition": "https://www.munich-business-school.de/mbs/international/studieren-im-ausland",
-   "grant_intl": "https://www.munich-business-school.de/en/mbs/international/study-abroad-portal",
    "lang_en": "https://www.munich-business-school.de/en/mbs/international/study-abroad-portal"
   },
   "checked": "2026-12-03"
@@ -4079,8 +3784,7 @@
   },
   "signals": {
    "bachelor": "http://www.muthesius-kunsthochschule.de",
-   "master": "http://www.muthesius-kunsthochschule.de",
-   "grant": "http://www.muthesius-kunsthochschule.de"
+   "master": "http://www.muthesius-kunsthochschule.de"
   },
   "checked": "2026-12-03"
  },
@@ -4095,8 +3799,7 @@
    "bachelor": "http://www.nbs.de/",
    "master": "http://www.nbs.de/",
    "tuition": "http://www.nbs.de/",
-   "lang_en": "http://www.nbs.de/",
-   "grant": "https://www.nbs.de/informieren-bewerben/studiengebuehren-finanzierung/"
+   "lang_en": "http://www.nbs.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4124,9 +3827,7 @@
    "art": "https://www.hamburg.de/fb/norddeutsche-akademie-fuer-finanzen-und-steuerrecht-hamburg/",
    "soc": "https://www.hamburg.de/leben-in-hamburg/ausbildung-studium/science-made-in-hamburg"
   },
-  "signals": {
-   "grant": "https://www.hamburg.de/leben-in-hamburg/ausbildung-studium"
-  },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "norddeutsche-hochschule-fuer-rechtspflege": {
@@ -4147,9 +3848,7 @@
    "nat": "http://www.oth-aw.de/studium/studienangebote/studiengaenge/"
   },
   "signals": {
-   "grant": "http://www.oth-aw.de/",
    "master": "http://www.oth-aw.de/",
-   "grant_intl": "http://www.oth-aw.de/",
    "bachelor": "http://www.oth-aw.de/",
    "lang_en": "http://www.oth-aw.de/"
   },
@@ -4168,8 +3867,7 @@
   },
   "signals": {
    "bachelor": "http://www.oth-regensburg.de/",
-   "master": "http://www.oth-regensburg.de/",
-   "grant": "http://www.oth-regensburg.de/studieren/im-studium/studienstart"
+   "master": "http://www.oth-regensburg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4188,8 +3886,7 @@
    "med": "http://www.ovgu.de/"
   },
   "signals": {
-   "master": "http://www.ovgu.de/",
-   "grant": "http://www.ovgu.de/"
+   "master": "http://www.ovgu.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4207,7 +3904,6 @@
   },
   "signals": {
    "master": "https://www.ph-freiburg.de/",
-   "grant": "https://www.ph-freiburg.de/",
    "bachelor": "https://www.ph-freiburg.de/"
   },
   "checked": "2026-12-03"
@@ -4232,9 +3928,7 @@
   },
   "signals": {
    "bachelor": "https://www.ph-karlsruhe.de/",
-   "master": "https://www.ph-karlsruhe.de/",
-   "grant": "https://www.ph-karlsruhe.de/",
-   "grant_intl": "https://www.ph-karlsruhe.de/studieren/studienangebot"
+   "master": "https://www.ph-karlsruhe.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4265,7 +3959,6 @@
    "eng": "http://www.ph-gmuend.de/studium/studiengaenge"
   },
   "signals": {
-   "grant": "http://www.ph-gmuend.de",
    "master": "http://www.ph-gmuend.de/studium/studiengaenge",
    "bachelor": "http://www.ph-gmuend.de/studium/studiengaenge"
   },
@@ -4285,8 +3978,6 @@
   "signals": {
    "bachelor": "https://www.ph-weingarten.de/",
    "master": "https://www.ph-weingarten.de/",
-   "grant": "https://www.ph-weingarten.de/",
-   "grant_intl": "https://www.ph-weingarten.de/de/forschung/wissenschaftlicher-nachwuchs/stipendien",
    "lang_en": "https://www.ph-weingarten.de/de/studium/internationale-und-gaststudierende"
   },
   "checked": "2026-12-03"
@@ -4298,8 +3989,6 @@
   },
   "signals": {
    "master": "https://palucca.eu/en/",
-   "grant": "https://palucca.eu/en/",
-   "grant_intl": "https://palucca.eu/en/",
    "lang_en": "https://palucca.eu/en/study-programmes/dance/ba-dance-programme-1"
   },
   "checked": "2026-12-03"
@@ -4316,12 +4005,9 @@
   },
   "signals": {
    "master": "https://www.pfh-university.com/",
-   "grant": "https://www.pfh-university.com/",
-   "grant_intl": "https://www.pfh-university.com/",
    "lang_en": "https://www.pfh-university.com/",
    "bachelor": "https://www.pfh-university.com/",
-   "tuition": "https://www.pfh-university.com/",
-   "taiwan": "https://www.pfh-university.com/"
+   "tuition": "https://www.pfh-university.com/"
   },
   "checked": "2026-12-03"
  },
@@ -4339,10 +4025,8 @@
    "art": "https://www.uni-marburg.de/de/studium/vor-dem-studium"
   },
   "signals": {
-   "grant": "https://www.uni-marburg.de/",
    "master": "https://www.uni-marburg.de/de/studium",
-   "bachelor": "https://www.uni-marburg.de/de/studium/vor-dem-studium",
-   "grant_intl": "https://www.uni-marburg.de/de/studium/im-studium/campusleben/studienfinanzierung"
+   "bachelor": "https://www.uni-marburg.de/de/studium/vor-dem-studium"
   },
   "checked": "2026-12-03"
  },
@@ -4368,9 +4052,7 @@
   },
   "signals": {
    "bachelor": "http://www.sankt-georgen.de/",
-   "master": "http://www.sankt-georgen.de/",
-   "grant": "http://www.sankt-georgen.de/",
-   "grant_intl": "http://www.sankt-georgen.de/studium/foerdermoeglichkeiten/"
+   "master": "http://www.sankt-georgen.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4390,8 +4072,7 @@
   },
   "signals": {
    "bachelor": "https://www.provadis-hochschule.de/",
-   "master": "https://www.provadis-hochschule.de/",
-   "grant": "https://www.provadis-hochschule.de/"
+   "master": "https://www.provadis-hochschule.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4403,8 +4084,7 @@
   },
   "signals": {
    "bachelor": "http://www.psychologische-hochschule.de/",
-   "master": "http://www.psychologische-hochschule.de/",
-   "grant": "http://www.psychologische-hochschule.de/"
+   "master": "http://www.psychologische-hochschule.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4416,7 +4096,6 @@
   },
   "signals": {
    "master": "http://www.quadriga-hochschule.com/",
-   "grant": "https://www.quadriga-hochschule.com/mba-master-studium/",
    "lang_en": "https://www.quadriga-hochschule.com/mba-master-studium/faq-zum-studienangebot/"
   },
   "checked": "2026-12-03"
@@ -4434,10 +4113,8 @@
    "soc": "https://www.rwth-aachen.de/cms/root/studium/Beratung-Hilfe/~tmy/Fachstudienberatungen/lidx/1/"
   },
   "signals": {
-   "grant": "https://www.rwth-aachen.de/",
    "master": "https://www.rwth-aachen.de/cms/root/studium/Beratung-Hilfe/~tmy/Fachstudienberatungen/lidx/1/",
-   "bachelor": "https://www.rwth-aachen.de/cms/root/studium/Beratung-Hilfe/~tmy/Fachstudienberatungen/lidx/1/",
-   "grant_intl": "https://www.rwth-aachen.de/cms/root/transfer/Spenden-und-Sponsoring/~elu/Deutschlandstipendium/lidx/1/"
+   "bachelor": "https://www.rwth-aachen.de/cms/root/studium/Beratung-Hilfe/~tmy/Fachstudienberatungen/lidx/1/"
   },
   "checked": "2026-12-03"
  },
@@ -4464,7 +4141,6 @@
   "signals": {
    "bachelor": "https://rh-koeln.de/",
    "master": "https://rh-koeln.de/",
-   "grant": "https://rh-koeln.de/",
    "tuition": "https://rh-koeln.de/"
   },
   "checked": "2026-12-03"
@@ -4483,9 +4159,7 @@
   },
   "signals": {
    "bachelor": "https://www.rsh-duesseldorf.de/",
-   "master": "https://www.rsh-duesseldorf.de/",
-   "grant": "https://www.rsh-duesseldorf.de/",
-   "grant_intl": "https://www.rsh-duesseldorf.de/campus/studium/stipendien"
+   "master": "https://www.rsh-duesseldorf.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4510,9 +4184,7 @@
   },
   "signals": {
    "bachelor": "https://www.uni-heidelberg.de/en/study",
-   "master": "https://www.uni-heidelberg.de/en/study",
-   "grant": "https://www.uni-heidelberg.de/en/study",
-   "grant_intl": "https://www.uni-heidelberg.de/en/study"
+   "master": "https://www.uni-heidelberg.de/en/study"
   },
   "checked": "2026-12-03"
  },
@@ -4524,10 +4196,8 @@
   },
   "signals": {
    "bachelor": "https://www.sdi-muenchen.de/",
-   "grant": "https://www.sdi-muenchen.de/",
    "master": "https://www.sdi-muenchen.de/",
-   "tuition": "https://www.sdi-muenchen.de/hochschule/ueber-uns",
-   "grant_intl": "https://www.sdi-muenchen.de/service/studienfinanzierung"
+   "tuition": "https://www.sdi-muenchen.de/hochschule/ueber-uns"
   },
   "checked": "2026-12-03"
  },
@@ -4552,9 +4222,7 @@
    "bachelor": "https://www.mobile-university.de/de/startseite/",
    "master": "https://www.mobile-university.de/de/startseite/",
    "tuition": "https://www.mobile-university.de/de/startseite/",
-   "grant": "https://www.mobile-university.de/de/startseite/",
-   "lang_en": "https://www.mobile-university.de/master-fernstudium/",
-   "taiwan": "https://www.mobile-university.de/beratung/studiengebuehren/"
+   "lang_en": "https://www.mobile-university.de/master-fernstudium/"
   },
   "checked": "2026-12-03"
  },
@@ -4568,9 +4236,7 @@
   },
   "signals": {
    "bachelor": "https://www.srh-university.de/de/unsere-standorte/gera/",
-   "master": "https://www.srh-university.de/de/unsere-standorte/gera/",
-   "grant": "https://www.srh-university.de/de/unsere-standorte/gera/",
-   "grant_intl": "https://www.srh-university.de/de/dein-studium/international-office/"
+   "master": "https://www.srh-university.de/de/unsere-standorte/gera/"
   },
   "checked": "2026-12-03"
  },
@@ -4590,9 +4256,7 @@
   "signals": {
    "bachelor": "https://www.srh-hochschule-heidelberg.de/",
    "master": "https://www.srh-hochschule-heidelberg.de/",
-   "grant": "https://www.srh-hochschule-heidelberg.de/",
-   "lang_en": "https://www.srh-hochschule-heidelberg.de/de/programmfinder/",
-   "grant_intl": "https://www.srh-hochschule-heidelberg.de/de/dein-studium/international-office/"
+   "lang_en": "https://www.srh-hochschule-heidelberg.de/de/programmfinder/"
   },
   "checked": "2026-12-03"
  },
@@ -4612,9 +4276,7 @@
   "signals": {
    "bachelor": "http://www.fh-hamm.de",
    "master": "http://www.fh-hamm.de",
-   "grant": "http://www.fh-hamm.de",
-   "lang_en": "http://www.fh-hamm.de/de/programmfinder/",
-   "grant_intl": "http://www.fh-hamm.de/de/dein-studium/international-office/"
+   "lang_en": "http://www.fh-hamm.de/de/programmfinder/"
   },
   "checked": "2026-12-03"
  },
@@ -4634,9 +4296,7 @@
   "signals": {
    "bachelor": "https://www.srh-university.de/de/",
    "master": "https://www.srh-university.de/de/",
-   "grant": "https://www.srh-university.de/de/",
-   "lang_en": "https://www.srh-university.de/de/programmfinder/",
-   "grant_intl": "https://www.srh-university.de/de/dein-studium/international-office/"
+   "lang_en": "https://www.srh-university.de/de/programmfinder/"
   },
   "checked": "2026-12-03"
  },
@@ -4648,9 +4308,7 @@
   "signals": {
    "bachelor": "http://www.kunstakademie-karlsruhe.de",
    "master": "http://www.kunstakademie-karlsruhe.de",
-   "tuition": "http://www.kunstakademie-karlsruhe.de",
-   "grant": "http://www.kunstakademie-karlsruhe.de",
-   "grant_intl": "http://www.kunstakademie-karlsruhe.de"
+   "tuition": "http://www.kunstakademie-karlsruhe.de"
   },
   "checked": "2026-12-03"
  },
@@ -4663,7 +4321,6 @@
   },
   "signals": {
    "master": "https://www.abk-stuttgart.de/",
-   "grant": "https://www.abk-stuttgart.de/",
    "bachelor": "https://www.abk-stuttgart.de/studienangebot/architektur/",
    "tuition": "https://www.abk-stuttgart.de/studium/gebuehren/"
   },
@@ -4676,8 +4333,6 @@
    "hum": "http://www.hfg-karlsruhe.de/studium/"
   },
   "signals": {
-   "taiwan": "http://www.hfg-karlsruhe.de",
-   "grant": "http://www.hfg-karlsruhe.de",
    "lang_en": "http://www.hfg-karlsruhe.de"
   },
   "checked": "2026-12-03"
@@ -4691,8 +4346,7 @@
   "signals": {
    "tuition": "http://www.mh-trossingen.de//",
    "bachelor": "http://www.mh-trossingen.de//",
-   "master": "http://www.mh-trossingen.de//",
-   "grant": "http://www.mh-trossingen.de//"
+   "master": "http://www.mh-trossingen.de//"
   },
   "checked": "2026-12-03"
  },
@@ -4704,8 +4358,7 @@
   },
   "signals": {
    "bachelor": "http://www.muho-mannheim.de/",
-   "master": "http://www.muho-mannheim.de/studienangebote/",
-   "grant": "http://www.muho-mannheim.de/studienangebote/netzwerk-amade/"
+   "master": "http://www.muho-mannheim.de/studienangebote/"
   },
   "checked": "2026-12-03"
  },
@@ -4718,8 +4371,7 @@
   "signals": {
    "bachelor": "http://www.mh-stuttgart.de/studiengaenge",
    "master": "http://www.mh-stuttgart.de/studiengaenge",
-   "tuition": "http://www.mh-stuttgart.de/vor-dem-studium",
-   "grant": "http://www.mh-stuttgart.de/im-studium"
+   "tuition": "http://www.mh-stuttgart.de/vor-dem-studium"
   },
   "checked": "2026-12-03"
  },
@@ -4747,8 +4399,6 @@
    "eng": "https://www.tiho-hannover.de/en/"
   },
   "signals": {
-   "grant": "https://www.tiho-hannover.de/en/",
-   "grant_intl": "https://www.tiho-hannover.de/en/",
    "master": "https://www.tiho-hannover.de/en/",
    "tuition": "https://www.tiho-hannover.de/en/studies-education/general-information-for-students/lecture-periods-and-re-registration"
   },
@@ -4763,7 +4413,6 @@
    "biz": "http://www.th-ab.de/studium/vor-dem-studium/studiengaenge-von-a-z/"
   },
   "signals": {
-   "grant": "http://www.th-ab.de",
    "master": "http://www.th-ab.de",
    "bachelor": "http://www.th-ab.de/studium/vor-dem-studium/studiengaenge-von-a-z/"
   },
@@ -4793,8 +4442,6 @@
    "agri": "https://www.th-bingen.de/en/studium/studienangebot/degree-programmes-a-z"
   },
   "signals": {
-   "grant": "https://www.th-bingen.de/en",
-   "grant_intl": "https://www.th-bingen.de/en",
    "lang_en": "https://www.th-bingen.de/en",
    "master": "https://www.th-bingen.de/en",
    "bachelor": "https://www.th-bingen.de/studium/vor-dem-studium/bewerbung-und-einschreibung",
@@ -4813,8 +4460,7 @@
   },
   "signals": {
    "bachelor": "http://www.th-brandenburg.de/",
-   "master": "http://www.th-brandenburg.de/",
-   "grant": "http://www.th-brandenburg.de/"
+   "master": "http://www.th-brandenburg.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4832,7 +4478,6 @@
   "signals": {
    "bachelor": "https://www.th-deg.de/",
    "master": "https://www.th-deg.de/",
-   "grant": "https://www.th-deg.de/",
    "tuition": "https://www.th-deg.de/de/studieninteressierte/finanzierung-und-stipendien"
   },
   "checked": "2026-12-03"
@@ -4855,7 +4500,6 @@
    "soc": "https://www.thi.de/studium/studium-an-der-thi/"
   },
   "signals": {
-   "grant": "https://www.thi.de/",
    "master": "https://www.thi.de/",
    "bachelor": "https://www.thi.de/studium/studienangebote/duales-studium/",
    "tuition": "https://www.thi.de/studium/studienfinanzierung/",
@@ -4876,8 +4520,6 @@
    "edu": "https://www.th-koeln.de/studium/alle-studiengaenge-auf-einen-blick_76.php"
   },
   "signals": {
-   "grant": "https://www.th-koeln.de/",
-   "grant_intl": "https://www.th-koeln.de/",
    "lang_en": "https://www.th-koeln.de/",
    "bachelor": "https://www.th-koeln.de/",
    "master": "https://www.th-koeln.de/"
@@ -4897,8 +4539,7 @@
   },
   "signals": {
    "bachelor": "https://www.th-luebeck.de/",
-   "master": "https://www.th-luebeck.de/",
-   "grant": "https://www.th-luebeck.de/"
+   "master": "https://www.th-luebeck.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4914,10 +4555,8 @@
    "edu": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge.html"
   },
   "signals": {
-   "grant": "https://www.hs-mannheim.de/",
    "master": "https://www.hs-mannheim.de/",
-   "bachelor": "https://www.hs-mannheim.de/",
-   "grant_intl": "https://www.hs-mannheim.de/die-hochschule/studium-und-lehre/studienfoerderung-stipendien.html"
+   "bachelor": "https://www.hs-mannheim.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4933,8 +4572,7 @@
   },
   "signals": {
    "bachelor": "http://www.thm.de/",
-   "master": "http://www.thm.de/",
-   "grant": "http://www.thm.de/"
+   "master": "http://www.thm.de/"
   },
   "checked": "2026-12-03"
  },
@@ -4949,7 +4587,6 @@
    "soc": "https://www.th-nuernberg.de/"
   },
   "signals": {
-   "grant": "https://www.th-nuernberg.de/",
    "bachelor": "https://www.th-nuernberg.de/",
    "master": "https://www.th-nuernberg.de/",
    "lang_en": "https://www.th-nuernberg.de/",
@@ -4972,7 +4609,6 @@
   "signals": {
    "bachelor": "http://www.th-owl.de/",
    "master": "http://www.th-owl.de/",
-   "grant": "http://www.th-owl.de/",
    "lang_en": "https://www.th-owl.de/international/bewerben-an-der-th-owl/"
   },
   "checked": "2026-12-03"
@@ -5011,8 +4647,7 @@
    "bachelor": "http://hs-ulm.de",
    "master": "http://hs-ulm.de",
    "lang_en": "http://hs-ulm.de",
-   "tuition": "http://hs-ulm.de",
-   "grant": "http://hs-ulm.de"
+   "tuition": "http://hs-ulm.de"
   },
   "checked": "2026-12-03"
  },
@@ -5027,8 +4662,7 @@
   },
   "signals": {
    "bachelor": "http://www.th-wildau.de/studieren-und-weiterbilden/studiengaenge",
-   "master": "http://www.th-wildau.de/studieren-und-weiterbilden/studiengaenge",
-   "grant": "http://www.th-wildau.de/studieren-weiterbilden"
+   "master": "http://www.th-wildau.de/studieren-und-weiterbilden/studiengaenge"
   },
   "checked": "2026-12-03"
  },
@@ -5048,10 +4682,8 @@
   "signals": {
    "master": "http://www.thws.de/",
    "bachelor": "http://www.thws.de/",
-   "grant": "http://www.thws.de/",
    "lang_en": "http://www.thws.de/",
-   "tuition": "http://www.thws.de/studium-an-der-thws/studieren/studiengaenge/",
-   "grant_intl": "http://www.thws.de/forschung/wissenschaftlicher-nachwuchs/promotionsstipendienthws/"
+   "tuition": "http://www.thws.de/studium-an-der-thws/studieren/studiengaenge/"
   },
   "checked": "2026-12-03"
  },
@@ -5066,8 +4698,6 @@
    "edu": "https://tubaf.org/studium/vor-dem-studium/studienangebot/?value_preset_studiengebiet_target_id[15]=15"
   },
   "signals": {
-   "grant": "https://tubaf.org/en/home",
-   "grant_intl": "https://tubaf.org/en/home",
    "bachelor": "https://tubaf.org/en/home",
    "master": "https://tubaf.org/en/home"
   },
@@ -5086,8 +4716,7 @@
   },
   "signals": {
    "bachelor": "https://www.tu.berlin/",
-   "master": "https://www.tu.berlin/",
-   "grant": "https://www.tu.berlin/humanities"
+   "master": "https://www.tu.berlin/"
   },
   "checked": "2026-12-03"
  },
@@ -5104,7 +4733,6 @@
    "med": "https://www.tu-braunschweig.de/flw/"
   },
   "signals": {
-   "grant": "https://www.tu-braunschweig.de/",
    "bachelor": "https://www.tu-braunschweig.de/studienangebot/",
    "master": "https://www.tu-braunschweig.de/studienangebot/",
    "tuition": "https://www.tu-braunschweig.de/studium-lehre/im-studium/finanzierung/"
@@ -5123,7 +4751,6 @@
    "edu": "https://www.tu-chemnitz.de/"
   },
   "signals": {
-   "grant": "https://www.tu-chemnitz.de/",
    "master": "https://www.tu-chemnitz.de/"
   },
   "checked": "2026-12-03"
@@ -5139,8 +4766,7 @@
   },
   "signals": {
    "bachelor": "http://www.tu-clausthal.de/",
-   "master": "http://www.tu-clausthal.de/",
-   "grant": "http://www.tu-clausthal.de/"
+   "master": "http://www.tu-clausthal.de/"
   },
   "checked": "2026-12-03"
  },
@@ -5158,8 +4784,6 @@
    "edu": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp"
   },
   "signals": {
-   "grant": "https://www.tu-darmstadt.de/index.en.jsp",
-   "grant_intl": "https://www.tu-darmstadt.de/index.en.jsp",
    "bachelor": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp",
    "master": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp",
    "lang_en": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp"
@@ -5182,8 +4806,7 @@
   "signals": {
    "bachelor": "https://udo.edu/",
    "master": "https://udo.edu/",
-   "lang_en": "https://udo.edu/",
-   "grant": "https://udo.edu/"
+   "lang_en": "https://udo.edu/"
   },
   "checked": "2026-12-03"
  },
@@ -5202,10 +4825,7 @@
   },
   "signals": {
    "bachelor": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start?listView=1&stichworte=+",
-   "master": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start?listView=1&stichworte=+",
-   "grant": "https://tu-dresden.de/studium/vor-dem-studium",
-   "grant_intl": "https://tu-dresden.de/studium/vor-dem-studium",
-   "taiwan": "https://tu-dresden.de/studium/im-studium"
+   "master": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start?listView=1&stichworte=+"
   },
   "checked": "2026-12-03"
  },
@@ -5219,9 +4839,7 @@
   },
   "signals": {
    "bachelor": "https://www.tuhh.de/tuhh/studium/vor-dem-studium/studienangebot",
-   "master": "https://www.tuhh.de/tuhh/studium/vor-dem-studium/studienangebot",
-   "grant": "https://www.tuhh.de/tuhh/international",
-   "grant_intl": "https://www.tuhh.de/tuhh/international"
+   "master": "https://www.tuhh.de/tuhh/studium/vor-dem-studium/studienangebot"
   },
   "checked": "2026-12-03"
  },
@@ -5238,9 +4856,7 @@
   },
   "signals": {
    "bachelor": "https://www.tu-ilmenau.de",
-   "master": "https://www.tu-ilmenau.de",
-   "grant": "https://www.tu-ilmenau.de",
-   "grant_intl": "https://www.tu-ilmenau.de/studium/vor-dem-studium/studienstart/wohnen-und-studienfinanzierung"
+   "master": "https://www.tu-ilmenau.de"
   },
   "checked": "2026-12-03"
  },
@@ -5260,9 +4876,7 @@
   "signals": {
    "bachelor": "https://www.tum.de/",
    "master": "https://www.tum.de/",
-   "grant": "https://www.tum.de/",
-   "tuition": "https://www.tum.de/",
-   "grant_intl": "https://www.tum.de/"
+   "tuition": "https://www.tum.de/"
   },
   "checked": "2026-12-03"
  },
@@ -5274,9 +4888,7 @@
   },
   "signals": {
    "master": "https://www.utn.de/",
-   "bachelor": "https://www.utn.de/",
-   "grant": "https://www.utn.de/",
-   "grant_intl": "https://www.utn.de/studium/stipendium/"
+   "bachelor": "https://www.utn.de/"
   },
   "checked": "2026-12-03"
  },
@@ -5294,9 +4906,7 @@
    "med": "http://www.thf-paderborn.de/"
   },
   "signals": {
-   "grant": "http://www.thf-paderborn.de/",
-   "master": "http://www.thf-paderborn.de/",
-   "grant_intl": "https://www.thf-paderborn.de/studium/foerderung/albertus-magnus/"
+   "master": "http://www.thf-paderborn.de/"
   },
   "checked": "2026-12-03"
  },
@@ -5335,9 +4945,7 @@
   "signals": {
    "tuition": "https://www.thh-friedensau.de/",
    "bachelor": "https://www.thh-friedensau.de/",
-   "master": "https://www.thh-friedensau.de/",
-   "grant": "https://www.thh-friedensau.de/studieninfos/studiengebuehren-finanzierung/",
-   "grant_intl": "https://www.thh-friedensau.de/studieninfos/studiengebuehren-finanzierung/"
+   "master": "https://www.thh-friedensau.de/"
   },
   "checked": "2026-12-03"
  },
@@ -5351,8 +4959,7 @@
   "signals": {
    "bachelor": "http://www.th-reutlingen.de/",
    "master": "http://www.th-reutlingen.de/",
-   "tuition": "http://www.th-reutlingen.de/",
-   "grant": "http://www.th-reutlingen.de/de/studium/studienordnung/"
+   "tuition": "http://www.th-reutlingen.de/"
   },
   "checked": "2026-12-03"
  },
@@ -5364,7 +4971,6 @@
   "signals": {
    "bachelor": "http://th-ewersbach.de/",
    "master": "http://th-ewersbach.de/",
-   "grant": "https://th-ewersbach.de/studium/bachelor-ev-theol/",
    "tuition": "https://th-ewersbach.de/studium/bachelor-ev-theol/"
   },
   "checked": "2026-12-03"
@@ -5391,7 +4997,6 @@
    "art": "https://www.ufu-muenchen.de/"
   },
   "signals": {
-   "grant": "https://www.ufu-muenchen.de/",
    "master": "https://www.ufu-muenchen.de/studium/"
   },
   "checked": "2026-12-03"
@@ -5412,10 +5017,8 @@
    "theo": "http://www.uni-augsburg.de/de/studium/studienangebot/uebersicht/"
   },
   "signals": {
-   "grant": "http://www.uni-augsburg.de/",
    "master": "http://www.uni-augsburg.de/",
-   "bachelor": "http://www.uni-augsburg.de/de/studium/studienangebot/uebersicht/",
-   "grant_intl": "http://www.uni-augsburg.de/de/studium/studieren-augsburg/stipendien/"
+   "bachelor": "http://www.uni-augsburg.de/de/studium/studienangebot/uebersicht/"
   },
   "checked": "2026-12-03"
  },
@@ -5429,9 +5032,7 @@
   },
   "signals": {
    "bachelor": "https://www.uni-bayreuth.de/en/",
-   "master": "https://www.uni-bayreuth.de/en/",
-   "grant": "https://www.uni-bayreuth.de/en/",
-   "grant_intl": "https://www.uni-bayreuth.de/en/"
+   "master": "https://www.uni-bayreuth.de/en/"
   },
   "checked": "2026-12-03"
  },
@@ -5447,7 +5048,6 @@
    "biz": "https://www.uni-bielefeld.de/"
   },
   "signals": {
-   "grant": "https://www.uni-bielefeld.de/",
    "bachelor": "https://www.uni-bielefeld.de/fakultaeten/biologie/",
    "master": "https://www.uni-bielefeld.de/fakultaeten/biologie/",
    "lang_en": "https://www.uni-bielefeld.de/fakultaeten/biologie/"
@@ -5470,9 +5070,7 @@
   "signals": {
    "bachelor": "https://www.uni-bremen.de/dgs/",
    "master": "https://www.uni-bremen.de/dgs/",
-   "tuition": "https://www.uni-bremen.de/dgs/",
-   "grant": "https://www.uni-bremen.de/dgs/",
-   "grant_intl": "https://www.uni-bremen.de/dgs/"
+   "tuition": "https://www.uni-bremen.de/dgs/"
   },
   "checked": "2026-12-03"
  },
@@ -5488,7 +5086,6 @@
    "biz": "https://www.unibw.de/home/fakultaeten"
   },
   "signals": {
-   "grant": "https://www.unibw.de/studium/studieninformation/studiengaenge/studiengaenge",
    "bachelor": "https://www.unibw.de/studium/studieninformation/studiengaenge/studiengaenge",
    "master": "https://www.unibw.de/studium/studieninformation/studiengaenge/studiengaenge"
   },
@@ -5500,8 +5097,6 @@
    "art": "https://www.udk-berlin.de/"
   },
   "signals": {
-   "grant": "https://www.udk-berlin.de/service/international-office/",
-   "grant_intl": "https://www.udk-berlin.de/service/international-office/",
    "master": "https://www.udk-berlin.de/studium/tanz-und-choreographie-am-hochschuluebergreifenden-zentrum-tanz-berlin/",
    "bachelor": "https://www.udk-berlin.de/studium/tanz-und-choreographie-am-hochschuluebergreifenden-zentrum-tanz-berlin/"
   },
@@ -5518,8 +5113,7 @@
   },
   "signals": {
    "bachelor": "https://www.uni-saarland.de/fr/",
-   "master": "https://www.uni-saarland.de/fr/",
-   "grant": "https://www.uni-saarland.de/fr/studieren/studienbeginn.html"
+   "master": "https://www.uni-saarland.de/fr/"
   },
   "checked": "2026-12-03"
  },
@@ -5536,8 +5130,6 @@
    "nat": "https://www.uni-due.de/en/studying/index.php"
   },
   "signals": {
-   "grant": "https://www.uni-due.de/en/index.php",
-   "grant_intl": "https://www.uni-due.de/en/index.php",
    "lang_en": "https://www.uni-due.de/en/index.php",
    "bachelor": "https://www.uni-due.de/studierendensekretariat/",
    "master": "https://www.uni-due.de/studierendensekretariat/"
@@ -5576,8 +5168,6 @@
   "signals": {
    "lang_en": "https://www.uni-greifswald.de/en/",
    "master": "https://www.uni-greifswald.de/en/",
-   "grant": "https://www.uni-greifswald.de/en/",
-   "grant_intl": "https://www.uni-greifswald.de/en/",
    "bachelor": "https://www.uni-greifswald.de/en/study/prior-to-studies/study-opportunities/courses-and-degrees/"
   },
   "checked": "2026-12-03"
@@ -5596,7 +5186,6 @@
    "theo": "https://www.uni-hamburg.de/einrichtungen/fakultaeten.html?etcc_cu=onsite&etcc_cmp_onsite=fakultaeten&etcc_med_onsite=footer-de"
   },
   "signals": {
-   "grant": "https://www.uni-hamburg.de/",
    "bachelor": "https://www.uni-hamburg.de/campuscenter/studienangebot.html",
    "master": "https://www.uni-hamburg.de/campuscenter/studienangebot.html"
   },
@@ -5613,7 +5202,6 @@
    "edu": "https://www.uni-hildesheim.de/studium/international/"
   },
   "signals": {
-   "grant": "https://www.uni-hildesheim.de/",
    "bachelor": "https://www.uni-hildesheim.de/studium/studieninteressierte/bewerbung/",
    "master": "https://www.uni-hildesheim.de/studium/studieninteressierte/bewerbung/"
   },
@@ -5635,9 +5223,7 @@
   },
   "signals": {
    "bachelor": "https://www.uni-hohenheim.de/",
-   "master": "https://www.uni-hohenheim.de/",
-   "grant": "https://www.uni-hohenheim.de/",
-   "grant_intl": "https://www.uni-hohenheim.de/preise-und-stipendien"
+   "master": "https://www.uni-hohenheim.de/"
   },
   "checked": "2026-12-03"
  },
@@ -5659,9 +5245,7 @@
   "signals": {
    "bachelor": "https://www.uni-kassel.de/uni",
    "master": "https://www.uni-kassel.de/uni",
-   "grant": "https://www.uni-kassel.de/uni",
-   "lang_en": "https://www.uni-kassel.de/uni",
-   "grant_intl": "https://www.uni-kassel.de/uni/studium/im-studium/studium-und-praktikum-im-ausland/finanzierung-stipendium.html"
+   "lang_en": "https://www.uni-kassel.de/uni"
   },
   "checked": "2026-12-03"
  },
@@ -5673,9 +5257,7 @@
    "nat": "https://www.uni-koblenz.de/de",
    "cs": "https://www.uni-koblenz.de/de"
   },
-  "signals": {
-   "grant": "https://www.uni-koblenz.de/de/studium/studienorganisation/studienstart/stipendium/deutschlandstipendium"
-  },
+  "signals": {},
   "checked": "2026-12-03"
  },
  "universitaet-konstanz": {
@@ -5720,9 +5302,7 @@
   },
   "signals": {
    "bachelor": "https://www.uni-mannheim.de/",
-   "master": "https://www.uni-mannheim.de/",
-   "grant": "https://www.uni-mannheim.de/",
-   "grant_intl": "https://www.uni-mannheim.de/studium/von-mannheim-ins-ausland/austauschstudium/finanzierung/stipendien/"
+   "master": "https://www.uni-mannheim.de/"
   },
   "checked": "2026-12-03"
  },
@@ -5739,7 +5319,6 @@
    "art": "https://www.uni-muenster.de/die-universitaet/fak_fb/"
   },
   "signals": {
-   "grant": "https://www.uni-muenster.de/",
    "master": "https://www.uni-muenster.de/studium/weiterbildung.shtml"
   },
   "checked": "2026-12-03"
@@ -5758,7 +5337,6 @@
    "art": "http://www.uni-osnabrueck.de"
   },
   "signals": {
-   "grant": "http://www.uni-osnabrueck.de",
    "bachelor": "http://www.uni-osnabrueck.de",
    "master": "http://www.uni-osnabrueck.de"
   },
@@ -5780,7 +5358,6 @@
    "agri": "https://www.uni-paderborn.de/studienangebot"
   },
   "signals": {
-   "grant": "https://www.uni-paderborn.de",
    "master": "https://www.uni-paderborn.de/studienangebot",
    "bachelor": "https://www.uni-paderborn.de/studienangebot",
    "lang_en": "https://www.uni-paderborn.de/studienangebot"
@@ -5800,9 +5377,7 @@
   "signals": {
    "bachelor": "https://www.uni-passau.de/en/",
    "master": "https://www.uni-passau.de/en/",
-   "lang_en": "https://www.uni-passau.de/en/",
-   "grant": "https://www.uni-passau.de/en/study",
-   "grant_intl": "https://www.uni-passau.de/en/study"
+   "lang_en": "https://www.uni-passau.de/en/"
   },
   "checked": "2026-12-03"
  },
@@ -5822,11 +5397,9 @@
    "agri": "https://www.uni-potsdam.de/de/mnfakul/"
   },
   "signals": {
-   "grant": "http://www.uni-potsdam.de/",
    "master": "http://www.uni-potsdam.de/",
    "bachelor": "https://www.uni-potsdam.de/de/jura/",
-   "lang_en": "https://www.uni-potsdam.de/de/studium/konkret/wohnen-finanzen/stipendien",
-   "grant_intl": "https://www.uni-potsdam.de/de/international/"
+   "lang_en": "https://www.uni-potsdam.de/de/studium/konkret/wohnen-finanzen/stipendien"
   },
   "checked": "2026-12-03"
  },
@@ -5841,8 +5414,6 @@
   },
   "signals": {
    "master": "https://www.uni-regensburg.de/en",
-   "grant": "https://www.uni-regensburg.de/en/research/funding-programs",
-   "grant_intl": "https://www.uni-regensburg.de/en/research/funding-programs",
    "tuition": "https://www.uni-regensburg.de/en/studies/beyond-studying/funding-your-studies"
   },
   "checked": "2026-12-03"
@@ -5862,10 +5433,8 @@
    "soc": "https://www.uni-rostock.de/universitaet/organisation/fakultaeten/"
   },
   "signals": {
-   "grant": "https://www.uni-rostock.de/",
    "master": "https://www.uni-rostock.de/",
    "lang_en": "https://www.uni-rostock.de/",
-   "grant_intl": "https://www.uni-rostock.de/studium/lebensraum-hochschule/stipendien/stiftungen/",
    "bachelor": "https://www.uni-rostock.de/studium/lebensraum-hochschule/stipendien/stiftungen/"
   },
   "checked": "2026-12-03"
@@ -5902,10 +5471,8 @@
    "soc": "https://www.uni-stuttgart.de/studium/bachelor/"
   },
   "signals": {
-   "grant": "https://www.uni-stuttgart.de",
    "bachelor": "https://www.uni-stuttgart.de",
-   "master": "https://www.uni-stuttgart.de",
-   "grant_intl": "https://www.uni-stuttgart.de"
+   "master": "https://www.uni-stuttgart.de"
   },
   "checked": "2026-12-03"
  },
@@ -5923,10 +5490,8 @@
   },
   "signals": {
    "bachelor": "https://www.uni-trier.de/",
-   "grant": "https://www.uni-trier.de/",
    "master": "https://www.uni-trier.de/",
-   "lang_en": "https://www.uni-trier.de/",
-   "grant_intl": "https://www.uni-trier.de/"
+   "lang_en": "https://www.uni-trier.de/"
   },
   "checked": "2026-12-03"
  },
@@ -5962,7 +5527,6 @@
    "med": "http://www.uni-vechta.de/studium/studiengaenge/"
   },
   "signals": {
-   "grant": "http://www.uni-vechta.de/",
    "bachelor": "http://www.uni-vechta.de/",
    "master": "http://www.uni-vechta.de/",
    "tuition": "http://www.uni-vechta.de/studium/studiengaenge/"
@@ -5983,7 +5547,6 @@
   "signals": {
    "bachelor": "https://www.uni-wh.de/",
    "master": "https://www.uni-wh.de/",
-   "grant": "https://www.uni-wh.de/",
    "tuition": "https://www.uni-wh.de/studium/studienangebot/bachelor-studiengaenge"
   },
   "checked": "2026-12-03"
@@ -6004,10 +5567,8 @@
    "hum": "https://www.uni-luebeck.de/"
   },
   "signals": {
-   "grant": "https://www.uni-luebeck.de/",
    "bachelor": "https://www.uni-luebeck.de/",
-   "lang_en": "https://www.uni-luebeck.de/studium.html",
-   "grant_intl": "https://www.uni-luebeck.de/studium/international-office.html"
+   "lang_en": "https://www.uni-luebeck.de/studium.html"
   },
   "checked": "2026-12-03"
  },
@@ -6017,7 +5578,6 @@
    "soc": "http://www.bits-hochschule.de/"
   },
   "signals": {
-   "grant": "http://www.bits-hochschule.de/",
    "bachelor": "http://www.bits-hochschule.de/",
    "master": "http://www.bits-hochschule.de/",
    "tuition": "http://www.bits-hochschule.de/de/studiengaenge"
@@ -6031,8 +5591,7 @@
    "art": "https://www.university-of-labour.de/"
   },
   "signals": {
-   "bachelor": "https://www.university-of-labour.de/",
-   "grant": "https://www.university-of-labour.de/"
+   "bachelor": "https://www.university-of-labour.de/"
   },
   "checked": "2026-12-03"
  },
@@ -6061,8 +5620,7 @@
   },
   "signals": {
    "bachelor": "https://w-vwa.de/",
-   "master": "https://w-vwa.de/",
-   "grant": "https://w-vwa.de/service/foerdermoeglichkeiten/"
+   "master": "https://w-vwa.de/"
   },
   "checked": "2026-12-03"
  },
@@ -6077,7 +5635,6 @@
    "biz": "http://www.w-hs.de/win/portrait-des-fachbereichs/"
   },
   "signals": {
-   "grant": "http://www.w-hs.de/",
    "bachelor": "http://www.w-hs.de/",
    "master": "http://www.w-hs.de/"
   },
@@ -6095,11 +5652,9 @@
    "edu": "https://www.fh-zwickau.de/"
   },
   "signals": {
-   "grant": "https://www.fh-zwickau.de/",
    "bachelor": "https://www.fh-zwickau.de/",
    "master": "https://www.fh-zwickau.de/",
    "tuition": "https://www.fh-zwickau.de/",
-   "grant_intl": "https://www.fh-zwickau.de/",
    "lang_en": "https://www.fh-zwickau.de/studium/internationales/internationales-profil/internationale-studiengaenge/"
   },
   "checked": "2026-12-03"
@@ -6118,9 +5673,7 @@
   },
   "signals": {
    "bachelor": "http://www.whu.edu",
-   "master": "http://www.whu.edu",
-   "grant": "http://www.whu.edu",
-   "taiwan": "http://www.whu.edu/de/programme/austauschprogramme/"
+   "master": "http://www.whu.edu"
   },
   "checked": "2026-12-03"
  },
@@ -6138,8 +5691,7 @@
   "signals": {
    "bachelor": "http://www.wb-fernstudium.de/",
    "master": "http://www.wb-fernstudium.de/",
-   "tuition": "http://www.wb-fernstudium.de/",
-   "grant": "http://www.wb-fernstudium.de/"
+   "tuition": "http://www.wb-fernstudium.de/"
   },
   "checked": "2026-12-03"
  },
@@ -6165,8 +5717,7 @@
   },
   "signals": {
    "bachelor": "http://www.zeppelin-university.com",
-   "master": "http://www.zeppelin-university.com",
-   "grant": "http://www.zeppelin-university.com"
+   "master": "http://www.zeppelin-university.com"
   },
   "checked": "2026-12-03"
  }

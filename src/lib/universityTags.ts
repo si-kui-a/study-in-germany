@@ -25,6 +25,10 @@ export interface University {
   fields_status?: string;
   // Evidence signals from the same scan (id -> page URL): the site shows a page or word, never a claim of eligibility.
   signals?: Record<string, string>;
+  // On the uni-assist member list (copied from uni-assist.de). Membership is per school; a given programme may still apply directly.
+  uni_assist?: boolean;
+  // Hand-checked: the school's own page names this Taiwanese university as exchange/partner. null = not found yet, not "none".
+  taiwan_partner?: { partner: string; url: string } | null;
 }
 
 // Signal ids must match SIGNALS in scripts/data-build/build_university_fields.py (test-checked).
@@ -32,20 +36,14 @@ export const SIGNAL_LABEL: Record<string, string> = {
   bachelor: '官網有學士課程頁面',
   master: '官網有碩士課程頁面',
   lang_en: '官網有英語授課課程',
-  grant: '官網有獎學金資訊',
-  grant_intl: '官網有國際生獎學金頁面',
   tuition: '官網有學費說明頁',
-  taiwan: '官網提到台灣（夥伴校／交換／獎學金頁）',
 };
 
 export const SIGNAL_SHORT: Record<string, string> = {
   bachelor: '學士',
   master: '碩士',
   lang_en: '英授',
-  grant: '獎學金',
-  grant_intl: '國際生獎學金',
   tuition: '學費說明',
-  taiwan: '提到台灣',
 };
 
 export const hasSignal = (u: Pick<University, 'signals'>, k: string): boolean => !!u.signals?.[k];
@@ -190,13 +188,14 @@ export interface UniFilters {
   degree: string;
   level: string; // 'bachelor' | 'master' | 'all'
   lang: string; // 'en' | 'all'
-  grant: string; // 'any' | 'intl' | 'taiwan' | 'all'
+  tw: string; // 'yes' | 'all': a Taiwanese partner university is named on the school's own page
+  ua: string; // 'yes' | 'all': on the uni-assist member list
   field: string; // an area id, 'none' (no area found / pending) or 'all'
   tags: string[];
   q: string;
 }
 
-export const NO_FILTERS: UniFilters = { land: 'all', kind: 'all', carrier: 'all', tuition: 'all', degree: 'all', level: 'all', lang: 'all', grant: 'all', field: 'all', tags: [], q: '' };
+export const NO_FILTERS: UniFilters = { land: 'all', kind: 'all', carrier: 'all', tuition: 'all', degree: 'all', level: 'all', lang: 'all', tw: 'all', ua: 'all', field: 'all', tags: [], q: '' };
 
 // Single filter rule. `skip` ignores one facet, which is how each option's count is computed:
 // "how many schools would remain if this option were chosen, with every OTHER filter kept".
@@ -209,10 +208,8 @@ export function uniMatches(u: University, d: UniDerived, f: UniFilters, skip?: k
   if (on('degree') && f.degree !== 'all' && d.degree !== f.degree) return false;
   if (on('level') && f.level !== 'all' && !d.level.includes(f.level)) return false;
   if (on('lang') && f.lang !== 'all' && !hasSignal(u, 'lang_' + f.lang)) return false;
-  if (on('grant') && f.grant !== 'all') {
-    const k = f.grant === 'any' ? 'grant' : f.grant === 'intl' ? 'grant_intl' : 'taiwan';
-    if (!hasSignal(u, k)) return false;
-  }
+  if (on('tw') && f.tw !== 'all' && !u.taiwan_partner) return false;
+  if (on('ua') && f.ua !== 'all' && !u.uni_assist) return false;
   if (on('field') && f.field !== 'all') {
     const known = u.fields_status === 'ok' && (u.fields?.length ?? 0) > 0;
     if (f.field === 'none' ? known : !u.fields?.includes(f.field)) return false;

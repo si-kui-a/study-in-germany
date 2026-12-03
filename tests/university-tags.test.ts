@@ -42,10 +42,10 @@ describe('university categories', () => {
     expect(ids).toEqual(Object.keys(FIELD_LABEL).sort());
   });
 
-  it('keeps signal ids identical between the build script and the labels (grant_intl is derived)', () => {
+  it('keeps signal ids identical between the build script and the labels', () => {
     const py = readFileSync('scripts/data-build/build_university_fields.py', 'utf-8');
     const ids = [...py.matchAll(/^ {4}"(\w+)": \(r"/gm)].map((m) => m[1]);
-    expect([...ids, 'grant_intl'].sort()).toEqual(Object.keys(SIGNAL_LABEL).sort());
+    expect([...ids].sort()).toEqual(Object.keys(SIGNAL_LABEL).sort());
     expect(Object.keys(SIGNAL_SHORT).sort()).toEqual(Object.keys(SIGNAL_LABEL).sort());
   });
 
@@ -108,9 +108,26 @@ describe('faceted filtering (uniMatches)', () => {
     expect(level.length).toBeGreaterThan(0);
     for (const u of level) expect(u.signals?.master).toMatch(/^https?:\/\//);
     for (const u of run({ lang: 'en' })) expect(u.signals?.lang_en).toBeTruthy();
-    for (const u of run({ grant: 'taiwan' })) expect(u.signals?.taiwan).toBeTruthy();
-    // an intl-scholarship page implies a scholarship page was seen, never the reverse
-    for (const u of run({ grant: 'intl' })) expect(u.signals?.grant).toBeTruthy();
+  });
+
+  it('Taiwan partner and uni-assist tags match only schools carrying that checked fact, with a source page', () => {
+    const tw = run({ tw: 'yes' });
+    expect(tw.length).toBeGreaterThan(0);
+    for (const u of tw) {
+      expect(u.taiwan_partner?.partner, u.id).toBeTruthy();
+      expect(u.taiwan_partner?.url, u.id).toMatch(/^https?:\/\//);
+    }
+    const ua = run({ ua: 'yes' });
+    expect(ua.length).toBeGreaterThan(100);
+    for (const u of ua) expect(u.uni_assist, u.id).toBe(true);
+    // both tags together = intersection, never a union
+    expect(run({ tw: 'yes', ua: 'yes' }).length).toBe(tw.filter((u) => u.uni_assist).length);
+  });
+
+  it('no scholarship claim is stored: eligibility cannot be shown by a link word', () => {
+    for (const u of all) {
+      for (const k of ['grant', 'grant_intl', 'taiwan']) expect(u.signals?.[k], u.id).toBeUndefined();
+    }
   });
 
   it("field 'none' matches only schools with no evidenced area", () => {
