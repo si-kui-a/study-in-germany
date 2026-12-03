@@ -7,6 +7,8 @@ import {
   IconFileText,
   IconDoorExit,
   IconListCheck,
+  IconCalendarTime,
+  IconArrowsExchange,
   type Icon as TablerIcon,
 } from '@tabler/icons-react';
 
@@ -19,6 +21,8 @@ const REGISTRY: Record<string, TablerIcon> = {
   scholarship: IconAward,
   policy: IconFileText,
   exit: IconDoorExit,
+  'uni-assist-timeline': IconCalendarTime,
+  'credit-converter': IconArrowsExchange,
 };
 
 export function EduTopicIcon({

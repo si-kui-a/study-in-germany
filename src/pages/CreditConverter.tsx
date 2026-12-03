@@ -2,6 +2,9 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ECTS_PER_STUDY_YEAR, fmt, localToEcts, positive } from '../lib/creditConversion';
 
+/** Common rule of thumb (NTNU regulation, several German partner lists); reference only, not binding. */
+const REFERENCE_FACTOR = 2;
+
 const SOURCES = [
   {
     name: '歐盟執委會：ECTS（60 ECTS＝一學年的學習或工作量；學士 180 或 240、碩士多為 90 或 120）',
@@ -11,6 +14,7 @@ const SOURCES = [
     name: '歐盟：ECTS Users’ Guide 2015',
     url: 'https://education.ec.europa.eu/document/ects-users-guide-2015',
   },
+  { name: '教育部：大學法施行細則第 23 條（授課滿 18 小時為 1 學分）', url: 'https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0030028' },
   { name: 'DAAD 課程資料庫（各學程的入學條件）', url: 'https://www2.daad.de/deutschland/studienangebote/international-programmes/en/' },
 ];
 
@@ -54,6 +58,9 @@ export default function CreditConverter() {
             <div className="text-lg font-semibold text-content-primary">約 {fmt(result.ects)} ECTS</div>
             <div className="text-sm text-content-secondary">
               換算係數：{ECTS_PER_STUDY_YEAR} ÷ {fmt(year!)} ＝ 每 1 學分約 {fmt(result.factor)} ECTS
+            </div>
+            <div className="text-sm text-content-secondary">
+              對照經驗值：多所台灣學校（如師大規定）與德國校方名單常用 1 學分＝2 ECTS，此時約 {fmt(mine! * REFERENCE_FACTOR)} ECTS，與上方估算差 {fmt(Math.abs(result.ects - mine! * REFERENCE_FACTOR))} ECTS。也有學校用 1.5 或 2.5，僅供參考，以目標校書面說明為準。
             </div>
           </div>
         )}
