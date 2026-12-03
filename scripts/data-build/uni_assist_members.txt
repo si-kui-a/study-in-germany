@@ -1,0 +1,164 @@
+# uni-assist member schools, copied 2026-12-03 from https://www.uni-assist.de/tools/uni-assist-hochschulen/ (tab "Liste").
+# Only the membership fact is used (a boolean + link to that page). Campuses of one school are listed once each; the matcher strips "(Campus ...)".
+Hochschule Aalen
+Hochschule Heilbronn
+Hochschule Offenburg
+Pädagogische Hochschule Freiburg
+Pädagogische Hochschule Heidelberg
+Pädagogische Hochschule Weingarten
+Universität Ulm
+Evangelische Hochschule Nürnberg
+Hochschule Ansbach
+Hochschule Coburg
+Hochschule Hof
+Hochschule Kempten
+Hochschule Landshut
+Hochschule München
+Hochschule Neu-Ulm
+Hochschule Weihenstephan-Triesdorf
+Hochschule für Fernsehen und Film München
+Internationale Hochschule SDI München
+Julius-Maximilians-Universität Würzburg
+Katholische Stiftungsfachhochschule München
+Katholische Universität Eichstätt-Ingolstadt
+Ludwig-Maximilians-Universität München
+Mediadesign Hochschule
+Ostbayerische Technische Hochschule Amberg-Weiden
+Ostbayerische Technische Hochschule Regensburg
+Technische Hochschule Aschaffenburg
+Technische Hochschule Augsburg
+Technische Hochschule Ingolstadt
+Technische Hochschule Rosenheim
+Technische Hochschule Würzburg-Schweinfurt
+Technische Universität München
+Technische Universität Nürnberg
+Universität Augsburg
+Universität Bayreuth
+Universität Passau
+Universität Regensburg
+Berliner Hochschule für Technik
+BSP Business and Law School
+Charité - Universitätsmedizin Berlin
+Evangelische Hochschule Berlin
+Freie Universität Berlin
+Hochschule für Technik und Wirtschaft Berlin
+Hochschule für Wirtschaft und Recht Berlin
+Humboldt-Universität zu Berlin
+International Psychoanalytic University Berlin
+Media University of Applied Sciences
+Medical School Berlin
+Technische Universität Berlin
+Universität der Künste Berlin
+Brandenburgische Technische Universität Cottbus-Senftenberg
+Europa-Universität Viadrina Frankfurt (Oder)
+Fachhochschule Potsdam
+Filmuniversität Babelsberg Konrad Wolf
+Health and Medical University Potsdam
+Hochschule für nachhaltige Entwicklung Eberswalde
+Medizinische Universität Lausitz - Carl Thiem
+Technische Hochschule Brandenburg
+Technische Hochschule Wildau
+Universität Potsdam
+APOLLON Hochschule der Gesundheitswirtschaft
+Hochschule Bremen
+Hochschule Bremerhaven
+Universität Bremen
+Bucerius Law School
+HafenCity Universität Hamburg
+Hochschule für Angewandte Wissenschaften Hamburg
+Medical School Hamburg
+Frankfurt University of Applied Sciences
+Goethe-Universität Frankfurt am Main
+Hochschule Darmstadt
+Hochschule Fulda
+Hochschule Geisenheim
+Hochschule RheinMain
+Justus-Liebig-Universität Gießen
+Philipps-Universität Marburg
+Technische Hochschule Mittelhessen
+Universität Kassel
+Hochschule Neubrandenburg
+Hochschule Stralsund
+Hochschule Wismar
+Universität Greifswald
+Universität Rostock
+Carl von Ossietzky Universität Oldenburg
+Hochschule 21
+Hochschule Emden/Leer
+Hochschule Hannover
+Hochschule Osnabrück
+Hochschule für Bildende Künste Braunschweig
+Jade Hochschule
+Leibniz Universität Hannover
+Leuphana Universität Lüneburg
+Medizinische Hochschule Hannover
+Ostfalia Hochschule für angewandte Wissenschaften
+Stiftung Universität Hildesheim
+Tierärztliche Hochschule Hannover
+Universität Osnabrück
+Bergische Universität Wuppertal
+Evangelische Hochschule Bochum
+Fachhochschule Aachen
+Fachhochschule Dortmund
+Fachhochschule Südwestfalen
+Heinrich-Heine-Universität Düsseldorf
+Hochschule Bielefeld
+Hochschule Bochum
+Hochschule Bonn-Rhein-Sieg
+Hochschule Düsseldorf
+Hochschule Hamm-Lippstadt
+Hochschule Niederrhein
+Hochschule Rhein-Waal
+Hochschule Ruhr West
+INU - Innovative University of Applied Sciences
+IST-Hochschule für Management
+Rheinische Hochschule Köln
+Technische Hochschule Köln
+Technische Hochschule Ostwestfalen-Lippe
+Technische Universität Dortmund
+Universität Bielefeld
+Universität Duisburg-Essen
+Universität Paderborn
+Universität zu Köln
+Westfälische Hochschule
+Hochschule Kaiserslautern
+Hochschule Koblenz
+Hochschule Mainz
+Hochschule Trier
+Hochschule Worms
+Katholische Hochschule Mainz
+Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau
+Technische Hochschule Bingen
+Universität Koblenz
+Hochschule der Bildenden Künste Saar
+Hochschule für Technik und Wirtschaft des Saarlandes
+Universität des Saarlandes
+Hochschule Zittau/Görlitz
+Hochschule für Technik und Wirtschaft Dresden
+Hochschule für Technik, Wirtschaft und Kultur Leipzig
+Technische Universität Bergakademie Freiberg
+Technische Universität Chemnitz
+Technische Universität Dresden
+Universität Leipzig
+Westsächsische Hochschule Zwickau
+Burg Giebichenstein Kunsthochschule Halle
+Hochschule Anhalt
+Hochschule Harz
+Hochschule Magdeburg-Stendal
+Hochschule Merseburg
+Martin-Luther-Universität Halle-Wittenberg
+Otto-von-Guericke-Universität Magdeburg
+Christian-Albrechts-Universität zu Kiel
+Fachhochschule Westküste
+Fachhochschule Wedel
+Hochschule Kiel
+Hochschule Flensburg
+Muthesius Kunsthochschule
+Nordakademie
+Technische Hochschule Lübeck
+Universität zu Lübeck
+Bauhaus-Universität Weimar
+Fachhochschule Erfurt
+Health and Medical University Erfurt
+Hochschule Nordhausen
+Technische Universität Ilmenau

@@ -36,7 +36,14 @@
       "med": "http://www.akad.de/",
       "nat": "http://www.akad.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.akad.de/",
+      "master": "http://www.akad.de/",
+      "tuition": "https://www.akad.de/abschluss/bachelor/international-business-communication-ba/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "albert-ludwigs-universitaet-freiburg-im-breisgau",
@@ -77,7 +84,14 @@
       "hum": "https://uni-freiburg.de/universitaet/fakultaeten/",
       "biz": "https://uni-freiburg.de/universitaet/fakultaeten/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://uni-freiburg.de/studium/orientieren/",
+      "master": "https://uni-freiburg.de/studium/orientieren/",
+      "tuition": "https://uni-freiburg.de/studium/orientieren/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "allensbach-hochschule",
@@ -110,7 +124,15 @@
       "nat": "http://www.allensbach-hochschule.de",
       "biz": "http://www.allensbach-hochschule.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.allensbach-hochschule.de",
+      "master": "http://www.allensbach-hochschule.de",
+      "lang_en": "http://www.allensbach-hochschule.de",
+      "tuition": "https://www.allensbach-hochschule.de/studium/studienfinanzierung/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "duale-hochschule-baden-wuerttemberg",
@@ -139,7 +161,15 @@
       "eng": "http://www.dhbw.de/english/studyprogrammes/undergraduate-studies",
       "biz": "http://www.dhbw.de/english/studyprogrammes/undergraduate-studies"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.dhbw.de/english.html",
+      "master": "http://www.dhbw.de/english.html",
+      "lang_en": "http://www.dhbw.de/english.html",
+      "tuition": "http://www.dhbw.de/english/application-admission"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "eberhard-karls-universitaet-tuebingen",
@@ -180,7 +210,13 @@
       "cs": "https://uni-tuebingen.de/fakultaeten/juristische-fakultaet/fakultaet/",
       "art": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fakultaet/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://uni-tuebingen.de/",
+      "bachelor": "https://uni-tuebingen.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "europaeische-hochschule-fuer-innovation-und-perspektive",
@@ -211,7 +247,13 @@
       "biz": "https://www.ehip.eu/fernstudium/bachelor/bwl-fernstudium/",
       "cs": "https://www.ehip.eu/fernstudium/bachelor/digital-marketing-studium/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.ehip.eu/",
+      "tuition": "https://www.ehip.eu/duales-studium/bachelor/business-administration/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "evangelische-hochschule-freiburg",
@@ -240,7 +282,13 @@
       "soc": "http://www.eh-freiburg.de",
       "art": "http://www.eh-freiburg.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.eh-freiburg.de",
+      "master": "http://www.eh-freiburg.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "evangelische-hochschule-ludwigsburg",
@@ -271,7 +319,13 @@
       "med": "https://www.eh-ludwigsburg.de/",
       "biz": "https://www.eh-ludwigsburg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.eh-ludwigsburg.de/",
+      "master": "https://www.eh-ludwigsburg.de/studium/studienangebot/bachelorstudiengaenge/bildung-und-erziehung-im-kindesalter-kindheitspaedagogik-ba"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "freie-hochschule-stuttgart",
@@ -302,7 +356,15 @@
       "med": "http://www.freie-hochschule-stuttgart.de/",
       "nat": "http://www.freie-hochschule-stuttgart.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.freie-hochschule-stuttgart.de/",
+      "lang_en": "http://www.freie-hochschule-stuttgart.de/",
+      "bachelor": "http://www.freie-hochschule-stuttgart.de/",
+      "tuition": "http://www.freie-hochschule-stuttgart.de/de/studierende/service/finanzierung"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-aalen-technik-wirtschaft-und-gesundheit",
@@ -337,7 +399,14 @@
       "soc": "http://www.hs-aalen.de/",
       "edu": "http://www.hs-aalen.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-aalen.de/",
+      "master": "http://www.hs-aalen.de/",
+      "lang_en": "http://www.hs-aalen.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-albstadt-sigmaringen",
@@ -368,7 +437,15 @@
       "eng": "https://www.hs-albsig.de/",
       "cs": "https://www.hs-albsig.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hs-albsig.de/",
+      "master": "https://www.hs-albsig.de/",
+      "tuition": "https://www.hs-albsig.de/",
+      "lang_en": "https://www.hs-albsig.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-biberach",
@@ -403,7 +480,14 @@
       "nat": "http://www.hochschule-biberach.de/studium/bachelorstudium/bauingenieurwesen",
       "cs": "http://www.hochschule-biberach.de/studium/bachelorstudium/betriebswirtschaftslehre"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hochschule-biberach.de/",
+      "master": "http://www.hochschule-biberach.de/",
+      "lang_en": "http://www.hochschule-biberach.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-esslingen",
@@ -442,7 +526,15 @@
       "eng": "http://www.hs-esslingen.de",
       "biz": "http://www.hs-esslingen.de/studium/studienangebot/bachelor-studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-esslingen.de",
+      "master": "http://www.hs-esslingen.de",
+      "lang_en": "http://www.hs-esslingen.de",
+      "tuition": "http://www.hs-esslingen.de/studium/beratung-und-unterstuetzung/finanzierung"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fresenius-heidelberg",
@@ -463,7 +555,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-furtwangen",
@@ -500,7 +595,15 @@
       "soc": "https://www.hs-furtwangen.de/en/study/programmes",
       "nat": "https://www.hs-furtwangen.de/en/study/programmes"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hs-furtwangen.de/en/",
+      "bachelor": "https://www.hs-furtwangen.de/en/study/programmes",
+      "lang_en": "https://www.hs-furtwangen.de/en/study/international",
+      "tuition": "https://www.hs-furtwangen.de/en/study/planning"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-heilbronn-technik-wirtschaft-informatik",
@@ -529,7 +632,13 @@
       "cs": "http://www.hs-heilbronn.de/",
       "biz": "http://www.hs-heilbronn.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-heilbronn.de/",
+      "master": "http://www.hs-heilbronn.de/de/schnuppervorlesung-fuehrung-und-kommunikation-berufsbegleitender-bachelor-betriebswirtschaft-8ac364c8c054a379"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-karlsruhe-technik-und-wirtschaft",
@@ -560,7 +669,14 @@
       "nat": "https://www.h-ka.de/en/",
       "biz": "https://www.h-ka.de/en/about-hka/faculties/management-science-and-engineering/overview"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "https://www.h-ka.de/en/",
+      "bachelor": "https://www.h-ka.de/en/",
+      "master": "https://www.h-ka.de/en/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-konstanz-technik-wirtschaft-und-gestaltung",
@@ -579,9 +695,27 @@
     "hrk_member": true,
     "website": "http://www.htwg-konstanz.de/English.20.0.html",
     "updated_at": "2026-12",
-    "fields": [],
-    "fields_src": {},
-    "fields_status": "unreachable"
+    "fields": [
+      "art",
+      "biz",
+      "cs",
+      "eng"
+    ],
+    "fields_src": {
+      "art": "http://www.htwg-konstanz.de/",
+      "eng": "http://www.htwg-konstanz.de/",
+      "cs": "http://www.htwg-konstanz.de/",
+      "biz": "http://www.htwg-konstanz.de/"
+    },
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.htwg-konstanz.de/",
+      "master": "http://www.htwg-konstanz.de/",
+      "lang_en": "http://www.htwg-konstanz.de/informationen-fuer/internationale-studierende",
+      "tuition": "http://www.htwg-konstanz.de/informationen-fuer/internationale-studierende"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-macromedia",
@@ -602,7 +736,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-pforzheim-gestaltung-technik-wirtschaft-und-recht",
@@ -623,7 +760,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-ravensburg-weingarten",
@@ -660,7 +800,14 @@
       "edu": "https://www.rwu.de/studium/studiengaenge",
       "nat": "https://www.rwu.de/studium/studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.rwu.de/",
+      "lang_en": "https://www.rwu.de/international/internationale-austauschstudierende/studienangebot",
+      "tuition": "https://www.rwu.de/finde-dein-studium/studienorientierung"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-reutlingen",
@@ -689,7 +836,13 @@
       "eng": "https://www.reutlingen-university.de/en/",
       "art": "https://www.reutlingen-university.de/en/studies/study-orientation"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.reutlingen-university.de/en/",
+      "master": "https://www.reutlingen-university.de/en/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-der-bundesagentur-fuer-arbeit",
@@ -710,7 +863,13 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hdba.de/",
+      "master": "http://www.hdba.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-der-medien-stuttgart",
@@ -743,7 +902,13 @@
       "art": "https://www.hdm-stuttgart.de",
       "med": "https://www.hdm-stuttgart.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hdm-stuttgart.de",
+      "master": "https://www.hdm-stuttgart.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-der-wirtschaft-fuer-management",
@@ -768,7 +933,15 @@
     "fields_src": {
       "soc": "http://www.hdwm.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hdwm.de/",
+      "master": "http://www.hdwm.de/",
+      "tuition": "http://www.hdwm.de/",
+      "lang_en": "http://www.hdwm.de/en/bachelor"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-forstwirtschaft-rottenburg",
@@ -797,7 +970,14 @@
       "biz": "http://www.hs-rottenburg.net/international/mobilitaet-incoming/studienangebot/",
       "agri": "http://www.hs-rottenburg.net/international/mobilitaet-incoming/studienangebot/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-rottenburg.net",
+      "master": "http://www.hs-rottenburg.net",
+      "tuition": "http://www.hs-rottenburg.net"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-gestaltung-schwaebisch-gmuend",
@@ -822,7 +1002,14 @@
     "fields_src": {
       "art": "http://www.hfg-gmuend.de/en/Latest_news.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hfg-gmuend.de/en/Latest_news.html",
+      "master": "http://www.hfg-gmuend.de/en/Latest_news.html",
+      "lang_en": "http://www.hfg-gmuend.de/en/Latest_news.html"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-juedische-studien-heidelberg",
@@ -853,7 +1040,13 @@
       "edu": "http://www.hfjs.eu/",
       "soc": "http://www.hfjs.eu/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hfjs.eu/",
+      "master": "http://www.hfjs.eu/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-kirchenmusik-der-dioezese-rottenburg-stuttga",
@@ -880,7 +1073,13 @@
       "art": "http://www.kirchenmusik-hochschule.org/",
       "edu": "http://www.kirchenmusik-hochschule.org/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.kirchenmusik-hochschule.org/",
+      "master": "http://www.kirchenmusik-hochschule.org/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-kirchenmusik-der-evangelischen-landeskirche-",
@@ -905,7 +1104,13 @@
     "fields_src": {
       "art": "http://www.hfk-heidelberg.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hfk-heidelberg.de/studium/studiengaenge/",
+      "master": "https://www.hfk-heidelberg.de/studium/studiengaenge/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-kommunikation-und-gestaltung",
@@ -926,7 +1131,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-freiburg-im-breisgau",
@@ -955,7 +1163,14 @@
       "med": "http://www.mh-freiburg.de",
       "edu": "http://www.mh-freiburg.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.mh-freiburg.de",
+      "master": "http://www.mh-freiburg.de",
+      "tuition": "http://www.mh-freiburg.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-karlsruhe",
@@ -986,7 +1201,14 @@
       "cs": "http://www.hfm-karlsruhe.de",
       "edu": "http://www.hfm-karlsruhe.de/studieren/studienangebote"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hfm-karlsruhe.de/studieren/studienangebote",
+      "master": "http://www.hfm-karlsruhe.de/studieren/studienangebote",
+      "tuition": "http://www.hfm-karlsruhe.de/studieren"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-polizei-baden-wuerttemberg",
@@ -1007,7 +1229,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-rechtspflege-schwetzingen",
@@ -1032,7 +1257,10 @@
     "fields_src": {
       "med": "http://www.fh-schwetzingen.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-technik-stuttgart",
@@ -1067,7 +1295,15 @@
       "biz": "https://www.hft-stuttgart.de/",
       "soc": "https://www.hft-stuttgart.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hft-stuttgart.de/",
+      "master": "https://www.hft-stuttgart.de/",
+      "lang_en": "https://www.hft-stuttgart.de/",
+      "tuition": "https://www.hft-stuttgart.de/studium/vor-dem-studium/studieninteressierte-aus-dem-ausland"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-technik-wirtschaft-und-medien-offenburg",
@@ -1106,7 +1342,13 @@
       "soc": "https://www.hs-offenburg.de/",
       "nat": "https://www.hs-offenburg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hs-offenburg.de/",
+      "master": "https://www.hs-offenburg.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-wirtschaft-und-umwelt-nuertingen-geislingen",
@@ -1141,7 +1383,15 @@
       "art": "https://www.hfwu.de/studium/studienangebot/",
       "soc": "https://www.hfwu.de/studium/studienangebot/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hfwu.de/",
+      "master": "https://www.hfwu.de/",
+      "tuition": "https://www.hfwu.de/",
+      "lang_en": "https://www.hfwu.de/studium/studienangebot/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-oeffentliche-verwaltung-kehl",
@@ -1162,7 +1412,14 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hs-kehl.de/",
+      "master": "https://www.hs-kehl.de/",
+      "lang_en": "https://www.hs-kehl.de/pmic/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-oeffentliche-verwaltung-und-finanzen-ludwigs",
@@ -1183,7 +1440,13 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-ludwigsburg.de/",
+      "master": "http://www.hs-ludwigsburg.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "internationale-hochschule-liebenzell-ihl",
@@ -1212,7 +1475,14 @@
       "soc": "http://www.ihl.eu/",
       "edu": "http://www.ihl.eu/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.ihl.eu/",
+      "master": "http://www.ihl.eu/",
+      "tuition": "https://www.ihl.eu/studium/kosten-und-gebuehren/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "karlshochschule-international-university",
@@ -1241,7 +1511,13 @@
       "cs": "http://www.karlshochschule.de/",
       "biz": "http://www.karlshochschule.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.karlshochschule.de/",
+      "lang_en": "http://www.karlshochschule.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "karlsruher-institut-fuer-technologie",
@@ -1276,7 +1552,14 @@
       "soc": "https://www.kit.edu/studieren/fakultaeten.php",
       "biz": "https://www.kit.edu/studieren/fakultaeten.php"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.kit.edu/",
+      "lang_en": "https://www.kit.edu/",
+      "bachelor": "https://www.kit.edu/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "katholische-hochschule-freiburg",
@@ -1307,7 +1590,13 @@
       "edu": "http://www.kh-freiburg.de/",
       "soc": "http://www.kh-freiburg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.kh-freiburg.de/",
+      "master": "http://www.kh-freiburg.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "merz-akademie",
@@ -1332,7 +1621,16 @@
     "fields_src": {
       "art": "http://www.merz-akademie.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.merz-akademie.de/",
+      "master": "http://www.merz-akademie.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": {
+      "partner": "Taipei National University of the Arts（國立臺北藝術大學）",
+      "url": "https://www.merz-akademie.de/international-office/"
+    }
   },
   {
     "id": "paedagogische-hochschule-freiburg",
@@ -1371,7 +1669,13 @@
       "nat": "https://www.ph-freiburg.de/",
       "eng": "https://www.ph-freiburg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.ph-freiburg.de/",
+      "bachelor": "https://www.ph-freiburg.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "paedagogische-hochschule-heidelberg",
@@ -1392,7 +1696,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "paedagogische-hochschule-karlsruhe",
@@ -1431,7 +1738,13 @@
       "cs": "https://www.ph-karlsruhe.de/",
       "biz": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.ph-karlsruhe.de/",
+      "master": "https://www.ph-karlsruhe.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "paedagogische-hochschule-ludwigsburg",
@@ -1466,7 +1779,10 @@
       "art": "https://www.ph-ludwigsburg.de/en/",
       "edu": "https://www.ph-ludwigsburg.de/en/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "paedagogische-hochschule-schwaebisch-gmuend",
@@ -1507,7 +1823,13 @@
       "nat": "http://www.ph-gmuend.de/hochschule/fakultaeten",
       "eng": "http://www.ph-gmuend.de/studium/studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.ph-gmuend.de/studium/studiengaenge",
+      "bachelor": "http://www.ph-gmuend.de/studium/studiengaenge"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "paedagogische-hochschule-weingarten",
@@ -1544,7 +1866,14 @@
       "med": "https://www.ph-weingarten.de/",
       "biz": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.ph-weingarten.de/",
+      "master": "https://www.ph-weingarten.de/",
+      "lang_en": "https://www.ph-weingarten.de/de/studium/internationale-und-gaststudierende"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "ruprecht-karls-universitaet-heidelberg",
@@ -1585,7 +1914,13 @@
       "soc": "https://www.uni-heidelberg.de/en/institutions/faculties",
       "med": "https://www.uni-heidelberg.de/en/institutions/faculties"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-heidelberg.de/en/study",
+      "master": "https://www.uni-heidelberg.de/en/study"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "srh-fernhochschule",
@@ -1622,7 +1957,15 @@
       "cs": "https://www.mobile-university.de/de/startseite/",
       "eng": "https://www.mobile-university.de/de/startseite/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.mobile-university.de/de/startseite/",
+      "master": "https://www.mobile-university.de/de/startseite/",
+      "tuition": "https://www.mobile-university.de/de/startseite/",
+      "lang_en": "https://www.mobile-university.de/master-fernstudium/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "srh-hochschule-heidelberg",
@@ -1663,7 +2006,14 @@
       "nat": "https://www.srh-hochschule-heidelberg.de/de/programmfinder/",
       "agri": "https://www.srh-hochschule-heidelberg.de/de/programmfinder/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.srh-hochschule-heidelberg.de/",
+      "master": "https://www.srh-hochschule-heidelberg.de/",
+      "lang_en": "https://www.srh-hochschule-heidelberg.de/de/programmfinder/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "staatliche-akademie-der-bildenden-kuenste-karlsruhe",
@@ -1688,7 +2038,14 @@
     "fields_src": {
       "edu": "http://www.kunstakademie-karlsruhe.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.kunstakademie-karlsruhe.de",
+      "master": "http://www.kunstakademie-karlsruhe.de",
+      "tuition": "http://www.kunstakademie-karlsruhe.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "staatliche-akademie-der-bildenden-kuenste-stuttgart",
@@ -1715,9 +2072,16 @@
     "fields_src": {
       "art": "https://www.abk-stuttgart.de/",
       "edu": "https://www.abk-stuttgart.de/",
-      "biz": "https://www.abk-stuttgart.de/studienangebot/industrial-design/"
+      "biz": "https://www.abk-stuttgart.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.abk-stuttgart.de/",
+      "bachelor": "https://www.abk-stuttgart.de/studienangebot/architektur/",
+      "tuition": "https://www.abk-stuttgart.de/studium/gebuehren/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "staatliche-hochschule-fuer-gestaltung-karlsruhe",
@@ -1744,7 +2108,12 @@
       "art": "http://www.hfg-karlsruhe.de",
       "hum": "http://www.hfg-karlsruhe.de/studium/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "http://www.hfg-karlsruhe.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "staatliche-hochschule-fuer-musik-trossingen",
@@ -1771,7 +2140,14 @@
       "art": "http://www.mh-trossingen.de//",
       "edu": "http://www.mh-trossingen.de//"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "tuition": "http://www.mh-trossingen.de//",
+      "bachelor": "http://www.mh-trossingen.de//",
+      "master": "http://www.mh-trossingen.de//"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "staatliche-hochschule-fuer-musik-und-darstellende-kunst-mann",
@@ -1798,7 +2174,13 @@
       "art": "http://www.muho-mannheim.de/",
       "edu": "http://www.muho-mannheim.de/studienangebote/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.muho-mannheim.de/",
+      "master": "http://www.muho-mannheim.de/studienangebote/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "staatliche-hochschule-fuer-musik-und-darstellende-kunst-stut",
@@ -1825,7 +2207,14 @@
       "art": "http://www.mh-stuttgart.de",
       "edu": "http://www.mh-stuttgart.de/fakultaeten-und-institute"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.mh-stuttgart.de/studiengaenge",
+      "master": "http://www.mh-stuttgart.de/studiengaenge",
+      "tuition": "http://www.mh-stuttgart.de/vor-dem-studium"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-mannheim",
@@ -1862,7 +2251,13 @@
       "soc": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge.html",
       "edu": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hs-mannheim.de/",
+      "bachelor": "https://www.hs-mannheim.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-ulm",
@@ -1897,7 +2292,15 @@
       "art": "http://hs-ulm.de",
       "nat": "http://hs-ulm.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://hs-ulm.de",
+      "master": "http://hs-ulm.de",
+      "lang_en": "http://hs-ulm.de",
+      "tuition": "http://hs-ulm.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "theologische-hochschule-reutlingen",
@@ -1926,7 +2329,14 @@
       "theo": "http://www.th-reutlingen.de/",
       "edu": "http://www.th-reutlingen.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.th-reutlingen.de/",
+      "master": "http://www.th-reutlingen.de/",
+      "tuition": "http://www.th-reutlingen.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-hohenheim",
@@ -1969,7 +2379,13 @@
       "eng": "https://www.uni-hohenheim.de/fakultaeten-institute",
       "theo": "https://www.uni-hohenheim.de/fakultaeten-institute"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-hohenheim.de/",
+      "master": "https://www.uni-hohenheim.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-konstanz",
@@ -2008,7 +2424,15 @@
       "edu": "https://www.uni-konstanz.de/studieren/vor-dem-studium/studienangebot/studiengaenge-a-z/",
       "med": "https://www.uni-konstanz.de/studieren/vor-dem-studium/studienangebot/studiengaenge-a-z/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-konstanz.de/",
+      "master": "https://www.uni-konstanz.de/",
+      "tuition": "https://www.uni-konstanz.de/studieren/vor-dem-studium/studienangebot/studiengaenge-a-z/",
+      "lang_en": "https://www.uni-konstanz.de/international-office/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-mannheim",
@@ -2047,7 +2471,13 @@
       "art": "https://www.uni-mannheim.de/",
       "hum": "https://www.uni-mannheim.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-mannheim.de/",
+      "master": "https://www.uni-mannheim.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-stuttgart",
@@ -2088,7 +2518,13 @@
       "med": "https://www.uni-stuttgart.de/studium/bachelor/",
       "soc": "https://www.uni-stuttgart.de/studium/bachelor/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-stuttgart.de",
+      "master": "https://www.uni-stuttgart.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-ulm",
@@ -2127,7 +2563,15 @@
       "edu": "https://www.uni-ulm.de/",
       "biz": "https://www.uni-ulm.de/universitaet/organisation-einrichtungen/fakultaeten/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.uni-ulm.de/",
+      "bachelor": "https://www.uni-ulm.de/",
+      "tuition": "https://www.uni-ulm.de/",
+      "lang_en": "https://www.uni-ulm.de/studium/bewerbung-und-immatrikulation/masterstudiengaenge/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "vwa-hochschule-fuer-berufsbegleitendes-studium",
@@ -2156,7 +2600,13 @@
       "eng": "https://w-vwa.de/",
       "soc": "https://w-vwa.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://w-vwa.de/",
+      "master": "https://w-vwa.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "zeppelin-universitaet",
@@ -2187,7 +2637,13 @@
       "soc": "http://www.zeppelin-university.com",
       "cs": "http://www.zeppelin-university.com"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.zeppelin-university.com",
+      "master": "http://www.zeppelin-university.com"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "media-akademie-hochschule-stuttgart",
@@ -2208,7 +2664,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "akademie-der-bildenden-kuenste-muenchen",
@@ -2237,7 +2696,13 @@
       "edu": "https://www.adbk.de/de/studium/lehrangebot.html",
       "med": "https://www.adbk.de/de/studium/lehrangebot.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.adbk.de/",
+      "bachelor": "https://www.adbk.de/de/studium/lehrangebot.html"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "akademie-der-bildenden-kuenste-nuernberg",
@@ -2264,7 +2729,13 @@
       "edu": "https://adbk-nuernberg.de",
       "art": "https://adbk-nuernberg.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://adbk-nuernberg.de",
+      "master": "https://adbk-nuernberg.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "augustana-hochschule-neuendettelsau",
@@ -2293,7 +2764,10 @@
       "hum": "http://www.augustana.de",
       "art": "http://www.augustana.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "evangelische-hochschule-nuernberg",
@@ -2326,7 +2800,14 @@
       "soc": "https://www.evhn.de/",
       "edu": "https://www.evhn.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.evhn.de/",
+      "master": "https://www.evhn.de/",
+      "lang_en": "https://www.evhn.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "friedrich-alexander-universitaet-erlangen-nuernberg",
@@ -2347,7 +2828,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-der-bayerischen-wirtschaft",
@@ -2378,7 +2862,15 @@
       "biz": "http://hdbw-hochschule.de/studium",
       "art": "http://hdbw-hochschule.de/masterstudium"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://hdbw-hochschule.de",
+      "master": "http://hdbw-hochschule.de",
+      "tuition": "http://hdbw-hochschule.de",
+      "lang_en": "http://hdbw-hochschule.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-hof",
@@ -2407,7 +2899,14 @@
       "eng": "https://www.hof-university.de/",
       "biz": "https://www.hof-university.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hof-university.de/ueber-die-hochschule/fakultaeten.html",
+      "master": "https://www.hof-university.de/studium.html",
+      "tuition": "https://www.hof-university.de/studium/dual-studieren.html"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-fernsehen-und-film-muenchen",
@@ -2432,7 +2931,13 @@
     "fields_src": {
       "art": "https://www.hff-muenchen.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hff-muenchen.de",
+      "master": "https://www.hff-muenchen.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-katholische-kirchenmusik-und-musikpaedagogik",
@@ -2459,7 +2964,13 @@
       "art": "http://www.hfkm-regensburg.de/",
       "edu": "http://www.hfkm-regensburg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hfkm-regensburg.de/",
+      "master": "http://www.hfkm-regensburg.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-nuernberg",
@@ -2486,7 +2997,13 @@
       "art": "http://www.hfm-nuernberg.de/",
       "edu": "http://www.hfm-nuernberg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hfm-nuernberg.de/",
+      "master": "http://www.hfm-nuernberg.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-wuerzburg",
@@ -2515,7 +3032,13 @@
       "med": "https://www.hfm-wuerzburg.de",
       "edu": "https://www.hfm-wuerzburg.de/studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hfm-wuerzburg.de",
+      "bachelor": "https://www.hfm-wuerzburg.de/studiengaenge"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-und-theater-muenchen",
@@ -2546,7 +3069,13 @@
       "med": "https://hmtm.de/",
       "soc": "https://hmtm.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://hmtm.de/",
+      "master": "https://hmtm.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-philosophie-muenchen",
@@ -2573,7 +3102,13 @@
       "hum": "http://www.hfph.de/",
       "med": "http://www.hfph.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hfph.de/",
+      "master": "http://www.hfph.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-ansbach",
@@ -2610,7 +3145,14 @@
       "art": "http://www.hs-ansbach.de",
       "nat": "http://www.hs-ansbach.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "http://www.hs-ansbach.de",
+      "bachelor": "http://www.hs-ansbach.de",
+      "master": "http://www.hs-ansbach.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-coburg",
@@ -2647,7 +3189,15 @@
       "art": "https://www.hs-coburg.de/studieren/bachelor/",
       "med": "https://www.hs-coburg.de/studieren/master/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-coburg.de/",
+      "master": "http://www.hs-coburg.de/",
+      "lang_en": "https://www.hs-coburg.de/studieren/bachelor/",
+      "tuition": "https://www.hs-coburg.de/studieren/anmelden-und-einschreiben/internationale-bewerberinnen/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-kempten",
@@ -2684,7 +3234,13 @@
       "nat": "http://www.hochschule-kempten.de/studienangebot/bachelor",
       "art": "http://www.hochschule-kempten.de/studienangebot/bachelor"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hochschule-kempten.de/",
+      "master": "http://www.hochschule-kempten.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-landshut",
@@ -2721,7 +3277,15 @@
       "med": "http://www.haw-landshut.de/",
       "art": "http://www.haw-landshut.de/studienangebot"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.haw-landshut.de/studienangebot",
+      "master": "http://www.haw-landshut.de/studienangebot",
+      "lang_en": "http://www.haw-landshut.de/internationales",
+      "tuition": "http://www.haw-landshut.de/internationales"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-muenchen",
@@ -2754,7 +3318,14 @@
       "cs": "http://hm.edu/",
       "soc": "http://hm.edu/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://hm.edu/",
+      "master": "http://hm.edu/",
+      "lang_en": "http://hm.edu/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-neu-ulm",
@@ -2775,7 +3346,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-weihenstephan-trie",
@@ -2794,17 +3368,12 @@
     "hrk_member": true,
     "website": "https://www.hswt.de/en.html",
     "updated_at": "2026-12",
-    "fields": [
-      "agri",
-      "art",
-      "eng"
-    ],
-    "fields_src": {
-      "eng": "https://www.hswt.de/en.html",
-      "agri": "https://www.hswt.de/en.html",
-      "art": "https://www.hswt.de/hochschule/organisation/fakultaeten"
-    },
-    "fields_status": "ok"
+    "fields": [],
+    "fields_src": {},
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-angewandtes-management",
@@ -2825,7 +3394,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-den-oeffentlichen-dienst-in-bayern",
@@ -2852,7 +3424,13 @@
       "med": "http://www.hfoed.bayern.de/",
       "cs": "http://www.hfoed.bayern.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hfoed.bayern.de/",
+      "master": "http://www.hfoed.bayern.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-evangelische-kirchenmusik-der-evangelisch-lu",
@@ -2879,7 +3457,14 @@
       "art": "https://www.hfk-bayreuth.de/",
       "edu": "https://www.hfk-bayreuth.de/studieren/bachelorstudiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hfk-bayreuth.de/",
+      "master": "https://www.hfk-bayreuth.de/",
+      "tuition": "https://www.hfk-bayreuth.de/studieren"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "sprachen-dolmetscher-institut-muenchen",
@@ -2906,7 +3491,14 @@
       "med": "https://www.sdi-muenchen.de/kurse/deutsch-lernen",
       "art": "https://www.sdi-muenchen.de/kurse/deutsch-lernen"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.sdi-muenchen.de/",
+      "master": "https://www.sdi-muenchen.de/",
+      "tuition": "https://www.sdi-muenchen.de/hochschule/ueber-uns"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "julius-maximilians-universitaet-wuerzburg",
@@ -2937,7 +3529,12 @@
       "med": "http://www.uni-wuerzburg.de/en/",
       "biz": "http://www.uni-wuerzburg.de/en/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "http://www.uni-wuerzburg.de/en/studying-at-jmu/prospective-students/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "katholische-stiftungshochschule-muenchen",
@@ -2968,7 +3565,13 @@
       "med": "https://www.ksh-muenchen.de/",
       "art": "https://www.ksh-muenchen.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.ksh-muenchen.de/",
+      "master": "https://www.ksh-muenchen.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "katholische-universitaet-eichstaett-ingolstadt",
@@ -3001,7 +3604,14 @@
       "theo": "https://www.ku.de/en/study-at-the-ku/experience-the-ku/ku-scouts",
       "cs": "https://www.ku.de/en/study-at-the-ku/experience-the-ku/ku-scouts"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.ku.de/en/",
+      "bachelor": "https://www.ku.de/en/study-at-the-ku/experience-the-ku/ku-scouts",
+      "lang_en": "https://www.ku.de/en/study-at-the-ku/experience-the-ku/information-for-international-students"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "ludwig-maximilians-universitaet-muenchen",
@@ -3022,7 +3632,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "munich-business-school",
@@ -3059,7 +3672,15 @@
       "cs": "https://www.munich-business-school.de/master/pre-master",
       "hum": "https://www.munich-business-school.de/master/pre-master"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.munich-business-school.de/",
+      "master": "https://www.munich-business-school.de/",
+      "tuition": "https://www.munich-business-school.de/mbs/international/studieren-im-ausland",
+      "lang_en": "https://www.munich-business-school.de/en/mbs/international/study-abroad-portal"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "ostbayerische-technische-hochschule-amberg-weiden",
@@ -3096,7 +3717,14 @@
       "med": "http://www.oth-aw.de/studium/studienangebote/studiengaenge/",
       "nat": "http://www.oth-aw.de/studium/studienangebote/studiengaenge/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.oth-aw.de/",
+      "bachelor": "http://www.oth-aw.de/",
+      "lang_en": "http://www.oth-aw.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "ostbayerische-technische-hochschule-regensburg",
@@ -3133,7 +3761,13 @@
       "eng": "http://www.oth-regensburg.de/die-oth/organisation/fakultaeten",
       "nat": "http://www.oth-regensburg.de/die-oth/organisation/fakultaeten"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.oth-regensburg.de/",
+      "master": "http://www.oth-regensburg.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "otto-friedrich-universitaet-bamberg",
@@ -3154,7 +3788,12 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.uni-bamberg.de/es/universidad-de-bamberg/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "srh-wilhelm-loehe-hochschule",
@@ -3195,7 +3834,14 @@
       "nat": "https://www.srh-university.de/de/programmfinder/",
       "agri": "https://www.srh-university.de/de/programmfinder/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.srh-university.de/de/",
+      "master": "https://www.srh-university.de/de/",
+      "lang_en": "https://www.srh-university.de/de/programmfinder/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-aschaffenburg",
@@ -3226,7 +3872,13 @@
       "cs": "http://www.th-ab.de/hochschule/organisation/fakultaeten/",
       "biz": "http://www.th-ab.de/studium/vor-dem-studium/studiengaenge-von-a-z/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.th-ab.de",
+      "bachelor": "http://www.th-ab.de/studium/vor-dem-studium/studiengaenge-von-a-z/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-augsburg",
@@ -3259,7 +3911,14 @@
       "cs": "http://www.tha.de/",
       "biz": "http://www.tha.de/studium/studienangebot/bachelorstudiengaenge/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.tha.de/",
+      "master": "http://www.tha.de/",
+      "lang_en": "http://www.tha.de/studium/studienangebot/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-deggendorf",
@@ -3296,7 +3955,14 @@
       "med": "https://www.th-deg.de/de/weiterbildung/bachelor",
       "soc": "https://www.th-deg.de/de/weiterbildung/master"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.th-deg.de/",
+      "master": "https://www.th-deg.de/",
+      "tuition": "https://www.th-deg.de/de/studieninteressierte/finanzierung-und-stipendien"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-ingolstadt",
@@ -3333,7 +3999,15 @@
       "med": "https://www.thi.de/studium/studium-an-der-thi/",
       "soc": "https://www.thi.de/studium/studium-an-der-thi/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.thi.de/",
+      "bachelor": "https://www.thi.de/studium/studienangebote/duales-studium/",
+      "tuition": "https://www.thi.de/studium/studienfinanzierung/",
+      "lang_en": "https://www.thi.de/studium/internationale-vollstudierende/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-nuernberg-georg-simon-ohm",
@@ -3368,7 +4042,15 @@
       "biz": "https://www.th-nuernberg.de/",
       "soc": "https://www.th-nuernberg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.th-nuernberg.de/",
+      "master": "https://www.th-nuernberg.de/",
+      "lang_en": "https://www.th-nuernberg.de/",
+      "tuition": "https://www.th-nuernberg.de/internationales/ohm-international-school/internationale-studiengaenge/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-rosenheim",
@@ -3409,7 +4091,14 @@
       "biz": "https://www.th-rosenheim.de/studium-und-weiterbildung/studienauswahl",
       "hum": "https://www.th-rosenheim.de/die-hochschule/fakultaeten"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.th-rosenheim.de/",
+      "lang_en": "https://www.th-rosenheim.de/studium-und-weiterbildung/studienauswahl",
+      "master": "https://www.th-rosenheim.de/studium-und-weiterbildung/studienauswahl"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-wuerzburg-schweinfurt",
@@ -3450,7 +4139,15 @@
       "nat": "http://www.thws.de/",
       "edu": "http://www.thws.de/studium-an-der-thws/studieren/studiengaenge/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.thws.de/",
+      "bachelor": "http://www.thws.de/",
+      "lang_en": "http://www.thws.de/",
+      "tuition": "http://www.thws.de/studium-an-der-thws/studieren/studiengaenge/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-universitaet-muenchen",
@@ -3491,7 +4188,14 @@
       "cs": "https://www.tum.de/",
       "biz": "https://www.tum.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.tum.de/",
+      "master": "https://www.tum.de/",
+      "tuition": "https://www.tum.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-universitaet-nuernberg",
@@ -3518,7 +4222,13 @@
       "cs": "https://www.utn.de/",
       "soc": "https://www.utn.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.utn.de/",
+      "bachelor": "https://www.utn.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "ukrainische-freie-universitaet",
@@ -3551,7 +4261,12 @@
       "edu": "https://www.ufu-muenchen.de/",
       "art": "https://www.ufu-muenchen.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.ufu-muenchen.de/studium/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-augsburg",
@@ -3596,7 +4311,13 @@
       "edu": "http://www.uni-augsburg.de/de/studium/studienangebot/uebersicht/",
       "theo": "http://www.uni-augsburg.de/de/studium/studienangebot/uebersicht/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.uni-augsburg.de/",
+      "bachelor": "http://www.uni-augsburg.de/de/studium/studienangebot/uebersicht/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-bayreuth",
@@ -3627,7 +4348,13 @@
       "soc": "https://www.uni-bayreuth.de/en/",
       "hum": "https://www.uni-bayreuth.de/en/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-bayreuth.de/en/",
+      "master": "https://www.uni-bayreuth.de/en/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-passau",
@@ -3662,7 +4389,14 @@
       "eng": "https://www.uni-passau.de/en/",
       "theo": "https://www.uni-passau.de/en/university/faculties"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-passau.de/en/",
+      "master": "https://www.uni-passau.de/en/",
+      "lang_en": "https://www.uni-passau.de/en/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-regensburg",
@@ -3695,7 +4429,13 @@
       "hum": "https://www.uni-regensburg.de/en/university/organization/faculties",
       "med": "https://www.uni-regensburg.de/en/university/organization/faculties"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.uni-regensburg.de/en",
+      "tuition": "https://www.uni-regensburg.de/en/studies/beyond-studying/funding-your-studies"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-der-bundeswehr-muenchen",
@@ -3732,7 +4472,13 @@
       "soc": "https://www.unibw.de/studium/studieninformation/studiengaenge/studiengaenge",
       "biz": "https://www.unibw.de/home/fakultaeten"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.unibw.de/studium/studieninformation/studiengaenge/studiengaenge",
+      "master": "https://www.unibw.de/studium/studieninformation/studiengaenge/studiengaenge"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "akkon-hochschule-fuer-humanwissenschaften",
@@ -3763,7 +4509,14 @@
       "soc": "http://www.akkon-hochschule.de/",
       "art": "http://www.akkon-hochschule.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.akkon-hochschule.de/",
+      "master": "http://www.akkon-hochschule.de/",
+      "tuition": "http://www.akkon-hochschule.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "alice-salomon-hochschule-berlin",
@@ -3794,7 +4547,13 @@
       "soc": "https://www.ash-berlin.eu/",
       "edu": "https://www.ash-berlin.eu/studium/studiengaenge/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.ash-berlin.eu/",
+      "bachelor": "https://www.ash-berlin.eu/studium/studiengaenge/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "bsp-business-law-school-berlin",
@@ -3821,7 +4580,14 @@
       "soc": "https://www.businessschool-berlin.de/",
       "biz": "https://www.businessschool-berlin.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.businessschool-berlin.de/",
+      "master": "https://www.businessschool-berlin.de/",
+      "lang_en": "https://www.businessschool-berlin.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "bard-college-berlin-a-liberal-arts-university",
@@ -3848,7 +4614,12 @@
       "biz": "http://www.berlin.bard.edu",
       "hum": "http://www.berlin.bard.edu"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.berlin.bard.edu"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "barenboim-said-akademie",
@@ -3875,7 +4646,13 @@
       "art": "https://barenboimsaid.de",
       "hum": "https://barenboimsaid.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://barenboimsaid.de",
+      "master": "https://barenboimsaid.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "berlin-international-university-of-applied-sciences",
@@ -3902,7 +4679,13 @@
       "biz": "https://www.berlin-international.de",
       "cs": "https://www.berlin-international.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.berlin-international.de",
+      "lang_en": "https://www.berlin-international.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "berliner-hochschule-fuer-technik",
@@ -3941,7 +4724,15 @@
       "biz": "https://www.bht-berlin.de/studiengaenge",
       "agri": "https://www.bht-berlin.de/studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.bht-berlin.de/",
+      "master": "https://www.bht-berlin.de/",
+      "lang_en": "https://www.bht-berlin.de/",
+      "tuition": "https://www.bht-berlin.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "code-university-of-applied-sciences",
@@ -3968,7 +4759,15 @@
       "eng": "https://code.berlin",
       "biz": "https://code.berlin"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://code.berlin",
+      "master": "https://code.berlin",
+      "tuition": "https://code.berlin/en/study/bachelor/financing/tuition",
+      "lang_en": "https://code.berlin/en/study/master/tuition"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "dhgs-deutsche-hochschule-fuer-gesundheit-und-sport",
@@ -3989,7 +4788,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "digital-business-university-of-applied-sciences",
@@ -4014,7 +4816,14 @@
     "fields_src": {
       "cs": "https://dbuas.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://dbuas.de/",
+      "master": "https://dbuas.de/",
+      "tuition": "https://dbuas.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "esmt-european-school-of-management-and-technology",
@@ -4041,7 +4850,12 @@
       "cs": "https://esmt.berlin/",
       "soc": "https://esmt.berlin/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://esmt.berlin/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "evangelische-hochschule-berlin",
@@ -4072,7 +4886,14 @@
       "med": "https://www.eh-berlin.de",
       "art": "https://www.eh-berlin.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.eh-berlin.de",
+      "master": "https://www.eh-berlin.de",
+      "lang_en": "https://www.eh-berlin.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "freie-universitaet-berlin",
@@ -4093,15 +4914,24 @@
     "updated_at": "2026-12",
     "fields": [
       "edu",
+      "med",
       "nat",
       "soc"
     ],
     "fields_src": {
       "soc": "https://www.fu-berlin.de/",
       "nat": "https://www.fu-berlin.de/",
-      "edu": "https://www.fu-berlin.de/"
+      "edu": "https://www.fu-berlin.de/",
+      "med": "https://www.fu-berlin.de/presse/informationen/fup/2026/fup_26_151-sfb1349-foerderung-fluor-spezifische-wechselwirkungen/index.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.fu-berlin.de/studium/studienangebot/index.html",
+      "master": "https://www.fu-berlin.de/studium/studienangebot/index.html",
+      "lang_en": "https://www.fu-berlin.de/studium/studienangebot/index.html"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "health-innovation-university-of-applied-sciences",
@@ -4122,7 +4952,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hertie-school",
@@ -4149,7 +4982,13 @@
       "cs": "http://www.hertie-school.org/",
       "biz": "http://www.hertie-school.org/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.hertie-school.org/",
+      "tuition": "http://www.hertie-school.org/en/mia"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-hanns-eisler-berlin",
@@ -4174,7 +5013,10 @@
     "fields_src": {
       "art": "https://www.hfm-berlin.de/en/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-schauspielkunst-ernst-busch",
@@ -4199,7 +5041,10 @@
     "fields_src": {
       "art": "https://www.hfs-berlin.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-technik-und-wirtschaft-berlin",
@@ -4219,6 +5064,7 @@
     "website": "https://www.htw-berlin.de/",
     "updated_at": "2026-12",
     "fields": [
+      "art",
       "biz",
       "cs",
       "eng",
@@ -4228,9 +5074,17 @@
       "biz": "https://www.htw-berlin.de/studium/studiengaenge",
       "eng": "https://www.htw-berlin.de/studium/studiengaenge",
       "nat": "https://www.htw-berlin.de/studium/studiengaenge",
-      "cs": "https://www.htw-berlin.de/studium/studiengaenge"
+      "cs": "https://www.htw-berlin.de/studium/studiengaenge",
+      "art": "https://www.htw-berlin.de/hochschule/hochschulprofil/transfer-kooperation"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.htw-berlin.de/",
+      "bachelor": "https://www.htw-berlin.de/",
+      "lang_en": "https://www.htw-berlin.de/international"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-wirtschaft-und-recht-berlin",
@@ -4265,7 +5119,13 @@
       "hum": "https://www.hwr-berlin.de/",
       "eng": "https://www.hwr-berlin.de/studium/studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hwr-berlin.de/",
+      "master": "https://www.hwr-berlin.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-soziale-arbeit-und-paedagogik",
@@ -4285,6 +5145,7 @@
     "website": "http://www.hsap.de/",
     "updated_at": "2026-12",
     "fields": [
+      "art",
       "edu",
       "nat",
       "soc"
@@ -4292,9 +5153,16 @@
     "fields_src": {
       "soc": "http://www.hsap.de/",
       "edu": "http://www.hsap.de/",
-      "nat": "http://www.hsap.de/"
+      "nat": "http://www.hsap.de/",
+      "art": "http://www.hsap.de/weiterbildung/sprachkompetenz-foerdern-gemeinsam-fuer-starke-grundschulkinder/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hsap.de/",
+      "master": "http://www.hsap.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "humboldt-universitaet-zu-berlin",
@@ -4315,7 +5183,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "international-psychoanalytic-university-berlin",
@@ -4336,6 +5207,7 @@
     "updated_at": "2026-12",
     "fields": [
       "art",
+      "cs",
       "hum",
       "med",
       "soc"
@@ -4344,9 +5216,18 @@
       "art": "https://www.ipu-berlin.de/",
       "soc": "https://www.ipu-berlin.de/",
       "med": "https://www.ipu-berlin.de/",
-      "hum": "https://www.ipu-berlin.de/"
+      "hum": "https://www.ipu-berlin.de/",
+      "cs": "https://www.ipu-berlin.de/finanzierung-und-foerderung/deutschlandstipendium"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.ipu-berlin.de/",
+      "bachelor": "https://www.ipu-berlin.de/",
+      "lang_en": "https://www.ipu-berlin.de/",
+      "tuition": "https://www.ipu-berlin.de/studium/downloads"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "katholische-hochschule-fuer-sozialwesen-berlin",
@@ -4375,7 +5256,10 @@
       "edu": "https://www.khsb-berlin.de/hochschule/hochschulportrait/hochschulprofil/katholisches-profil.html",
       "theo": "https://www.khsb-berlin.de/hochschule/hochschulportrait/hochschulprofil/katholisches-profil.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "kunsthochschule-berlin-weissensee",
@@ -4404,7 +5288,13 @@
       "art": "https://www.kh-berlin.de/",
       "cs": "https://www.kh-berlin.de/hochschule/profil/fachgebiete/ba/ma-produkt-design"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.kh-berlin.de/",
+      "bachelor": "https://www.kh-berlin.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "media-university-of-applied-sciences",
@@ -4435,7 +5325,13 @@
       "hum": "https://www.hmkw.de/en/",
       "cs": "https://www.hmkw.de/en/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hmkw.de/en/",
+      "master": "https://www.hmkw.de/en/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "mediadesign-hochschule-fuer-design-und-informatik",
@@ -4468,7 +5364,14 @@
       "cs": "http://www.mediadesign.de",
       "soc": "http://www.mediadesign.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.mediadesign.de",
+      "master": "http://www.mediadesign.de",
+      "tuition": "http://www.mediadesign.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "msb-medical-school-berlin",
@@ -4501,7 +5404,13 @@
       "biz": "http://www.medicalschool-berlin.de/",
       "nat": "http://www.medicalschool-berlin.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.medicalschool-berlin.de/",
+      "master": "http://www.medicalschool-berlin.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "psychologische-hochschule-berlin-phb",
@@ -4528,7 +5437,13 @@
       "soc": "http://www.psychologische-hochschule.de/",
       "med": "http://www.psychologische-hochschule.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.psychologische-hochschule.de/",
+      "master": "http://www.psychologische-hochschule.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "quadriga-hochschule-berlin",
@@ -4555,7 +5470,13 @@
       "eng": "https://www.quadriga-hochschule.com/mba-master-studium/flexibilitaet-durch-yourmba/",
       "art": "https://www.quadriga-hochschule.com/mba-master-studium/unsere-versprechen-fuer-ihren-erfolg/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.quadriga-hochschule.com/",
+      "lang_en": "https://www.quadriga-hochschule.com/mba-master-studium/faq-zum-studienangebot/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "srh-berlin-university-of-applied-sciences",
@@ -4576,7 +5497,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-universitaet-berlin",
@@ -4613,7 +5537,13 @@
       "hum": "https://www.tu.berlin/humanities",
       "soc": "https://www.tu.berlin/vm"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.tu.berlin/",
+      "master": "https://www.tu.berlin/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "touro-university-berlin",
@@ -4634,7 +5564,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-der-kuenste-berlin",
@@ -4659,7 +5592,13 @@
     "fields_src": {
       "art": "https://www.udk-berlin.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.udk-berlin.de/studium/tanz-und-choreographie-am-hochschuluebergreifenden-zentrum-tanz-berlin/",
+      "bachelor": "https://www.udk-berlin.de/studium/tanz-und-choreographie-am-hochschuluebergreifenden-zentrum-tanz-berlin/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "victoria-internationale-hochschule",
@@ -4684,7 +5623,12 @@
     "fields_src": {
       "biz": "http://www.hwtk.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hwtk.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "bbw-hochschule",
@@ -4711,7 +5655,14 @@
       "eng": "https://www.bbw-hochschule.de/",
       "biz": "https://www.bbw-hochschule.de/studium.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.bbw-hochschule.de/",
+      "lang_en": "https://www.bbw-hochschule.de/",
+      "bachelor": "https://www.bbw-hochschule.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "cole-sup-rieure-de-commerce-de-paris",
@@ -4742,7 +5693,15 @@
       "soc": "https://escp.eu/programmes/bachelor-in-management-BSc",
       "eng": "https://escp.eu/programmes/master-in-management"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://escp.eu/",
+      "master": "https://escp.eu/",
+      "tuition": "https://escp.eu/programmes/bachelor-in-politics-economics-and-management",
+      "lang_en": "https://escp.eu/programmes/master-in-management"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "brandenburgische-technische-universitaet-cottbus-senftenberg",
@@ -4781,7 +5740,14 @@
       "nat": "https://www.b-tu.de/studium/studienangebot/studiengaenge?tx_btucoursesofstudies_course%5Bfilter%5D%5BdegreeType%5D%5B0%5D=1&cHash=50e84b4ff0aec71b05db33b6df01948d",
       "biz": "https://www.b-tu.de/studium/studienangebot/studiengaenge?tx_btucoursesofstudies_course%5Bfilter%5D%5BdegreeType%5D%5B0%5D=1&cHash=50e84b4ff0aec71b05db33b6df01948d"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.b-tu.de/",
+      "master": "https://www.b-tu.de/",
+      "lang_en": "https://www.b-tu.de/international/aus-dem-ausland-an-die-btu/studium-mit-abschluss"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "deutsche-hochschule-fuer-angewandte-wissenschaften",
@@ -4810,7 +5776,12 @@
       "cs": "https://gu-hochschule.de/",
       "soc": "https://gu-hochschule.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://gu-hochschule.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "europa-universitaet-viadrina-frankfurt-oder",
@@ -4837,7 +5808,13 @@
       "biz": "https://www.europa-uni.de",
       "hum": "https://www.europa-uni.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.europa-uni.de",
+      "master": "https://www.europa-uni.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-potsdam",
@@ -4870,7 +5847,16 @@
       "med": "http://www.fh-potsdam.de/",
       "soc": "http://www.fh-potsdam.de/studium-weiterbildung/studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.fh-potsdam.de/",
+      "master": "http://www.fh-potsdam.de/studium-weiterbildung/studiengaenge"
+    },
+    "uni_assist": true,
+    "taiwan_partner": {
+      "partner": "Taipei Tech（國立臺北科技大學）",
+      "url": "https://www.fh-potsdam.de/campus-services/internationales/wege-welt-studierende/studieren-im-ausland/weltweit-bilateraler-austausch/auslandsaufenthalt-taipei-tech-taiwan"
+    }
   },
   {
     "id": "fachhochschule-fuer-finanzen-des-landes-brandenburg",
@@ -4899,7 +5885,10 @@
       "soc": "https://fhf.brandenburg.de/fhf/de/studium/vor-dem-studium/bewerbungsverfahren/",
       "biz": "https://fhf.brandenburg.de/fhf/de/studium/vor-dem-studium/bewerbungsverfahren/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-fuer-sport-und-management-potsdam",
@@ -4926,7 +5915,14 @@
       "edu": "https://www.fhsmp.de/",
       "med": "https://www.fhsmp.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.fhsmp.de/",
+      "master": "https://www.fhsmp.de/",
+      "tuition": "https://www.fhsmp.de/masterstudiengaenge-fhsmp/masterstudium-in-sporttherapie-und-bewegungstherapie-an-der-fhsmp/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "filmuniversitaet-babelsberg-konrad-wolf",
@@ -4953,7 +5949,14 @@
       "art": "http://www.filmuniversitaet.de/",
       "hum": "http://www.filmuniversitaet.de/studium/studienangebot/bachelorstudiengaenge/drehbuch-dramaturgie"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.filmuniversitaet.de/",
+      "master": "http://www.filmuniversitaet.de/",
+      "lang_en": "http://www.filmuniversitaet.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "german-university-of-digital-science",
@@ -4982,7 +5985,12 @@
       "biz": "https://german-uds.de/",
       "cs": "https://german-uds.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://german-uds.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "gisma-university-of-applied-sciences",
@@ -5011,7 +6019,15 @@
       "eng": "https://www.gisma.com/programmes/postgraduate",
       "biz": "https://www.gisma.com/programmes/shortcourse"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "tuition": "https://www.gisma.com/",
+      "bachelor": "https://www.gisma.com/",
+      "master": "https://www.gisma.com/",
+      "lang_en": "https://www.gisma.com/blog/cost-of-studying-in-germany-for-international-students"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "health-and-medical-university-potsdam",
@@ -5040,7 +6056,13 @@
       "edu": "https://www.health-and-medical-university.de/",
       "soc": "https://www.health-and-medical-university.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.health-and-medical-university.de/",
+      "master": "https://www.health-and-medical-university.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-der-polizei-des-landes-brandenburg",
@@ -5061,7 +6083,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-nachhaltige-entwicklung-eberswalde",
@@ -5088,7 +6113,13 @@
       "eng": "http://www.hnee.de",
       "agri": "http://www.hnee.de/studium/studium-hnee/studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.hnee.de",
+      "bachelor": "http://www.hnee.de/studium/studium-hnee/studiengaenge"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "medizinische-hochschule-brandenburg-theodor-fontane",
@@ -5108,6 +6139,7 @@
     "website": "http://www.mhb-fontane.de/",
     "updated_at": "2026-12",
     "fields": [
+      "art",
       "med",
       "nat",
       "soc"
@@ -5115,9 +6147,16 @@
     "fields_src": {
       "med": "http://www.mhb-fontane.de/",
       "soc": "http://www.mhb-fontane.de/",
-      "nat": "http://www.mhb-fontane.de/"
+      "nat": "http://www.mhb-fontane.de/",
+      "art": "http://www.mhb-fontane.de/de/finanzierung"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.mhb-fontane.de/",
+      "master": "http://www.mhb-fontane.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-brandenburg",
@@ -5150,7 +6189,13 @@
       "eng": "http://www.th-brandenburg.de/studium/studienangebote/studiengaenge/",
       "edu": "http://www.th-brandenburg.de/studium/studienangebote/studiengaenge/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.th-brandenburg.de/",
+      "master": "http://www.th-brandenburg.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-wildau",
@@ -5183,7 +6228,13 @@
       "eng": "http://www.th-wildau.de/studieren-und-weiterbilden/studiengaenge",
       "art": "http://www.th-wildau.de/studieren-weiterbilden/neuigkeiten-und-veranstaltungen"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.th-wildau.de/studieren-und-weiterbilden/studiengaenge",
+      "master": "http://www.th-wildau.de/studieren-und-weiterbilden/studiengaenge"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "theologische-hochschule-elstal",
@@ -5210,7 +6261,13 @@
       "theo": "https://www.th-elstal.de/",
       "soc": "https://www.th-elstal.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.th-elstal.de/",
+      "master": "https://www.th-elstal.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "university-of-europe-for-applied-sciences",
@@ -5235,7 +6292,14 @@
     "fields_src": {
       "soc": "http://www.bits-hochschule.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.bits-hochschule.de/",
+      "master": "http://www.bits-hochschule.de/",
+      "tuition": "http://www.bits-hochschule.de/de/studiengaenge"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-potsdam",
@@ -5280,7 +6344,14 @@
       "med": "https://www.uni-potsdam.de/de/humfak/",
       "agri": "https://www.uni-potsdam.de/de/mnfakul/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.uni-potsdam.de/",
+      "bachelor": "https://www.uni-potsdam.de/de/jura/",
+      "lang_en": "https://www.uni-potsdam.de/de/studium/konkret/wohnen-finanzen/stipendien"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "xu-exponential-university-of-applied-sciences",
@@ -5307,7 +6378,13 @@
       "eng": "https://xu-university.com",
       "cs": "https://xu-university.com"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://xu-university.com",
+      "master": "https://xu-university.com"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "apollon-hochschule-der-gesundheitswirtschaft",
@@ -5326,9 +6403,29 @@
     "hrk_member": false,
     "website": "https://www.apollon-hochschule.de/die-hochschule/die-hochschule/",
     "updated_at": "2026-12",
-    "fields": [],
-    "fields_src": {},
-    "fields_status": "unreachable"
+    "fields": [
+      "agri",
+      "biz",
+      "edu",
+      "med",
+      "nat",
+      "soc"
+    ],
+    "fields_src": {
+      "soc": "https://www.apollon-hochschule.de/",
+      "med": "https://www.apollon-hochschule.de/",
+      "edu": "https://www.apollon-hochschule.de/",
+      "agri": "https://www.apollon-hochschule.de/",
+      "biz": "https://www.apollon-hochschule.de/",
+      "nat": "https://www.apollon-hochschule.de/"
+    },
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.apollon-hochschule.de/",
+      "master": "https://www.apollon-hochschule.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "constructor-university",
@@ -5348,6 +6445,7 @@
     "website": "https://constructor.university/",
     "updated_at": "2026-12",
     "fields": [
+      "art",
       "biz",
       "cs",
       "eng",
@@ -5357,9 +6455,16 @@
       "biz": "https://constructor.university/",
       "soc": "https://constructor.university/",
       "eng": "https://constructor.university/",
-      "cs": "https://constructor.university/"
+      "cs": "https://constructor.university/",
+      "art": "https://constructor.university/scholarship-checker"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://constructor.university/",
+      "master": "https://constructor.university/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-bremen",
@@ -5394,7 +6499,14 @@
       "med": "http://www.hs-bremen.de/die-hsb/fakultaeten/gesellschaftswissenschaften/",
       "soc": "http://www.hs-bremen.de/die-hsb/fakultaeten/gesellschaftswissenschaften/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-bremen.de/",
+      "master": "http://www.hs-bremen.de/",
+      "lang_en": "http://www.hs-bremen.de/die-hsb/fakultaeten/wirtschaftswissenschaften/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-bremerhaven",
@@ -5421,7 +6533,12 @@
       "art": "https://www.hs-bremerhaven.de",
       "nat": "https://www.hs-bremerhaven.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hs-bremerhaven.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-kuenste-bremen",
@@ -5448,7 +6565,12 @@
       "art": "https://www.hfk-bremen.de/",
       "edu": "https://www.hfk-bremen.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hfk-bremen.de/de/studium/musik"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-oeffentliche-verwaltung-bremen",
@@ -5469,7 +6591,12 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hfoev.bremen.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-bremen",
@@ -5510,7 +6637,14 @@
       "med": "https://www.uni-bremen.de/dgs/",
       "art": "https://www.uni-bremen.de/fachbereich-4-produktionstechnik-maschinenbau-und-verfahrenstechnik"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-bremen.de/dgs/",
+      "master": "https://www.uni-bremen.de/dgs/",
+      "tuition": "https://www.uni-bremen.de/dgs/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "akademie-der-polizei-hamburg",
@@ -5531,7 +6665,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "berufliche-hochschule-hamburg-bhh",
@@ -5562,7 +6699,12 @@
       "biz": "https://bhh.hamburg.de/",
       "eng": "https://bhh.hamburg.de/newsreader/neues-bildungsangebot-in-hamburg-verbindet-berufliche-ausbildung-und-hochschulstudium-in-der-pflege"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://bhh.hamburg.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "brand-university-of-applied-sciences",
@@ -5583,7 +6725,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "bucerius-law-school",
@@ -5612,7 +6757,13 @@
       "cs": "http://www.law-school.de/",
       "med": "http://www.law-school.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.law-school.de/",
+      "bachelor": "http://www.law-school.de/studium/recht-digitale-transformation"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "europaeische-fernhochschule-hamburg",
@@ -5651,7 +6802,13 @@
       "eng": "https://www.euro-fh.de/",
       "biz": "https://www.euro-fh.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.euro-fh.de/",
+      "master": "https://www.euro-fh.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "evangelische-hochschule-fuer-soziale-arbeit-diakonie",
@@ -5676,7 +6833,14 @@
     "fields_src": {
       "soc": "http://www.ev-hochschule-hh.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.ev-hochschule-hh.de/",
+      "master": "http://www.ev-hochschule-hh.de/",
+      "tuition": "http://www.ev-hochschule-hh.de/studienangebot/bachelor-soziale-arbeit-diakonie/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hsba-hamburg-school-of-business-administration",
@@ -5703,7 +6867,14 @@
       "biz": "https://www.hsba.de/en/",
       "cs": "https://www.hsba.de/en/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hsba.de/en/",
+      "master": "https://www.hsba.de/en/",
+      "tuition": "https://www.hsba.de/en/studies/master/financing"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hafencity-universitaet-hamburg",
@@ -5732,7 +6903,13 @@
       "eng": "https://www.hcu-hamburg.de",
       "cs": "https://www.hcu-hamburg.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hcu-hamburg.de",
+      "master": "https://www.hcu-hamburg.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hamburger-fern-hochschule-gemeinnuetzige-gmbh",
@@ -5769,7 +6946,13 @@
       "biz": "https://www.hfh-fernstudium.de",
       "nat": "https://www.hfh-fernstudium.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hfh-fernstudium.de",
+      "master": "https://www.hfh-fernstudium.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "helmut-schmidt-universitaet-universitaet-der-bundeswehr-hamb",
@@ -5798,7 +6981,13 @@
       "soc": "https://www.hsu-hh.de/",
       "edu": "https://www.hsu-hh.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hsu-hh.de/studium/",
+      "master": "https://www.hsu-hh.de/studium/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-hamburg",
@@ -5817,9 +7006,34 @@
     "hrk_member": true,
     "website": "https://www.haw-hamburg.de/english.html",
     "updated_at": "2026-12",
-    "fields": [],
-    "fields_src": {},
-    "fields_status": "unreachable"
+    "fields": [
+      "art",
+      "biz",
+      "cs",
+      "edu",
+      "eng",
+      "med",
+      "nat",
+      "soc"
+    ],
+    "fields_src": {
+      "cs": "https://www.haw-hamburg.de/",
+      "med": "https://www.haw-hamburg.de/",
+      "art": "https://www.haw-hamburg.de/",
+      "nat": "https://www.haw-hamburg.de/",
+      "eng": "https://www.haw-hamburg.de/studium/studiengaenge-a-z/",
+      "biz": "https://www.haw-hamburg.de/studium/studiengaenge-a-z/",
+      "soc": "https://www.haw-hamburg.de/studium/studiengaenge-a-z/",
+      "edu": "https://www.haw-hamburg.de/studium/studiengaenge-a-z/"
+    },
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.haw-hamburg.de/",
+      "master": "https://www.haw-hamburg.de/",
+      "lang_en": "https://www.haw-hamburg.de/international/erasmus-gaststudierende/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-bildende-kuenste-hamburg",
@@ -5846,7 +7060,13 @@
       "edu": "http://www.hfbk-hamburg.de/",
       "art": "http://www.hfbk-hamburg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hfbk-hamburg.de/",
+      "master": "http://www.hfbk-hamburg.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-und-theater-hamburg",
@@ -5875,7 +7095,12 @@
       "edu": "https://www.hfmt-hamburg.de/",
       "med": "https://www.hfmt-hamburg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hfmt-hamburg.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "kuehne-logistics-university",
@@ -5896,7 +7121,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "msh-medical-school-hamburg",
@@ -5927,7 +7155,13 @@
       "soc": "http://www.medicalschool-hamburg.de/",
       "edu": "http://www.medicalschool-hamburg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.medicalschool-hamburg.de/",
+      "master": "http://www.medicalschool-hamburg.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "nbs-northern-business-school-university-of-applied-sciences",
@@ -5956,7 +7190,15 @@
       "soc": "http://www.nbs.de/",
       "edu": "http://www.nbs.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.nbs.de/",
+      "master": "http://www.nbs.de/",
+      "tuition": "http://www.nbs.de/",
+      "lang_en": "http://www.nbs.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "norddeutsche-akademie-fuer-finanzen-und-steuerrecht",
@@ -5985,7 +7227,10 @@
       "art": "https://www.hamburg.de/fb/norddeutsche-akademie-fuer-finanzen-und-steuerrecht-hamburg/",
       "soc": "https://www.hamburg.de/leben-in-hamburg/ausbildung-studium/science-made-in-hamburg"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-universitaet-hamburg",
@@ -6016,7 +7261,13 @@
       "nat": "https://www.tuhh.de/",
       "edu": "https://www.tuhh.de/tuhh/dekanate/technologie-und-innovation-in-der-bildung/studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.tuhh.de/tuhh/studium/vor-dem-studium/studienangebot",
+      "master": "https://www.tuhh.de/tuhh/studium/vor-dem-studium/studienangebot"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-hamburg",
@@ -6057,7 +7308,13 @@
       "art": "https://www.uni-hamburg.de/",
       "theo": "https://www.uni-hamburg.de/einrichtungen/fakultaeten.html?etcc_cu=onsite&etcc_cmp_onsite=fakultaeten&etcc_med_onsite=footer-de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-hamburg.de/campuscenter/studienangebot.html",
+      "master": "https://www.uni-hamburg.de/campuscenter/studienangebot.html"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "archivschule-marburg",
@@ -6078,7 +7335,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "cvjm-hochschule-kassel",
@@ -6099,7 +7359,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "diploma-hochschule",
@@ -6136,7 +7399,14 @@
       "cs": "http://diploma.de/",
       "nat": "http://diploma.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://diploma.de/",
+      "master": "http://diploma.de/",
+      "tuition": "http://diploma.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "ebs-universitaet-fuer-wirtschaft-und-recht",
@@ -6161,7 +7431,13 @@
     "fields_src": {
       "biz": "http://www.ebs.edu/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.ebs.edu/",
+      "master": "http://www.ebs.edu/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "evangelische-hochschule-darmstadt",
@@ -6192,7 +7468,13 @@
       "med": "http://www.eh-darmstadt.de/",
       "theo": "http://www.eh-darmstadt.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.eh-darmstadt.de/",
+      "master": "http://www.eh-darmstadt.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "evangelische-hochschule-tabor",
@@ -6221,7 +7503,14 @@
       "soc": "http://www.eh-tabor.de/",
       "med": "http://www.eh-tabor.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.eh-tabor.de/",
+      "tuition": "http://www.eh-tabor.de/",
+      "master": "http://www.eh-tabor.de/studieren"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "frankfurt-school-of-finance-management",
@@ -6250,7 +7539,13 @@
       "eng": "https://www.frankfurt-school.de/study",
       "cs": "https://www.frankfurt-school.de/study"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.frankfurt-school.de/home",
+      "master": "https://www.frankfurt-school.de/home"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "frankfurt-university-of-applied-sciences",
@@ -6287,7 +7582,13 @@
       "edu": "https://www.frankfurt-university.de/studium-1/studienangebot/die-studiengaenge",
       "biz": "https://www.frankfurt-university.de/studium-1/studienangebot/die-studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.frankfurt-university.de/",
+      "master": "https://www.frankfurt-university.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "freie-theologische-hochschule-giessen",
@@ -6306,9 +7607,20 @@
     "hrk_member": false,
     "website": "http://www.fthgiessen.de/fth/english.html",
     "updated_at": "2026-12",
-    "fields": [],
-    "fields_src": {},
-    "fields_status": "unreachable"
+    "fields": [
+      "theo"
+    ],
+    "fields_src": {
+      "theo": "http://www.fthgiessen.de/"
+    },
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.fthgiessen.de/",
+      "master": "http://www.fthgiessen.de/",
+      "tuition": "http://www.fthgiessen.de/international/en/?etcc_cu=onsite&etcc_cmp_onsite=socket&etcc_med_onsite=link"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hessische-hochschule-fuer-finanzen-und-rechtspflege-rotenbur",
@@ -6333,7 +7645,10 @@
     "fields_src": {
       "med": "http://www.studienzentrum-rotenburg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-darmstadt",
@@ -6368,7 +7683,14 @@
       "soc": "http://www.h-da.de/",
       "biz": "http://www.h-da.de/studium/studienangebot/bewerbung"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.h-da.de/",
+      "master": "http://www.h-da.de/",
+      "lang_en": "http://www.h-da.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fresenius",
@@ -6397,7 +7719,14 @@
       "med": "http://www.hs-fresenius.de/en/",
       "cs": "http://www.hs-fresenius.de/en/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-fresenius.de/en/",
+      "master": "http://www.hs-fresenius.de/en/",
+      "lang_en": "http://www.hs-fresenius.de/en/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fulda",
@@ -6434,7 +7763,13 @@
       "eng": "https://www.hs-fulda.de/studienangebot/studiengaenge/abschluss/master",
       "hum": "http://www.hs-fulda.de/hochschule/fachbereiche"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-fulda.de/",
+      "master": "http://www.hs-fulda.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-geisenheim",
@@ -6469,7 +7804,13 @@
       "med": "http://www.hs-geisenheim.de/",
       "biz": "http://www.hs-geisenheim.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-geisenheim.de/",
+      "master": "http://www.hs-geisenheim.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-rheinmain",
@@ -6506,7 +7847,13 @@
       "soc": "https://www.hs-rm.de/",
       "med": "https://www.hs-rm.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hs-rm.de/",
+      "master": "https://www.hs-rm.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-bildende-kuenste-staedelschule",
@@ -6527,7 +7874,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-gestaltung-offenbach",
@@ -6552,7 +7902,13 @@
     "fields_src": {
       "art": "http://www.hfg-offenbach.de/en#feature_and_news"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hfg-offenbach.de/en/pages/studies",
+      "master": "http://www.hfg-offenbach.de/en/pages/studies"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-und-darstellende-kunst-frankfurt-am-ma",
@@ -6579,7 +7935,10 @@
       "art": "http://www.hfmdk-frankfurt.info/",
       "edu": "http://www.hfmdk-frankfurt.info/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "johann-wolfgang-goethe-universitaet-frankfurt-am-main",
@@ -6604,7 +7963,13 @@
     "fields_src": {
       "biz": "http://www.uni-frankfurt.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-frankfurt.de/en/studium/bewerbung-einschreibung?mtm_campaign=bewerbung-sose2027-en&mtm_source=web-hinweis&mtm_medium=link&mtm_content=mit-nc",
+      "master": "https://www.uni-frankfurt.de/en/studium/bewerbung-einschreibung?mtm_campaign=bewerbung-sose2027-en&mtm_source=web-hinweis&mtm_medium=link&mtm_content=mit-nc"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "justus-liebig-universitaet-giessen",
@@ -6623,9 +7988,34 @@
     "hrk_member": true,
     "website": "https://www.uni-giessen.de/welcome",
     "updated_at": "2026-12",
-    "fields": [],
-    "fields_src": {},
-    "fields_status": "unreachable"
+    "fields": [
+      "agri",
+      "biz",
+      "cs",
+      "edu",
+      "hum",
+      "med",
+      "nat",
+      "soc"
+    ],
+    "fields_src": {
+      "nat": "https://www.uni-giessen.de/",
+      "med": "https://www.uni-giessen.de/",
+      "biz": "https://www.uni-giessen.de/de/fbz",
+      "hum": "https://www.uni-giessen.de/de/fbz",
+      "soc": "https://www.uni-giessen.de/de/fbz",
+      "cs": "https://www.uni-giessen.de/de/fbz",
+      "agri": "https://www.uni-giessen.de/de/fbz",
+      "edu": "https://www.uni-giessen.de/de/studium/studienangebot/weiterbildung"
+    },
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.uni-giessen.de/de/studium/studienangebot/weiterbildung",
+      "bachelor": "https://www.uni-giessen.de/de/studium/studienangebot/weiterbildung",
+      "lang_en": "https://www.uni-giessen.de/de/internationales"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "lutherische-theologische-hochschule-oberursel",
@@ -6652,7 +8042,10 @@
       "theo": "http://www.lthh-oberursel.de/",
       "med": "http://www.lthh-oberursel.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "philipps-universitaet-marburg",
@@ -6693,7 +8086,13 @@
       "edu": "https://www.uni-marburg.de/",
       "art": "https://www.uni-marburg.de/de/studium/vor-dem-studium"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.uni-marburg.de/de/studium",
+      "bachelor": "https://www.uni-marburg.de/de/studium/vor-dem-studium"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "philosophisch-theologische-hochschule-sankt-georgen",
@@ -6726,7 +8125,13 @@
       "soc": "http://www.sankt-georgen.de/",
       "edu": "http://www.sankt-georgen.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.sankt-georgen.de/",
+      "master": "http://www.sankt-georgen.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "provadis-school-of-international-management-and-technology",
@@ -6757,7 +8162,13 @@
       "cs": "https://www.provadis-hochschule.de/",
       "eng": "https://www.provadis-hochschule.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.provadis-hochschule.de/",
+      "master": "https://www.provadis-hochschule.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-mittelhessen",
@@ -6792,7 +8203,13 @@
       "biz": "http://www.thm.de/site/studium/unsere-studienangebote.html",
       "med": "http://www.thm.de/site/studium/unsere-studienangebote.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.thm.de/",
+      "master": "http://www.thm.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-universitaet-darmstadt",
@@ -6833,7 +8250,14 @@
       "hum": "https://www.tu-darmstadt.de/universitaet/fachbereiche/index.en.jsp",
       "edu": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp",
+      "master": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp",
+      "lang_en": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/index.en.jsp"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "theologische-fakultaet-fulda",
@@ -6854,7 +8278,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "theologisches-seminar-ewersbach",
@@ -6879,7 +8306,14 @@
     "fields_src": {
       "theo": "http://th-ewersbach.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://th-ewersbach.de/",
+      "master": "http://th-ewersbach.de/",
+      "tuition": "https://th-ewersbach.de/studium/bachelor-ev-theol/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "university-of-labour",
@@ -6906,7 +8340,12 @@
       "biz": "https://www.university-of-labour.de/",
       "art": "https://www.university-of-labour.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.university-of-labour.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-kassel",
@@ -6951,7 +8390,14 @@
       "cs": "https://www.uni-kassel.de/uni/studium/alle-studiengaenge.html",
       "med": "https://www.uni-kassel.de/uni/studium/alle-studiengaenge.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-kassel.de/uni",
+      "master": "https://www.uni-kassel.de/uni",
+      "lang_en": "https://www.uni-kassel.de/uni"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "wilhelm-buechner-hochschule",
@@ -6988,7 +8434,14 @@
       "art": "http://www.wb-fernstudium.de/",
       "biz": "http://www.wb-fernstudium.de/mba/ueberblick.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.wb-fernstudium.de/",
+      "master": "http://www.wb-fernstudium.de/",
+      "tuition": "http://www.wb-fernstudium.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "accadis-hochschule-bad-homburg",
@@ -7023,7 +8476,15 @@
       "eng": "http://www.accadis.com/",
       "soc": "http://www.accadis.com/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.accadis.com/",
+      "master": "http://www.accadis.com/",
+      "tuition": "http://www.accadis.com/live/Bachelorvollzeitstudium/ba-vz.aspx",
+      "lang_en": "http://www.accadis.com/live/International-Sports-Management/ba-spm.aspx"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-fuer-oeffentliche-verwaltung-polizei-und-rech",
@@ -7044,7 +8505,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-neubrandenburg",
@@ -7083,7 +8547,14 @@
       "art": "https://www.hs-nb.de/studium-weiterbildung/im-studium/studiengaenge/",
       "eng": "https://www.hs-nb.de/studium-weiterbildung/im-studium/studiengaenge/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hs-nb.de/",
+      "bachelor": "https://www.hs-nb.de/studium-weiterbildung/vor-dem-studium/studienangebot/",
+      "tuition": "https://www.hs-nb.de/studium-weiterbildung/vor-dem-studium/finanzierung-und-stipendien/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-stralsund",
@@ -7118,7 +8589,13 @@
       "soc": "https://www.hochschule-stralsund.de/studium-und-lehre/studienangebot/",
       "med": "https://www.hochschule-stralsund.de/studium-und-lehre/studienangebot/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hochschule-stralsund.de/",
+      "master": "https://www.hochschule-stralsund.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-wismar",
@@ -7153,7 +8630,13 @@
       "med": "http://www.hs-wismar.de/studium/beratung-und-information/alle-studiengaenge/",
       "soc": "http://www.hs-wismar.de/studium/beratung-und-information/alle-studiengaenge/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.hs-wismar.de",
+      "bachelor": "http://www.hs-wismar.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-und-theater-rostock",
@@ -7180,7 +8663,13 @@
       "art": "https://www.hmt-rostock.de/",
       "edu": "https://www.hmt-rostock.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hmt-rostock.de/studium/studienangebot/musik/",
+      "master": "https://www.hmt-rostock.de/studium/studienangebot/musik/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-greifswald",
@@ -7221,7 +8710,14 @@
       "edu": "https://www.uni-greifswald.de/en/study/prior-to-studies/study-opportunities/courses-and-degrees/",
       "soc": "https://www.uni-greifswald.de/en/study/prior-to-studies/study-opportunities/courses-and-degrees/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "https://www.uni-greifswald.de/en/",
+      "master": "https://www.uni-greifswald.de/en/",
+      "bachelor": "https://www.uni-greifswald.de/en/study/prior-to-studies/study-opportunities/courses-and-degrees/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-rostock",
@@ -7264,7 +8760,14 @@
       "art": "https://www.uni-rostock.de/",
       "soc": "https://www.uni-rostock.de/universitaet/organisation/fakultaeten/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.uni-rostock.de/",
+      "lang_en": "https://www.uni-rostock.de/",
+      "bachelor": "https://www.uni-rostock.de/studium/lebensraum-hochschule/stipendien/stiftungen/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "carl-von-ossietzky-universitaet-oldenburg",
@@ -7305,7 +8808,13 @@
       "art": "https://uol.de/fakultaeten",
       "theo": "https://uol.de/fakultaeten"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://uol.de/fk3",
+      "tuition": "https://uol.de/studium/finanzierung"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-fuer-interkulturelle-theologie-hermannsburg",
@@ -7330,7 +8839,10 @@
     "fields_src": {
       "theo": "http://www.fh-hermannsburg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-fuer-die-wirtschaft-hannover",
@@ -7359,7 +8871,14 @@
       "biz": "http://www.fhdw-hannover.de/studienangebot/",
       "eng": "http://www.fhdw-hannover.de/master/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.fhdw-hannover.de/",
+      "master": "http://www.fhdw-hannover.de/",
+      "tuition": "https://www.fhdw-hannover.de/finanzierung/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "georg-august-universitaet-goettingen",
@@ -7400,7 +8919,14 @@
       "hum": "https://www.uni-goettingen.de/de/fakult%c3%a4ten/2925.html",
       "theo": "https://www.uni-goettingen.de/de/fakult%c3%a4ten/2925.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-goettingen.de/de/46526.html",
+      "master": "https://www.uni-goettingen.de/de/46526.html",
+      "lang_en": "https://www.uni-goettingen.de/de/studium/13.html"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "gottfried-wilhelm-leibniz-universitaet-hannover",
@@ -7435,7 +8961,14 @@
       "hum": "https://www.uni-hannover.de/en/",
       "soc": "https://www.uni-hannover.de/en/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "https://www.uni-hannover.de/en/studium/studienangebot",
+      "bachelor": "https://www.uni-hannover.de/en/studium/studienangebot",
+      "master": "https://www.uni-hannover.de/en/studium/studienangebot"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hawk-hochschule-fuer-angewandte-wissenschaft-und-kunst-hilde",
@@ -7472,7 +9005,13 @@
       "med": "https://www.hawk.de/de/studium/bewerbung/bewerbungsfristen",
       "nat": "https://www.hawk.de/de/taxonomy/term/865"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hawk.de/",
+      "master": "https://www.hawk.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-braunschweig-wolfenbuettel-ostfalia-hochschule-fu",
@@ -7507,7 +9046,14 @@
       "med": "http://www.ostfalia.de",
       "biz": "http://www.ostfalia.de/studieren/studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "http://www.ostfalia.de",
+      "master": "http://www.ostfalia.de",
+      "bachelor": "http://www.ostfalia.de/studieren/studiengaenge"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-emden-leer",
@@ -7536,7 +9082,13 @@
       "eng": "http://www.hs-emden-leer.de/",
       "nat": "http://www.hs-emden-leer.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-emden-leer.de/",
+      "master": "http://www.hs-emden-leer.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-hannover",
@@ -7573,7 +9125,15 @@
       "nat": "https://hs-hannover.de/studium/studienangebot/studiengaenge-a-z",
       "biz": "https://hs-hannover.de/studium/studienangebot/studiengaenge-a-z"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://hs-hannover.de/",
+      "bachelor": "https://hs-hannover.de/",
+      "tuition": "https://hs-hannover.de/",
+      "lang_en": "https://hs-hannover.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-osnabrueck",
@@ -7616,7 +9176,14 @@
       "nat": "https://www.hs-osnabrueck.de/studium/studienangebot/was-soll-ich-studieren/",
       "hum": "https://www.hs-osnabrueck.de/studium/studienangebot/bachelor/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hs-osnabrueck.de/",
+      "master": "https://www.hs-osnabrueck.de/",
+      "lang_en": "https://www.hs-osnabrueck.de/studium/studienangebot/studiengaenge-a-z/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-weserbergland",
@@ -7651,7 +9218,13 @@
       "med": "https://www.hsw-hameln.de/",
       "agri": "https://www.hsw-hameln.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hsw-hameln.de/",
+      "master": "https://www.hsw-hameln.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-bildende-kuenste-braunschweig",
@@ -7670,9 +9243,22 @@
     "hrk_member": true,
     "website": "http://www.hbk-bs.de/en/",
     "updated_at": "2026-12",
-    "fields": [],
-    "fields_src": {},
-    "fields_status": "unreachable"
+    "fields": [
+      "art",
+      "edu"
+    ],
+    "fields_src": {
+      "edu": "http://www.hbk-bs.de/",
+      "art": "http://www.hbk-bs.de/"
+    },
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "http://www.hbk-bs.de/",
+      "bachelor": "http://www.hbk-bs.de/studium/studienangebot/darstellendes-spiel/",
+      "master": "http://www.hbk-bs.de/studium/studienangebot/darstellendes-spiel/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-kuenste-im-sozialen-ottersberg",
@@ -7705,7 +9291,14 @@
       "soc": "http://www.hks-ottersberg.de//",
       "eng": "http://www.hks-ottersberg.de/studium/tanzpaedagogik-theaterpaedagogik/projekte/?pro=1"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hks-ottersberg.de//",
+      "master": "http://www.hks-ottersberg.de//",
+      "tuition": "http://www.hks-ottersberg.de/EN/study/chinese.php"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-theater-und-medien-hannover",
@@ -7726,7 +9319,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "jade-hochschule",
@@ -7755,7 +9351,14 @@
       "art": "http://www.jade-hs.de/ueber-uns/organisation/fachbereiche/",
       "med": "http://www.jade-hs.de/studieren-weiterbilden/studieren/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.jade-hs.de/studieren-weiterbilden/studieren/",
+      "master": "http://www.jade-hs.de/studieren-weiterbilden/studieren/",
+      "tuition": "http://www.jade-hs.de/studieren-weiterbilden/studieren/unterstuetzung-finanzierung/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "kommunale-hochschule-fuer-verwaltung-in-niedersachsen",
@@ -7776,7 +9379,13 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.nsi-hsvn.de/",
+      "master": "https://www.nsi-hsvn.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "leibniz-fachhochschule",
@@ -7797,7 +9406,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "leuphana-universitaet-lueneburg",
@@ -7836,7 +9448,13 @@
       "eng": "https://www.leuphana.de/studium.html",
       "cs": "https://www.leuphana.de/studium.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.leuphana.de/",
+      "master": "https://www.leuphana.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "medizinische-hochschule-hannover-mhh",
@@ -7865,7 +9483,10 @@
       "nat": "http://www.mh-hannover.de/",
       "cs": "http://www.mh-hannover.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "norddeutsche-hochschule-fuer-rechtspflege",
@@ -7886,7 +9507,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "pfh-private-hochschule-goettingen",
@@ -7921,7 +9545,15 @@
       "edu": "https://www.pfh-university.com/",
       "med": "https://www.pfh-university.com/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.pfh-university.com/",
+      "lang_en": "https://www.pfh-university.com/",
+      "bachelor": "https://www.pfh-university.com/",
+      "tuition": "https://www.pfh-university.com/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "private-hochschule-fuer-wirtschaft-und-technik-vechta-diepho",
@@ -7942,7 +9574,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "stiftung-tieraerztliche-hochschule-hannover",
@@ -7969,7 +9604,13 @@
       "med": "https://www.tiho-hannover.de/en/",
       "eng": "https://www.tiho-hannover.de/en/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.tiho-hannover.de/en/",
+      "tuition": "https://www.tiho-hannover.de/en/studies-education/general-information-for-students/lecture-periods-and-re-registration"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-universitaet-carolo-wilhelmina-zu-braunschweig",
@@ -8008,7 +9649,14 @@
       "soc": "https://www.tu-braunschweig.de/studienangebot/",
       "med": "https://www.tu-braunschweig.de/flw/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.tu-braunschweig.de/studienangebot/",
+      "master": "https://www.tu-braunschweig.de/studienangebot/",
+      "tuition": "https://www.tu-braunschweig.de/studium-lehre/im-studium/finanzierung/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-universitaet-clausthal",
@@ -8041,7 +9689,13 @@
       "eng": "http://www.tu-clausthal.de/studierende/pruefungsamt/zustaendigkeiten-nach-studiengaengen",
       "cs": "http://www.tu-clausthal.de/studierende/pruefungsamt/zustaendigkeiten-nach-studiengaengen"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.tu-clausthal.de/",
+      "master": "http://www.tu-clausthal.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-hildesheim",
@@ -8062,6 +9716,7 @@
     "updated_at": "2026-12",
     "fields": [
       "cs",
+      "edu",
       "hum",
       "med",
       "nat",
@@ -8072,9 +9727,16 @@
       "med": "https://www.uni-hildesheim.de/",
       "soc": "https://www.uni-hildesheim.de/",
       "hum": "https://www.uni-hildesheim.de/",
-      "cs": "https://www.uni-hildesheim.de/"
+      "cs": "https://www.uni-hildesheim.de/",
+      "edu": "https://www.uni-hildesheim.de/studium/international/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-hildesheim.de/studium/studieninteressierte/bewerbung/",
+      "master": "https://www.uni-hildesheim.de/studium/studieninteressierte/bewerbung/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-osnabrueck",
@@ -8115,7 +9777,13 @@
       "med": "http://www.uni-osnabrueck.de",
       "art": "http://www.uni-osnabrueck.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.uni-osnabrueck.de",
+      "master": "http://www.uni-osnabrueck.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-vechta",
@@ -8152,7 +9820,14 @@
       "theo": "http://www.uni-vechta.de/fakultaeten/",
       "med": "http://www.uni-vechta.de/studium/studiengaenge/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.uni-vechta.de/",
+      "master": "http://www.uni-vechta.de/",
+      "tuition": "http://www.uni-vechta.de/studium/studiengaenge/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-21",
@@ -8183,7 +9858,14 @@
       "med": "http://www.hs21.de/fuer-bewerber/studiengaenge",
       "nat": "http://www.hs21.de/fuer-studierende/studieren-an-der-hs21"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.hs21.de/",
+      "bachelor": "http://www.hs21.de/fuer-bewerber/studiengaenge",
+      "tuition": "http://www.hs21.de/fuer-studierende/bibliothek"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "alanus-hochschule",
@@ -8214,7 +9896,15 @@
       "edu": "http://www.alanus.edu/",
       "nat": "https://www.alanus.edu/hochschule/fachbereiche-und-fachgebiete/bildende-kunst/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.alanus.edu/",
+      "master": "http://www.alanus.edu/",
+      "lang_en": "http://www.alanus.edu/",
+      "tuition": "https://www.alanus.edu/studium/studienfinanzierung/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "bergische-universitaet-wuppertal",
@@ -8253,7 +9943,14 @@
       "med": "https://www.uni-wuppertal.de",
       "edu": "https://www.uni-wuppertal.de/de/studium/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-wuppertal.de/de/universitaet/nachhaltigkeit/studium-und-lehre/",
+      "lang_en": "https://www.uni-wuppertal.de/de/universitaet/nachhaltigkeit/studium-und-lehre/",
+      "master": "https://www.uni-wuppertal.de/de/universitaet/nachhaltigkeit/studium-und-lehre/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "cbs-international-business-school",
@@ -8274,7 +9971,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "deutsche-hochschule-der-polizei",
@@ -8301,7 +10001,12 @@
       "biz": "http://www.dhpol.de/departments/ueberblick/005_ueberblick.php",
       "soc": "http://www.dhpol.de/departments/ueberblick/005_ueberblick.php"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.dhpol.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "deutsche-sporthochschule-koeln",
@@ -8332,7 +10037,13 @@
       "edu": "https://www.dshs-koeln.de/",
       "art": "https://www.dshs-koeln.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.dshs-koeln.de/",
+      "bachelor": "https://www.dshs-koeln.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "ebz-business-school",
@@ -8353,7 +10064,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "europaeische-fachhochschule-rhein-erft-european-university-o",
@@ -8386,7 +10100,14 @@
       "soc": "http://www.eufh.de/",
       "edu": "http://www.eufh.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.eufh.de/",
+      "master": "http://www.eufh.de/",
+      "tuition": "http://www.eufh.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "evangelische-hochschule-bochum",
@@ -8407,7 +10128,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "fh-muenster-university-of-applied-sciences",
@@ -8428,7 +10152,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fom-hochschule-fuer-oekonomie-und-management",
@@ -8457,7 +10184,14 @@
       "eng": "https://www.fom-international.com/",
       "biz": "https://www.fom-international.com/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.fom-international.com/",
+      "master": "https://www.fom-international.com/",
+      "lang_en": "https://www.fom-international.com/en/international-bachelor/preparation-course-for-bachelor-programmes.html"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-aachen",
@@ -8478,7 +10212,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-dortmund",
@@ -8511,7 +10248,12 @@
       "eng": "https://www.fh-dortmund.de/studieren/vorbereiten/informationen-erstsemester/index.php",
       "cs": "https://www.fh-dortmund.de/studieren/vorbereiten/informationen-erstsemester/index.php"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.fh-dortmund.de/index.php?loc=en"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-suedwestfalen",
@@ -8550,7 +10292,13 @@
       "eng": "https://www.fh-swf.de/",
       "med": "https://www.fh-swf.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.fh-swf.de/",
+      "master": "https://www.fh-swf.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-der-diakonie",
@@ -8571,7 +10319,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-der-wirtschaft",
@@ -8598,7 +10349,13 @@
       "biz": "https://www.fhdw.de/",
       "cs": "https://www.fhdw.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.fhdw.de/",
+      "master": "https://www.fhdw.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-des-mittelstands-fhm",
@@ -8633,7 +10390,13 @@
       "eng": "http://www.fh-mittelstand.de/",
       "art": "http://www.fh-mittelstand.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.fh-mittelstand.de/",
+      "master": "http://www.fh-mittelstand.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-fuer-rechtspflege-nordrhein-westfalen",
@@ -8653,14 +10416,19 @@
     "website": "http://www.fhr.nrw.de/",
     "updated_at": "2026-12",
     "fields": [
+      "art",
       "biz",
       "med"
     ],
     "fields_src": {
       "biz": "http://www.fhr.nrw.de/",
-      "med": "http://www.fhr.nrw.de/"
+      "med": "http://www.fhr.nrw.de/",
+      "art": "http://www.fhr.nrw.de/aufgaben/fortbildung/tagungen2027/rechtspflege/Nachlassrecht/index.php"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fernuniversitaet-in-hagen",
@@ -8695,7 +10463,13 @@
       "edu": "https://www.fernuni-hagen.de/",
       "med": "https://www.fernuni-hagen.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.fernuni-hagen.de/studium/studienangebot/index.shtml",
+      "master": "https://www.fernuni-hagen.de/studium/studienangebot/index.shtml"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fliedner-fachhochschule-duesseldorf",
@@ -8724,7 +10498,13 @@
       "med": "http://www.fliedner-fachhochschule.de",
       "edu": "http://www.fliedner-fachhochschule.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.fliedner-fachhochschule.de",
+      "master": "http://www.fliedner-fachhochschule.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "folkwang-universitaet-der-kuenste",
@@ -8753,7 +10533,13 @@
       "edu": "http://www.folkwang-uni.de/",
       "med": "http://www.folkwang-uni.de/home/hochschule/studium/studienangebot"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.folkwang-uni.de/",
+      "bachelor": "http://www.folkwang-uni.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hsd-hochschule-doepfer",
@@ -8784,7 +10570,13 @@
       "soc": "https://www.hs-doepfer.de/",
       "art": "https://www.hs-doepfer.de/studium/bsc-angew-therapiewissenschaften"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hs-doepfer.de/",
+      "master": "https://www.hs-doepfer.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "heinrich-heine-universitaet-duesseldorf",
@@ -8821,7 +10613,14 @@
       "biz": "https://www.hhu.de/studium/studienangebot",
       "soc": "https://www.hhu.de/studium/studienangebot"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hhu.de/",
+      "lang_en": "https://www.hhu.de/",
+      "bachelor": "https://www.hhu.de/studium/studienangebot"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-bielefeld",
@@ -8858,7 +10657,13 @@
       "soc": "https://www.hsbi.de/fachbereiche",
       "edu": "https://www.hsbi.de/fachbereiche"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hsbi.de/",
+      "bachelor": "https://www.hsbi.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-bochum",
@@ -8897,7 +10702,13 @@
       "soc": "https://www.hochschule-bochum.de/ba-studium/",
       "nat": "https://www.hochschule-bochum.de/studium/studienangebote/masterstudiengaenge/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hochschule-bochum.de/",
+      "master": "https://www.hochschule-bochum.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-bonn-rhein-sieg-university-of-applied-sciences",
@@ -8932,7 +10743,13 @@
       "art": "http://www.h-brs.de",
       "soc": "http://www.h-brs.de/de/alle-studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.h-brs.de",
+      "master": "http://www.h-brs.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-duesseldorf",
@@ -8963,7 +10780,12 @@
       "hum": "https://www.hs-duesseldorf.de/",
       "biz": "https://www.hs-duesseldorf.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hs-duesseldorf.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-hamm-lippstadt",
@@ -8994,7 +10816,14 @@
       "soc": "http://www.hshl.de/en/",
       "cs": "http://www.hshl.de/en/studying/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.hshl.de/en/",
+      "bachelor": "http://www.hshl.de/en/",
+      "tuition": "http://www.hshl.de/en/studying/faq/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-niederrhein",
@@ -9033,7 +10862,13 @@
       "soc": "https://www.hs-niederrhein.de/studienangebot/",
       "med": "https://www.hs-niederrhein.de/studienangebot/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hs-niederrhein.de/",
+      "bachelor": "https://www.hs-niederrhein.de/studienangebot/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-rhein-waal",
@@ -9074,7 +10909,14 @@
       "soc": "http://www.hochschule-rhein-waal.de/studieren/studiengaenge-und-modelle/studiengaenge",
       "edu": "http://www.hochschule-rhein-waal.de/studieren/studiengaenge-und-modelle/studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hochschule-rhein-waal.de/",
+      "master": "http://www.hochschule-rhein-waal.de/",
+      "lang_en": "http://www.hochschule-rhein-waal.de/studieren/studiengaenge-und-modelle/studiengaenge"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-ruhr-west",
@@ -9105,7 +10947,13 @@
       "biz": "http://en.hochschule-ruhr-west.de/",
       "nat": "http://en.hochschule-ruhr-west.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://en.hochschule-ruhr-west.de/",
+      "master": "http://en.hochschule-ruhr-west.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-der-bildenden-kuenste-hbk-essen",
@@ -9130,7 +10978,12 @@
     "fields_src": {
       "med": "http://www.hbk-essen.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hbk-essen.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-des-bundes-fuer-oeffentliche-verwaltung",
@@ -9155,7 +11008,13 @@
     "fields_src": {
       "cs": "http://www.hsbund.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hsbund.de/",
+      "master": "http://www.hsbund.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-finanzen-nrw",
@@ -9180,7 +11039,10 @@
     "fields_src": {
       "art": "http://www.fhf-nordkirchen.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-finanzwirtschaft-management-gmbh",
@@ -9201,7 +11063,14 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.s-hochschule.de/",
+      "master": "http://www.s-hochschule.de/",
+      "tuition": "http://www.s-hochschule.de/studium/business-management-bachelor"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-kirchenmusik-der-evangelischen-kirche-von-we",
@@ -9226,7 +11095,10 @@
     "fields_src": {
       "art": "http://www.hochschule-herford.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-detmold",
@@ -9259,7 +11131,14 @@
       "soc": "https://www.hfm-detmold.de/studium/bibliothek/",
       "hum": "https://www.hfm-detmold.de/studium/bibliothek/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hfm-detmold.de",
+      "master": "https://www.hfm-detmold.de",
+      "lang_en": "https://www.hfm-detmold.de/studium/bibliothek/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-und-tanz-koeln",
@@ -9288,7 +11167,13 @@
       "edu": "http://www.hfmt-koeln.de/musik/studiengaenge/",
       "med": "http://www.hfmt-koeln.de/musik/studiengaenge/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hfmt-koeln.de/musik/studiengaenge/",
+      "master": "http://www.hfmt-koeln.de/musik/studiengaenge/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-polizei-und-oeffentliche-verwaltung-nordrhei",
@@ -9315,7 +11200,13 @@
       "med": "https://www.hspv.nrw.de/",
       "cs": "https://www.hspv.nrw.de/studium/bachelorstudiengaenge/duales-studium"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hspv.nrw.de/",
+      "master": "https://www.hspv.nrw.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "ist-hochschule-fuer-management",
@@ -9344,7 +11235,14 @@
       "biz": "https://www.ist-hochschule.de/",
       "med": "https://www.ist-hochschule.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.ist-hochschule.de/",
+      "bachelor": "https://www.ist-hochschule.de/",
+      "tuition": "https://www.ist-hochschule.de/international-sportbusiness-hochschulzertifikat"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "international-school-of-management",
@@ -9365,7 +11263,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "katholische-hochschule-nordrhein-westfalen",
@@ -9396,7 +11297,14 @@
       "edu": "http://www.katho-nrw.de/",
       "soc": "http://www.katho-nrw.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.katho-nrw.de/",
+      "master": "http://www.katho-nrw.de/",
+      "tuition": "http://www.katho-nrw.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "kirchliche-hochschule-wuppertal-bethel-hochschule-fuer-kirch",
@@ -9423,7 +11331,13 @@
       "theo": "http://www.kiho-wuppertal-bethel.de",
       "hum": "http://www.kiho-wuppertal-bethel.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.kiho-wuppertal-bethel.de",
+      "lang_en": "http://www.kiho-wuppertal-bethel.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "kolping-hochschule",
@@ -9444,7 +11358,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "no-website"
+    "fields_status": "no-website",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "kunstakademie-duesseldorf",
@@ -9469,7 +11386,10 @@
     "fields_src": {
       "edu": "http://www.kunstakademie-duesseldorf.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "kunstakademie-muenster-hochschule-fuer-bildende-kuenste",
@@ -9496,7 +11416,10 @@
       "art": "http://www.kunstakademie-muenster.de/",
       "edu": "http://www.kunstakademie-muenster.de/infos-fuer-studierende/international-office"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "kunsthochschule-fuer-medien-koeln",
@@ -9521,7 +11444,10 @@
     "fields_src": {
       "art": "https://en.khm.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "koelner-hochschule-fuer-katholische-theologie-khkt",
@@ -9550,7 +11476,12 @@
       "hum": "https://www.khkt.de/studium/lehrstuehle-mit-aktuellen-kursen",
       "soc": "https://www.khkt.de/studium/lehrstuehle-mit-aktuellen-kursen"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.khkt.de/studium/studienangebot"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "philosophisch-theologische-hochschule-muenster",
@@ -9577,7 +11508,12 @@
       "theo": "http://www.pth-muenster.de",
       "soc": "http://www.pth-muenster.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.pth-muenster.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "rheinisch-westfaelische-technische-hochschule-aachen",
@@ -9616,7 +11552,13 @@
       "edu": "https://www.rwth-aachen.de/cms/root/studium/Beratung-Hilfe/~tmy/Fachstudienberatungen/lidx/1/",
       "soc": "https://www.rwth-aachen.de/cms/root/studium/Beratung-Hilfe/~tmy/Fachstudienberatungen/lidx/1/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.rwth-aachen.de/cms/root/studium/Beratung-Hilfe/~tmy/Fachstudienberatungen/lidx/1/",
+      "bachelor": "https://www.rwth-aachen.de/cms/root/studium/Beratung-Hilfe/~tmy/Fachstudienberatungen/lidx/1/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "rheinische-friedrich-wilhelms-universitaet-bonn",
@@ -9636,12 +11578,17 @@
     "website": "https://www.uni-bonn.de",
     "updated_at": "2026-12",
     "fields": [
-      "agri"
+      "agri",
+      "art"
     ],
     "fields_src": {
-      "agri": "https://www.uni-bonn.de"
+      "agri": "https://www.uni-bonn.de",
+      "art": "https://www.uni-bonn.de/de/international"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "rheinische-hochschule-koeln",
@@ -9678,7 +11625,14 @@
       "art": "https://rh-koeln.de/",
       "nat": "https://rh-koeln.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://rh-koeln.de/",
+      "master": "https://rh-koeln.de/",
+      "tuition": "https://rh-koeln.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "robert-schumann-hochschule-duesseldorf",
@@ -9705,7 +11659,13 @@
       "art": "https://www.rsh-duesseldorf.de/",
       "edu": "https://www.rsh-duesseldorf.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.rsh-duesseldorf.de/",
+      "master": "https://www.rsh-duesseldorf.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "ruhr-universitaet-bochum",
@@ -9726,7 +11686,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "srh-hochschule-in-nordrhein-westfalen",
@@ -9767,7 +11730,14 @@
       "nat": "http://www.fh-hamm.de/de/programmfinder/",
       "agri": "http://www.fh-hamm.de/de/programmfinder/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.fh-hamm.de",
+      "master": "http://www.fh-hamm.de",
+      "lang_en": "http://www.fh-hamm.de/de/programmfinder/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-georg-agricola",
@@ -9788,7 +11758,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-koeln",
@@ -9827,7 +11800,14 @@
       "biz": "https://www.th-koeln.de/",
       "edu": "https://www.th-koeln.de/studium/alle-studiengaenge-auf-einen-blick_76.php"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "https://www.th-koeln.de/",
+      "bachelor": "https://www.th-koeln.de/",
+      "master": "https://www.th-koeln.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-ostwestfalen-lippe",
@@ -9866,7 +11846,14 @@
       "med": "http://www.th-owl.de/",
       "soc": "http://www.th-owl.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.th-owl.de/",
+      "master": "http://www.th-owl.de/",
+      "lang_en": "https://www.th-owl.de/international/bewerben-an-der-th-owl/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-universitaet-dortmund",
@@ -9907,7 +11894,14 @@
       "theo": "https://udo.edu/",
       "hum": "https://udo.edu/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://udo.edu/",
+      "master": "https://udo.edu/",
+      "lang_en": "https://udo.edu/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "theologische-fakultaet-paderborn",
@@ -9936,7 +11930,12 @@
       "hum": "http://www.thf-paderborn.de/",
       "med": "http://www.thf-paderborn.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.thf-paderborn.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-bielefeld",
@@ -9973,7 +11972,14 @@
       "soc": "https://www.uni-bielefeld.de/",
       "biz": "https://www.uni-bielefeld.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-bielefeld.de/fakultaeten/biologie/",
+      "master": "https://www.uni-bielefeld.de/fakultaeten/biologie/",
+      "lang_en": "https://www.uni-bielefeld.de/fakultaeten/biologie/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-duisburg-essen",
@@ -10012,7 +12018,14 @@
       "edu": "https://www.uni-due.de/studierendensekretariat/",
       "nat": "https://www.uni-due.de/en/studying/index.php"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "https://www.uni-due.de/en/index.php",
+      "bachelor": "https://www.uni-due.de/studierendensekretariat/",
+      "master": "https://www.uni-due.de/studierendensekretariat/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-muenster",
@@ -10051,7 +12064,12 @@
       "cs": "https://www.uni-muenster.de/die-universitaet/fak_fb/",
       "art": "https://www.uni-muenster.de/die-universitaet/fak_fb/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.uni-muenster.de/studium/weiterbildung.shtml"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-paderborn",
@@ -10096,7 +12114,14 @@
       "edu": "https://www.uni-paderborn.de/studienangebot",
       "agri": "https://www.uni-paderborn.de/studienangebot"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.uni-paderborn.de/studienangebot",
+      "bachelor": "https://www.uni-paderborn.de/studienangebot",
+      "lang_en": "https://www.uni-paderborn.de/studienangebot"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-siegen",
@@ -10135,7 +12160,13 @@
       "biz": "https://www.uni-siegen.de/studienangebot",
       "med": "https://www.uni-siegen.de/studienangebot"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-siegen.de/studienangebot",
+      "master": "https://www.uni-siegen.de/studienangebot"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-witten-herdecke",
@@ -10172,7 +12203,14 @@
       "nat": "https://www.uni-wh.de/",
       "cs": "https://www.uni-wh.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-wh.de/",
+      "master": "https://www.uni-wh.de/",
+      "tuition": "https://www.uni-wh.de/studium/studienangebot/bachelor-studiengaenge"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-zu-koeln",
@@ -10191,27 +12229,12 @@
     "hrk_member": true,
     "website": "https://uni-koeln.de",
     "updated_at": "2026-12",
-    "fields": [
-      "art",
-      "biz",
-      "cs",
-      "edu",
-      "hum",
-      "med",
-      "nat",
-      "soc"
-    ],
-    "fields_src": {
-      "soc": "https://uni-koeln.de",
-      "biz": "https://uni-koeln.de",
-      "med": "https://uni-koeln.de",
-      "nat": "https://uni-koeln.de",
-      "art": "https://uni-koeln.de",
-      "edu": "https://uni-koeln.de",
-      "cs": "https://uni-koeln.de",
-      "hum": "https://uni-koeln.de"
-    },
-    "fields_status": "ok"
+    "fields": [],
+    "fields_src": {},
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "westfaelische-hochschule-gelsenkirchen-bocholt-recklinghause",
@@ -10246,7 +12269,13 @@
       "soc": "http://www.w-hs.de/fachbereiche/wirtschaft/",
       "biz": "http://www.w-hs.de/win/portrait-des-fachbereichs/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.w-hs.de/",
+      "master": "http://www.w-hs.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "deutsche-universitaet-fuer-verwaltungswissenschaften-speyer",
@@ -10268,14 +12297,21 @@
     "fields": [
       "art",
       "biz",
+      "med",
       "soc"
     ],
     "fields_src": {
       "art": "https://www.uni-speyer.de/",
       "soc": "https://www.uni-speyer.de/",
-      "biz": "https://www.uni-speyer.de/"
+      "biz": "https://www.uni-speyer.de/",
+      "med": "https://www.uni-speyer.de/universitaet/kooperation/internationale-kooperation"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.uni-speyer.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-kaiserslautern-university-of-applied-sciences",
@@ -10306,7 +12342,13 @@
       "cs": "https://www.hs-kl.de/en/",
       "nat": "https://www.hs-kl.de/en/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "https://www.hs-kl.de/en/",
+      "master": "https://www.hs-kl.de/en/university/departments/dezernat-fuer-studien-und-pruefungsangelegenheiten"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-koblenz",
@@ -10343,7 +12385,15 @@
       "soc": "http://www.hs-koblenz.de/",
       "biz": "http://www.hs-koblenz.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "http://www.hs-koblenz.de/",
+      "master": "http://www.hs-koblenz.de/",
+      "bachelor": "http://www.hs-koblenz.de/",
+      "tuition": "http://www.hs-koblenz.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-mainz",
@@ -10376,7 +12426,13 @@
       "biz": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/",
       "hum": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/",
+      "master": "http://www.hs-mainz.de/studium/studiengaenge/uebersicht/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-trier",
@@ -10413,7 +12469,14 @@
       "med": "https://www.hochschule-trier.de/studium/studienangebot-weiterbildung/bachelor-studiengaenge",
       "soc": "https://www.hochschule-trier.de/studium/studienangebot-weiterbildung/bachelor-studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hochschule-trier.de/",
+      "master": "https://www.hochschule-trier.de/",
+      "lang_en": "https://www.hochschule-trier.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-worms-university-of-applied-sciences",
@@ -10440,7 +12503,13 @@
       "cs": "https://www.hs-worms.de/",
       "biz": "https://www.hs-worms.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hs-worms.de/",
+      "master": "https://www.hs-worms.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-der-deutschen-bundesbank",
@@ -10461,7 +12530,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-der-polizei-rheinland-pfalz",
@@ -10490,7 +12562,13 @@
       "cs": "https://www.polizei.rlp.de/die-polizei/dienststellen/hochschule-der-polizei-rheinland-pfalz",
       "med": "https://www.polizei.rlp.de/karriere/studium/campusleben/wohnen"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.polizei.rlp.de/die-polizei/dienststellen/hochschule-der-polizei-rheinland-pfalz",
+      "bachelor": "https://www.polizei.rlp.de/karriere/studium"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-finanzen-rheinland-pfalz",
@@ -10515,7 +12593,10 @@
     "fields_src": {
       "art": "http://www.fachhochschule-edenkoben.de/campus"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-gesellschaftsgestaltung",
@@ -10542,7 +12623,13 @@
       "art": "https://www.hfgg.de",
       "soc": "https://www.hfgg.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hfgg.de",
+      "master": "https://www.hfgg.de"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-wirtschaft-und-gesellschaft-ludwigshafen",
@@ -10575,7 +12662,13 @@
       "med": "https://www.hwg-lu.de/studium/uebersicht-studiengaenge",
       "edu": "https://www.hwg-lu.de/studium/uebersicht-studiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hwg-lu.de/",
+      "master": "https://www.hwg-lu.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-oeffentliche-verwaltung-rheinland-pfalz",
@@ -10602,7 +12695,14 @@
       "biz": "http://www.hoev-rlp.de/",
       "cs": "http://www.hoev-rlp.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hoev-rlp.de/",
+      "master": "http://www.hoev-rlp.de/",
+      "tuition": "http://www.hoev-rlp.de/studium/duales-bachelor-studium"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "johannes-gutenberg-universitaet-mainz",
@@ -10623,7 +12723,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "katholische-hochschule-mainz-catholic-university-of-applied-",
@@ -10642,9 +12745,27 @@
     "hrk_member": true,
     "website": "https://www.kh-mz.de/katholische-hochschule/",
     "updated_at": "2026-12",
-    "fields": [],
-    "fields_src": {},
-    "fields_status": "unreachable"
+    "fields": [
+      "edu",
+      "hum",
+      "med",
+      "soc",
+      "theo"
+    ],
+    "fields_src": {
+      "soc": "https://www.kh-mz.de/",
+      "med": "https://www.kh-mz.de/",
+      "theo": "https://www.kh-mz.de/",
+      "edu": "https://www.kh-mz.de/",
+      "hum": "https://www.kh-mz.de/international/internationale-kooperationen/fachbereich-soziale-arbeit-und-sozialwissenschaften"
+    },
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.kh-mz.de/",
+      "master": "https://www.kh-mz.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "rheinland-pfaelzische-technische-universitaet-kaiserslautern",
@@ -10665,7 +12786,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-bingen",
@@ -10694,7 +12818,15 @@
       "nat": "https://www.th-bingen.de/en",
       "agri": "https://www.th-bingen.de/en/studium/studienangebot/degree-programmes-a-z"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "https://www.th-bingen.de/en",
+      "master": "https://www.th-bingen.de/en",
+      "bachelor": "https://www.th-bingen.de/studium/vor-dem-studium/bewerbung-und-einschreibung",
+      "tuition": "https://www.th-bingen.de/en/international/ins-ausland"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "theologische-fakultaet-trier",
@@ -10721,7 +12853,13 @@
       "theo": "https://theologie-trier.de/studium-1/studiengaenge-und-abschluesse",
       "edu": "https://theologie-trier.de/studium-1/studiengaenge-und-abschluesse"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://theologie-trier.de/studium-1/studiengaenge-und-abschluesse",
+      "master": "https://theologie-trier.de/studium-1/studiengaenge-und-abschluesse"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-koblenz",
@@ -10752,7 +12890,10 @@
       "nat": "https://www.uni-koblenz.de/de",
       "cs": "https://www.uni-koblenz.de/de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-trier",
@@ -10791,7 +12932,14 @@
       "cs": "https://www.uni-trier.de/universitaet/fachbereiche-faecher",
       "nat": "https://www.uni-trier.de/universitaet/fachbereiche-faecher"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-trier.de/",
+      "master": "https://www.uni-trier.de/",
+      "lang_en": "https://www.uni-trier.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "vinzenz-pallotti-university",
@@ -10812,7 +12960,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "whu-otto-beisheim-school-of-management",
@@ -10833,8 +12984,10 @@
     "updated_at": "2026-12",
     "fields": [
       "agri",
+      "art",
       "biz",
       "cs",
+      "eng",
       "med",
       "nat",
       "soc"
@@ -10845,9 +12998,20 @@
       "nat": "http://www.whu.edu",
       "cs": "http://www.whu.edu/de/fakultaet-forschung/",
       "med": "http://www.whu.edu/de/fakultaet-forschung/",
-      "agri": "http://www.whu.edu/de/fakultaet-forschung/"
+      "agri": "http://www.whu.edu/de/fakultaet-forschung/",
+      "art": "http://www.whu.edu/de/programme/bachelor-programm/bachelor-in-internationaler-betriebswirtschaft/",
+      "eng": "http://www.whu.edu/de/programme/master-of-science-programme/master-in-international-business/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.whu.edu",
+      "master": "http://www.whu.edu"
+    },
+    "uni_assist": false,
+    "taiwan_partner": {
+      "partner": "National Taiwan University（國立臺灣大學）, College of Management",
+      "url": "http://www.whu.edu/de/programme/austauschprogramme/"
+    }
   },
   {
     "id": "deutsche-hochschule-fuer-praevention-und-gesundheitsmanageme",
@@ -10880,7 +13044,14 @@
       "soc": "https://www.dhfpg.de/",
       "edu": "https://www.dhfpg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.dhfpg.de/",
+      "master": "https://www.dhfpg.de/",
+      "tuition": "https://www.dhfpg.de/unternehmen/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-der-verwaltung-des-saarlandes",
@@ -10901,7 +13072,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-der-bildenden-kuenste-saar",
@@ -10930,7 +13104,12 @@
       "art": "http://www.hbksaar.de",
       "edu": "http://www.hbksaar.de/projekte/masterstudiengaenge"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.hbksaar.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-saar",
@@ -10957,7 +13136,13 @@
       "art": "https://www.hfmsaar.de/",
       "edu": "https://www.hfmsaar.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hfmsaar.de/",
+      "master": "https://www.hfmsaar.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-technik-und-wirtschaft-des-saarlandes",
@@ -10978,7 +13163,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-des-saarlandes",
@@ -10998,14 +13186,26 @@
     "website": "https://www.uni-saarland.de/fr/",
     "updated_at": "2026-12",
     "fields": [
+      "cs",
+      "eng",
+      "hum",
       "med",
       "nat"
     ],
     "fields_src": {
       "nat": "https://www.uni-saarland.de/fr/",
-      "med": "https://www.uni-saarland.de/fr/"
+      "med": "https://www.uni-saarland.de/fr/",
+      "cs": "https://www.uni-saarland.de/fr/formation/formations/international.html",
+      "eng": "https://www.uni-saarland.de/fr/formation/formations/international.html",
+      "hum": "https://www.uni-saarland.de/fr/formation/formations/international.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-saarland.de/fr/",
+      "master": "https://www.uni-saarland.de/fr/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "dresden-international-university",
@@ -11036,7 +13236,14 @@
       "med": "http://www.di-uni.de/",
       "eng": "http://www.di-uni.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.di-uni.de/",
+      "master": "http://www.di-uni.de/",
+      "lang_en": "http://www.di-uni.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "evangelische-hochschule-dresden",
@@ -11067,7 +13274,13 @@
       "soc": "http://www.ehs-dresden.de/",
       "art": "http://www.ehs-dresden.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.ehs-dresden.de/studium/studiengaenge",
+      "master": "http://www.ehs-dresden.de/studium/studiengaenge"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-dresden",
@@ -11102,7 +13315,14 @@
       "art": "http://www.fh-dresden.eu/",
       "cs": "http://www.fh-dresden.eu/de/hochschule/organisation-gremien/fakultaeten/design/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.fh-dresden.eu/",
+      "master": "http://www.fh-dresden.eu/",
+      "tuition": "http://www.fh-dresden.eu/de/studienorientierung/finanzierung/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hhl-leipzig-graduate-school-of-management",
@@ -11131,7 +13351,17 @@
       "biz": "https://www.hhl.de/",
       "cs": "https://www.hhl.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hhl.de/",
+      "bachelor": "https://www.hhl.de/programs/master-programs/",
+      "tuition": "https://www.hhl.de/programs/full-time-master-in-management/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": {
+      "partner": "National Chengchi University（國立政治大學）",
+      "url": "https://www.hhl.de/programs/full-time-master-in-management/"
+    }
   },
   {
     "id": "hochschule-mittweida-university-of-applied-sciences",
@@ -11168,7 +13398,13 @@
       "med": "http://www.hs-mittweida.de/ueber-uns/fakultaet-angewandte-computer-und-biowissenschaften/",
       "edu": "http://www.hs-mittweida.de/ueber-uns/fakultaet-ingenieurwissenschaften/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-mittweida.de/",
+      "master": "http://www.hs-mittweida.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-zittau-goerlitz",
@@ -11201,7 +13437,13 @@
       "soc": "https://www.hszg.de/en",
       "biz": "https://www.hszg.de/en"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hszg.de/en",
+      "master": "https://www.hszg.de/en"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-der-saechsischen-polizei-fh",
@@ -11222,7 +13464,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-bildende-kuenste-dresden",
@@ -11251,7 +13496,10 @@
       "med": "http://www.hfbk-dresden.de",
       "hum": "http://www.hfbk-dresden.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-grafik-und-buchkunst-leipzig",
@@ -11272,7 +13520,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-kirchenmusik-der-evangelisch-lutherischen-la",
@@ -11299,7 +13550,12 @@
       "art": "http://www.kirchenmusik-dresden.de/",
       "edu": "http://www.kirchenmusik-dresden.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "tuition": "http://www.kirchenmusik-dresden.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-carl-maria-von-weber-dresden",
@@ -11320,7 +13576,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-und-theater-felix-mendelssohn-barthold",
@@ -11349,7 +13608,12 @@
       "edu": "https://www.hmt-leipzig.de/",
       "med": "https://www.hmt-leipzig.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "tuition": "https://www.hmt-leipzig.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-technik-und-wirtschaft-dresden",
@@ -11384,7 +13648,13 @@
       "art": "http://www.htw-dresden.de/",
       "agri": "http://www.htw-dresden.de/studium/vor-dem-studium/zukunft-studieren"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.htw-dresden.de/studium/vor-dem-studium/studienangebot",
+      "master": "http://www.htw-dresden.de/studium/vor-dem-studium/studienangebot"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-technik-wirtschaft-und-kultur-leipzig",
@@ -11415,7 +13685,14 @@
       "cs": "https://www.htwk-leipzig.de/en/htwk-leipzig/faculties",
       "biz": "https://www.htwk-leipzig.de/en/htwk-leipzig/faculties"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "https://www.htwk-leipzig.de/en/htwk-leipzig/",
+      "bachelor": "https://www.htwk-leipzig.de/en/schnelleinstieg",
+      "master": "https://www.htwk-leipzig.de/en/schnelleinstieg"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-oeffentliche-verwaltung-und-rechtspflege-fh-",
@@ -11436,7 +13713,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "palucca-hochschule-fuer-tanz-dresden",
@@ -11461,7 +13741,13 @@
     "fields_src": {
       "art": "https://palucca.eu/en/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://palucca.eu/en/",
+      "lang_en": "https://palucca.eu/en/study-programmes/dance/ba-dance-programme-1"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-universitaet-bergakademie-freiberg",
@@ -11496,7 +13782,13 @@
       "art": "https://tubaf.org/en/university/facilities/university-administration/department-2-studies-and-research",
       "edu": "https://tubaf.org/studium/vor-dem-studium/studienangebot/?value_preset_studiengebiet_target_id[15]=15"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://tubaf.org/en/home",
+      "master": "https://tubaf.org/en/home"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-universitaet-chemnitz",
@@ -11533,7 +13825,12 @@
       "med": "https://www.tu-chemnitz.de/",
       "edu": "https://www.tu-chemnitz.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.tu-chemnitz.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-universitaet-dresden",
@@ -11574,7 +13871,13 @@
       "hum": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start?listView=1&stichworte=+",
       "biz": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start?listView=1&stichworte=+"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start?listView=1&stichworte=+",
+      "master": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_start?listView=1&stichworte=+"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-leipzig",
@@ -11595,7 +13898,12 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "https://www.uni-leipzig.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "westsaechsische-hochschule-zwickau",
@@ -11632,7 +13940,15 @@
       "biz": "https://www.fh-zwickau.de/",
       "edu": "https://www.fh-zwickau.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.fh-zwickau.de/",
+      "master": "https://www.fh-zwickau.de/",
+      "tuition": "https://www.fh-zwickau.de/",
+      "lang_en": "https://www.fh-zwickau.de/studium/internationales/internationales-profil/internationale-studiengaenge/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "burg-giebichenstein-kunsthochschule-halle",
@@ -11659,7 +13975,12 @@
       "art": "https://www.burg-halle.de/",
       "edu": "https://www.burg-halle.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.burg-halle.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "evangelische-hochschule-fuer-kirchenmusik-halle",
@@ -11686,7 +14007,13 @@
       "art": "https://www.ehk-halle.de/",
       "edu": "https://www.ehk-halle.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.ehk-halle.de/",
+      "master": "https://www.ehk-halle.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-polizei-sachsen-anhalt",
@@ -11713,7 +14040,13 @@
       "soc": "https://fh-polizei.sachsen-anhalt.de/",
       "biz": "https://fh-polizei.sachsen-anhalt.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://fh-polizei.sachsen-anhalt.de/",
+      "master": "https://fh-polizei.sachsen-anhalt.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-anhalt",
@@ -11752,7 +14085,14 @@
       "med": "https://www.hs-anhalt.de/studieren/orientierung/studienangebot.html",
       "soc": "https://www.hs-anhalt.de/studieren/orientierung/studienangebot.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.hs-anhalt.de",
+      "bachelor": "https://www.hs-anhalt.de",
+      "lang_en": "https://www.hs-anhalt.de/studieren/orientierung/studienangebot.html"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-harz-hochschule-fuer-angewandte-wissenschaften-fh",
@@ -11783,7 +14123,14 @@
       "biz": "https://www.hs-harz.de/en/",
       "soc": "https://www.hs-harz.de/en/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hs-harz.de/en/",
+      "master": "https://www.hs-harz.de/en/",
+      "lang_en": "https://www.hs-harz.de/en/study/student-services/admission-and-registrars-office"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-magdeburg-stendal",
@@ -11816,7 +14163,13 @@
       "biz": "http://www.hs-magdeburg.de/",
       "med": "http://www.hs-magdeburg.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.hs-magdeburg.de/",
+      "master": "http://www.hs-magdeburg.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-merseburg",
@@ -11855,7 +14208,14 @@
       "edu": "https://www.hs-merseburg.de/studium/studiengaenge/",
       "art": "https://www.hs-merseburg.de/hochschule/fachbereiche/ingenieur-und-naturwissenschaften/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hs-merseburg.de/",
+      "master": "https://www.hs-merseburg.de/",
+      "lang_en": "https://www.hs-merseburg.de/international/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "martin-luther-universitaet-halle-wittenberg",
@@ -11888,7 +14248,10 @@
       "theo": "https://www.uni-halle.de/fakultaeten/",
       "biz": "https://www.uni-halle.de/fakultaeten/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "otto-von-guericke-universitaet-magdeburg",
@@ -11908,16 +14271,19 @@
     "website": "http://www.ovgu.de/",
     "updated_at": "2026-12",
     "fields": [
-      "edu",
       "med",
       "nat"
     ],
     "fields_src": {
       "nat": "http://www.ovgu.de/",
-      "med": "http://www.ovgu.de/",
-      "edu": "http://www.ovgu.de/studium.html"
+      "med": "http://www.ovgu.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.ovgu.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "steinbeis-hochschule",
@@ -11954,7 +14320,13 @@
       "cs": "https://www.steinbeis-hochschule.de/unsere-studiengaenge/",
       "eng": "https://www.steinbeis-hochschule.de/unsere-studiengaenge/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.steinbeis-hochschule.de/unsere-studiengaenge/",
+      "master": "https://www.steinbeis-hochschule.de/unsere-studiengaenge/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "theologische-hochschule-friedensau",
@@ -11985,7 +14357,14 @@
       "art": "https://www.thh-friedensau.de/",
       "theo": "https://www.thh-friedensau.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "tuition": "https://www.thh-friedensau.de/",
+      "bachelor": "https://www.thh-friedensau.de/",
+      "master": "https://www.thh-friedensau.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "christian-albrechts-universitaet-zu-kiel",
@@ -12030,7 +14409,12 @@
       "eng": "https://www.uni-kiel.de/de/universitaet/einrichtungen-fakultaeten",
       "cs": "https://www.uni-kiel.de/de/universitaet/einrichtungen-fakultaeten"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.uni-kiel.de/de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "duale-hochschule-schleswig-holstein-dhsh",
@@ -12061,7 +14445,13 @@
       "cs": "https://www.dhsh.de/",
       "soc": "https://www.dhsh.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.dhsh.de/",
+      "master": "https://www.dhsh.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "europa-universitaet-flensburg",
@@ -12100,7 +14490,13 @@
       "med": "https://www.uni-flensburg.de/die-universitaet/organisation-und-struktur/satzungen-und-ordnungen/dokumente-zum-studium",
       "eng": "https://www.uni-flensburg.de/die-universitaet/organisation-und-struktur/satzungen-und-ordnungen/dokumente-zum-studium"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.uni-flensburg.de/",
+      "bachelor": "https://www.uni-flensburg.de?53390"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-wedel",
@@ -12133,7 +14529,13 @@
       "eng": "http://www.fh-wedel.de",
       "nat": "http://www.fh-wedel.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.fh-wedel.de",
+      "master": "http://www.fh-wedel.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-westkueste-hochschule-fuer-wirtschaft-und-tec",
@@ -12154,7 +14556,12 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.fh-westkueste.de/international/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-fuer-verwaltung-und-dienstleistung-in-schlesw",
@@ -12175,7 +14582,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-flensburg-fachhochschule",
@@ -12196,7 +14606,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-angewandte-wissenschaften-kiel",
@@ -12231,7 +14644,13 @@
       "edu": "https://www.fh-kiel.de/",
       "med": "https://www.fh-kiel.de/studium/studienangebot/duales-studium/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.fh-kiel.de/",
+      "master": "https://www.fh-kiel.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "musikhochschule-luebeck",
@@ -12256,7 +14675,12 @@
     "fields_src": {
       "art": "http://www.mh-luebeck.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "http://www.mh-luebeck.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "muthesius-kunsthochschule",
@@ -12283,7 +14707,13 @@
       "art": "http://www.muthesius-kunsthochschule.de",
       "edu": "http://www.muthesius-kunsthochschule.de"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.muthesius-kunsthochschule.de",
+      "master": "http://www.muthesius-kunsthochschule.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "nordakademie",
@@ -12316,7 +14746,15 @@
       "soc": "https://www.nordakademie.de/",
       "nat": "https://www.nordakademie.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.nordakademie.de/",
+      "master": "https://www.nordakademie.de/",
+      "tuition": "https://www.nordakademie.de/",
+      "lang_en": "https://www.nordakademie.de/studium/internationales/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "technische-hochschule-luebeck",
@@ -12340,6 +14778,7 @@
       "biz",
       "cs",
       "eng",
+      "hum",
       "med",
       "nat"
     ],
@@ -12349,9 +14788,16 @@
       "cs": "https://www.th-luebeck.de/",
       "art": "https://www.th-luebeck.de/",
       "biz": "https://www.th-luebeck.de/studium/studienangebot/studium-im-unternehmen/",
-      "med": "https://www.th-luebeck.de/studium/studienangebot/studium-im-unternehmen/"
+      "med": "https://www.th-luebeck.de/studium/studienangebot/studium-im-unternehmen/",
+      "hum": "https://www.th-luebeck.de/international/thl-international/sprachenzentrum/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.th-luebeck.de/",
+      "master": "https://www.th-luebeck.de/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-zu-luebeck",
@@ -12384,7 +14830,13 @@
       "soc": "https://www.uni-luebeck.de/",
       "hum": "https://www.uni-luebeck.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-luebeck.de/",
+      "lang_en": "https://www.uni-luebeck.de/studium.html"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "bauhaus-universitaet-weimar",
@@ -12417,7 +14869,12 @@
       "cs": "http://www.uni-weimar.de/de/studium/studiengaenge/",
       "edu": "http://www.uni-weimar.de/de/studium/studiengaenge/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "lang_en": "http://www.uni-weimar.de/de/studium/studiengaenge/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "duale-hochschule-gera-eisenach",
@@ -12450,7 +14907,13 @@
       "soc": "http://www.dhge.de/DHGE/Studium/Studien--und-Weiterbildungsangebote/Studienangebote/Studiengaenge-Soziales.html",
       "edu": "http://www.dhge.de/DHGE/Studium/Studien--und-Weiterbildungsangebote/Studienangebote/Studiengaenge-Soziales.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.dhge.de",
+      "master": "http://www.dhge.de/DHGE/Studium/Studien--und-Weiterbildungsangebote/Studienangebote/Studiengaenge-Wirtschaft.html"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "ernst-abbe-hochschule-jena",
@@ -12485,7 +14948,15 @@
       "cs": "https://www.eah-jena.de/studienangebot/bachelor/technik",
       "soc": "https://www.eah-jena.de/studienangebot/bachelor/soziales"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "master": "https://www.eah-jena.de/",
+      "tuition": "https://www.eah-jena.de/",
+      "bachelor": "https://www.eah-jena.de/",
+      "lang_en": "https://www.eah-jena.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "fachhochschule-erfurt",
@@ -12511,6 +14982,7 @@
       "cs",
       "edu",
       "eng",
+      "nat",
       "soc"
     ],
     "fields_src": {
@@ -12520,9 +14992,17 @@
       "agri": "http://www.fh-erfurt.de/",
       "soc": "http://www.fh-erfurt.de/",
       "biz": "http://www.fh-erfurt.de/",
-      "edu": "http://www.fh-erfurt.de/angebote-studium-und-weiterbildung/bewerbung"
+      "edu": "http://www.fh-erfurt.de/angebote-studium-und-weiterbildung/bewerbung",
+      "nat": "http://www.fh-erfurt.de/zentrale-einrichtungen/international-office/partnerhochschulen"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "http://www.fh-erfurt.de/",
+      "master": "http://www.fh-erfurt.de/",
+      "lang_en": "http://www.fh-erfurt.de/zentrale-einrichtungen/international-office/incoming-studierende"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "friedrich-schiller-universitaet-jena",
@@ -12541,17 +15021,12 @@
     "hrk_member": true,
     "website": "https://www.uni-jena.de/",
     "updated_at": "2026-12",
-    "fields": [
-      "biz",
-      "cs",
-      "nat"
-    ],
-    "fields_src": {
-      "cs": "https://www.uni-jena.de/",
-      "biz": "https://www.uni-jena.de/",
-      "nat": "https://www.uni-jena.de/"
-    },
-    "fields_status": "ok"
+    "fields": [],
+    "fields_src": {},
+    "fields_status": "ok",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-nordhausen",
@@ -12582,7 +15057,12 @@
       "cs": "https://www.hs-nordhausen.de/studienangebote/sprachenzentrum/sprachzertifikat-unicert/",
       "edu": "https://www.hs-nordhausen.de/studienangebote/sprachenzentrum/sprachzertifikat-unicert/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hs-nordhausen.de/unsere-hsn/fachbereich-ingenieurwissenschaften/"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-schmalkalden",
@@ -12615,7 +15095,14 @@
       "cs": "https://www.hs-schmalkalden.de/en.html",
       "nat": "https://www.hs-schmalkalden.de/en.html"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.hs-schmalkalden.de/en.html",
+      "master": "https://www.hs-schmalkalden.de/en.html",
+      "lang_en": "https://www.hs-schmalkalden.de/en/application/international-applicants"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "hochschule-fuer-musik-franz-liszt-weimar",
@@ -12642,7 +15129,13 @@
       "art": "http://www.hfm-weimar.de/",
       "edu": "http://www.hfm-weimar.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "tuition": "http://www.hfm-weimar.de/",
+      "master": "http://www.hfm-weimar.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "iu-internationale-hochschule",
@@ -12681,7 +15174,14 @@
       "eng": "https://www.iu.de/",
       "art": "https://www.iu.de/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.iu.de/",
+      "master": "https://www.iu.de/",
+      "tuition": "https://www.iu.de/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "srh-hochschule-fuer-gesundheit",
@@ -12712,7 +15212,13 @@
       "soc": "https://www.srh-university.de/de/unsere-standorte/gera/",
       "art": "https://www.srh-university.de/de/unsere-standorte/gera/"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.srh-university.de/de/unsere-standorte/gera/",
+      "master": "https://www.srh-university.de/de/unsere-standorte/gera/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "technische-universitaet-ilmenau",
@@ -12749,7 +15255,13 @@
       "med": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-informatik-und-automatisierung",
       "soc": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-wirtschaftswissenschaften-und-medien"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.tu-ilmenau.de",
+      "master": "https://www.tu-ilmenau.de"
+    },
+    "uni_assist": true,
+    "taiwan_partner": null
   },
   {
     "id": "thueringer-fachhochschule-fuer-oeffentliche-verwaltung",
@@ -12770,7 +15282,10 @@
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
-    "fields_status": "unreachable"
+    "fields_status": "unreachable",
+    "signals": {},
+    "uni_assist": false,
+    "taiwan_partner": null
   },
   {
     "id": "universitaet-erfurt",
@@ -12792,6 +15307,7 @@
     "fields": [
       "art",
       "biz",
+      "edu",
       "eng",
       "soc",
       "theo"
@@ -12801,8 +15317,15 @@
       "biz": "https://www.uni-erfurt.de/en/",
       "theo": "https://www.uni-erfurt.de/en/",
       "eng": "https://www.uni-erfurt.de/en/studies/course-offerings/all-courses-of-study?tx_solr%5Bfilter%5D%5B0%5D=study_art:1",
-      "art": "https://www.uni-erfurt.de/en/studies/course-offerings/all-courses-of-study?tx_solr%5Bfilter%5D%5B0%5D=study_art:1"
+      "art": "https://www.uni-erfurt.de/en/studies/course-offerings/all-courses-of-study?tx_solr%5Bfilter%5D%5B0%5D=study_art:1",
+      "edu": "https://www.uni-erfurt.de/en/international/outgoing"
     },
-    "fields_status": "ok"
+    "fields_status": "ok",
+    "signals": {
+      "bachelor": "https://www.uni-erfurt.de/en/",
+      "master": "https://www.uni-erfurt.de/en/"
+    },
+    "uni_assist": false,
+    "taiwan_partner": null
   }
 ]
