@@ -20,21 +20,39 @@
  "akad-bildungsgesellschaft": {
   "status": "ok",
   "areas": {
-   "eng": "http://www.akad.de/",
-   "soc": "http://www.akad.de/",
-   "edu": "http://www.akad.de/",
-   "agri": "http://www.akad.de/",
-   "cs": "http://www.akad.de/",
-   "biz": "http://www.akad.de/",
-   "med": "http://www.akad.de/",
-   "nat": "http://www.akad.de/"
+   "cs": "http://www.akad.de/fernstudium/bachelor/informatik/",
+   "soc": "https://www.akad.de/abschluss/bachelor/soziale-arbeit-ba/",
+   "med": "https://www.akad.de/abschluss/bachelor/pflegepaedagogik-ba/",
+   "biz": "https://www.akad.de/abschluss/bachelor/betriebswirtschaftslehre-ba/",
+   "eng": "https://www.akad.de/abschluss/bachelor/maschinenbau-beng/",
+   "agri": "https://www.akad.de/abschluss/bachelor/ernaehrungswissenschaften-bsc/",
+   "edu": "https://www.akad.de/abschluss/bachelor/gesundheitspaedagogik-ba/",
+   "nat": "https://www.akad.de/abschluss/weiterbildung/mathematik-nanodegree/"
+  },
+  "subjects": {
+   "mech": "https://www.akad.de/abschluss/bachelor/maschinenbau-beng/",
+   "wing": "https://www.akad.de/abschluss/bachelor/wirtschaftsingenieurwesen-beng/",
+   "elec": "https://www.akad.de/abschluss/bachelor/elektrotechnik-beng/",
+   "care": "http://www.akad.de/fernstudium/bachelor/gesundheit-soziales/",
+   "swork": "https://www.akad.de/abschluss/bachelor/soziale-arbeit-ba/",
+   "psy": "https://www.akad.de/abschluss/bachelor/psychologie-bsc/",
+   "edu": "https://www.akad.de/abschluss/bachelor/gesundheitspaedagogik-ba/",
+   "food": "https://www.akad.de/abschluss/bachelor/ernaehrungswissenschaften-bsc/",
+   "inf": "http://www.akad.de/fernstudium/bachelor/informatik/",
+   "bwl": "http://www.akad.de/fernstudium/bachelor/wirtschaft-management/",
+   "ds": "https://www.akad.de/abschluss/master/kuenstliche-intelligenz-msc/",
+   "mecha": "https://www.akad.de/abschluss/master/mechatronik-meng/",
+   "proc": "https://www.akad.de/abschluss/bachelor/verfahrenstechnik-beng/",
+   "math": "https://www.akad.de/abschluss/weiterbildung/statistik-nanodegree/",
+   "socio": "http://www.akad.de/fakultaet-gesundheit-soziales/",
+   "vwl": "https://www.akad.de/abschluss/weiterbildung/volkswirtschaftslehre-nanodegree/"
   },
   "signals": {
    "bachelor": "http://www.akad.de/",
    "master": "http://www.akad.de/",
    "tuition": "https://www.akad.de/abschluss/bachelor/international-business-communication-ba/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "akademie-der-bildenden-kuenste-muenchen": {
   "status": "ok",
@@ -101,22 +119,34 @@
  "albert-ludwigs-universitaet-freiburg-im-breisgau": {
   "status": "ok",
   "areas": {
-   "edu": "https://uni-freiburg.de/studium/orientieren/",
-   "nat": "https://uni-freiburg.de/universitaet/fakultaeten/",
-   "med": "https://uni-freiburg.de/universitaet/fakultaeten/",
-   "agri": "https://uni-freiburg.de/universitaet/fakultaeten/",
-   "soc": "https://uni-freiburg.de/universitaet/fakultaeten/",
-   "cs": "https://uni-freiburg.de/universitaet/fakultaeten/",
-   "art": "https://uni-freiburg.de/universitaet/fakultaeten/",
-   "hum": "https://uni-freiburg.de/universitaet/fakultaeten/",
-   "biz": "https://uni-freiburg.de/universitaet/fakultaeten/"
+   "nat": "https://uni-freiburg.de/unr/fakultaet/institute/geo-und-umweltnaturwissenschaften/",
+   "med": "https://www.uni-freiburg.de/cup",
+   "biz": "https://www.uni-freiburg.de/jura",
+   "edu": "https://uni-freiburg.de/lehramt/",
+   "agri": "https://uni-freiburg.de/unr/fakultaet/institute/forstwissenschaften/",
+   "soc": "https://uni-freiburg.de/unr/fakultaet/institute/umweltsozialwissenschaften-und-geographie/",
+   "hum": "https://uni-freiburg.de/medienkultur/"
+  },
+  "subjects": {
+   "edu": "https://uni-freiburg.de/lehramt/",
+   "bio": "https://uni-freiburg.de/bio/bio2",
+   "chem": "http://www.cup.uni-freiburg.de/de/chemie/oc",
+   "pharm": "https://www.uni-freiburg.de/cup",
+   "phys": "https://uni-freiburg.de/mathphys",
+   "math": "https://uni-freiburg.de/mathphys",
+   "forest": "https://uni-freiburg.de/unr/fakultaet/institute/forstwissenschaften/",
+   "geo": "https://uni-freiburg.de/unr/fakultaet/institute/umweltsozialwissenschaften-und-geographie/",
+   "socio": "https://uni-freiburg.de/unr/fakultaet/institute/umweltsozialwissenschaften-und-geographie/",
+   "medi": "https://uni-freiburg.de/med",
+   "cult": "https://uni-freiburg.de/medienkultur/",
+   "law": "https://www.uni-freiburg.de/jura"
   },
   "signals": {
    "bachelor": "https://uni-freiburg.de/studium/orientieren/",
    "master": "https://uni-freiburg.de/studium/orientieren/",
    "tuition": "https://uni-freiburg.de/studium/orientieren/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "alice-salomon-hochschule-berlin": {
   "status": "ok",
@@ -135,11 +165,23 @@
  "allensbach-hochschule": {
   "status": "ok",
   "areas": {
-   "soc": "http://www.allensbach-hochschule.de",
-   "edu": "http://www.allensbach-hochschule.de",
-   "cs": "http://www.allensbach-hochschule.de",
-   "nat": "http://www.allensbach-hochschule.de",
-   "biz": "http://www.allensbach-hochschule.de"
+   "soc": "https://www.allensbach-hochschule.de/bachelor/wirtschaftspsychologie/",
+   "edu": "https://www.allensbach-hochschule.de/master/wirtschaftspaedagogik/",
+   "cs": "https://www.allensbach-hochschule.de/weiterbildung-mathematik-statistik/",
+   "nat": "https://www.allensbach-hochschule.de/weiterbildung-mathematik-statistik/",
+   "biz": "https://www.allensbach-hochschule.de/master/mba-general-management/",
+   "med": "https://www.allensbach-hochschule.de/bachelor/betriebliches-gesundheitsmanagement/"
+  },
+  "subjects": {
+   "bwl": "https://www.allensbach-hochschule.de/bachelor/bau-und-immobilienmanagement/",
+   "care": "https://www.allensbach-hochschule.de/bachelor/betriebliches-gesundheitsmanagement/",
+   "psy": "https://www.allensbach-hochschule.de/bachelor/wirtschaftspsychologie/",
+   "edu": "https://www.allensbach-hochschule.de/master/wirtschaftspaedagogik/",
+   "ds": "https://www.allensbach-hochschule.de/kuenstliche-intelligenz/",
+   "inf": "https://www.allensbach-hochschule.de/weiterbildung-mathematik-statistik/",
+   "math": "https://www.allensbach-hochschule.de/weiterbildung-mathematik-statistik/",
+   "socio": "https://www.allensbach-hochschule.de/politikwissenschaftliche-weiterbildung-wissen-das-bewegt-und-tueren-oeffnet/",
+   "vwl": "https://www.allensbach-hochschule.de/weiterbildung-volkswirtschaftslehre/"
   },
   "signals": {
    "bachelor": "http://www.allensbach-hochschule.de",
@@ -147,7 +189,7 @@
    "lang_en": "http://www.allensbach-hochschule.de",
    "tuition": "https://www.allensbach-hochschule.de/studium/studienfinanzierung/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "apollon-hochschule-der-gesundheitswirtschaft": {
   "status": "ok",
@@ -573,9 +615,12 @@
  "duale-hochschule-baden-wuerttemberg": {
   "status": "ok",
   "areas": {
-   "cs": "http://www.dhbw.de/english/studyprogrammes/undergraduate-studies",
+   "cs": "https://www.mosbach.dhbw.de/newstudy/study-contents-and-profile/",
    "eng": "http://www.dhbw.de/english/studyprogrammes/undergraduate-studies",
    "biz": "http://www.dhbw.de/english/studyprogrammes/undergraduate-studies"
+  },
+  "subjects": {
+   "inf": "https://www.mosbach.dhbw.de/newstudy/study-contents-and-profile/"
   },
   "signals": {
    "bachelor": "http://www.dhbw.de/english.html",
@@ -583,7 +628,7 @@
    "lang_en": "http://www.dhbw.de/english.html",
    "tuition": "http://www.dhbw.de/english/application-admission"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "duale-hochschule-gera-eisenach": {
   "status": "ok",
@@ -617,21 +662,36 @@
  "eberhard-karls-universitaet-tuebingen": {
   "status": "ok",
   "areas": {
-   "med": "https://uni-tuebingen.de/",
-   "soc": "https://uni-tuebingen.de/",
-   "nat": "https://uni-tuebingen.de/",
-   "theo": "https://uni-tuebingen.de/",
-   "edu": "https://uni-tuebingen.de/",
-   "hum": "https://uni-tuebingen.de/",
-   "biz": "https://uni-tuebingen.de/fakultaeten/juristische-fakultaet/fakultaet/",
-   "cs": "https://uni-tuebingen.de/fakultaeten/juristische-fakultaet/fakultaet/",
-   "art": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fakultaet/"
+   "theo": "https://uni-tuebingen.de/fakultaeten/katholisch-theologische-fakultaet/studium/theologie-du/",
+   "hum": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/studium/praxis-beruf/berufsfelder-fuer-geisteswissenschaftler/",
+   "med": "https://www.medizin.uni-tuebingen.de/de/medizinische-fakultaet",
+   "soc": "https://uni-tuebingen.de/fakultaeten/wirtschafts-und-sozialwissenschaftliche-fakultaet/faecher/",
+   "nat": "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fakultaet/",
+   "edu": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/tuebingen-school-of-education-tuese/studium/",
+   "biz": "https://uni-tuebingen.de/fakultaeten/juristische-fakultaet/studium/studieninteressierte/das-fach-jura/",
+   "cs": "https://uni-tuebingen.de/fakultaeten/juristische-fakultaet/einrichtungen/computer-zentrum-zentrum-fuer-rechtsinformatik/zentrum/",
+   "art": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/philosophie-rhetorik-medien/institut-fuer-medienwissenschaft/institut/"
+  },
+  "subjects": {
+   "law": "https://uni-tuebingen.de/fakultaeten/juristische-fakultaet/studium/studieninteressierte/das-fach-jura/",
+   "medi": "https://www.medizin.uni-tuebingen.de/de/medizinische-fakultaet",
+   "socio": "https://uni-tuebingen.de/fakultaeten/wirtschafts-und-sozialwissenschaftliche-fakultaet/faecher/",
+   "theo": "https://uni-tuebingen.de/fakultaeten/katholisch-theologische-fakultaet/studium/theologie-du/",
+   "edu": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/tuebingen-school-of-education-tuese/studium/",
+   "bwl": "https://uni-tuebingen.de/einrichtungen/zentrale-einrichtungen/zentrum-fuer-evaluation-und-qualitaetsmanagement/",
+   "care": "https://uni-tuebingen.de/einrichtungen/zentrale-anlaufstellen-und-beratungsangebote/arbeits-gesundheits-und-umweltschutz/",
+   "inf": "https://uni-tuebingen.de/fakultaeten/juristische-fakultaet/einrichtungen/computer-zentrum-zentrum-fuer-rechtsinformatik/zentrum/",
+   "cult": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/studium/praxis-beruf/berufsfelder-fuer-geisteswissenschaftler/",
+   "ds": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/asien-orient-wissenschaften/kuenstliche-intelligenz-ki-in-studium-und-lehre/",
+   "phil": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/geschichtswissenschaft/fachbereich/",
+   "lang": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/neuphilologie/",
+   "film": "https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/philosophie-rhetorik-medien/institut-fuer-medienwissenschaft/institut/"
   },
   "signals": {
    "master": "https://uni-tuebingen.de/",
    "bachelor": "https://uni-tuebingen.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "ebs-universitaet-fuer-wirtschaft-und-recht": {
   "status": "ok",
@@ -746,16 +806,22 @@
  "europaeische-hochschule-fuer-innovation-und-perspektive": {
   "status": "ok",
   "areas": {
-   "soc": "https://www.ehip.eu/",
    "med": "https://www.ehip.eu/",
    "biz": "https://www.ehip.eu/fernstudium/bachelor/bwl-fernstudium/",
+   "soc": "https://www.ehip.eu/fernstudium/bachelor/arbeits-und-konsumentenpsychologie/",
    "cs": "https://www.ehip.eu/fernstudium/bachelor/digital-marketing-studium/"
+  },
+  "subjects": {
+   "bwl": "https://www.ehip.eu/fernstudium/bachelor/international-management-studium/",
+   "care": "https://www.ehip.eu/fernstudium/bachelor/gesundheitsmanagement-studium/",
+   "psy": "https://www.ehip.eu/fernstudium/bachelor/arbeits-und-konsumentenpsychologie/",
+   "ds": "https://www.ehip.eu/fernstudium/bachelor/kuenstliche-intelligenz-und-digitalisierung/"
   },
   "signals": {
    "bachelor": "https://www.ehip.eu/",
    "tuition": "https://www.ehip.eu/duales-studium/bachelor/business-administration/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "evangelische-hochschule-berlin": {
   "status": "ok",
@@ -809,15 +875,20 @@
  "evangelische-hochschule-freiburg": {
   "status": "ok",
   "areas": {
-   "edu": "http://www.eh-freiburg.de",
-   "soc": "http://www.eh-freiburg.de",
-   "art": "http://www.eh-freiburg.de"
+   "soc": "https://www.eh-freiburg.de/studiengang/soziale-arbeit/",
+   "edu": "https://www.eh-freiburg.de/studiengang/kindheitspaedagogik/",
+   "art": "https://www.eh-freiburg.de/veranstaltungen/dekoloniale-perspektiven/"
+  },
+  "subjects": {
+   "edu": "https://www.eh-freiburg.de/studiengang/kindheitspaedagogik/",
+   "swork": "https://www.eh-freiburg.de/studiengang/soziale-arbeit/",
+   "film": "https://www.eh-freiburg.de/veranstaltungen/dekoloniale-perspektiven/"
   },
   "signals": {
    "bachelor": "http://www.eh-freiburg.de",
    "master": "http://www.eh-freiburg.de"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "evangelische-hochschule-fuer-kirchenmusik-halle": {
   "status": "ok",
@@ -846,16 +917,23 @@
  "evangelische-hochschule-ludwigsburg": {
   "status": "ok",
   "areas": {
-   "soc": "https://www.eh-ludwigsburg.de/",
-   "edu": "https://www.eh-ludwigsburg.de/",
-   "med": "https://www.eh-ludwigsburg.de/",
-   "biz": "https://www.eh-ludwigsburg.de/"
+   "med": "https://www.eh-ludwigsburg.de/studium/studienangebot/bachelorstudiengaenge/pflege-ba-ausbildungsintegriert",
+   "soc": "https://www.eh-ludwigsburg.de/studium/studienangebot/bachelorstudiengaenge/diakoniewissenschaft-ba-und-soziale-arbeit-ba",
+   "edu": "https://www.eh-ludwigsburg.de/studium/studienangebot/bachelorstudiengaenge/inklusive-paedagogik-und-heilpaedagogik-ba",
+   "biz": "https://www.eh-ludwigsburg.de/weiterbildung/das-angebot-des-ifw/angebote-chronologisch/details/betriebswirtschaft-fuer-nichtbetriebswirtinnen-1"
+  },
+  "subjects": {
+   "swork": "https://www.eh-ludwigsburg.de/studium/studienangebot/bachelorstudiengaenge/diakoniewissenschaft-ba-und-soziale-arbeit-ba",
+   "edu": "https://www.eh-ludwigsburg.de/studium/studienangebot/bachelorstudiengaenge/inklusive-paedagogik-und-heilpaedagogik-ba",
+   "care": "https://www.eh-ludwigsburg.de/studium/studienangebot/bachelorstudiengaenge/pflege-ba-ausbildungsintegriert",
+   "bwl": "https://www.eh-ludwigsburg.de/studium/studienangebot/masterstudiengaenge/management-ethik-und-innovation-im-nonprofit-bereich-diakonische-fuehrung-und-steuerung-ma",
+   "psy": "https://www.eh-ludwigsburg.de/weiterbildung/das-angebot-des-ifw/angebote-chronologisch/details/queere-psychologie-fuer-therapie-und-beratung"
   },
   "signals": {
    "bachelor": "https://www.eh-ludwigsburg.de/",
    "master": "https://www.eh-ludwigsburg.de/studium/studienangebot/bachelorstudiengaenge/bildung-und-erziehung-im-kindesalter-kindheitspaedagogik-ba"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "evangelische-hochschule-nuernberg": {
   "status": "ok",
@@ -1226,10 +1304,15 @@
  "freie-hochschule-stuttgart": {
   "status": "ok",
   "areas": {
-   "art": "http://www.freie-hochschule-stuttgart.de/",
-   "edu": "http://www.freie-hochschule-stuttgart.de/",
-   "med": "http://www.freie-hochschule-stuttgart.de/",
-   "nat": "http://www.freie-hochschule-stuttgart.de/"
+   "edu": "http://www.freie-hochschule-stuttgart.de/de/medienpaedagogik/medienpaedagogik-im-studium",
+   "med": "http://www.freie-hochschule-stuttgart.de/de/fort-und-weiterbildung/akademische-ausbildung-mit-zertifikat/medizinisch-paedagogische-und-schulaerztliche-weiterbildung",
+   "art": "http://www.freie-hochschule-stuttgart.de/de/studieninteressierte/studienangebot/sprachgestaltung"
+  },
+  "subjects": {
+   "design": "http://www.freie-hochschule-stuttgart.de/de/studieninteressierte/studienangebot/sprachgestaltung",
+   "music": "http://www.freie-hochschule-stuttgart.de/de/fort-und-weiterbildung/fachstudienjahr/fachstudienjahr-musik",
+   "edu": "http://www.freie-hochschule-stuttgart.de/de/medienpaedagogik/medienpaedagogik-im-studium",
+   "medi": "http://www.freie-hochschule-stuttgart.de/de/fort-und-weiterbildung/akademische-ausbildung-mit-zertifikat/medizinisch-paedagogische-und-schulaerztliche-weiterbildung"
   },
   "signals": {
    "master": "http://www.freie-hochschule-stuttgart.de/",
@@ -1237,7 +1320,7 @@
    "bachelor": "http://www.freie-hochschule-stuttgart.de/",
    "tuition": "http://www.freie-hochschule-stuttgart.de/de/studierende/service/finanzierung"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "freie-theologische-hochschule-giessen": {
   "status": "ok",
@@ -1491,27 +1574,57 @@
  "hochschule-aalen-technik-wirtschaft-und-gesundheit": {
   "status": "ok",
   "areas": {
-   "nat": "http://www.hs-aalen.de/",
-   "eng": "http://www.hs-aalen.de/",
-   "cs": "http://www.hs-aalen.de/",
-   "biz": "http://www.hs-aalen.de/",
-   "soc": "http://www.hs-aalen.de/",
-   "edu": "http://www.hs-aalen.de/"
+   "eng": "http://www.hs-aalen.de/studienangebot/ingenieurwissenschaften-zukunftstechnologien/bachelor/allgemeiner-maschinenbau/",
+   "nat": "http://www.hs-aalen.de/studienangebot/gesundheit-naturwissenschaften/coursefilter/c-4/",
+   "cs": "http://www.hs-aalen.de/studienangebot/informatik-kuenstliche-intelligenz/bachelor/artificial-intelligence-and-data-science/",
+   "biz": "http://www.hs-aalen.de/studienangebot/wirtschaft-management/bachelor/betriebswirtschaft-fuer-kleine-und-mittlere-unternehmen/",
+   "soc": "http://www.hs-aalen.de/studienangebot/wirtschaft-management/master/business-psychology/",
+   "edu": "http://www.hs-aalen.de/studienangebot/ingenieurwissenschaften-zukunftstechnologien/bachelor/hoeheres-lehramt-an-berufsbildenden-schulen-ingenieurpaedagogik/",
+   "med": "http://www.hs-aalen.de/studienangebot/gesundheit-naturwissenschaften/coursefilter/c-4/",
+   "art": "http://www.hs-aalen.de/studienangebot/ingenieurwissenschaften-zukunftstechnologien/master/advanced-systems-design/"
+  },
+  "subjects": {
+   "bwl": "http://www.hs-aalen.de/studienangebot/wirtschaft-management/coursefilter/c-5/",
+   "care": "http://www.hs-aalen.de/studienangebot/gesundheit-naturwissenschaften/coursefilter/c-4/",
+   "inf": "http://www.hs-aalen.de/studienangebot/informatik-kuenstliche-intelligenz/bachelor/informatik/",
+   "ds": "http://www.hs-aalen.de/studienangebot/informatik-kuenstliche-intelligenz/bachelor/artificial-intelligence-and-data-science/",
+   "design": "http://www.hs-aalen.de/studienangebot/ingenieurwissenschaften-zukunftstechnologien/master/advanced-systems-design/",
+   "mech": "http://www.hs-aalen.de/studienangebot/ingenieurwissenschaften-zukunftstechnologien/bachelor/allgemeiner-maschinenbau/",
+   "chem": "http://www.hs-aalen.de/studienangebot/gesundheit-naturwissenschaften/master/analytische-und-bioanalytische-chemie/",
+   "psy": "http://www.hs-aalen.de/studienangebot/wirtschaft-management/master/business-psychology/",
+   "elec": "http://www.hs-aalen.de/studienangebot/ingenieurwissenschaften-zukunftstechnologien/master/electrical-engineering/",
+   "edu": "http://www.hs-aalen.de/studienangebot/ingenieurwissenschaften-zukunftstechnologien/bachelor/hoeheres-lehramt-an-berufsbildenden-schulen-ingenieurpaedagogik/",
+   "mecha": "http://www.hs-aalen.de/studienangebot/ingenieurwissenschaften-zukunftstechnologien/bachelor/mechatronics-robotics-engineering/",
+   "proc": "http://www.hs-aalen.de/studienangebot/ingenieurwissenschaften-zukunftstechnologien/bachelor/werkstoff-kunststoff-und-oberflaechentechnik/",
+   "wing": "http://www.hs-aalen.de/studienangebot/wirtschaft-management/bachelor/wirtschaftsingenieurwesen/"
   },
   "signals": {
    "bachelor": "http://www.hs-aalen.de/",
    "master": "http://www.hs-aalen.de/",
    "lang_en": "http://www.hs-aalen.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-albstadt-sigmaringen": {
   "status": "ok",
   "areas": {
-   "nat": "https://www.hs-albsig.de/",
-   "biz": "https://www.hs-albsig.de/",
-   "eng": "https://www.hs-albsig.de/",
-   "cs": "https://www.hs-albsig.de/"
+   "cs": "https://www.hs-albsig.de/studieninfos/studieninteressierte/studieninformationstag/fakultaet-informatik/",
+   "nat": "https://www.hs-albsig.de/studieninfos/studieninteressierte/studieninformationstag/fakultaet-life-sciences/",
+   "biz": "https://www.hs-albsig.de/studieninfos/vor-dem-studium/propaedeutikum-ppd/propaedeutikum-betriebswirtschaft/",
+   "eng": "https://www.hs-albsig.de/studieninfos/studieninteressierte/studieninformationstag/fakultaet-engineering/",
+   "agri": "https://www.hs-albsig.de/studienangebot/bachelorstudiengaenge/angewandte-ernaehrungs-und-lebensmittelwissenschaften/"
+  },
+  "subjects": {
+   "bio": "https://www.hs-albsig.de/studieninfos/studieninteressierte/studieninformationstag/fakultaet-life-sciences/",
+   "food": "https://www.hs-albsig.de/studienangebot/bachelorstudiengaenge/angewandte-ernaehrungs-und-lebensmittelwissenschaften/",
+   "bwl": "https://www.hs-albsig.de/studienangebot/bachelorstudiengaenge/energiewirtschaft-und-management/quickfacts-energiewirtschaft-management/",
+   "mech": "https://www.hs-albsig.de/studieninfos/vor-dem-studium/propaedeutikum-ppd/propaedeutikum-maschinenbau/",
+   "inf": "https://www.hs-albsig.de/studieninfos/studieninteressierte/studieninformationstag/fakultaet-informatik/",
+   "proc": "https://www.hs-albsig.de/studienangebot/bachelorstudiengaenge/maschinenbau/werkstoff-und-prozesstechnik/",
+   "wing": "https://www.hs-albsig.de/studienangebot/bachelorstudiengaenge/wirtschaftsingenieurwesen/",
+   "ds": "https://weiterbildung.hs-albsig.de/angebot/masterstudiengaenge/data-science/",
+   "math": "https://www.hs-albsig.de/studieninfos/im-studium/kickstart/nacht-der-mathematik-campus-albstadt/",
+   "mecha": "https://www.hs-albsig.de/studienangebot/bachelorstudiengaenge/maschinenbau/mechatronik-und-autonome-systeme/"
   },
   "signals": {
    "bachelor": "https://www.hs-albsig.de/",
@@ -1519,7 +1632,7 @@
    "tuition": "https://www.hs-albsig.de/",
    "lang_en": "https://www.hs-albsig.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-anhalt": {
   "status": "ok",
@@ -1543,19 +1656,29 @@
  "hochschule-biberach": {
   "status": "ok",
   "areas": {
-   "art": "http://www.hochschule-biberach.de/",
-   "eng": "http://www.hochschule-biberach.de/",
-   "biz": "http://www.hochschule-biberach.de/",
-   "med": "http://www.hochschule-biberach.de/",
+   "eng": "http://www.hochschule-biberach.de/studium/bachelorstudium/bauingenieurwesen",
+   "biz": "http://www.hochschule-biberach.de/studium/bachelorstudium/betriebswirtschaftslehre-mit-schwerpunkten-bsc/betriebswirtschaftslehre-schwerpunkt-bau-und-immobilien",
+   "art": "http://www.hochschule-biberach.de/studium/bachelorstudium/architektur",
+   "med": "http://www.hochschule-biberach.de/studium/bachelorstudium/medizinische-biotechnologie",
    "nat": "http://www.hochschule-biberach.de/studium/bachelorstudium/bauingenieurwesen",
    "cs": "http://www.hochschule-biberach.de/studium/bachelorstudium/betriebswirtschaftslehre"
+  },
+  "subjects": {
+   "arch": "http://www.hochschule-biberach.de/studium/bachelorstudium/architektur",
+   "civil": "http://www.hochschule-biberach.de/studium/bachelorstudium/bauingenieurwesen",
+   "bwl": "http://www.hochschule-biberach.de/studium/bachelorstudium/betriebswirtschaftslehre-mit-schwerpunkten-bsc/betriebswirtschaftslehre-schwerpunkt-bau-und-immobilien",
+   "bio": "http://www.hochschule-biberach.de/studium/bachelorstudium/medizinische-biotechnologie",
+   "ds": "http://www.hochschule-biberach.de/hochschule/profil-der-hbc/digitalisierung-kuenstliche-intelligenz",
+   "medi": "http://www.hochschule-biberach.de/studium/bachelorstudium/medizinische-biotechnologie",
+   "pharm": "http://www.hochschule-biberach.de/studium/masterstudium/pharmaceutical-bioengineering-neu-ab-wise-202627",
+   "geo": "http://www.hochschule-biberach.de/labor-fuer-geologie-und-hydrogeologie"
   },
   "signals": {
    "bachelor": "http://www.hochschule-biberach.de/",
    "master": "http://www.hochschule-biberach.de/",
    "lang_en": "http://www.hochschule-biberach.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-bielefeld": {
   "status": "ok",
@@ -1710,12 +1833,17 @@
  },
  "hochschule-der-bundesagentur-fuer-arbeit": {
   "status": "ok",
-  "areas": {},
+  "areas": {
+   "biz": "http://www.hdba.de/studium/bachelorstudiengaenge/studiengang-arbeitsmarktmanagement/"
+  },
+  "subjects": {
+   "bwl": "http://www.hdba.de/studium/bachelorstudiengaenge/studiengang-arbeitsmarktmanagement/"
+  },
   "signals": {
    "bachelor": "http://www.hdba.de/",
    "master": "http://www.hdba.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-der-deutschen-bundesbank": {
   "status": "unreachable",
@@ -1726,17 +1854,28 @@
  "hochschule-der-medien-stuttgart": {
   "status": "ok",
   "areas": {
-   "soc": "https://www.hdm-stuttgart.de",
-   "cs": "https://www.hdm-stuttgart.de",
-   "eng": "https://www.hdm-stuttgart.de",
-   "art": "https://www.hdm-stuttgart.de",
-   "med": "https://www.hdm-stuttgart.de"
+   "soc": "https://www.hdm-stuttgart.de/studienangebot/bachelor/medien-und-wirtschaftspsychologie/",
+   "cs": "https://www.hdm-stuttgart.de/studienangebot/bachelor/medieninformatik/",
+   "eng": "https://www.hdm-stuttgart.de/studienangebot/bachelor/wirtschaftsingenieurwesen-medien/",
+   "art": "https://www.hdm-stuttgart.de/studienangebot/austauschprogramme/experimental-nonfiction-film/",
+   "med": "https://www.hdm-stuttgart.de/im-studium/unterstuetztes-studieren/studieren-mit-pflegeverantwortung/",
+   "biz": "https://www.hdm-stuttgart.de/studienangebot/bachelor/online-medien-management/"
+  },
+  "subjects": {
+   "psy": "https://www.hdm-stuttgart.de/studienangebot/bachelor/medien-und-wirtschaftspsychologie/",
+   "inf": "https://www.hdm-stuttgart.de/studienangebot/bachelor/medieninformatik/",
+   "bwl": "https://www.hdm-stuttgart.de/studienangebot/bachelor/online-medien-management/",
+   "design": "https://www.hdm-stuttgart.de/studienangebot/bachelor/technisches-produktmanagement-technisches-design/",
+   "wing": "https://www.hdm-stuttgart.de/studienangebot/bachelor/wirtschaftsingenieurwesen-medien/",
+   "ds": "https://www.hdm-stuttgart.de/studienangebot/weiterbildung/data-science/",
+   "film": "https://www.hdm-stuttgart.de/studienangebot/austauschprogramme/experimental-nonfiction-film/",
+   "care": "https://www.hdm-stuttgart.de/im-studium/unterstuetztes-studieren/studieren-mit-pflegeverantwortung/"
   },
   "signals": {
    "bachelor": "https://www.hdm-stuttgart.de",
    "master": "https://www.hdm-stuttgart.de"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-der-polizei-des-landes-brandenburg": {
   "status": "unreachable",
@@ -1766,7 +1905,13 @@
  "hochschule-der-wirtschaft-fuer-management": {
   "status": "ok",
   "areas": {
-   "soc": "http://www.hdwm.de/"
+   "soc": "http://www.hdwm.de/en/bachelor/b-a-soziale-arbeit",
+   "biz": "http://www.hdwm.de/en/bachelor/ba-business-management"
+  },
+  "subjects": {
+   "bwl": "http://www.hdwm.de/en/bachelor/ba-business-management",
+   "swork": "http://www.hdwm.de/en/bachelor/b-a-soziale-arbeit",
+   "psy": "http://www.hdwm.de/en/bachelor/b-sc-wirtschaftspsychologie"
   },
   "signals": {
    "bachelor": "http://www.hdwm.de/",
@@ -1774,7 +1919,7 @@
    "tuition": "http://www.hdwm.de/",
    "lang_en": "http://www.hdwm.de/en/bachelor"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-des-bundes-fuer-oeffentliche-verwaltung": {
   "status": "ok",
@@ -1816,14 +1961,30 @@
  "hochschule-esslingen": {
   "status": "ok",
   "areas": {
-   "edu": "http://www.hs-esslingen.de",
-   "art": "http://www.hs-esslingen.de",
-   "nat": "http://www.hs-esslingen.de",
-   "cs": "http://www.hs-esslingen.de",
-   "med": "http://www.hs-esslingen.de",
-   "soc": "http://www.hs-esslingen.de",
-   "eng": "http://www.hs-esslingen.de",
-   "biz": "http://www.hs-esslingen.de/studium/studienangebot/bachelor-studiengaenge"
+   "edu": "http://www.hs-esslingen.de/studium/studienangebot/lehramt/studiengaenge-ingenieurpaedagogik-allgemein",
+   "eng": "http://www.hs-esslingen.de/studium/studienangebot/lehramt/studiengaenge-ingenieurpaedagogik-allgemein",
+   "art": "http://www.hs-esslingen.de/studium/freizeit/musik",
+   "nat": "http://www.hs-esslingen.de/angewandte-naturwissenschaften-energie-und-gebaeudetechnik",
+   "cs": "http://www.hs-esslingen.de/informatik-und-informationstechnik",
+   "med": "http://www.hs-esslingen.de/soziale-arbeit-bildung-und-pflege/studienangebote/bachelorstudiengaenge/pflege-und-gesundheit-ba",
+   "soc": "http://www.hs-esslingen.de/soziale-arbeit-bildung-und-pflege",
+   "biz": "http://www.hs-esslingen.de/technische-betriebswirtschaft/automobilindustrie"
+  },
+  "subjects": {
+   "edu": "http://www.hs-esslingen.de/studium/studienangebot/lehramt/studiengaenge-ingenieurpaedagogik-allgemein",
+   "music": "http://www.hs-esslingen.de/studium/freizeit/musik",
+   "elec": "http://www.hs-esslingen.de/informatik-und-informationstechnik",
+   "inf": "http://www.hs-esslingen.de/informatik-und-informationstechnik",
+   "care": "http://www.hs-esslingen.de/soziale-arbeit-bildung-und-pflege/studienangebote/bachelorstudiengaenge/pflege-und-gesundheit-ba",
+   "swork": "http://www.hs-esslingen.de/soziale-arbeit-bildung-und-pflege",
+   "mech": "https://www.hs-esslingen.de/maschinenbaustudium",
+   "mecha": "http://www.hs-esslingen.de/mechatronik-studium-bachelor-egineering-beng",
+   "bio": "http://www.hs-esslingen.de/biotechnologie-bachelor",
+   "proc": "http://www.hs-esslingen.de/chemieingenieurwesen-farbe-und-lack",
+   "chem": "http://www.hs-esslingen.de/chemieingenieurwesen-farbe-und-lack",
+   "bwl": "http://www.hs-esslingen.de/internationales/wege-an-die-hochschule-esslingen/international-masters-programmes/master-degree-programmes/mba-in-international-industrial-management",
+   "wing": "http://www.hs-esslingen.de/wirtschaftsingenieurwesen",
+   "design": "http://www.hs-esslingen.de/design-and-development-for-mechanical-and-automotive-engineering-meng"
   },
   "signals": {
    "bachelor": "http://www.hs-esslingen.de",
@@ -1831,7 +1992,7 @@
    "lang_en": "http://www.hs-esslingen.de",
    "tuition": "http://www.hs-esslingen.de/studium/beratung-und-unterstuetzung/finanzierung"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-flensburg-fachhochschule": {
   "status": "unreachable",
@@ -1857,7 +2018,7 @@
   "status": "unreachable",
   "areas": {},
   "signals": {},
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-angewandte-wissenschaften-ansbach": {
   "status": "ok",
@@ -2121,16 +2282,19 @@
  "hochschule-fuer-forstwirtschaft-rottenburg": {
   "status": "ok",
   "areas": {
-   "art": "http://www.hs-rottenburg.net",
-   "biz": "http://www.hs-rottenburg.net/international/mobilitaet-incoming/studienangebot/",
-   "agri": "http://www.hs-rottenburg.net/international/mobilitaet-incoming/studienangebot/"
+   "art": "http://www.hs-rottenburg.net/fileadmin/user_upload/Videos/Imagefilm_Studiengang_Erneuerbare_Energien.mp4",
+   "biz": "http://www.hs-rottenburg.net/informationen-fuer/studieninteressierte/studienangebote/nachhaltigkeitsmanagement-in-der-raumentwicklung-studium/"
+  },
+  "subjects": {
+   "bwl": "http://www.hs-rottenburg.net/informationen-fuer/studieninteressierte/studienangebote/nachhaltigkeitsmanagement-in-der-raumentwicklung-studium/",
+   "film": "http://www.hs-rottenburg.net/fileadmin/user_upload/Videos/Imagefilm_Studiengang_Erneuerbare_Energien.mp4"
   },
   "signals": {
    "bachelor": "http://www.hs-rottenburg.net",
    "master": "http://www.hs-rottenburg.net",
    "tuition": "http://www.hs-rottenburg.net"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-gesellschaftsgestaltung": {
   "status": "ok",
@@ -2158,14 +2322,17 @@
  "hochschule-fuer-gestaltung-schwaebisch-gmuend": {
   "status": "ok",
   "areas": {
-   "art": "http://www.hfg-gmuend.de/en/Latest_news.html"
+   "art": "https://www.hfg-gmuend.de/en/studium/interaction-design"
+  },
+  "subjects": {
+   "design": "https://www.hfg-gmuend.de/en/studium/interaction-design"
   },
   "signals": {
    "bachelor": "http://www.hfg-gmuend.de/en/Latest_news.html",
    "master": "http://www.hfg-gmuend.de/en/Latest_news.html",
    "lang_en": "http://www.hfg-gmuend.de/en/Latest_news.html"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-grafik-und-buchkunst-leipzig": {
   "status": "unreachable",
@@ -2176,16 +2343,25 @@
  "hochschule-fuer-juedische-studien-heidelberg": {
   "status": "ok",
   "areas": {
-   "art": "http://www.hfjs.eu/",
-   "hum": "http://www.hfjs.eu/",
-   "edu": "http://www.hfjs.eu/",
-   "soc": "http://www.hfjs.eu/"
+   "edu": "http://www.hfjs.eu/studieren/studiengaenge/bachelor/ba-juedische-studien-lehramt-50.html",
+   "art": "http://www.hfjs.eu/forschen/drittmittelfinanzierte-forschungsprojekte/konstruktionen-juedischen-kulturerbes-im-spiegel-gegenwaertiger-diskurse-zu-juedischen-architekturen-und-raeumen-innen-und-aussenperspektiven.html",
+   "hum": "http://www.hfjs.eu/studieren/studienangebot/master-studiengaenge/ma-geschichte-juedischer-kulturen.html",
+   "soc": "http://www.hfjs.eu/studieren/studiengaenge/bachelor/ba-juedische-soziale-arbeit.html",
+   "biz": "http://www.hfjs.eu/hochschule/organisation/veranstaltungsmanagement.html"
+  },
+  "subjects": {
+   "bwl": "http://www.hfjs.eu/hochschule/organisation/veranstaltungsmanagement.html",
+   "lang": "http://www.hfjs.eu/professuren/hebraeische-sprachwissenschaft.html",
+   "phil": "http://www.hfjs.eu/professuren/juedische-philosophie-und-geistesgeschichte.html",
+   "edu": "http://www.hfjs.eu/studieren/studiengaenge/bachelor/ba-juedische-studien-lehramt-50.html",
+   "swork": "http://www.hfjs.eu/studieren/studiengaenge/bachelor/ba-juedische-soziale-arbeit.html",
+   "cult": "http://www.hfjs.eu/studieren/studienangebot/master-studiengaenge/ma-geschichte-juedischer-kulturen.html"
   },
   "signals": {
    "bachelor": "http://www.hfjs.eu/",
    "master": "http://www.hfjs.eu/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-katholische-kirchenmusik-und-musikpaedagogik": {
   "status": "ok",
@@ -2202,14 +2378,18 @@
  "hochschule-fuer-kirchenmusik-der-dioezese-rottenburg-stuttga": {
   "status": "ok",
   "areas": {
-   "art": "http://www.kirchenmusik-hochschule.org/",
-   "edu": "http://www.kirchenmusik-hochschule.org/"
+   "art": "https://www.kirchenmusik-hochschule.org/bachelor/",
+   "edu": "https://www.kirchenmusik-hochschule.org/master-gesang-gesangspaedagogik/"
+  },
+  "subjects": {
+   "music": "https://www.kirchenmusik-hochschule.org/bachelor/",
+   "edu": "https://www.kirchenmusik-hochschule.org/master-gesang-gesangspaedagogik/"
   },
   "signals": {
    "bachelor": "http://www.kirchenmusik-hochschule.org/",
    "master": "http://www.kirchenmusik-hochschule.org/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-kirchenmusik-der-evangelisch-lutherischen-la": {
   "status": "ok",
@@ -2233,19 +2413,23 @@
  "hochschule-fuer-kirchenmusik-der-evangelischen-landeskirche-": {
   "status": "ok",
   "areas": {
-   "art": "http://www.hfk-heidelberg.de"
+   "art": "https://www.hfk-heidelberg.de/studium/studiengaenge/bachelor-evangelische-kirchenmusik/"
+  },
+  "subjects": {
+   "music": "https://www.hfk-heidelberg.de/studium/studiengaenge/bachelor-evangelische-kirchenmusik/",
+   "design": "https://www.hfk-heidelberg.de/detail/termin/id/1136144-abschlusskonzert-des-seminars-fuer-lied-und-oratoriengestaltung/?vt=1&cb-id=155364"
   },
   "signals": {
    "bachelor": "https://www.hfk-heidelberg.de/studium/studiengaenge/",
    "master": "https://www.hfk-heidelberg.de/studium/studiengaenge/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-kommunikation-und-gestaltung": {
   "status": "unreachable",
   "areas": {},
   "signals": {},
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-kuenste-bremen": {
   "status": "ok",
@@ -2311,16 +2495,25 @@
  "hochschule-fuer-musik-freiburg-im-breisgau": {
   "status": "ok",
   "areas": {
-   "art": "http://www.mh-freiburg.de",
-   "med": "http://www.mh-freiburg.de",
-   "edu": "http://www.mh-freiburg.de"
+   "art": "http://www.mh-freiburg.de/studium/studienangebot/faecher/elementare-musikpaedagogik",
+   "edu": "http://www.mh-freiburg.de/studium/studienangebot/faecher/elementare-musikpaedagogik",
+   "med": "http://www.mh-freiburg.de/studium/studienangebot/faecher/musikphysiologie-musikermedizin",
+   "biz": "http://www.mh-freiburg.de/hochschule/organe-und-gremien/gesundheitsmanagement"
+  },
+  "subjects": {
+   "music": "http://www.mh-freiburg.de/studium/studienangebot/faecher/elementare-musikpaedagogik",
+   "care": "http://www.mh-freiburg.de/hochschule/organe-und-gremien/gesundheitsmanagement",
+   "bwl": "http://www.mh-freiburg.de/hochschule/organe-und-gremien/gesundheitsmanagement",
+   "edu": "http://www.mh-freiburg.de/studium/studienangebot/faecher/elementare-musikpaedagogik",
+   "design": "http://www.mh-freiburg.de/studium/studienangebot/faecher/liedgestaltung",
+   "medi": "http://www.mh-freiburg.de/studium/studienangebot/faecher/musikphysiologie-musikermedizin"
   },
   "signals": {
    "bachelor": "http://www.mh-freiburg.de",
    "master": "http://www.mh-freiburg.de",
    "tuition": "http://www.mh-freiburg.de"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-musik-hanns-eisler-berlin": {
   "status": "ok",
@@ -2333,17 +2526,24 @@
  "hochschule-fuer-musik-karlsruhe": {
   "status": "ok",
   "areas": {
-   "med": "http://www.hfm-karlsruhe.de",
-   "art": "http://www.hfm-karlsruhe.de",
-   "cs": "http://www.hfm-karlsruhe.de",
-   "edu": "http://www.hfm-karlsruhe.de/studieren/studienangebote"
+   "art": "http://www.hfm-karlsruhe.de/studieren/studienangebote/kuenstlerisches-lehramt-gymnasien-schulmusik",
+   "med": "http://www.hfm-karlsruhe.de/studieren/musikermedizin",
+   "cs": "http://www.hfm-karlsruhe.de/studieren/faecher-und-instrumente/musikinformatik",
+   "edu": "http://www.hfm-karlsruhe.de/studieren/studienangebote/kuenstlerisches-lehramt-gymnasien-schulmusik"
+  },
+  "subjects": {
+   "medi": "http://www.hfm-karlsruhe.de/studieren/musikermedizin",
+   "music": "http://www.hfm-karlsruhe.de/studieren/studienangebote/kuenstlerisches-lehramt-gymnasien-schulmusik",
+   "design": "http://www.hfm-karlsruhe.de/studieren/faecher-und-instrumente/liedgestaltung-gesang",
+   "inf": "http://www.hfm-karlsruhe.de/studieren/faecher-und-instrumente/musikinformatik",
+   "edu": "http://www.hfm-karlsruhe.de/studieren/studienangebote/kuenstlerisches-lehramt-gymnasien-schulmusik"
   },
   "signals": {
    "bachelor": "http://www.hfm-karlsruhe.de/studieren/studienangebote",
    "master": "http://www.hfm-karlsruhe.de/studieren/studienangebote",
    "tuition": "http://www.hfm-karlsruhe.de/studieren"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-musik-nuernberg": {
   "status": "ok",
@@ -2482,13 +2682,18 @@
  },
  "hochschule-fuer-oeffentliche-verwaltung-kehl": {
   "status": "ok",
-  "areas": {},
+  "areas": {
+   "biz": "https://www.hs-kehl.de/bpm/"
+  },
+  "subjects": {
+   "bwl": "https://www.hs-kehl.de/bpm/"
+  },
   "signals": {
    "bachelor": "https://www.hs-kehl.de/",
    "master": "https://www.hs-kehl.de/",
    "lang_en": "https://www.hs-kehl.de/pmic/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-oeffentliche-verwaltung-rheinland-pfalz": {
   "status": "ok",
@@ -2534,7 +2739,7 @@
   "status": "unreachable",
   "areas": {},
   "signals": {},
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-polizei-und-oeffentliche-verwaltung-nordrhei": {
   "status": "ok",
@@ -2551,10 +2756,13 @@
  "hochschule-fuer-rechtspflege-schwetzingen": {
   "status": "ok",
   "areas": {
-   "med": "http://www.fh-schwetzingen.de/"
+   "med": "http://www.fh-schwetzingen.de/pb/,Lde/Startseite/Studiengaenge/Studiengang+Diplom_Rechtspfleger_in+_FH_"
+  },
+  "subjects": {
+   "care": "http://www.fh-schwetzingen.de/pb/,Lde/Startseite/Studiengaenge/Studiengang+Diplom_Rechtspfleger_in+_FH_"
   },
   "signals": {},
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-schauspielkunst-ernst-busch": {
   "status": "ok",
@@ -2581,12 +2789,24 @@
  "hochschule-fuer-technik-stuttgart": {
   "status": "ok",
   "areas": {
-   "art": "https://www.hft-stuttgart.de/",
-   "eng": "https://www.hft-stuttgart.de/",
-   "nat": "https://www.hft-stuttgart.de/",
-   "cs": "https://www.hft-stuttgart.de/",
-   "biz": "https://www.hft-stuttgart.de/",
-   "soc": "https://www.hft-stuttgart.de/"
+   "art": "https://www.hft-stuttgart.de/architektur-und-gestaltung/bachelor-architektur",
+   "nat": "https://www.hft-stuttgart.de/bauphysik/bachelor-bauphysik",
+   "eng": "https://www.hft-stuttgart.de/informatik/bachelor-augmented-reality-/-virtual-reality-engineering",
+   "cs": "https://www.hft-stuttgart.de/informatik/bachelor-informatik",
+   "biz": "https://www.hft-stuttgart.de/wirtschaft/bachelor-betriebswirtschaft",
+   "soc": "https://www.hft-stuttgart.de/wirtschaft/bachelor-wirtschaftspsychologie"
+  },
+  "subjects": {
+   "arch": "https://www.hft-stuttgart.de/architektur-und-gestaltung/bachelor-architektur",
+   "design": "https://www.hft-stuttgart.de/architektur-und-gestaltung/imiad",
+   "civil": "https://www.hft-stuttgart.de/bauingenieurwesen/bachelor-bauingenieurwesen",
+   "phys": "https://www.hft-stuttgart.de/bauphysik/bachelor-bauphysik",
+   "inf": "https://www.hft-stuttgart.de/informatik/bachelor-informatik",
+   "math": "https://www.hft-stuttgart.de/mathematik/bachelor-angewandte-mathematik-und-ki",
+   "bwl": "https://www.hft-stuttgart.de/architektur-und-gestaltung/master-international-project-management",
+   "wing": "https://www.hft-stuttgart.de/wirtschaft/bachelor-wirtschaftsingenieurwesen-bau-und-immobilien",
+   "ds": "https://www.hft-stuttgart.de/mathematik/master-angewandte-mathematik-und-kuenstliche-intelligenz",
+   "psy": "https://www.hft-stuttgart.de/wirtschaft/bachelor-wirtschaftspsychologie"
   },
   "signals": {
    "bachelor": "https://www.hft-stuttgart.de/",
@@ -2594,7 +2814,7 @@
    "lang_en": "https://www.hft-stuttgart.de/",
    "tuition": "https://www.hft-stuttgart.de/studium/vor-dem-studium/studieninteressierte-aus-dem-ausland"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-technik-und-wirtschaft-berlin": {
   "status": "ok",
@@ -2652,20 +2872,37 @@
  "hochschule-fuer-technik-wirtschaft-und-medien-offenburg": {
   "status": "ok",
   "areas": {
-   "cs": "https://www.hs-offenburg.de/",
-   "biz": "https://www.hs-offenburg.de/",
-   "eng": "https://www.hs-offenburg.de/",
-   "edu": "https://www.hs-offenburg.de/",
-   "art": "https://www.hs-offenburg.de/",
-   "med": "https://www.hs-offenburg.de/",
-   "soc": "https://www.hs-offenburg.de/",
-   "nat": "https://www.hs-offenburg.de/"
+   "soc": "https://www.hs-offenburg.de/hochschule/veranstaltungen/detail/online-info-master-wirtschaftsingenieurwesen-1-2-1",
+   "eng": "https://www.hs-offenburg.de/studium/master/elektrotechnik/informationstechnik",
+   "nat": "https://www.hs-offenburg.de/studium/studienstart",
+   "cs": "https://www.hs-offenburg.de/studium/bachelor/angewandte-informatik",
+   "med": "https://www.hs-offenburg.de/studium/master/medizintechnik",
+   "art": "https://www.hs-offenburg.de/studium/bachelor/mediengestaltung-und-produktion",
+   "biz": "https://www.hs-offenburg.de/studium/bachelor/betriebswirtschaft",
+   "edu": "https://www.hs-offenburg.de/studium/bachelor/elektrotechnik/informationstechnik-plus-paedagogik"
+  },
+  "subjects": {
+   "inf": "https://www.hs-offenburg.de/studium/bachelor/angewandte-informatik",
+   "ds": "https://www.hs-offenburg.de/studium/bachelor/angewandte-kuenstliche-intelligenz",
+   "bwl": "https://www.hs-offenburg.de/studium/bachelor/betriebswirtschaft",
+   "bio": "https://www.hs-offenburg.de/studium/bachelor/biotechnologie",
+   "mech": "https://www.hs-offenburg.de/studium/master/maschinenbau/mechanical-engineering",
+   "elec": "https://www.hs-offenburg.de/studium/master/elektrotechnik/informationstechnik",
+   "edu": "https://www.hs-offenburg.de/studium/bachelor/elektrotechnik/informationstechnik-plus-paedagogik",
+   "care": "https://www.hs-offenburg.de/studium/bachelor/gesundheitsmanagement-und-digital-health",
+   "mecha": "https://www.hs-offenburg.de/studium/bachelor/mechatronik-plus-paedagogik",
+   "design": "https://www.hs-offenburg.de/studium/bachelor/mediengestaltung-und-produktion",
+   "medi": "https://www.hs-offenburg.de/studium/master/medizintechnik",
+   "wing": "https://www.hs-offenburg.de/hochschule/veranstaltungen/detail/online-info-master-wirtschaftsingenieurwesen",
+   "psy": "https://www.hs-offenburg.de/hochschule/veranstaltungen/detail/online-info-master-wirtschaftsingenieurwesen-1-2-1",
+   "phys": "https://www.hs-offenburg.de/studium/studienstart",
+   "proc": "https://mv.hs-offenburg.de/fakultaet-maschinenbau-und-verfahrenstechnik/labore/labore-bachelorstudiengaenge/labore-maschinenbau-maschinenbau/werkstofftechnik"
   },
   "signals": {
    "bachelor": "https://www.hs-offenburg.de/",
    "master": "https://www.hs-offenburg.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fuer-wirtschaft-und-gesellschaft-ludwigshafen": {
   "status": "ok",
@@ -2701,12 +2938,23 @@
  "hochschule-fuer-wirtschaft-und-umwelt-nuertingen-geislingen": {
   "status": "ok",
   "areas": {
-   "agri": "https://www.hfwu.de/",
-   "med": "https://www.hfwu.de/",
-   "cs": "https://www.hfwu.de/studium/studienangebot/",
-   "biz": "https://www.hfwu.de/studium/studienangebot/",
-   "art": "https://www.hfwu.de/studium/studienangebot/",
-   "soc": "https://www.hfwu.de/studium/studienangebot/"
+   "med": "https://www.hfwu.de/studium/studienangebot/kunsttherapie-bachelor/",
+   "agri": "https://www.hfwu.de/studium/studienangebot/agrarwirtschaft/",
+   "cs": "https://www.hfwu.de/studium/studienangebot/fbf/msc-ai-data-science/",
+   "biz": "https://www.hfwu.de/studium/studienangebot/fbf/betriebswirtschaft/",
+   "art": "https://www.hfwu.de/studium/studienangebot/fakultaet-umwelt-gestaltung-therapie/",
+   "soc": "https://www.hfwu.de/studium/studienangebot/wpx/wirtschaftspsychologie-business-transformation/"
+  },
+  "subjects": {
+   "bwl": "https://www.hfwu.de/studium/studienangebot/fbf/betriebswirtschaft/",
+   "agri": "https://www.hfwu.de/studium/studienangebot/agrarwirtschaft/",
+   "ds": "https://www.hfwu.de/studium/studienangebot/fbf/msc-ai-data-science/",
+   "care": "https://www.hfwu.de/studium/studienangebot/kunsttherapie-bachelor/",
+   "arch": "https://www.hfwu.de/studium/studienangebot/stadtplanung/",
+   "land": "https://www.hfwu.de/studium/studienangebot/landschaftsarchitektur/",
+   "psy": "https://www.hfwu.de/studium/studienangebot/wpx/wirtschaftspsychologie-business-transformation/",
+   "vwl": "https://www.hfwu.de/studium/studienangebot/fakultaet-agrarwirtschaft-volkswirtschaft-und-management/",
+   "design": "https://www.hfwu.de/studium/studienangebot/fakultaet-umwelt-gestaltung-therapie/"
   },
   "signals": {
    "bachelor": "https://www.hfwu.de/",
@@ -2714,7 +2962,7 @@
    "tuition": "https://www.hfwu.de/",
    "lang_en": "https://www.hfwu.de/studium/studienangebot/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-fulda": {
   "status": "ok",
@@ -2736,13 +2984,30 @@
  "hochschule-furtwangen": {
   "status": "ok",
   "areas": {
-   "cs": "https://www.hs-furtwangen.de/en/",
-   "eng": "https://www.hs-furtwangen.de/en/",
-   "med": "https://www.hs-furtwangen.de/en/",
-   "biz": "https://www.hs-furtwangen.de/en/",
-   "art": "https://www.hs-furtwangen.de/en/study/programmes",
-   "soc": "https://www.hs-furtwangen.de/en/study/programmes",
-   "nat": "https://www.hs-furtwangen.de/en/study/programmes"
+   "eng": "https://www.hs-furtwangen.de/en/study/programmes/advanced-precision-engineering-master",
+   "med": "https://www.hs-furtwangen.de/en/study/programmes/applied-health-sciences-bachelor",
+   "biz": "https://www.hs-furtwangen.de/en/study/programmes/business-law",
+   "cs": "https://www.hs-furtwangen.de/en/study/programmes/computer-science",
+   "art": "https://www.hs-furtwangen.de/en/study/programmes/musicdesign-bachelor",
+   "soc": "https://www.hs-furtwangen.de/en/study/programmes/business-management-and-psychology-bachelor",
+   "nat": "https://www.hs-furtwangen.de/en/study/programmes?tx_solr%5Bfilter%5D%5B0%5D=fFa%3A1358"
+  },
+  "subjects": {
+   "inf": "https://www.hs-furtwangen.de/en/study/programmes/computer-science",
+   "bio": "https://www.hs-furtwangen.de/en/study/programmes/applied-biology-bachelor",
+   "care": "https://www.hs-furtwangen.de/en/study/programmes/applied-health-sciences-bachelor",
+   "proc": "https://www.hs-furtwangen.de/en/study/programmes/applied-materials-sciences-master",
+   "ds": "https://www.hs-furtwangen.de/en/study/programmes/business-data-science-bachelor",
+   "bwl": "https://www.hs-furtwangen.de/en/study/programmes/business-management-and-psychology-bachelor",
+   "music": "https://www.hs-furtwangen.de/en/study/programmes/musicdesign-bachelor",
+   "design": "https://www.hs-furtwangen.de/en/study/programmes/musicdesign-bachelor",
+   "law": "https://www.hs-furtwangen.de/en/study/programmes/business-law",
+   "psy": "https://www.hs-furtwangen.de/en/study/programmes/business-management-and-psychology-bachelor",
+   "elec": "https://www.hs-furtwangen.de/en/study/programmes/electrical-engineering-bachelor",
+   "mech": "https://www.hs-furtwangen.de/en/study/programmes/mechanical-engineering-and-mechatronics-bachelor",
+   "mecha": "https://www.hs-furtwangen.de/en/study/programmes/mechanical-engineering-and-mechatronics-bachelor",
+   "medi": "https://www.hs-furtwangen.de/en/study/programmes/molecular-and-technical-medicine-bachelor",
+   "vwl": "https://www.hs-furtwangen.de/en/study/programmes/international-economics-business-cultural-diplomacy-ebcd"
   },
   "signals": {
    "master": "https://www.hs-furtwangen.de/en/",
@@ -2750,7 +3015,7 @@
    "lang_en": "https://www.hs-furtwangen.de/en/study/international",
    "tuition": "https://www.hs-furtwangen.de/en/study/planning"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-geisenheim": {
   "status": "ok",
@@ -2820,15 +3085,21 @@
  "hochschule-heilbronn-technik-wirtschaft-informatik": {
   "status": "ok",
   "areas": {
-   "eng": "http://www.hs-heilbronn.de/",
-   "cs": "http://www.hs-heilbronn.de/",
-   "biz": "http://www.hs-heilbronn.de/"
+   "cs": "http://www.hs-heilbronn.de/de/volles-haus-beim-schueler-innen-informatik-festival-auf-dem-techcampus-e9cecf997ee251e7",
+   "biz": "http://www.hs-heilbronn.de/de/schnuppervorlesung-fuehrung-und-kommunikation-berufsbegleitender-bachelor-betriebswirtschaft-8ac364c8c054a379",
+   "eng": "http://www.hs-heilbronn.de/de/volles-haus-beim-schueler-innen-informatik-festival-auf-dem-techcampus-e9cecf997ee251e7",
+   "nat": "http://www.hs-heilbronn.de/de/KI-in-Mathe-Lehre"
+  },
+  "subjects": {
+   "inf": "http://www.hs-heilbronn.de/de/volles-haus-beim-schueler-innen-informatik-festival-auf-dem-techcampus-e9cecf997ee251e7",
+   "bwl": "http://www.hs-heilbronn.de/de/schnuppervorlesung-fuehrung-und-kommunikation-berufsbegleitender-bachelor-betriebswirtschaft-8ac364c8c054a379",
+   "math": "http://www.hs-heilbronn.de/de/KI-in-Mathe-Lehre"
   },
   "signals": {
    "bachelor": "http://www.hs-heilbronn.de/",
-   "master": "http://www.hs-heilbronn.de/de/schnuppervorlesung-fuehrung-und-kommunikation-berufsbegleitender-bachelor-betriebswirtschaft-8ac364c8c054a379"
+   "master": "http://www.hs-heilbronn.de/de/weihnachtsvorlesung-tc-2026"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-kaiserslautern-university-of-applied-sciences": {
   "status": "ok",
@@ -2847,17 +3118,30 @@
  "hochschule-karlsruhe-technik-und-wirtschaft": {
   "status": "ok",
   "areas": {
-   "eng": "https://www.h-ka.de/en/",
-   "cs": "https://www.h-ka.de/en/",
    "nat": "https://www.h-ka.de/en/",
-   "biz": "https://www.h-ka.de/en/about-hka/faculties/management-science-and-engineering/overview"
+   "eng": "https://www.h-ka.de/en/study/study-in-german/bachelor/civil-engineering/profile",
+   "cs": "https://www.h-ka.de/en/internationalprogram-summer/computer-science",
+   "biz": "https://www.h-ka.de/en/internationalprogram-summer/economics",
+   "art": "https://www.h-ka.de/en/study/study-in-german/bachelor/architecture/profile"
+  },
+  "subjects": {
+   "proc": "https://www.h-ka.de/en/idm/profile",
+   "mecha": "https://www.h-ka.de/en/about-hka/faculties/mechanical-engineering-and-mechatronics/overview",
+   "bwl": "https://www.h-ka.de/en/study/study-in-german/bachelor/construction-management-economics/profile",
+   "civil": "https://www.h-ka.de/en/study/study-in-german/bachelor/civil-engineering/profile",
+   "arch": "https://www.h-ka.de/en/study/study-in-german/bachelor/architecture/profile",
+   "elec": "https://www.h-ka.de/en/electrical-engineering-and-information-technology/overview",
+   "inf": "https://www.h-ka.de/en/internationalprogram-summer/computer-science",
+   "mech": "https://www.h-ka.de/en/about-hka/faculties/mechanical-engineering-and-mechatronics/overview",
+   "wing": "https://www.h-ka.de/en/study/study-in-german/bachelor/industrial-engineering-and-management/profile",
+   "vwl": "https://www.h-ka.de/en/internationalprogram-summer/economics"
   },
   "signals": {
    "lang_en": "https://www.h-ka.de/en/",
    "bachelor": "https://www.h-ka.de/en/",
    "master": "https://www.h-ka.de/en/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-koblenz": {
   "status": "ok",
@@ -2881,10 +3165,22 @@
  "hochschule-konstanz-technik-wirtschaft-und-gestaltung": {
   "status": "ok",
   "areas": {
-   "art": "http://www.htwg-konstanz.de/",
-   "eng": "http://www.htwg-konstanz.de/",
-   "cs": "http://www.htwg-konstanz.de/",
-   "biz": "http://www.htwg-konstanz.de/"
+   "art": "http://www.htwg-konstanz.de/hochschule/fakultaeten/architektur-und-gestaltung/uebersicht",
+   "eng": "http://www.htwg-konstanz.de/bachelor/sustainable-engineering-and-future-technologies/uebersicht",
+   "cs": "http://www.htwg-konstanz.de/bachelor/gesundheits-und-medizininformatik/uebersicht",
+   "biz": "http://www.htwg-konstanz.de/hochschule/fakultaeten/wirtschafts-kultur-und-rechtswissenschaften/uebersicht",
+   "med": "http://www.htwg-konstanz.de/bachelor/gesundheits-und-medizininformatik/uebersicht"
+  },
+  "subjects": {
+   "bwl": "http://www.htwg-konstanz.de/hochschule/lehre-und-qualitaetsmanagement/ueber-uns",
+   "arch": "http://www.htwg-konstanz.de/hochschule/fakultaeten/architektur-und-gestaltung/uebersicht",
+   "design": "http://www.htwg-konstanz.de/hochschule/fakultaeten/architektur-und-gestaltung/uebersicht",
+   "civil": "http://www.htwg-konstanz.de/bachelor/bauingenieurwesen/uebersicht",
+   "elec": "http://www.htwg-konstanz.de/bachelor/intelligente-mobilitaetssysteme/uebersicht",
+   "inf": "http://www.htwg-konstanz.de/bachelor/gesundheits-und-medizininformatik/uebersicht",
+   "mech": "http://www.htwg-konstanz.de/hochschule/fakultaeten/maschinenbau/fakultaet-maschinenbau",
+   "law": "http://www.htwg-konstanz.de/hochschule/fakultaeten/wirtschafts-kultur-und-rechtswissenschaften/uebersicht",
+   "care": "http://www.htwg-konstanz.de/bachelor/gesundheits-und-medizininformatik/uebersicht"
   },
   "signals": {
    "bachelor": "http://www.htwg-konstanz.de/",
@@ -2892,13 +3188,14 @@
    "lang_en": "http://www.htwg-konstanz.de/informationen-fuer/internationale-studierende",
    "tuition": "http://www.htwg-konstanz.de/informationen-fuer/internationale-studierende"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-macromedia": {
   "status": "ok",
   "areas": {},
+  "subjects": {},
   "signals": {},
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-magdeburg-stendal": {
   "status": "ok",
@@ -3041,38 +3338,60 @@
   "status": "unreachable",
   "areas": {},
   "signals": {},
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-ravensburg-weingarten": {
   "status": "ok",
   "areas": {
-   "eng": "https://www.rwu.de/",
-   "cs": "https://www.rwu.de/",
-   "med": "https://www.rwu.de/",
-   "soc": "https://www.rwu.de/",
-   "biz": "https://www.rwu.de/studium/studiengaenge",
-   "edu": "https://www.rwu.de/studium/studiengaenge",
-   "nat": "https://www.rwu.de/studium/studiengaenge"
+   "cs": "https://www.rwu.de/studium/studiengaenge/angewandte-informatik",
+   "eng": "https://www.rwu.de/studium/studiengaenge/digital-engineering-smart-products-manufacturing",
+   "med": "https://www.rwu.de/studium/studiengaenge/pflege",
+   "soc": "https://www.rwu.de/studium/studiengaenge/angewandte-psychologie",
+   "biz": "https://www.rwu.de/studium/studiengaenge/betriebswirtschaftslehre-und-management",
+   "edu": "https://www.rwu.de/studium/studiengaenge/fahrzeugtechnik-plus-lehramt",
+   "nat": "https://www.rwu.de/studium/studiengaenge/physikalische-technik",
+   "art": "https://www.rwu.de/node/6188"
+  },
+  "subjects": {
+   "care": "https://www.rwu.de/studium/studiengaenge/angewandte-gesundheitswissenschaft",
+   "elec": "https://www.rwu.de/studium/studiengaenge/electrical-engineering-and-embedded-systems-en",
+   "inf": "https://www.rwu.de/studium/studiengaenge/angewandte-informatik",
+   "mech": "https://www.rwu.de/studium/studiengaenge/fahrzeugtechnik",
+   "swork": "https://www.rwu.de/studium/studiengaenge/soziale-arbeit",
+   "bwl": "https://www.rwu.de/studium/studiengaenge/advanced-business-management-innovation",
+   "design": "https://www.rwu.de/node/6188",
+   "psy": "https://www.rwu.de/studium/studiengaenge/angewandte-psychologie",
+   "edu": "https://www.rwu.de/studium/studiengaenge/fahrzeugtechnik-plus-lehramt",
+   "mecha": "https://www.rwu.de/en/studies/study-programs/mechatronics-en-0",
+   "phys": "https://www.rwu.de/studium/studiengaenge/physikalische-technik",
+   "proc": "https://www.rwu.de/studium/studiengaenge/umwelt-und-verfahrenstechnik"
   },
   "signals": {
    "master": "https://www.rwu.de/",
    "lang_en": "https://www.rwu.de/international/internationale-austauschstudierende/studienangebot",
    "tuition": "https://www.rwu.de/finde-dein-studium/studienorientierung"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-reutlingen": {
   "status": "ok",
   "areas": {
-   "nat": "https://www.reutlingen-university.de/en/",
-   "eng": "https://www.reutlingen-university.de/en/",
-   "art": "https://www.reutlingen-university.de/en/studies/study-orientation"
+   "nat": "https://www.ls.reutlingen-university.de/studium/beratung-service/",
+   "eng": "https://www.tec.reutlingen-university.de/studium/beratung-service/",
+   "art": "https://www.reutlingen-university.de/en/studies/study-orientation",
+   "biz": "https://www.reutlingen-university.de/en/university/organisation-facilities/management-committees-administration",
+   "hum": "https://www.reutlingen-university.de/en/university/organisation-facilities/learning-centre/finding-and-managing-literature"
+  },
+  "subjects": {
+   "bwl": "https://www.reutlingen-university.de/en/university/organisation-facilities/management-committees-administration",
+   "lang": "https://www.reutlingen-university.de/en/university/organisation-facilities/learning-centre/finding-and-managing-literature",
+   "bio": "https://www.ls.reutlingen-university.de/studium/beratung-service/"
   },
   "signals": {
    "bachelor": "https://www.reutlingen-university.de/en/",
    "master": "https://www.reutlingen-university.de/en/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "hochschule-rhein-waal": {
   "status": "ok",
@@ -3293,16 +3612,21 @@
  "internationale-hochschule-liebenzell-ihl": {
   "status": "ok",
   "areas": {
-   "theo": "http://www.ihl.eu/",
-   "soc": "http://www.ihl.eu/",
-   "edu": "http://www.ihl.eu/"
+   "theo": "https://www.ihl.eu/studium/studiengaenge/b-a-theology-development-studies/en/",
+   "soc": "https://www.ihl.eu/studium/studiengaenge/b-a-theologie-soziale-arbeit/",
+   "edu": "https://www.ihl.eu/studium/studiengaenge/b-a-theologie-paedagogik/"
+  },
+  "subjects": {
+   "theo": "https://www.ihl.eu/studium/studiengaenge/b-a-theology-development-studies/en/",
+   "swork": "https://www.ihl.eu/studium/studiengaenge/b-a-theologie-soziale-arbeit/",
+   "edu": "https://www.ihl.eu/studium/studiengaenge/b-a-theologie-paedagogik/"
   },
   "signals": {
    "bachelor": "http://www.ihl.eu/",
    "master": "http://www.ihl.eu/",
    "tuition": "https://www.ihl.eu/studium/kosten-und-gebuehren/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "ist-hochschule-fuer-management": {
   "status": "ok",
@@ -3403,46 +3727,71 @@
  "karlshochschule-international-university": {
   "status": "ok",
   "areas": {
-   "soc": "http://www.karlshochschule.de/",
-   "cs": "http://www.karlshochschule.de/",
-   "biz": "http://www.karlshochschule.de/"
+   "soc": "https://karlshochschule.de/degree-program-business-psychology/",
+   "biz": "https://karlshochschule.de/degree-program-politics-philosophy/",
+   "cs": "https://karlshochschule.de/degree-program-computer-science/",
+   "eng": "https://karlshochschule.de/degree-program-mechatronic/",
+   "hum": "https://karlshochschule.de/degree-program-politics-philosophy/"
+  },
+  "subjects": {
+   "psy": "https://karlshochschule.de/degree-program-business-psychology/",
+   "bwl": "https://karlshochschule.de/degree-program-creativity-and-management/",
+   "inf": "https://karlshochschule.de/degree-program-computer-science/",
+   "mecha": "https://karlshochschule.de/degree-program-mechatronic/",
+   "vwl": "https://karlshochschule.de/degree-program-politics-philosophy/",
+   "phil": "https://karlshochschule.de/degree-program-politics-philosophy/"
   },
   "signals": {
    "bachelor": "http://www.karlshochschule.de/",
    "lang_en": "http://www.karlshochschule.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "karlsruher-institut-fuer-technologie": {
   "status": "ok",
   "areas": {
-   "nat": "https://www.kit.edu/",
-   "art": "https://www.kit.edu/",
-   "cs": "https://www.kit.edu/",
-   "eng": "https://www.kit.edu/studieren/fakultaeten.php",
-   "soc": "https://www.kit.edu/studieren/fakultaeten.php",
-   "biz": "https://www.kit.edu/studieren/fakultaeten.php"
+   "art": "https://www.kit.edu/kit/veranstaltungskalender.php/event/60196",
+   "nat": "https://www.kit.edu/themen/elementar-und-astroteilchenphysik.php",
+   "cs": "https://www.informatik.kit.edu/index.php",
+   "eng": "https://www.mse.kit.edu/index.php",
+   "med": "https://www.kit.edu/themen/gesundheit.php"
+  },
+  "subjects": {
+   "phys": "https://www.kit.edu/themen/elementar-und-astroteilchenphysik.php",
+   "care": "https://www.kit.edu/themen/gesundheit.php",
+   "math": "https://www.kit.edu/themen/mathematik.php",
+   "mecha": "https://www.kit.edu/kit/202611-greve-preis-der-leopoldina-fur-robotikforscher-tamim-asfour.php",
+   "chem": "https://www.chem-bio.kit.edu/deutsch/index.php",
+   "inf": "https://www.informatik.kit.edu/index.php"
   },
   "signals": {
    "master": "https://www.kit.edu/",
-   "lang_en": "https://www.kit.edu/",
-   "bachelor": "https://www.kit.edu/"
+   "bachelor": "https://www.kit.edu/studieren/vor-dem-studium.php",
+   "lang_en": "https://www.kit.edu/studieren/vor-dem-studium.php"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "katholische-hochschule-freiburg": {
   "status": "ok",
   "areas": {
-   "med": "http://www.kh-freiburg.de/",
-   "theo": "http://www.kh-freiburg.de/",
-   "edu": "http://www.kh-freiburg.de/",
-   "soc": "http://www.kh-freiburg.de/"
+   "theo": "http://www.kh-freiburg.de/de/studium/studiengaenge/bachelor-angewandte-theologie",
+   "soc": "http://www.kh-freiburg.de/de/studium/studiengaenge/bachelor-soziale-arbeit",
+   "med": "http://www.kh-freiburg.de/de/studium/studiengaenge/bachelor-angewandte-pflegewissenschaft",
+   "edu": "http://www.kh-freiburg.de/de/studium/studiengaenge/bachelor-berufspaedagogik-im-gesundheitswesen",
+   "biz": "http://www.kh-freiburg.de/de/studium/studiengaenge/bachelor-management-im-gesundheitswesen"
+  },
+  "subjects": {
+   "care": "http://www.kh-freiburg.de/de/studium/studiengaenge/bachelor-angewandte-pflegewissenschaft",
+   "theo": "http://www.kh-freiburg.de/de/studium/studiengaenge/bachelor-angewandte-theologie",
+   "edu": "http://www.kh-freiburg.de/de/studium/studiengaenge/bachelor-berufspaedagogik-im-gesundheitswesen",
+   "bwl": "http://www.kh-freiburg.de/de/studium/studiengaenge/bachelor-management-im-gesundheitswesen",
+   "swork": "http://www.kh-freiburg.de/de/studium/studiengaenge/bachelor-soziale-arbeit"
   },
   "signals": {
    "bachelor": "http://www.kh-freiburg.de/",
    "master": "http://www.kh-freiburg.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "katholische-hochschule-fuer-sozialwesen-berlin": {
   "status": "ok",
@@ -3710,13 +4059,17 @@
  "merz-akademie": {
   "status": "ok",
   "areas": {
-   "art": "http://www.merz-akademie.de/"
+   "art": "https://www.merz-akademie.de/studium/bachelor/film-und-video/"
+  },
+  "subjects": {
+   "film": "https://www.merz-akademie.de/studium/bachelor/film-und-video/",
+   "design": "http://www.merz-akademie.de/studium/master/graphic-design/"
   },
   "signals": {
    "bachelor": "http://www.merz-akademie.de/",
    "master": "http://www.merz-akademie.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "msb-medical-school-berlin": {
   "status": "ok",
@@ -3893,94 +4246,172 @@
  "paedagogische-hochschule-freiburg": {
   "status": "ok",
   "areas": {
-   "med": "https://www.ph-freiburg.de/",
-   "edu": "https://www.ph-freiburg.de/",
-   "soc": "https://www.ph-freiburg.de/",
-   "art": "https://www.ph-freiburg.de/",
-   "hum": "https://www.ph-freiburg.de/",
-   "theo": "https://www.ph-freiburg.de/",
-   "nat": "https://www.ph-freiburg.de/",
-   "eng": "https://www.ph-freiburg.de/"
+   "art": "https://www.ph-freiburg.de/studium/bachelorstudiengaenge/musik-im-elementar-und-primarbereich.html",
+   "edu": "https://www.ph-freiburg.de/hochschule/beratung-und-interessensvertretungen/studieren-mit-behinderung-und-chronischen-krankheiten/hinweise-zum-lehramtsstudium.html",
+   "soc": "https://www.ph-freiburg.de/studium/masterstudiengaenge/hoeheres-lehramt-an-beruflichen-schulen-master-berufliche-bildung/sozialpaedagogik-paedagogik-und-psychologie-an-sozialpaedagogischen-schulen.html",
+   "nat": "https://www.ph-freiburg.de/hochschule/fakultaeten/fakultaet-fuer-mathematik-naturwissenschaften-und-technik/institut-fuer-chemie-physik-technik-und-ihre-didaktiken.html",
+   "med": "https://www.ph-freiburg.de/studium/masterstudiengaenge/hoeheres-lehramt-an-beruflichen-schulen-master-berufliche-bildung/hoeheres-lehramt-an-beruflichen-schulen-pflege-wirtschafts-und-sozialmanagement.html",
+   "hum": "https://www.ph-freiburg.de/politik-und-geschichtswissenschaft.html",
+   "theo": "https://www.ph-freiburg.de/theologie.html",
+   "eng": "https://www.ph-freiburg.de/studium/masterstudiengaenge/hoeheres-lehramt-an-beruflichen-schulen-master-berufliche-bildung/berufliche-bildung-ingenieurpaedagogik.html",
+   "cs": "https://www.ph-freiburg.de/hochschule/themen-im-fokus/digitalisierung-kuenstliche-intelligenz.html",
+   "biz": "https://www.ph-freiburg.de/studium/masterstudiengaenge/hoeheres-lehramt-an-beruflichen-schulen-master-berufliche-bildung/hoeheres-lehramt-an-beruflichen-schulen-pflege-wirtschafts-und-sozialmanagement.html"
+  },
+  "subjects": {
+   "ds": "https://www.ph-freiburg.de/hochschule/themen-im-fokus/digitalisierung-kuenstliche-intelligenz.html",
+   "care": "https://www.ph-freiburg.de/studium/campus-und-leben/verfasste-studierendenschaft/gesundheitspaedagogik-fachschaft.html",
+   "bwl": "https://www.ph-freiburg.de/studium/masterstudiengaenge/hoeheres-lehramt-an-beruflichen-schulen-master-berufliche-bildung/hoeheres-lehramt-an-beruflichen-schulen-pflege-wirtschafts-und-sozialmanagement.html",
+   "edu": "https://www.ph-freiburg.de/hochschule/beratung-und-interessensvertretungen/studieren-mit-behinderung-und-chronischen-krankheiten/hinweise-zum-lehramtsstudium.html",
+   "psy": "https://www.ph-freiburg.de/studium/masterstudiengaenge/hoeheres-lehramt-an-beruflichen-schulen-master-berufliche-bildung/sozialpaedagogik-paedagogik-und-psychologie-an-sozialpaedagogischen-schulen.html",
+   "socio": "https://www.ph-freiburg.de/hochschule/fakultaeten/fakultaet-fuer-kultur-und-sozialwissenschaften.html",
+   "lang": "https://www.ph-freiburg.de/hochschule/fakultaeten/fakultaet-fuer-kultur-und-sozialwissenschaften/anglistik/institut.html",
+   "music": "https://www.ph-freiburg.de/studium/bachelorstudiengaenge/musik-im-elementar-und-primarbereich.html",
+   "phil": "https://www.ph-freiburg.de/politik-und-geschichtswissenschaft.html",
+   "theo": "https://www.ph-freiburg.de/theologie.html",
+   "math": "https://www.ph-freiburg.de/hochschule/fakultaeten/fakultaet-fuer-mathematik-naturwissenschaften-und-technik.html",
+   "bio": "https://www.ph-freiburg.de/biologie/institut/fachschaft.html",
+   "phys": "https://www.ph-freiburg.de/hochschule/fakultaeten/fakultaet-fuer-mathematik-naturwissenschaften-und-technik/institut-fuer-chemie-physik-technik-und-ihre-didaktiken.html",
+   "chem": "https://www.ph-freiburg.de/hochschule/fakultaeten/fakultaet-fuer-mathematik-naturwissenschaften-und-technik/institut-fuer-chemie-physik-technik-und-ihre-didaktiken.html",
+   "geo": "https://www.ph-freiburg.de/geographie/institut/fachschaft.html",
+   "swork": "https://www.ph-freiburg.de/studium/masterstudiengaenge/erziehungswissenschaft-erwachsenenbildung-weiterbildung-oder-soziale-arbeit-sozialpaedagogik.html"
   },
   "signals": {
    "master": "https://www.ph-freiburg.de/",
    "bachelor": "https://www.ph-freiburg.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "paedagogische-hochschule-heidelberg": {
   "status": "ok",
   "areas": {},
+  "subjects": {},
   "signals": {},
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "paedagogische-hochschule-karlsruhe": {
   "status": "ok",
   "areas": {
-   "hum": "https://www.ph-karlsruhe.de/",
-   "nat": "https://www.ph-karlsruhe.de/",
-   "edu": "https://www.ph-karlsruhe.de/",
-   "art": "https://www.ph-karlsruhe.de/",
-   "theo": "https://www.ph-karlsruhe.de/",
-   "soc": "https://www.ph-karlsruhe.de/",
-   "cs": "https://www.ph-karlsruhe.de/",
-   "biz": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher"
+   "edu": "https://www.ph-karlsruhe.de/studieren/studienangebot/bachelorstudiengaenge/kindheitspaedagogik",
+   "hum": "https://www.ph-karlsruhe.de/hochschule/organisation-und-leitung/fakultaet-fuer-geistes-und-humanwissenschaften/institut-fuer-philosophie",
+   "nat": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/biologie",
+   "art": "https://www.ph-karlsruhe.de/studieren/studienangebot/masterstudiengaenge/digitale-bildung-psychologie-kognition-gestaltung",
+   "theo": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/evangelische-theologie/religionspaedagogik",
+   "soc": "https://www.ph-karlsruhe.de/studieren/studienangebot/masterstudiengaenge/digitale-bildung-psychologie-kognition-gestaltung",
+   "cs": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/informatik",
+   "biz": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/wirtschaftswissenschaft",
+   "med": "https://www.ph-karlsruhe.de/studieren/studienangebot/bachelorstudiengaenge/sport-gesundheit-freizeitbildung"
+  },
+  "subjects": {
+   "phil": "https://www.ph-karlsruhe.de/hochschule/organisation-und-leitung/fakultaet-fuer-geistes-und-humanwissenschaften/institut-fuer-philosophie",
+   "math": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/mathematik",
+   "edu": "https://www.ph-karlsruhe.de/studieren/studienangebot/bachelorstudiengaenge/kindheitspaedagogik",
+   "bwl": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/wirtschaftswissenschaft",
+   "care": "https://www.ph-karlsruhe.de/studieren/studienangebot/bachelorstudiengaenge/sport-gesundheit-freizeitbildung",
+   "music": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/musik",
+   "theo": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/evangelische-theologie/religionspaedagogik",
+   "psy": "https://www.ph-karlsruhe.de/studieren/studienangebot/masterstudiengaenge/digitale-bildung-psychologie-kognition-gestaltung",
+   "socio": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/politikwissenschaft",
+   "bio": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/biologie",
+   "chem": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/chemie",
+   "inf": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/informatik",
+   "phys": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/physik",
+   "design": "https://www.ph-karlsruhe.de/studieren/studienangebot/masterstudiengaenge/digitale-bildung-psychologie-kognition-gestaltung",
+   "geo": "https://www.ph-karlsruhe.de/studieren/studienangebot/lehramt-und-studienfaecher/geographie"
   },
   "signals": {
    "bachelor": "https://www.ph-karlsruhe.de/",
    "master": "https://www.ph-karlsruhe.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "paedagogische-hochschule-ludwigsburg": {
   "status": "ok",
   "areas": {
-   "soc": "https://www.ph-ludwigsburg.de/en/",
-   "biz": "https://www.ph-ludwigsburg.de/en/",
-   "theo": "https://www.ph-ludwigsburg.de/en/",
-   "nat": "https://www.ph-ludwigsburg.de/en/",
-   "art": "https://www.ph-ludwigsburg.de/en/",
-   "edu": "https://www.ph-ludwigsburg.de/en/"
+   "soc": "https://www.ph-ludwigsburg.de/fakultaet-1/institut-fuer-psychologie",
+   "art": "https://www.ph-ludwigsburg.de/fakultaet-2/institut-fuer-kunst-musik-und-sport",
+   "nat": "https://www.ph-ludwigsburg.de/fakultaet-2/institut-fuer-chemie-physik-und-technik",
+   "hum": "https://www.ph-ludwigsburg.de/fakultaet-2/institut-fuer-deutsche-sprache-und-literatur"
+  },
+  "subjects": {
+   "psy": "https://www.ph-ludwigsburg.de/fakultaet-1/institut-fuer-psychologie",
+   "phys": "https://www.ph-ludwigsburg.de/fakultaet-2/institut-fuer-chemie-physik-und-technik",
+   "chem": "https://www.ph-ludwigsburg.de/fakultaet-2/institut-fuer-chemie-physik-und-technik",
+   "lang": "https://www.ph-ludwigsburg.de/fakultaet-2/institut-fuer-deutsche-sprache-und-literatur",
+   "music": "https://www.ph-ludwigsburg.de/fakultaet-2/institut-fuer-kunst-musik-und-sport",
+   "math": "https://www.ph-ludwigsburg.de/fakultaet-2/institute-fuer-mathematik"
   },
   "signals": {},
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "paedagogische-hochschule-schwaebisch-gmuend": {
   "status": "ok",
   "areas": {
-   "edu": "http://www.ph-gmuend.de",
-   "med": "http://www.ph-gmuend.de",
-   "hum": "http://www.ph-gmuend.de/hochschule/fakultaeten",
-   "soc": "http://www.ph-gmuend.de/hochschule/fakultaeten",
-   "theo": "http://www.ph-gmuend.de/hochschule/fakultaeten",
-   "art": "http://www.ph-gmuend.de/hochschule/fakultaeten",
-   "cs": "http://www.ph-gmuend.de/hochschule/fakultaeten",
-   "nat": "http://www.ph-gmuend.de/hochschule/fakultaeten",
-   "eng": "http://www.ph-gmuend.de/studium/studiengaenge"
+   "edu": "http://www.ph-gmuend.de/studium/studiengaenge/lehramt",
+   "med": "http://www.ph-gmuend.de/studium/studiengaenge/gesundheit-und-pflege",
+   "nat": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-ii/mathematik-informatik",
+   "art": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-ii/kuenste/musik",
+   "soc": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-i/humanwissenschaften/psychologie",
+   "theo": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-i/theologie-religionspaedagogik",
+   "eng": "http://www.ph-gmuend.de/studium/studiengaenge/lehramt-an-beruflichen-schulen-ingenieurpaedagogik",
+   "hum": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-i/humanwissenschaften/philosophie",
+   "cs": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-ii/mathematik-informatik",
+   "biz": "http://www.ph-gmuend.de/studium/studiengaenge/bildungsmanagement-und-leadership-in-der-kita"
+  },
+  "subjects": {
+   "edu": "http://www.ph-gmuend.de/studium/studiengaenge/lehramt",
+   "care": "http://www.ph-gmuend.de/studium/studiengaenge/gesundheit-und-pflege/gesundheitsfoerderung-und-praevention",
+   "phil": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-i/humanwissenschaften/philosophie",
+   "psy": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-i/humanwissenschaften/psychologie",
+   "socio": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-i/humanwissenschaften/soziologie",
+   "cult": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-i/humanwissenschaften/cultural-studies",
+   "theo": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-i/theologie-religionspaedagogik",
+   "music": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-ii/kuenste/musik",
+   "geo": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-ii/gesellschaftswissenschaften/geographie",
+   "inf": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-ii/mathematik-informatik",
+   "math": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-ii/mathematik-informatik",
+   "bio": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-ii/naturwissenschaften/biologie",
+   "chem": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-ii/naturwissenschaften/chemie",
+   "phys": "http://www.ph-gmuend.de/hochschule/fakultaeten/fakultaet-ii/naturwissenschaften/physik",
+   "bwl": "http://www.ph-gmuend.de/studium/studiengaenge/bildungsmanagement-und-leadership-in-der-kita",
+   "lang": "http://www.ph-gmuend.de/studium/studiengaenge/germanistik-interkulturalitaet/multilingualitaet",
+   "medi": "http://www.ph-gmuend.de/studium/studiengaenge/paedagogik-fuer-medizin-pflege-und-gesundheitsberufe-zertifikat"
   },
   "signals": {
    "master": "http://www.ph-gmuend.de/studium/studiengaenge",
    "bachelor": "http://www.ph-gmuend.de/studium/studiengaenge"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "paedagogische-hochschule-weingarten": {
   "status": "ok",
   "areas": {
-   "edu": "https://www.ph-weingarten.de/",
-   "eng": "https://www.ph-weingarten.de/",
-   "cs": "https://www.ph-weingarten.de/",
-   "soc": "https://www.ph-weingarten.de/",
-   "nat": "https://www.ph-weingarten.de/",
-   "med": "https://www.ph-weingarten.de/",
-   "biz": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge"
+   "edu": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge/elementarbildung-kindheitspaedagogik",
+   "eng": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge/informatik-elektrotechnik-plus-lehramt",
+   "cs": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge/informatik-elektrotechnik-plus-lehramt",
+   "soc": "https://www.ph-weingarten.de/de/studium/masterstudiengaenge/psychologie-mit-schwerpunkt-lern-und-beratungspsychologie",
+   "nat": "https://www.ph-weingarten.de/de/transfer/transfereinrichtungen/diagnose-und-foerderzentrum-mathematik",
+   "med": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge/bewegung-und-ernaehrung",
+   "biz": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge/bewegung-und-ernaehrung",
+   "art": "https://www.ph-weingarten.de/de/transfer/transfereinrichtungen/reallab-labor-fuer-lehr-lern-design-ehem-lernwerkstatt-grundschulzentrum"
+  },
+  "subjects": {
+   "edu": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge/elementarbildung-kindheitspaedagogik",
+   "mech": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge/fahrzeugtechnik-plus-lehramt",
+   "elec": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge/informatik-elektrotechnik-plus-lehramt",
+   "inf": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge/informatik-elektrotechnik-plus-lehramt",
+   "bwl": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge/medien-und-bildungsmanagement",
+   "psy": "https://www.ph-weingarten.de/de/studium/masterstudiengaenge/psychologie-mit-schwerpunkt-lern-und-beratungspsychologie",
+   "math": "https://www.ph-weingarten.de/de/studium/studierendenservice/studierendenstatistik",
+   "design": "https://www.ph-weingarten.de/de/transfer/transfereinrichtungen/reallab-labor-fuer-lehr-lern-design-ehem-lernwerkstatt-grundschulzentrum",
+   "care": "https://www.ph-weingarten.de/de/studium/umwelt-und-gesundheit",
+   "medi": "https://www.ph-weingarten.de/de/studium/bachelorstudiengaenge/bewegung-und-ernaehrung"
   },
   "signals": {
    "bachelor": "https://www.ph-weingarten.de/",
    "master": "https://www.ph-weingarten.de/",
    "lang_en": "https://www.ph-weingarten.de/de/studium/internationale-und-gaststudierende"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "palucca-hochschule-fuer-tanz-dresden": {
   "status": "ok",
@@ -4172,21 +4603,39 @@
  "ruprecht-karls-universitaet-heidelberg": {
   "status": "ok",
   "areas": {
-   "hum": "https://www.uni-heidelberg.de/en",
-   "edu": "https://www.uni-heidelberg.de/en",
-   "nat": "https://www.uni-heidelberg.de/en",
-   "eng": "https://www.uni-heidelberg.de/en/institutions/faculties",
-   "cs": "https://www.uni-heidelberg.de/en/institutions/faculties",
-   "theo": "https://www.uni-heidelberg.de/en/institutions/faculties",
-   "biz": "https://www.uni-heidelberg.de/en/institutions/faculties",
-   "soc": "https://www.uni-heidelberg.de/en/institutions/faculties",
-   "med": "https://www.uni-heidelberg.de/en/institutions/faculties"
+   "eng": "https://www.uni-heidelberg.de/en/study/all-subjects/biomedical-engineering",
+   "nat": "https://www.uni-heidelberg.de/de/veranstaltungen/fusion-energy-status-and-perspectives-from-scientific-breakthroughs-to-industrial-reality-2026-12-04",
+   "cs": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science",
+   "theo": "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology",
+   "soc": "https://www.uni-heidelberg.de/en/study/all-subjects/psychology",
+   "biz": "https://www.uni-heidelberg.de/en/study/all-subjects/economics",
+   "med": "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-heidelberg",
+   "hum": "https://www.uni-heidelberg.de/en/study/all-subjects/german-french-masters-degree-in-history-heidelberg-and-paris"
+  },
+  "subjects": {
+   "phil": "https://www.uni-heidelberg.de/en/study/all-subjects/german-french-masters-degree-in-history-heidelberg-and-paris",
+   "phys": "https://www.uni-heidelberg.de/en/study/all-subjects/physics",
+   "chem": "https://www.uni-heidelberg.de/en/study/all-subjects/biochemistry",
+   "inf": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science",
+   "math": "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics",
+   "cult": "https://www.uni-heidelberg.de/en/study/all-subjects/french-transcultural-studies-literature-and-language-contact-within-the-francophone-area-heidelberg",
+   "socio": "https://www.uni-heidelberg.de/en/study/all-subjects/political-science",
+   "vwl": "https://www.uni-heidelberg.de/en/study/all-subjects/economics",
+   "bio": "https://www.uni-heidelberg.de/en/study/all-subjects/biology",
+   "lang": "https://www.uni-heidelberg.de/en/study/all-subjects/classical-and-modern-literature",
+   "law": "https://www.uni-heidelberg.de/en/study/all-subjects/international-law",
+   "bwl": "https://www.uni-heidelberg.de/en/study/all-subjects/management-ethics-and-innovation-in-the-non-profit-sector-diaconal-leadership-and-governance",
+   "medi": "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-heidelberg",
+   "pharm": "https://www.uni-heidelberg.de/en/study/all-subjects/pharmacy",
+   "care": "https://www.uni-heidelberg.de/en/study/all-subjects/physiotherapie-wissenschaft",
+   "theo": "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology",
+   "psy": "https://www.uni-heidelberg.de/en/study/all-subjects/psychology"
   },
   "signals": {
    "bachelor": "https://www.uni-heidelberg.de/en/study",
    "master": "https://www.uni-heidelberg.de/en/study"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "sprachen-dolmetscher-institut-muenchen": {
   "status": "ok",
@@ -4210,13 +4659,30 @@
  "srh-fernhochschule": {
   "status": "ok",
   "areas": {
-   "edu": "https://www.mobile-university.de/de/startseite/",
-   "soc": "https://www.mobile-university.de/de/startseite/",
-   "biz": "https://www.mobile-university.de/de/startseite/",
-   "agri": "https://www.mobile-university.de/de/startseite/",
-   "med": "https://www.mobile-university.de/de/startseite/",
-   "cs": "https://www.mobile-university.de/de/startseite/",
-   "eng": "https://www.mobile-university.de/de/startseite/"
+   "med": "https://events.mobile-university.de/Online-Infoabend/event.php?vnrtoken=JAIcc5IeuAbpcok4d3xlPfsv1iw2suQt0Ay4+E7veMl1M8QRiPagUFf25AODID19hNgjNOzyj3EfthL5+ypRY9q/97bkEyqnYATzsKbGSw0zgEgwZkoOgqpCEvAOTqGrQweqbhiWDaTKx1VEqyQyu5onEgnxjPXuAHvFhWqu8VRhh0ud0TnSiIxV7HOMiLKaTcTr2UlVc+Ars+XKPBc/C8CukBlRTAFEzSZiKFmeoTA/fezfnsV1Q1wp+BkTKx2upZSgjiszSH1dY34gHt1ElaiceSsNLOEBTfce2mEMT2MBYva4grIJ2w8S5DOhvobo+koTwuJ1ZdXUg7H9CRfIYXJRdI5Ioc9+SN6rqfpPniKGGupXDxp/iqQYm+tXFV6gXg==",
+   "biz": "https://www.mobile-university.de/bachelor-fernstudium/business-management/business-management-ohne-nc/",
+   "soc": "https://www.mobile-university.de/bachelor-fernstudium/soziale-arbeit/soziale-arbeit-ohne-nc/",
+   "edu": "https://www.mobile-university.de/bachelor-fernstudium/soziale-arbeit/soziale-arbeit-ohne-nc/",
+   "agri": "https://events.mobile-university.de/event.php?vnrtoken=JMb6XlGU1rbuzCRwsZgz6lJrdDVFp9WcKeMz4Ai/awTwE1hgoO+vAgfPijCwAmOW88pcSdW5VwKr+/GOzWLvI2oZVcJ12T+5kfppmR+SJHkj6S0NK1QNaKCcwV9GgubxeNiQIFWPRyhuqGI0frKAJWCdvdzEiHawCPMVhGcL+S9wx5d+UFBQxESVvjI1KG41//mdu/agzpP++yciGaksJrD7CXmMzOdLuKRmWaTFYZU1yrznMNeww9Svu58TdHfyNReT0SjHdR9V6Ms4dhJgfHY83yt9lo3DW/668Ivp+3btTxdQmTnPiFD55QxbdPzmrI6L+10MvqwB8FDO6FkY9iM=",
+   "cs": "https://www.mobile-university.de/bachelor-fernstudium/angewandte-informatik/informatik-ohne-nc/",
+   "eng": "https://www.mobile-university.de/bachelor-fernstudium/wirtschaftsingenieur-maschinenbau/maschinenbau-ohne-nc/",
+   "art": "https://www.mobile-university.de/master-fernstudium/design-management-ma/"
+  },
+  "subjects": {
+   "design": "https://www.mobile-university.de/master-fernstudium/design-management-ma/",
+   "care": "https://events.mobile-university.de/Online-Infoabend/Allgemeines/event.php?vnrtoken=JKCTEGWZS0Tef8N+Wl9l4VQuU7obKPl2CsLxFrB0XZMwd/MvbEcndfKh6dldwXUlR6mAzjYTOjCUMsm6bpss71nfvFIRSSrjhWl69Ed9zkUvXWhWq6zBZdx1+Ly6VL7tR7dMOA+Gmp2F7r1Nq5h1wbcK1fh0P7Xsu3McEwppBtvVnSp5b6qRbBfqccTuoatbJNr7VztpCD8xQ7rXT/7CAxwqf95Cps2m8hu6f4WqLpkR5VuzDxm8hhrvpkoZhdkUF6BraHU7AdjRSaVEhIMejBY39x+EznxFvN8k0PB5s5irKv0W1uWL3xA47TGhTRjCIYRADeuGgLkn0I7iepjph5I=",
+   "bwl": "https://www.mobile-university.de/bachelor-fernstudium/business-management/business-management-ohne-nc/",
+   "edu": "https://www.mobile-university.de/bachelor-fernstudium/soziale-arbeit/soziale-arbeit-ohne-nc/",
+   "psy": "https://events.mobile-university.de/Online-Infoabend/Allgemeines/event.php?vnrtoken=JKCTEGWZS0Tef8N+Wl9l4VQuU7obKPl2CsLxFrB0XZMwd/MvbEcndfKh6dldwXUlR6mAzjYTOjCUMsm6bpss71nfvFIRSSrjhWl69Ed9zkUvXWhWq6zBZdx1+Ly6VL7tR7dMOA+Gmp2F7r1Nq5h1wbcK1fh0P7Xsu3McEwppBtvVnSp5b6qRbBfqccTuoatbJNr7VztpCD8xQ7rXT/7CAxwqf95Cps2m8hu6f4WqLpkR5VuzDxm8hhrvpkoZhdkUF6BraHU7AdjRSaVEhIMejBY39x+EznxFvN8k0PB5s5irKv0W1uWL3xA47TGhTRjCIYRADeuGgLkn0I7iepjph5I=",
+   "food": "https://www.mobile-university.de/bachelor-fernstudium/lebensmittelmanagement-technologie/",
+   "inf": "https://www.mobile-university.de/bachelor-fernstudium/angewandte-informatik/informatik-ohne-nc/",
+   "ds": "https://www.mobile-university.de/bachelor-fernstudium/angewandte-informatik-kuenstliche-intelligenz/",
+   "wing": "https://www.mobile-university.de/bachelor-fernstudium/wirtschaftsingenieur/wirtschaftsingenieurwesen-ohne-nc/",
+   "vwl": "https://www.mobile-university.de/bachelor-fernstudium/vwl/vwl-ohne-nc/",
+   "socio": "https://www.mobile-university.de/bachelor-fernstudium/sozialwissenschaften/",
+   "swork": "https://www.mobile-university.de/bachelor-fernstudium/soziale-arbeit/soziale-arbeit-ohne-nc/",
+   "mech": "https://www.mobile-university.de/bachelor-fernstudium/wirtschaftsingenieur-maschinenbau/maschinenbau-ohne-nc/",
+   "law": "https://www.mobile-university.de/bachelor-fernstudium/wirtschaftsrecht/wirtschaftsrecht-ohne-nc/"
   },
   "signals": {
    "bachelor": "https://www.mobile-university.de/de/startseite/",
@@ -4224,7 +4690,7 @@
    "tuition": "https://www.mobile-university.de/de/startseite/",
    "lang_en": "https://www.mobile-university.de/master-fernstudium/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "srh-hochschule-fuer-gesundheit": {
   "status": "ok",
@@ -4243,22 +4709,43 @@
  "srh-hochschule-heidelberg": {
   "status": "ok",
   "areas": {
-   "med": "https://www.srh-hochschule-heidelberg.de/",
-   "art": "https://www.srh-hochschule-heidelberg.de/",
-   "edu": "https://www.srh-hochschule-heidelberg.de/",
-   "cs": "https://www.srh-hochschule-heidelberg.de/",
-   "soc": "https://www.srh-hochschule-heidelberg.de/",
-   "eng": "https://www.srh-hochschule-heidelberg.de/",
-   "biz": "https://www.srh-hochschule-heidelberg.de/de/programmfinder/",
-   "nat": "https://www.srh-hochschule-heidelberg.de/de/programmfinder/",
-   "agri": "https://www.srh-hochschule-heidelberg.de/de/programmfinder/"
+   "biz": "https://www.srh-hochschule-heidelberg.de/de/bachelor/international-business-administration-sports-management/b/",
+   "med": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-psychologie-therapie/",
+   "art": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-design-film-musik/",
+   "edu": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-gesundheit-soziales-paedagogik/",
+   "cs": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-informatik-data-science/",
+   "soc": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-psychologie-therapie/",
+   "eng": "https://www.srh-hochschule-heidelberg.de/de/bachelor/applied-mechatronic-systems/e/",
+   "nat": "https://www.srh-hochschule-heidelberg.de/de/master/chemical-and-environmental-engineering/e/",
+   "agri": "https://www.srh-hochschule-heidelberg.de/de/master/medizinische-ernaehrungswissenschaft-und-ernaehrungstherapie/t/"
+  },
+  "subjects": {
+   "care": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-gesundheit-soziales-paedagogik/",
+   "music": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-design-film-musik/",
+   "design": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-design-film-musik/",
+   "film": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-design-film-musik/",
+   "edu": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-gesundheit-soziales-paedagogik/",
+   "inf": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-informatik-data-science/",
+   "ds": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-informatik-data-science/",
+   "psy": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-psychologie-therapie/",
+   "arch": "https://www.srh-hochschule-heidelberg.de/de/du-willst-studieren/studienrichtungen/studienrichtung-technik-architektur-nachhaltigkeit/",
+   "bwl": "https://www.srh-hochschule-heidelberg.de/de/bachelor/global-hospitality-management/x/",
+   "medi": "https://www.srh-hochschule-heidelberg.de/de/insights/menschen-und-erfolgsgeschichten/von-der-pflege-in-die-lehre-janines-weg-zur-medizinpaedagogin/u/",
+   "swork": "https://www.srh-hochschule-heidelberg.de/de/bachelor/soziale-arbeit-vollzeit/s/",
+   "mech": "https://www.srh-hochschule-heidelberg.de/de/bachelor/applied-mechatronic-systems/e/",
+   "elec": "https://www.srh-hochschule-heidelberg.de/de/bachelor/applied-mechatronic-systems/e/",
+   "mecha": "https://www.srh-hochschule-heidelberg.de/de/bachelor/applied-mechatronic-systems/e/",
+   "law": "https://www.srh-hochschule-heidelberg.de/de/master/business-law-compliance/l/",
+   "proc": "https://www.srh-hochschule-heidelberg.de/de/master/chemical-and-environmental-engineering/e/",
+   "chem": "https://www.srh-hochschule-heidelberg.de/de/master/chemical-and-environmental-engineering/e/",
+   "food": "https://www.srh-hochschule-heidelberg.de/de/master/medizinische-ernaehrungswissenschaft-und-ernaehrungstherapie/t/"
   },
   "signals": {
    "bachelor": "https://www.srh-hochschule-heidelberg.de/",
    "master": "https://www.srh-hochschule-heidelberg.de/",
    "lang_en": "https://www.srh-hochschule-heidelberg.de/de/programmfinder/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "srh-hochschule-in-nordrhein-westfalen": {
   "status": "ok",
@@ -4303,77 +4790,115 @@
  "staatliche-akademie-der-bildenden-kuenste-karlsruhe": {
   "status": "ok",
   "areas": {
-   "edu": "http://www.kunstakademie-karlsruhe.de"
+   "edu": "http://www.kunstakademie-karlsruhe.de/studium/studiengaenge/lehramt-mit-bildender-kunst/",
+   "eng": "http://www.kunstakademie-karlsruhe.de/akademie/werkstaetten/keramische-werkstoffe/",
+   "biz": "http://www.kunstakademie-karlsruhe.de/akademie/beauftragte/beauftragter-fuer-gebaeudebetrieb-und-energiemanagement/"
+  },
+  "subjects": {
+   "edu": "http://www.kunstakademie-karlsruhe.de/studium/studiengaenge/lehramt-mit-bildender-kunst/",
+   "proc": "http://www.kunstakademie-karlsruhe.de/akademie/werkstaetten/keramische-werkstoffe/",
+   "bwl": "http://www.kunstakademie-karlsruhe.de/akademie/beauftragte/beauftragter-fuer-gebaeudebetrieb-und-energiemanagement/"
   },
   "signals": {
    "bachelor": "http://www.kunstakademie-karlsruhe.de",
    "master": "http://www.kunstakademie-karlsruhe.de",
    "tuition": "http://www.kunstakademie-karlsruhe.de"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "staatliche-akademie-der-bildenden-kuenste-stuttgart": {
   "status": "ok",
   "areas": {
-   "art": "https://www.abk-stuttgart.de/",
-   "edu": "https://www.abk-stuttgart.de/",
-   "biz": "https://www.abk-stuttgart.de/"
+   "art": "https://www.abk-stuttgart.de/studienangebot/architektur/",
+   "edu": "https://www.abk-stuttgart.de/studienangebot/kuenstlerisches-lehramt-mit-bildender-kunst/",
+   "biz": "https://www.abk-stuttgart.de/studienarbeiten/fragments-of-mining-a-design-specific-investigation-into-the-swabian-jura-sediments-lias/"
+  },
+  "subjects": {
+   "arch": "https://www.abk-stuttgart.de/studienangebot/architektur/",
+   "design": "https://www.abk-stuttgart.de/studienangebot/bildende-kunst/",
+   "edu": "https://www.abk-stuttgart.de/studienangebot/kuenstlerisches-lehramt-mit-bildender-kunst/",
+   "bwl": "https://www.abk-stuttgart.de/hochschule/klimaschutzmanagement/",
+   "film": "https://www.abk-stuttgart.de/kalender/filmvorfuehrung-und-vortrag-von-prof-deng-hanbin-whose-emotion-is-it-anyway-rasa-and-chinese-performance-from-xiqu-to-xr/",
+   "law": "https://www.abk-stuttgart.de/studienarbeiten/fragments-of-mining-a-design-specific-investigation-into-the-swabian-jura-sediments-lias/"
   },
   "signals": {
    "master": "https://www.abk-stuttgart.de/",
    "bachelor": "https://www.abk-stuttgart.de/studienangebot/architektur/",
    "tuition": "https://www.abk-stuttgart.de/studium/gebuehren/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "staatliche-hochschule-fuer-gestaltung-karlsruhe": {
   "status": "ok",
   "areas": {
    "art": "http://www.hfg-karlsruhe.de",
-   "hum": "http://www.hfg-karlsruhe.de/studium/"
+   "hum": "http://www.hfg-karlsruhe.de/studium/fachgruppen-und-studiengange/kunstwissenschaft-und-medienphilosophie/"
+  },
+  "subjects": {
+   "phil": "http://www.hfg-karlsruhe.de/studium/fachgruppen-und-studiengange/kunstwissenschaft-und-medienphilosophie/",
+   "design": "http://www.hfg-karlsruhe.de/studierenden-projekte/20242025/produktdesign/wrapping-waste/"
   },
   "signals": {
    "lang_en": "http://www.hfg-karlsruhe.de"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "staatliche-hochschule-fuer-musik-trossingen": {
   "status": "ok",
   "areas": {
-   "art": "http://www.mh-trossingen.de//",
-   "edu": "http://www.mh-trossingen.de//"
+   "art": "http://www.mh-trossingen.de/studium/kernbereiche/alte-musik",
+   "edu": "http://www.mh-trossingen.de/studium/bachelor-musikpaedagogik",
+   "med": "http://www.mh-trossingen.de/infothek/musik-und-gesundheit"
+  },
+  "subjects": {
+   "music": "http://www.mh-trossingen.de/studium/kernbereiche/alte-musik",
+   "design": "http://www.mh-trossingen.de/studium/kernbereiche/liedgestaltung",
+   "care": "http://www.mh-trossingen.de/infothek/musik-und-gesundheit",
+   "edu": "http://www.mh-trossingen.de/studium/bachelor-musikpaedagogik"
   },
   "signals": {
    "tuition": "http://www.mh-trossingen.de//",
    "bachelor": "http://www.mh-trossingen.de//",
    "master": "http://www.mh-trossingen.de//"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "staatliche-hochschule-fuer-musik-und-darstellende-kunst-mann": {
   "status": "ok",
   "areas": {
-   "art": "http://www.muho-mannheim.de/",
-   "edu": "http://www.muho-mannheim.de/studienangebote/"
+   "edu": "http://www.muho-mannheim.de/studienangebote/bachelor-of-arts-tanz-/-tanzpaedagogik/",
+   "art": "http://www.muho-mannheim.de/oeffentliche-veranstaltungen/kalender/werkstatt-neue-musik-1900-04-12-2026/"
+  },
+  "subjects": {
+   "music": "http://www.muho-mannheim.de/oeffentliche-veranstaltungen/kalender/werkstatt-neue-musik-1900-04-12-2026/",
+   "edu": "http://www.muho-mannheim.de/studienangebote/bachelor-of-arts-tanz-/-tanzpaedagogik/"
   },
   "signals": {
    "bachelor": "http://www.muho-mannheim.de/",
    "master": "http://www.muho-mannheim.de/studienangebote/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "staatliche-hochschule-fuer-musik-und-darstellende-kunst-stut": {
   "status": "ok",
   "areas": {
-   "art": "http://www.mh-stuttgart.de",
-   "edu": "http://www.mh-stuttgart.de/fakultaeten-und-institute"
+   "art": "http://www.mh-stuttgart.de/studiengang/bachelor-kirchenmusik-b",
+   "edu": "http://www.mh-stuttgart.de/studiengang/bachelor-lehramt",
+   "biz": "http://www.mh-stuttgart.de/qualitaetsmanagement",
+   "med": "http://www.mh-stuttgart.de/gesundheitpraevention"
+  },
+  "subjects": {
+   "bwl": "http://www.mh-stuttgart.de/qualitaetsmanagement",
+   "care": "http://www.mh-stuttgart.de/gesundheitpraevention",
+   "music": "http://www.mh-stuttgart.de/studiengang/bachelor-kirchenmusik-b",
+   "edu": "http://www.mh-stuttgart.de/studiengang/bachelor-lehramt"
   },
   "signals": {
    "bachelor": "http://www.mh-stuttgart.de/studiengaenge",
    "master": "http://www.mh-stuttgart.de/studiengaenge",
    "tuition": "http://www.mh-stuttgart.de/vor-dem-studium"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "steinbeis-hochschule": {
   "status": "ok",
@@ -4546,19 +5071,38 @@
  "technische-hochschule-mannheim": {
   "status": "ok",
   "areas": {
-   "nat": "https://www.hs-mannheim.de/",
-   "eng": "https://www.hs-mannheim.de/",
+   "nat": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/biologische-chemie.html",
+   "eng": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/electrical-engineering.html",
    "art": "https://www.hs-mannheim.de/",
-   "cs": "https://www.hs-mannheim.de/",
-   "med": "https://www.hs-mannheim.de/",
-   "soc": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge.html",
-   "edu": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge.html"
+   "cs": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/informatik.html",
+   "med": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/medizinische-informatik.html",
+   "soc": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/soziale-arbeit.html",
+   "edu": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/elektro-und-informationstechnik.html",
+   "biz": "https://www.wing.hs-mannheim.de/en/prospective-students/engineering-and-management-bachelor-of-science.html"
+  },
+  "subjects": {
+   "phys": "https://www.hs-mannheim.de/die-hochschule/veranstaltungen/vortragsreihen/physikalisches-kolloquium.html",
+   "design": "https://www.hs-mannheim.de/corporate-design.html",
+   "care": "https://www.hs-mannheim.de/die-hochschule/technische-hochschule-mannheim/familienfreundliche-hochschule/pflegende-angehoerige.html",
+   "bwl": "https://www.wing.hs-mannheim.de/en/prospective-students/engineering-and-management-bachelor-of-science.html",
+   "mecha": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/automatisierungstechnik-und-industrie-40.html",
+   "elec": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/electrical-engineering.html",
+   "mech": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/maschinenbau.html",
+   "inf": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/informatik.html",
+   "ds": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/biologische-chemie.html",
+   "chem": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/biologische-chemie.html",
+   "bio": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/biotechnologie.html",
+   "medi": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/medizinische-informatik.html",
+   "swork": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/soziale-arbeit.html",
+   "proc": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/verfahrenstechnik.html",
+   "edu": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/elektro-und-informationstechnik.html",
+   "wing": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/wirtschaftsingenieurwesen.html"
   },
   "signals": {
    "master": "https://www.hs-mannheim.de/",
    "bachelor": "https://www.hs-mannheim.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "technische-hochschule-mittelhessen": {
   "status": "ok",
@@ -4952,16 +5496,19 @@
  "theologische-hochschule-reutlingen": {
   "status": "ok",
   "areas": {
-   "soc": "http://www.th-reutlingen.de/",
-   "theo": "http://www.th-reutlingen.de/",
-   "edu": "http://www.th-reutlingen.de/"
+   "soc": "http://www.th-reutlingen.de/de/studiengaenge/soziale-arbeit-und-diakonie/",
+   "theo": "http://www.th-reutlingen.de/de/studiengaenge/bachelor-theologie/"
+  },
+  "subjects": {
+   "swork": "http://www.th-reutlingen.de/de/studiengaenge/soziale-arbeit-und-diakonie/",
+   "theo": "http://www.th-reutlingen.de/de/studiengaenge/bachelor-theologie/"
   },
   "signals": {
    "bachelor": "http://www.th-reutlingen.de/",
    "master": "http://www.th-reutlingen.de/",
    "tuition": "http://www.th-reutlingen.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "theologisches-seminar-ewersbach": {
   "status": "ok",
@@ -5210,22 +5757,40 @@
  "universitaet-hohenheim": {
   "status": "ok",
   "areas": {
-   "art": "https://www.uni-hohenheim.de/",
-   "cs": "https://www.uni-hohenheim.de/",
-   "agri": "https://www.uni-hohenheim.de/",
-   "nat": "https://www.uni-hohenheim.de/",
-   "biz": "https://www.uni-hohenheim.de/",
-   "edu": "https://www.uni-hohenheim.de/",
-   "med": "https://www.uni-hohenheim.de/",
-   "soc": "https://www.uni-hohenheim.de/",
-   "eng": "https://www.uni-hohenheim.de/fakultaeten-institute",
-   "theo": "https://www.uni-hohenheim.de/fakultaeten-institute"
+   "soc": "https://www.uni-hohenheim.de/studienangebot",
+   "agri": "https://www.uni-hohenheim.de/agrarbiologie-bachelor-studium",
+   "nat": "https://www.uni-hohenheim.de/agrarbiologie-bachelor-studium",
+   "art": "https://www.uni-hohenheim.de/unimusik",
+   "cs": "https://www.uni-hohenheim.de/organisation/einrichtung/fg-bioinformatik",
+   "biz": "https://www.uni-hohenheim.de/organisation/einrichtung/institut-fuer-rechts-und-sozialwissenschaften",
+   "edu": "https://www.uni-hohenheim.de/biologie-lehramt-an-gymnasien-bachelor-studium",
+   "med": "https://www.uni-hohenheim.de/medizinische-ernaehrungswissenschaft-master-studium",
+   "eng": "https://www.uni-hohenheim.de/organisation/einrichtung/fg-bioverfahrenstechnik"
+  },
+  "subjects": {
+   "bwl": "https://www.uni-hohenheim.de/organisation/einrichtung/institut-fuer-financial-management",
+   "music": "https://www.uni-hohenheim.de/unimusik",
+   "design": "https://www.uni-hohenheim.de/flexible-studiengestaltung",
+   "ds": "https://www.uni-hohenheim.de/economics-master-studium",
+   "bio": "https://www.uni-hohenheim.de/agrarbiologie-bachelor-studium",
+   "agri": "https://www.uni-hohenheim.de/agrarbiologie-bachelor-studium",
+   "vwl": "https://www.uni-hohenheim.de/agricultural-economics-master-studium",
+   "land": "https://www.uni-hohenheim.de/landscape-ecology-master-studium",
+   "edu": "https://www.uni-hohenheim.de/biologie-lehramt-an-gymnasien-bachelor-studium",
+   "food": "https://www.uni-hohenheim.de/ernaehrungswissenschaft-bachelor-studium",
+   "chem": "https://www.uni-hohenheim.de/lebensmittelchemie-master-studium",
+   "medi": "https://www.uni-hohenheim.de/medizinische-ernaehrungswissenschaft-master-studium",
+   "inf": "https://www.uni-hohenheim.de/organisation/einrichtung/fg-bioinformatik",
+   "socio": "https://www.uni-hohenheim.de/studienangebot",
+   "proc": "https://www.uni-hohenheim.de/organisation/einrichtung/fg-bioverfahrenstechnik",
+   "math": "http://datascience.uni-hohenheim.de/startseite",
+   "law": "https://www.uni-hohenheim.de/organisation/einrichtung/institut-fuer-rechts-und-sozialwissenschaften"
   },
   "signals": {
    "bachelor": "https://www.uni-hohenheim.de/",
    "master": "https://www.uni-hohenheim.de/"
   },
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "universitaet-kassel": {
   "status": "ok",

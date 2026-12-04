@@ -231,6 +231,7 @@ def main():
         # no cache entry or an unreadable site stays empty and the page shows "待補".
         f = FIELDS.get(sid, {})
         out[-1].update({"fields": sorted(f.get("areas", {})), "fields_src": f.get("areas", {}),
+                        "subjects": f.get("subjects", {}),
                         "fields_status": f.get("status", "unchecked"), "signals": f.get("signals", {})})
     for e in EXTRA["schools"]:
         if e["id"] in seen:
@@ -244,6 +245,7 @@ def main():
             "founded_year": e["founded_year"], "students": e["students"], "hrk_member": e["hrk_member"],
             "website": e["website"], "updated_at": time.strftime("%Y-%m"),
             "fields": sorted(f.get("areas", {})), "fields_src": f.get("areas", {}),
+            "subjects": f.get("subjects", {}),
             "fields_status": f.get("status", "unchecked"), "signals": f.get("signals", {}),
         })
     ua_ids, ua_missing = uni_assist_ids({x["id"]: x["name_de"] for x in out})

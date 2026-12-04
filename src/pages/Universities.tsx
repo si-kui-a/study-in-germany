@@ -7,6 +7,7 @@ import {
   CARRIER_LABEL,
   DEGREE_LABEL,
   FIELD_LABEL,
+  SUBJECT_LABEL,
   KIND_LABEL,
   LEVEL_LABEL,
   NO_FILTERS,
@@ -202,12 +203,25 @@ export default function Universities() {
                 <div className="flex flex-wrap items-center gap-1.5 text-xs">
                   <span className="text-content-muted">科系</span>
                   {u.fields && u.fields.length > 0 ? (
-                    u.fields.map((k) => (
-                      <a key={k} href={u.fields_src?.[k]} target="_blank" rel="noopener noreferrer"
-                        className="rounded-md border border-border-subtle px-2 py-0.5 text-brand-burgundy hover:border-brand-gold">
-                        {FIELD_LABEL[k]}
-                      </a>
-                    ))
+                    u.fields.map((k) => {
+                      const subs = Object.keys(SUBJECT_LABEL).filter((s) => SUBJECT_LABEL[s].area === k && u.subjects?.[s]);
+                      const chip = 'rounded-md border border-border-subtle px-2 py-0.5 text-brand-burgundy hover:border-brand-gold';
+                      // Subjects link to the school's own department page; the area link is the fallback when none was found.
+                      return subs.length > 0 ? (
+                        <span key={k} className="flex flex-wrap items-center gap-1">
+                          <span className="text-content-muted">{FIELD_LABEL[k]}：</span>
+                          {subs.map((s) => (
+                            <a key={s} href={u.subjects?.[s]} target="_blank" rel="noopener noreferrer" className={chip}>
+                              {SUBJECT_LABEL[s].label}
+                            </a>
+                          ))}
+                        </span>
+                      ) : (
+                        <a key={k} href={u.fields_src?.[k]} target="_blank" rel="noopener noreferrer" className={chip}>
+                          {FIELD_LABEL[k]}
+                        </a>
+                      );
+                    })
                   ) : <span className="text-content-muted">待補</span>}
                 </div>
 
