@@ -23,6 +23,8 @@ export interface University {
   fields?: string[];
   fields_src?: Record<string, string>;
   fields_status?: string;
+  // Finer subjects (SUBJECT_LABEL ids) -> that school's own department / programme page.
+  subjects?: Record<string, string>;
   // Evidence signals from the same scan (id -> page URL): the site shows a page or word, never a claim of eligibility.
   signals?: Record<string, string>;
   // On the uni-assist member list (copied from uni-assist.de). Membership is per school; a given programme may still apply directly.
@@ -61,6 +63,45 @@ export const FIELD_LABEL: Record<string, string> = {
   edu: '教育與師資',
   theo: '神學',
   agri: '農林、環境與營養',
+};
+
+// Finer subject tags under each area. Ids and parent areas must match SUBJECTS in build_university_fields.py (test-checked).
+export const SUBJECT_LABEL: Record<string, { area: string; label: string }> = {
+  mech: { area: 'eng', label: '機械' },
+  elec: { area: 'eng', label: '電機資通' },
+  civil: { area: 'eng', label: '土木測量' },
+  proc: { area: 'eng', label: '製程與材料' },
+  mecha: { area: 'eng', label: '機電自動化' },
+  wing: { area: 'eng', label: '工業工程管理' },
+  inf: { area: 'cs', label: '資訊工程' },
+  ds: { area: 'cs', label: '資料科學／AI' },
+  phys: { area: 'nat', label: '物理' },
+  chem: { area: 'nat', label: '化學' },
+  bio: { area: 'nat', label: '生物' },
+  math: { area: 'nat', label: '數學統計' },
+  geo: { area: 'nat', label: '地球與環境' },
+  medi: { area: 'med', label: '醫學' },
+  pharm: { area: 'med', label: '藥學' },
+  care: { area: 'med', label: '護理與健康' },
+  psy: { area: 'soc', label: '心理' },
+  socio: { area: 'soc', label: '社會政治' },
+  swork: { area: 'soc', label: '社會工作' },
+  bwl: { area: 'biz', label: '企業管理' },
+  vwl: { area: 'biz', label: '經濟' },
+  law: { area: 'biz', label: '法律' },
+  phil: { area: 'hum', label: '哲學歷史' },
+  lang: { area: 'hum', label: '語言文學' },
+  cult: { area: 'hum', label: '文化研究' },
+  music: { area: 'art', label: '音樂' },
+  arch: { area: 'art', label: '建築' },
+  design: { area: 'art', label: '設計美術' },
+  film: { area: 'art', label: '影視媒體' },
+  edu: { area: 'edu', label: '教育師資' },
+  theo: { area: 'theo', label: '神學' },
+  agri: { area: 'agri', label: '農學' },
+  forest: { area: 'agri', label: '森林' },
+  food: { area: 'agri', label: '食品營養' },
+  land: { area: 'agri', label: '景觀' },
 };
 
 // Degree filter. Only what the source list states: whether the school may award doctorates.

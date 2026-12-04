@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import universities from '../src/data/universities.json';
 import { readFileSync } from 'node:fs';
-import { FIELD_LABEL, LEVEL_LABEL, NO_FILTERS, TUITION_FILTER_KEYS, SIGNAL_LABEL, SIGNAL_SHORT, uniDegree, uniCarrier, uniDerive, uniKind, uniMatches, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
+import { FIELD_LABEL, SUBJECT_LABEL, LEVEL_LABEL, NO_FILTERS, TUITION_FILTER_KEYS, SIGNAL_LABEL, SIGNAL_SHORT, uniDegree, uniCarrier, uniDerive, uniKind, uniMatches, uniTagIds, uniTuition, type University } from '../src/lib/universityTags';
 
 const all = universities as University[];
 
@@ -55,6 +55,24 @@ describe('university categories', () => {
     expect(ids).toEqual(Object.keys(FIELD_LABEL).sort());
   });
 
+  it('keeps subject ids and parent areas identical between the build script and the labels', () => {
+    const py = readFileSync('scripts/data-build/build_university_fields.py', 'utf-8');
+    const rows = [...py.matchAll(/^ {4}"(\w+)": \("(\w+)", r"/gm)].map((m) => [m[1], m[2]]);
+    expect(Object.fromEntries(rows)).toEqual(Object.fromEntries(Object.entries(SUBJECT_LABEL).map(([k, v]) => [k, v.area])));
+    for (const [, area] of rows) expect(FIELD_LABEL[area]).toBeTruthy();
+  });
+
+  it('every stored subject is a known id with a department page URL, under an area the school also lists', () => {
+    for (const u of all) {
+      for (const [s, url] of Object.entries(u.subjects ?? {})) {
+        expect(SUBJECT_LABEL[s], u.id).toBeTruthy();
+        expect(url, u.id).toMatch(/^https?:\/\//);
+        expect(u.fields, u.id).toContain(SUBJECT_LABEL[s].area);
+      }
+      if (u.fields_status !== 'ok') expect(Object.keys(u.subjects ?? {}), u.id).toEqual([]);
+    }
+  });
+
   it('keeps signal ids identical between the build script and the labels', () => {
     const py = readFileSync('scripts/data-build/build_university_fields.py', 'utf-8');
     const ids = [...py.matchAll(/^ {4}"(\w+)": \(r"/gm)].map((m) => m[1]);
@@ -80,6 +98,12 @@ describe('university categories', () => {
       }
       if (u.fields_status !== 'ok') expect(u.fields ?? [], u.id).toEqual([]);
     }
+  });
+
+  it('area/subject links are department pages: at most a quarter of them may be a bare site root', () => {
+    const urls = all.flatMap((u) => Object.values({ ...(u.fields_src ?? {}), ...(u.subjects ?? {}) }));
+    const root = urls.filter((x) => new URL(x).pathname.replace(/\//g, '') === '');
+    expect(root.length / urls.length).toBeLessThan(0.25);
   });
 
   it('one degree facet covers bachelor, master and doctorate; tuition select leaves private/church to the carrier select', () => {

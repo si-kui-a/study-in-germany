@@ -4,19 +4,22 @@ Why: DAAD's programme database is copyrighted with no reuse licence, so departme
 school's official site instead. Wikidata P101 covers only ~12 of 420 schools, so it is not used.
 How (no AI, stdlib only): fetch the homepage plus up to 3 same-site "Studium / Fakultäten / Fachbereiche"
 pages, read only link texts and headings (not body text, to avoid news noise), match them against the
-keyword table below, and keep the URL of the page where each area was seen. Schools whose robots.txt
+keyword table below, and keep the URL the matching link points to (the department / programme page
+itself; a heading-only match falls back to the page where it was seen). Schools whose robots.txt
 disallows us, or whose site cannot be read, get status != "ok" and show as "待補" - nothing is guessed.
 Output: university_fields_cache.json (id -> result), merged into universities.json by build_universities.py.
 Usage: python scripts/data-build/build_university_fields.py [--limit N] [--only ID,ID]
 """
+import faulthandler
 import json
 import re
+import subprocess
 import sys
 import time
 import urllib.parse
 import urllib.request
 import urllib.robotparser
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -25,6 +28,12 @@ UNIS = HERE.parents[1] / "src" / "data" / "universities.json"
 CACHE = HERE / "university_fields_cache.json"
 UA = "sig-univ-data/0.1 (study-in-germany site data build; reads public faculty pages only)"
 MAX_BYTES = 600_000
+SCHOOL_BUDGET_S = 120  # wall-clock cap for the extra page fetches of one school
+SAVE_EVERY = 25  # progress is printed this often (the cache itself is saved after every school)
+STALL_S = 120  # --watch: no cache change for this long = the crawl is stuck
+STALL_STRIKES = 3  # --watch: a school still in flight at this many stalls is recorded as 'timeout'
+INFLIGHT = HERE / ".fields_inflight.json"  # ids being scanned right now (written by the worker, read by --watch)
+_NO_WINDOW = subprocess.CREATE_NO_WINDOW if hasattr(subprocess, "CREATE_NO_WINDOW") else 0
 
 # area id -> regex over link texts / headings (German + English). Single owner of the area list;
 # labels live in src/lib/universityTags.ts and a test checks both sides use the same ids.
@@ -44,6 +53,48 @@ AREAS = {
     "agri": r"agrarwissenschaft|agrar|forstwissenschaft|landschaftsarchitektur|ernährungswissenschaft|agricultur",
 }
 AREA_RX = {k: re.compile(v, re.I) for k, v in AREAS.items()}
+
+# Finer tags under each area: subject id -> (area id, regex over link text). Each subject keeps its OWN link
+# (the department / programme page), so a card can say "Informatik -> that school's Informatik page".
+# Labels live in src/lib/universityTags.ts (SUBJECT_LABEL); a test checks ids and parent areas on both sides.
+SUBJECTS = {
+    "mech": ("eng", r"maschinenbau|mechanical engineering|fahrzeugtechnik"),
+    "elec": ("eng", r"elektrotechnik|electrical engineering|informationstechnik|nachrichtentechnik"),
+    "civil": ("eng", r"bauingenieur|civil engineering|bauwesen|geodäsie"),
+    "proc": ("eng", r"verfahrenstechnik|chemical engineering|chemieingenieur|werkstoff|materials science"),
+    "mecha": ("eng", r"mechatronik|mechatronics|automatisierung|robotik|robotics"),
+    "wing": ("eng", r"wirtschaftsingenieur|industrial engineering"),
+    "inf": ("cs", r"informatik|computer science|software engineering"),
+    "ds": ("cs", r"data science|artificial intelligence|künstliche intelligenz|machine learning"),
+    "phys": ("nat", r"physik|physics"),
+    "chem": ("nat", r"chemie|chemistry"),
+    "bio": ("nat", r"biologie|biology|life sciences|biotechnolog"),
+    "math": ("nat", r"mathematik|mathematics|statistik"),
+    "geo": ("nat", r"geowissenschaft|geoscience|geologie|geographie|umweltwissenschaft"),
+    "medi": ("med", r"medizin|medicine|zahnmedizin"),
+    "pharm": ("med", r"pharmazie|pharmac"),
+    "care": ("med", r"pflege|therapie|health sciences|gesundheit|nursing"),
+    "psy": ("soc", r"psychologie|psychology"),
+    "socio": ("soc", r"soziologie|politikwissenschaft|sozialwissenschaft|social sciences|political science"),
+    "swork": ("soc", r"soziale arbeit|social work"),
+    "bwl": ("biz", r"betriebswirtschaft|business administration|management|wirtschaftswissenschaft"),
+    "vwl": ("biz", r"volkswirtschaft|economics"),
+    "law": ("biz", r"rechtswissenschaft|jura\b|\blaw\b|juristisch"),
+    "phil": ("hum", r"philosophie|philosophy|geschichtswissenschaft|history\b"),
+    "lang": ("hum", r"philologie|sprachwissenschaft|linguistik|anglistik|germanistik|romanistik|literature"),
+    "cult": ("hum", r"kulturwissenschaft|geisteswissenschaft|humanities|cultural studies"),
+    "music": ("art", r"musik|\bmusic\b"),
+    "arch": ("art", r"architektur|architecture|stadtplanung"),
+    "design": ("art", r"gestaltung|bildende kunst|fine arts|\bdesign studies|\bdesign\b"),
+    "film": ("art", r"\bfilm|medienwissenschaft|medienwissenschaften"),
+    "edu": ("edu", r"lehramt|pädagogik|erziehungswissenschaft|bildungswissenschaft|teacher education"),
+    "theo": ("theo", r"theologie|theology"),
+    "agri": ("agri", r"agrarwissenschaft|agrar|agricultur"),
+    "forest": ("agri", r"forstwissenschaft|forestry"),
+    "food": ("agri", r"ernährungswissenschaft|lebensmittel|nutrition|food science"),
+    "land": ("agri", r"landschaftsarchitektur|landscape"),
+}
+SUBJECT_RX = {k: (a, re.compile(v, re.I)) for k, (a, v) in SUBJECTS.items()}
 NAV_RX = re.compile(r"studium|studieren|studiengäng|studienangebot|fakultät|fachbereich|fachgebiet|departments?|"
                     r"faculties|study|studies|degree|programmes?|programs?\b", re.I)
 
@@ -101,7 +152,16 @@ def fetch(url, tries=3):
             with urllib.request.urlopen(req, timeout=20) as r:
                 if "html" not in (r.headers.get("Content-Type") or ""):
                     return None
-                raw = r.read(MAX_BYTES)
+                # read in chunks with a wall-clock cap: a server trickling bytes defeats the per-read socket timeout
+                # (a full run once hung >70 min on such a host)
+                t0, chunks, n = time.time(), [], 0
+                while n < MAX_BYTES and time.time() - t0 < 30:
+                    c = r.read(16384)
+                    if not c:
+                        break
+                    chunks.append(c)
+                    n += len(c)
+                raw = b"".join(chunks)
                 return raw.decode(r.headers.get_content_charset() or "utf-8", errors="replace")
         except Exception as e:  # exponential backoff; 4xx other than 429 will not improve
             if getattr(e, "code", 0) in (401, 403, 404, 410):
@@ -115,6 +175,37 @@ def allowed(rp, url):
         return rp.can_fetch(UA, url)
     except Exception:
         return False
+
+
+BAD_TARGET = re.compile(r"^(mailto:|tel:|javascript:)|\.(pdf|docx?|xlsx?|zip|jpe?g|png)(\?|$)|"
+                        r"/(news|presse|press|aktuelles|veranstaltung|events?|jobs?|stellen|login|search|suche|"
+                        r"impressum|datenschutz|kontakt)(/|$)|"
+                        r"//(ub|bib|library|bibliothek)\.|bibliothek|library|pruefung|prüfung|schlagwort|"
+                        r"studienberatung|alumni|forschung|research|bewerb|apply|application|zulassung|verwaltung|aemter|ämter|dienste", re.I)
+CURRICULUM = re.compile(r"studiengang|studiengaeng|studienangebot|studium|studieren|programme|program|degree|"
+                        r"curricul|lehre|bachelor|master", re.I)
+
+
+def link_target(page_url, href, host):
+    """Absolute URL of an anchor if it can serve as a department page, else None.
+    Same registrable domain only (faculties often live on subdomains); never the bare site root."""
+    if not href or BAD_TARGET.search(href):
+        return None
+    full = urllib.parse.urljoin(page_url, href).split("#")[0]
+    u = urllib.parse.urlparse(full)
+    if u.scheme not in ("http", "https") or ".".join(u.netloc.split(".")[-2:]) != ".".join(host.split(".")[-2:]):
+        return None
+    if u.path in ("", "/") and not u.query:
+        return None
+    return full
+
+
+def link_score(text, target):
+    """Higher = more specific. Deeper paths and programme/curriculum wording win; long link texts
+    (usually news teasers) lose."""
+    path = urllib.parse.urlparse(target).path
+    depth = min(len([x for x in path.split("/") if x]), 4)
+    return depth * 2 + (3 if CURRICULUM.search(text + " " + path) else 0) - (2 if len(text) > 60 else 0)
 
 
 def scan(uni):
@@ -163,40 +254,130 @@ def scan(uni):
         nav.append(full)
         if len(nav) == n_before + 4:
             break
+    t_start = time.time()
     for u in nav:
+        if time.time() - t_start > SCHOOL_BUDGET_S:
+            break  # guard: one slow school must not stall the whole run; what was read so far is kept
         time.sleep(1)  # politeness: 1 request per second per school
         h = fetch(u)
         if h:
             pages.append((u, h))
-    areas, signals = {}, {}
+    areas, signals, best, best_sub = {}, {}, {}, {}
     for url, h in pages:
         p = Page()
         p.feed(h)
-        for text in [t for t, _ in p.links] + p.heads:
+        for text, href in p.links:
+            for k, rx in AREA_RX.items():
+                if rx.search(text):
+                    target = link_target(url, href, host)
+                    if target:
+                        sc = link_score(text, target)
+                        if sc > best.get(k, (-1, ""))[0]:
+                            best[k] = (sc, target)
+        for text, href in p.links:
+            for k, (area, rx) in SUBJECT_RX.items():
+                if rx.search(text):
+                    target = link_target(url, href, host)
+                    if target:
+                        sc = link_score(text, target)
+                        if sc > best_sub.get(k, (-1, ""))[0]:
+                            best_sub[k] = (sc, target)
+        for text in p.heads:
             for k, rx in AREA_RX.items():
                 if k not in areas and rx.search(text):
-                    areas[k] = url
+                    areas[k] = url  # heading only: no anchor of its own, so the page itself is the evidence
         for text, href in p.links + [(t, "") for t in p.heads]:
             for k, (rx, with_href) in SIGNAL_RX.items():
                 if rx.search(text) or (with_href and rx.search(href or "")):
                     signals.setdefault(k, url)
-    return {"status": "ok", "areas": areas, "signals": signals}
+    # an anchor's own target (the department / programme page) beats the page it was merely seen on
+    for k, (_, target) in best.items():
+        areas[k] = target
+    subjects = {k: t for k, (_, t) in best_sub.items()}
+    for k, t in subjects.items():  # a subject proves its parent area even if the area keyword list missed the link
+        areas.setdefault(SUBJECTS[k][0], t)
+    return {"status": "ok", "areas": areas, "subjects": subjects, "signals": signals}
+
+
+def watch(args):
+    """Run the crawl as a child; if the cache shows no progress for STALL_S, kill and resume.
+    A DNS/TLS block ignores socket timeouts and threads cannot be killed, so the process boundary is the only hard stop.
+    A school still in flight at STALL_STRIKES stalls is recorded as 'timeout' and skipped (re-run it with --only)."""
+    strikes = {}
+    while True:
+        child = subprocess.Popen([sys.executable, "-X", "utf8", str(Path(__file__)), *[a for a in args if a != "--watch"]], creationflags=_NO_WINDOW)
+        last, since = (CACHE.stat().st_mtime if CACHE.exists() else 0), time.time()
+        while child.poll() is None:
+            time.sleep(5)
+            m = CACHE.stat().st_mtime if CACHE.exists() else 0
+            if m != last:
+                last, since = m, time.time()
+            elif time.time() - since > STALL_S:
+                child.kill()
+                child.wait()
+                stuck = json.loads(INFLIGHT.read_text(encoding="utf-8")) if INFLIGHT.exists() else []
+                print("STALL: killed; in flight:", stuck, file=sys.stderr, flush=True)
+                cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+                for sid in stuck:
+                    strikes[sid] = strikes.get(sid, 0) + 1
+                    if strikes[sid] >= STALL_STRIKES:
+                        cache[sid] = {"status": "timeout", "areas": {}, "subjects": {}, "signals": {}, "checked": time.strftime("%Y-%m-%d")}
+                tmp = CACHE.with_suffix(".tmp")
+                tmp.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+                tmp.replace(CACHE)
+                break
+        else:
+            INFLIGHT.unlink(missing_ok=True)
+            return child.returncode
 
 
 def main():
     args = sys.argv[1:]
-    unis = json.loads(UNIS.read_text(encoding="utf-8"))
+    if "--watch" in args:
+        return watch(args)
+    unis =json.loads(UNIS.read_text(encoding="utf-8"))
     if "--only" in args:
         want = set(args[args.index("--only") + 1].split(","))
         unis = [u for u in unis if u["id"] in want]
     if "--limit" in args:
         unis = unis[: int(args[args.index("--limit") + 1])]
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+    def save():
+        tmp = CACHE.with_suffix(".tmp")  # write-then-replace: a kill mid-write cannot leave a half file
+        tmp.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        tmp.replace(CACHE)
+
+    # resume: entries already scanned with the current schema are kept (a restart after a kill continues, not repeats)
+    if "--force" not in args:
+        unis = [u for u in unis if "subjects" not in cache.get(u["id"], {})]
+    faulthandler.dump_traceback_later(600, repeat=True, file=sys.stderr)  # shows where threads hang if a run stalls
+    done = 0
+    inflight = set()  # ids being scanned now; the watchdog reads this to learn which school stalled
+
+    def tracked(u):
+        inflight.add(u["id"])
+        INFLIGHT.write_text(json.dumps(sorted(inflight)), encoding="utf-8")
+        try:
+            return scan(u)
+        finally:
+            inflight.discard(u["id"])
+            INFLIGHT.write_text(json.dumps(sorted(inflight)), encoding="utf-8")
+
     with ThreadPoolExecutor(max_workers=8) as ex:
-        for u, res in zip(unis, ex.map(scan, unis)):
+        futs = {ex.submit(tracked, u): u for u in unis}
+        for fut in as_completed(futs):
+            try:
+                res = fut.result()
+            except Exception as e:  # one school's crash must not lose the rest; keep the old entry if any
+                print("FAILED", futs[fut]["id"], repr(e)[:120], file=sys.stderr, flush=True)
+                continue
             res["checked"] = time.strftime("%Y-%m-%d")
-            cache[u["id"]] = res
-    CACHE.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            cache[futs[fut]["id"]] = res
+            done += 1
+            save()  # every school: the watchdog uses this file's mtime as its progress signal
+            if done % SAVE_EVERY == 0:
+                print(f"progress {done}/{len(unis)}", file=sys.stderr, flush=True)
+    save()
     stat = {}
     for r in cache.values():
         stat[r["status"]] = stat.get(r["status"], 0) + 1
