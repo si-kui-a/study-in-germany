@@ -73,11 +73,11 @@ SUBJECTS = {
     "geo": ("nat", r"geowissenschaft|geoscience|geologie|geographie|umweltwissenschaft"),
     "medi": ("med", r"medizin|medicine|zahnmedizin"),
     "pharm": ("med", r"pharmazie|pharmac"),
-    "care": ("med", r"pflege|therapie|health sciences|gesundheit|nursing"),
+    "care": ("med", r"pflege|therapie|health sciences|gesundheitswissenschaft|gesundheitsmanagement|nursing"),
     "psy": ("soc", r"psychologie|psychology"),
     "socio": ("soc", r"soziologie|politikwissenschaft|sozialwissenschaft|social sciences|political science"),
     "swork": ("soc", r"soziale arbeit|social work"),
-    "bwl": ("biz", r"betriebswirtschaft|business administration|management|wirtschaftswissenschaft"),
+    "bwl": ("biz", r"betriebswirtschaft|business administration|business management|wirtschaftswissenschaft"),
     "vwl": ("biz", r"volkswirtschaft|economics"),
     "law": ("biz", r"rechtswissenschaft|jura\b|\blaw\b|juristisch"),
     "phil": ("hum", r"philosophie|philosophy|geschichtswissenschaft|history\b"),
@@ -85,7 +85,7 @@ SUBJECTS = {
     "cult": ("hum", r"kulturwissenschaft|geisteswissenschaft|humanities|cultural studies"),
     "music": ("art", r"musik|\bmusic\b"),
     "arch": ("art", r"architektur|architecture|stadtplanung"),
-    "design": ("art", r"gestaltung|bildende kunst|fine arts|\bdesign studies|\bdesign\b"),
+    "design": ("art", r"gestaltung|bildende kunst|fine arts|\bdesign studies|communication design|kommunikationsdesign|produktdesign|mediendesign|industrial design"),
     "film": ("art", r"\bfilm|medienwissenschaft|medienwissenschaften"),
     "edu": ("edu", r"lehramt|pädagogik|erziehungswissenschaft|bildungswissenschaft|teacher education"),
     "theo": ("theo", r"theologie|theology"),
@@ -122,7 +122,7 @@ class Page(HTMLParser):
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.links, self.heads = [], []
+        self.links, self.heads, self.tagged = [], [], []  # tagged = (tag, text), for callers that need <title>/<h1> only
         self._a, self._h, self._buf = None, None, []
 
     def handle_starttag(self, tag, attrs):
@@ -142,6 +142,7 @@ class Page(HTMLParser):
             self._a = None
         elif tag == self._h:
             self.heads.append(text)
+            self.tagged.append((tag, text))
             self._h = None
 
 
