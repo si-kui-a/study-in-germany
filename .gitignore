@@ -29,3 +29,8 @@ dist-ssr
 
 # source monitor failure counters (restored from the Actions cache)
 .cache/
+
+# crawler scratch files
+__pycache__/
+*.pyc
+scripts/data-build/.fields_inflight.json
