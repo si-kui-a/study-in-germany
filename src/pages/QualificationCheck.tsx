@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { ECTS_PER_STUDY_YEAR, fmt, localToEcts, positive } from '../lib/creditConversion';
 import RouteExplorer from '../components/edu/RouteExplorer';
 import { MATRIX_SOURCES } from '../lib/admissionRoutes';
-import { AREAS, ORIGINS, SOURCES as ADMISSION_SOURCES, assess, parseGrade, scoreCheck, SUBJECTS, type Scores, UNI_OPTIONS, type UniStatus, type Area, type ExamEra, type Origin, type Verdict } from '../lib/admission';
+import { SOURCES as ADMISSION_SOURCES } from '../lib/admission';
 
 /** Common rule of thumb (NTNU regulation, several German partner lists); reference only, not binding. */
 const REFERENCE_FACTOR = 2;
@@ -33,36 +33,7 @@ const SOURCES = [
   { name: 'DAAD 課程資料庫（各學程的入學條件）', url: 'https://www2.daad.de/deutschland/studienangebote/international-programmes/en/' },
 ];
 
-const VERDICT_LABEL: Record<Verdict, string> = {
-  direct: '可直接申請',
-  conditional: '有條件可申請',
-  bridge: '需先補學歷',
-  master: '可申請碩士',
-};
-
-function Choice({ name, value, current, onPick, label, hint }: { name: string; value: string; current: string; onPick: (v: string) => void; label: string; hint?: string }) {
-  const on = value === current;
-  return (
-    <label className={`cursor-pointer rounded-lg border p-2.5 text-sm ${on ? 'border-content-primary bg-surface-hover' : 'border-border-subtle bg-surface-section'}`}>
-      <input type="radio" className="sr-only" name={name} value={value} checked={on} onChange={() => onPick(value)} />
-      <span className="font-semibold text-content-primary">{label}</span>
-      {hint && <span className="block text-xs text-content-muted">{hint}</span>}
-    </label>
-  );
-}
-
 export default function QualificationCheck() {
-  const [origin, setOrigin] = useState<Origin>('senior-high');
-  const [area, setArea] = useState<Area>('stem');
-  const [era, setEra] = useState<ExamEra>('from2022');
-  const [uni, setUni] = useState<UniStatus>('none');
-  const [gsat, setGsat] = useState(false);
-  const [fsp, setFsp] = useState(false);
-  const [grades, setGrades] = useState<Record<string, string>>({});
-  const scores: Scores = Object.fromEntries(SUBJECTS.map((x) => [x.id, parseGrade(grades[x.id] ?? '')]).filter(([, v]) => v !== undefined));
-  // 就讀中 has no 'none' option, so a stale 'none' from another origin reads as 就讀中.
-  const uniEff: UniStatus = origin === 'bachelor-ongoing' && uni === 'none' ? 'ongoing' : uni;
-  const verdictInfo = assess({ origin, area, era, uni: uniEff, gsat, fsp });
   const [perYear, setPerYear] = useState('');
   const [credits, setCredits] = useState('');
   const year = positive(perYear);
@@ -85,102 +56,17 @@ export default function QualificationCheck() {
         </p>
       </header>
 
-      <section className="space-y-3 max-w-2xl">
-        <h2 className="text-base font-semibold text-content-primary">一、學歷符合入學資格嗎</h2>
-        <fieldset className="space-y-1.5">
-          <legend className="label">你的出身</legend>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
-            {ORIGINS.map((o) => (
-              <Choice key={o.id} name="qc-origin" value={o.id} current={origin} onPick={(v) => setOrigin(v as Origin)} label={o.label} hint={o.hint} />
-            ))}
-          </div>
-        </fieldset>
-        {origin !== 'bachelor-done' && (
-          <>
-            <fieldset className="space-y-1.5">
-              <legend className="label">是否已預科結業並通過 Feststellungsprüfung</legend>
-              <div className="grid grid-cols-2 gap-2">
-                <Choice name="qc-fsp" value="no" current={fsp ? 'yes' : 'no'} onPick={() => setFsp(false)} label="還沒有" />
-                <Choice name="qc-fsp" value="yes" current={fsp ? 'yes' : 'no'} onPick={() => setFsp(true)} label="已通過" />
-              </div>
-            </fieldset>
-            <fieldset className="space-y-1.5">
-              <legend className="label">台灣四年制大學入讀狀況</legend>
-              <div className="grid sm:grid-cols-3 gap-2">
-                {UNI_OPTIONS.filter((u) => origin !== 'bachelor-ongoing' || u.id !== 'none').map((u) => (
-                  <Choice key={u.id} name="qc-uni" value={u.id} current={uniEff} onPick={(v) => setUni(v as UniStatus)} label={u.label} />
-                ))}
-              </div>
-            </fieldset>
-          </>
-        )}
-        {(origin === 'senior-high' || origin === 'vocational') && (
-          <fieldset className="space-y-1.5">
-            <legend className="label">是否考過學測</legend>
-            <div className="grid grid-cols-2 gap-2">
-              <Choice name="qc-gsat" value="no" current={gsat ? 'yes' : 'no'} onPick={() => setGsat(false)} label="沒有" />
-              <Choice name="qc-gsat" value="yes" current={gsat ? 'yes' : 'no'} onPick={() => setGsat(true)} label="有" />
-            </div>
-          </fieldset>
-        )}
-        {(origin === 'senior-high' || origin === 'vocational') && gsat && (
-          <fieldset className="space-y-1.5">
-            <legend className="label">學測各科級分（0–15，沒考的科目留空）</legend>
-            <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
-              {SUBJECTS.map((x) => (
-                <label key={x.id} className="text-sm text-content-secondary">
-                  {x.label}
-                  <input className="input mt-1 w-full" inputMode="numeric" value={grades[x.id] ?? ''} onChange={(e) => setGrades({ ...grades, [x.id]: e.target.value })} />
-                </label>
-              ))}
-            </div>
-            <ul className="list-disc pl-5 space-y-1 text-xs text-content-muted leading-relaxed" aria-live="polite">
-              {scoreCheck(scores, area, era).map((l) => <li key={l}>{l}</li>)}
-            </ul>
-          </fieldset>
-        )}
-        {origin === 'senior-high' && (
-          <>
-            <fieldset className="space-y-1.5">
-              <legend className="label">學測年度（有考或打算補考時看）</legend>
-              <div className="grid grid-cols-2 gap-2">
-                <Choice name="qc-era" value="from2022" current={era} onPick={(v) => setEra(v as ExamEra)} label="2022 年起" />
-                <Choice name="qc-era" value="upto2021" current={era} onPick={(v) => setEra(v as ExamEra)} label="2021 年（含）以前" />
-              </div>
-            </fieldset>
-            <fieldset className="space-y-1.5">
-              <legend className="label">想申請的領域</legend>
-              <div className="grid sm:grid-cols-3 gap-2">
-                {AREAS.map((a) => (
-                  <Choice key={a.id} name="qc-area" value={a.id} current={area} onPick={(v) => setArea(v as Area)} label={a.label} hint={a.subjects} />
-                ))}
-              </div>
-            </fieldset>
-          </>
-        )}
-        <div className="border border-border-subtle rounded-lg p-4 bg-surface-section space-y-2" aria-live="polite">
-          <div className="text-xs text-content-muted">{VERDICT_LABEL[verdictInfo.verdict]}</div>
-          <div className="text-base font-semibold text-content-primary">{verdictInfo.headline}</div>
-          <ol className="list-decimal pl-5 space-y-1 text-sm text-content-secondary leading-relaxed">
-            {verdictInfo.steps.map((s) => <li key={s}>{s}</li>)}
-          </ol>
-          <ul className="list-disc pl-5 space-y-1 text-xs text-content-muted leading-relaxed pt-1 border-t border-border-subtle">
-            {verdictInfo.caveats.map((c) => <li key={c}>{c}</li>)}
-          </ul>
-        </div>
-        <p className="text-xs text-content-muted">規則整理自下方來源（2026-12-03 核對）；選好之後可到<Link to="/universities/">德國大學一覽</Link>依領域與學制篩選學校。</p>
-      </section>
-
       <section className="space-y-3">
-        <h2 className="text-base font-semibold text-content-primary">二、路線探索：一步步選，展開可走的路線</h2>
+        <h2 className="text-base font-semibold text-content-primary">一、你的入學路線：一步步選，看資格與可走的路線</h2>
         <p className="text-sm text-content-secondary max-w-2xl leading-relaxed">
-          先選出身，再選學程，會列出這個組合可走的路線卡；點開一張才看細節，並展開接著可走的路線。標「查無明確規定」的路線，卡內會寫原理、引用的學校或法規案例，找不到的也明說。
+          像闖關一樣一步步選：出身 → 學程 → 補充條件 → 路線卡。每選一步，下一步才會出現；點開路線卡看細節，並展開接著可走的路線，翻過的卡片會標「已看」。標「查無明確規定」的路線，卡內會寫原理、引用的學校或法規案例，找不到的也明說。
         </p>
+        <p className="text-xs text-content-muted">規則整理自頁尾來源（2026-12-03 核對）；選好之後可到<Link to="/universities/">德國大學一覽</Link>依領域與學制篩選學校。</p>
         <RouteExplorer />
       </section>
 
       <section className="border border-border-subtle rounded-lg p-4 space-y-3 bg-surface-section max-w-xl">
-        <h2 className="text-base font-semibold text-content-primary">三、學分換算（台灣學分 → ECTS）</h2>
+        <h2 className="text-base font-semibold text-content-primary">二、學分換算（台灣學分 → ECTS）</h2>
         <div>
           <label className="label" htmlFor="cc-year">你的學校一個學年正常修習的學分數</label>
           <input id="cc-year" inputMode="decimal" className="input" value={perYear} onChange={(e) => setPerYear(e.target.value)} placeholder="查你系上的修業規定後填入" />
