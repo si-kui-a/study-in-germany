@@ -4,7 +4,7 @@ import { MemoryRouter } from 'react-router-dom';
 import { describe, expect, it } from 'vitest';
 import QualificationCheck from '../src/pages/QualificationCheck';
 import { ORIGINS, SOURCES as ADMISSION_SOURCES } from '../src/lib/admission';
-import { MATRIX_ORIGINS, MATRIX_SOURCES, PROGRAMS, ROUTES, matrixCell, routeById } from '../src/lib/admissionRoutes';
+import { EVIDENCE, MATRIX_ORIGINS, MATRIX_SOURCES, PROGRAMS, ROUTES, matrixCell, routeById } from '../src/lib/admissionRoutes';
 
 describe('admission routes and matrix', () => {
   it('has unique route ids and every route says how and how firmly', () => {
@@ -54,10 +54,25 @@ describe('admission routes and matrix', () => {
     expect(ADMISSION_SOURCES.some((s) => s.url.includes('newsdetails'))).toBe(false);
   });
 
+  it('gives every unsourced route a logic line plus cited cases or an explicit no-case statement', () => {
+    for (const r of ROUTES.filter((x) => x.level === 'open' || EVIDENCE[x.id])) {
+      const e = EVIDENCE[r.id];
+      expect(e, r.id).toBeDefined();
+      expect(e.logic.length, r.id).toBeGreaterThan(10);
+      expect(e.cases.length > 0 || !!e.noCase, r.id).toBe(true);
+      for (const c of e.cases) expect(c.url.startsWith('https://'), c.url).toBe(true);
+    }
+  });
+
   it('renders every route and every matrix row on the page', () => {
     const html = renderToString(createElement(MemoryRouter, null, createElement(QualificationCheck)));
     for (const r of ROUTES) expect(html, r.id).toContain('id="route-' + r.id + '"');
     for (const o of MATRIX_ORIGINS) expect(html, o.id).toContain(o.label);
     for (const p of PROGRAMS) expect(html, p.id).toContain(p.label);
+    // The page must actually show the logic line and every cited case link.
+    for (const e of Object.values(EVIDENCE)) {
+      expect(html).toContain(e.logic.slice(0, 12));
+      for (const c of e.cases) expect(html, c.url).toContain(c.url.replace(/&/g, '&amp;'));
+    }
   });
 });

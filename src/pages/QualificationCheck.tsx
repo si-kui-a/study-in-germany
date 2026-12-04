@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ECTS_PER_STUDY_YEAR, fmt, localToEcts, positive } from '../lib/creditConversion';
-import { CELL_LABEL, LEVEL_LABEL, MATRIX_ORIGINS, MATRIX_SOURCES, PROGRAMS, ROUTES, matrixCell, routeById } from '../lib/admissionRoutes';
+import { CELL_LABEL, EVIDENCE, LEVEL_LABEL, MATRIX_ORIGINS, MATRIX_SOURCES, PROGRAMS, ROUTES, matrixCell, routeById } from '../lib/admissionRoutes';
 import { AREAS, ORIGINS, SOURCES as ADMISSION_SOURCES, assess, parseGrade, scoreCheck, SUBJECTS, type Scores, UNI_OPTIONS, type UniStatus, type Area, type ExamEra, type Origin, type Verdict } from '../lib/admission';
 
 /** Common rule of thumb (NTNU regulation, several German partner lists); reference only, not binding. */
@@ -182,6 +182,21 @@ export default function QualificationCheck() {
               <p className="text-sm font-semibold text-content-primary">{r.name}</p>
               <p className="text-xs text-content-muted">適用：{r.who}</p>
               <p className="text-sm text-content-secondary leading-relaxed">{r.how}</p>
+              {EVIDENCE[r.id] && (
+                <div className="text-xs text-content-secondary leading-relaxed pt-1 border-t border-border-subtle space-y-1">
+                  <p><span className="text-content-muted">原理：</span>{EVIDENCE[r.id].logic}</p>
+                  <ul className="list-none p-0 space-y-0.5">
+                    {EVIDENCE[r.id].cases.map((c) => (
+                      <li key={c.url}>
+                        <span className="text-content-muted">案例：</span>
+                        <a href={c.url} target="_blank" rel="noopener noreferrer">{c.name}</a>
+                        ，{c.note}
+                      </li>
+                    ))}
+                  </ul>
+                  {EVIDENCE[r.id].noCase && <p className="text-content-muted">未找到：{EVIDENCE[r.id].noCase}</p>}
+                </div>
+              )}
               {r.open && <p className="text-xs text-content-muted leading-relaxed pt-1 border-t border-border-subtle">未確定：{r.open}</p>}
             </li>
           ))}

@@ -47,9 +47,9 @@ export const ROUTES: Route[] = [
     id: 'external-fsp',
     name: '不入學預科、直接報考 Feststellungsprüfung（外部考生）',
     who: '自學或已在德國的人',
-    how: '部分預科開放不上課直接報考結業考。',
+    how: '部分預科開放不上課直接報考結業考（卡塞爾、KIT 等）。',
     level: 'open',
-    open: '本次查到的官方來源沒有寫台灣申請人能否以外部考生身分報考、名額與條件，查無；請直接問各預科。',
+    open: '台灣申請人能否報考，查無；各預科條件不同，請直接問。',
   },
   {
     id: 'uni-year',
@@ -141,6 +141,64 @@ export const ROUTES: Route[] = [
 ];
 
 export const routeById = (id: string): Route => ROUTES.find((r) => r.id === id)!;
+
+/** A real school or statute that runs the route. Not a personal success story: none was found (checked 2026-12-04). */
+export interface Case {
+  name: string;
+  url: string;
+  /** What that page actually says, in one line. */
+  note: string;
+}
+
+export interface Evidence {
+  /** One line on why the route works. */
+  logic: string;
+  cases: Case[];
+  /** Said out loud when no case could be found, instead of leaving the card silent. */
+  noCase?: string;
+}
+
+/** Routes whose rules were not in the official sources get a logic line and cited precedents here. */
+export const EVIDENCE: Record<string, Evidence> = {
+  'external-fsp': {
+    logic: '結業考是「能力檢定」，不是「上課證明」，所以有些邦與預科允許沒上課也能報考；但名額、前提與次數由各預科自訂。',
+    cases: [
+      { name: '卡塞爾大學預科', url: 'https://www.uni-kassel.de/einrichtung/studienkolleg/pruefungen.html', note: '明列不上預科直接考 Feststellungsprüfung（Externenprüfung）的條件；說明多數人沒準備不易通過。' },
+      { name: 'KIT 卡爾斯魯厄預科', url: 'https://www.stk.kit.edu/1924.php', note: '外部考生須與接續入學綁定，且最多只能考兩次。' },
+    ],
+    noCase: '兩校頁面都沒有寫台灣申請人的實際通過案例，也未查到個人心得。',
+  },
+  'ap-alevel': {
+    logic: '德國把 A-Level 視為「限定科系」的入學資格：科目組合要對得上想讀的領域，所以看科目、不看總分。',
+    cases: [
+      { name: 'DAAD：GCE 承認規則', url: 'https://www.daad.de/en/studying-in-germany/requirements/gce/', note: '四科中三科 A Level、一科 AS；理工須含數學與一門理科；Applied A Level 不算。' },
+    ],
+    noCase: 'AP 在台灣出身者的規則與個人案例查無（DAAD 美國版指南連結已失效）。',
+  },
+  eignung: {
+    logic: '藝術類以作品證明能力，法規允許用「特殊藝術天分」補足學歷，但由各邦與各校自行規定。',
+    cases: [
+      { name: '卡塞爾大學設計學士', url: 'https://www.uni-kassel.de/uni/studium/design-bachelor/bewerbung-und-zulassung.html', note: '沒有高中畢業證書，若入學考評定為「傑出藝術天分」仍可錄取。' },
+      { name: '巴伐利亞高教法第 89 條', url: 'https://www.gesetze-bayern.de/Content/Document/BayHIG-89', note: '藝術類學程的特別入學條件與入學考的法源。' },
+    ],
+    noCase: '外國（含台灣）申請人如何適用，頁面沒寫，個人案例查無。',
+  },
+  'vocation-qualified': {
+    logic: '德國承認「職業經驗＝學習能力」：師傅級證照給全科系資格，學徒加年資只給相關科系；各邦程序不同。',
+    cases: [
+      { name: 'KMK：職業資歷入學總覽', url: 'https://www.kmk.org/en/bildungsministerkonferenz/vertiefende-bildungsinhalte/berufliche-bildung/hochschulzugang-mit-abschluessen-der-beruflichen-aus-und-weiterbildung.html', note: 'Meister＝全科系；職訓加年資＝相關科系。' },
+      { name: '海德堡大學', url: 'https://www.uni-heidelberg.de/de/studium/bewerben-einschreiben/voraussetzungen-fuer-ein-studium/direkter-zugang-zu-einem-studiengang-fuer-meister-und-absolventinnen-gleichwertiger-beruflicher', note: '師傅級與同等進修者直接入學的條件。' },
+    ],
+    noCase: '兩頁都針對德國職訓；外國職業資格是否同等，查無案例。',
+  },
+  testas: {
+    logic: '用標準化測驗取代「學歷」這一關：分數證明讀得下去，各校決定是替代、必要條件還是加分。',
+    cases: [
+      { name: '伍珀塔爾大學：TestAS 入學考', url: 'https://www.uni-wuppertal.de/en/international/international-students/application-and-admission/studies-with-degree/university-access-via-testas/', note: '以 TestAS 分數通過後即可入學（Zugangsprüfung），分數門檻見該頁。' },
+      { name: 'TestAS：各校採計方式', url: 'https://www.testas.de/en/universities/testas-and-universities/alternative-access-to-higher-education', note: '列出可作為替代入學途徑的學校。' },
+    ],
+  },
+};
 
 /** Origins in the matrix: the five existing ones plus the three paths that only appear in this table. */
 export type MatrixOrigin = Origin | 'junior-college-2' | 'ib' | 'german-school';
