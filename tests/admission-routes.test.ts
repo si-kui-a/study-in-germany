@@ -4,7 +4,8 @@ import { MemoryRouter } from 'react-router-dom';
 import { describe, expect, it } from 'vitest';
 import QualificationCheck from '../src/pages/QualificationCheck';
 import { ORIGINS, SOURCES as ADMISSION_SOURCES } from '../src/lib/admission';
-import { EVIDENCE, MATRIX_ORIGINS, MATRIX_SOURCES, PROGRAMS, ROUTES, matrixCell, routeById } from '../src/lib/admissionRoutes';
+import { Detail } from '../src/components/edu/RouteExplorer';
+import { EVIDENCE, nextRoutes, MATRIX_ORIGINS, MATRIX_SOURCES, PROGRAMS, ROUTES, matrixCell, routeById } from '../src/lib/admissionRoutes';
 
 describe('admission routes and matrix', () => {
   it('has unique route ids and every route says how and how firmly', () => {
@@ -25,7 +26,7 @@ describe('admission routes and matrix', () => {
         for (const id of c.routes) expect(routeById(id), id).toBeDefined();
       }
     }
-    expect(MATRIX_ORIGINS.length * PROGRAMS.length).toBe(32);
+    expect(MATRIX_ORIGINS.length * PROGRAMS.length).toBe(40);
   });
 
   it('includes every existing origin in the matrix', () => {
@@ -66,10 +67,26 @@ describe('admission routes and matrix', () => {
 
   it('renders every route and every matrix row on the page', () => {
     const html = renderToString(createElement(MemoryRouter, null, createElement(QualificationCheck)));
-    for (const r of ROUTES) expect(html, r.id).toContain('id="route-' + r.id + '"');
+    // Progressive disclosure: first paint shows only the origin cards, no program or route cards yet.
     for (const o of MATRIX_ORIGINS) expect(html, o.id).toContain(o.label);
-    for (const p of PROGRAMS) expect(html, p.id).toContain(p.label);
-    // The page must actually show the logic line and every cited case link.
+    expect(html).toContain('第 1 步');
+    expect(html).not.toContain('第 2 步');
+    expect(html).not.toContain('第 3 步');
+  });
+
+  it('can reach every route from some origin x program card path', () => {
+    const reachable = new Set<string>();
+    const walk = (id: string) => {
+      if (reachable.has(id)) return;
+      reachable.add(id);
+      for (const n of nextRoutes(id)) walk(n.id);
+    };
+    for (const o of MATRIX_ORIGINS) for (const p of PROGRAMS) for (const id of matrixCell(o.id, p.id).routes) walk(id);
+    for (const r of ROUTES) expect(reachable.has(r.id), r.id).toBe(true);
+  });
+
+  it('shows the logic line and cases when a route card is opened', () => {
+    const html = Object.keys(EVIDENCE).map((id) => renderToString(createElement(Detail, { r: routeById(id) }))).join('');
     for (const e of Object.values(EVIDENCE)) {
       expect(html).toContain(e.logic.slice(0, 12));
       for (const c of e.cases) expect(html, c.url).toContain(c.url.replace(/&/g, '&amp;'));

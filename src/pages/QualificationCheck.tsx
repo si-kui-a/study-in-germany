@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ECTS_PER_STUDY_YEAR, fmt, localToEcts, positive } from '../lib/creditConversion';
-import { CELL_LABEL, EVIDENCE, LEVEL_LABEL, MATRIX_ORIGINS, MATRIX_SOURCES, PROGRAMS, ROUTES, matrixCell, routeById } from '../lib/admissionRoutes';
+import RouteExplorer from '../components/edu/RouteExplorer';
+import { MATRIX_SOURCES } from '../lib/admissionRoutes';
 import { AREAS, ORIGINS, SOURCES as ADMISSION_SOURCES, assess, parseGrade, scoreCheck, SUBJECTS, type Scores, UNI_OPTIONS, type UniStatus, type Area, type ExamEra, type Origin, type Verdict } from '../lib/admission';
 
 /** Common rule of thumb (NTNU regulation, several German partner lists); reference only, not binding. */
@@ -171,89 +172,15 @@ export default function QualificationCheck() {
       </section>
 
       <section className="space-y-3">
-        <h2 className="text-base font-semibold text-content-primary">二、所有補足資格的路線</h2>
+        <h2 className="text-base font-semibold text-content-primary">二、路線探索：一步步選，展開可走的路線</h2>
         <p className="text-sm text-content-secondary max-w-2xl leading-relaxed">
-          下列是目前查得到的全部路線。每條標明依據強度：「官方來源已核對」表示內容出自 DAAD、anabin 或歌德學院；「查無明確規定」表示我們找不到來源，不替你猜，請直接問目標校。
+          先選出身，再選學程，會列出這個組合可走的路線卡；點開一張才看細節，並展開接著可走的路線。標「查無明確規定」的路線，卡內會寫原理、引用的學校或法規案例，找不到的也明說。
         </p>
-        <ul className="grid gap-3 md:grid-cols-2 list-none p-0">
-          {ROUTES.map((r) => (
-            <li key={r.id} id={`route-${r.id}`} className="border border-border-subtle rounded-lg p-4 bg-surface-section space-y-1.5">
-              <div className="text-xs text-content-muted">{LEVEL_LABEL[r.level]}</div>
-              <p className="text-sm font-semibold text-content-primary">{r.name}</p>
-              <p className="text-xs text-content-muted">適用：{r.who}</p>
-              <p className="text-sm text-content-secondary leading-relaxed">{r.how}</p>
-              {EVIDENCE[r.id] && (
-                <div className="text-xs text-content-secondary leading-relaxed pt-1 border-t border-border-subtle space-y-1">
-                  <p><span className="text-content-muted">原理：</span>{EVIDENCE[r.id].logic}</p>
-                  <ul className="list-none p-0 space-y-0.5">
-                    {EVIDENCE[r.id].cases.map((c) => (
-                      <li key={c.url}>
-                        <span className="text-content-muted">案例：</span>
-                        <a href={c.url} target="_blank" rel="noopener noreferrer">{c.name}</a>
-                        ，{c.note}
-                      </li>
-                    ))}
-                  </ul>
-                  {EVIDENCE[r.id].noCase && <p className="text-content-muted">未找到：{EVIDENCE[r.id].noCase}</p>}
-                </div>
-              )}
-              {r.open && <p className="text-xs text-content-muted leading-relaxed pt-1 border-t border-border-subtle">未確定：{r.open}</p>}
-            </li>
-          ))}
-        </ul>
+        <RouteExplorer />
       </section>
 
-      <section className="space-y-3">
-        <h2 className="text-base font-semibold text-content-primary">三、出身 × 學程對照矩陣</h2>
-        <p className="text-sm text-content-secondary max-w-2xl leading-relaxed">
-          每一列是一種出身，每一欄是一種學程；格子裡是該組合在來源中的結論與可走的路線。沒有來源的組合寫「查無」，不是「不行」。
-        </p>
-        <div className="overflow-x-auto rounded-lg border border-border-subtle p-1">
-          <table className="w-full text-sm border-collapse min-w-[56rem]">
-            <thead>
-              <tr>
-                <th scope="col" className="text-left px-3 py-2 text-content-muted font-normal">出身 ＼ 學程</th>
-                {PROGRAMS.map((p) => (
-                  <th key={p.id} scope="col" className="text-left px-3 py-2 align-top font-semibold text-content-primary">
-                    {p.label}
-                    <span className="block text-xs font-normal text-content-muted">{p.hint}</span>
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {MATRIX_ORIGINS.map((o) => (
-                <tr key={o.id} className="border-t border-border-subtle align-top">
-                  <th scope="row" className="text-left font-semibold text-content-primary px-3 py-2 whitespace-nowrap bg-surface-hover">
-                    {o.label}
-                    {o.hint && <span className="block text-xs font-normal text-content-muted">{o.hint}</span>}
-                  </th>
-                  {PROGRAMS.map((p) => {
-                    const c = matrixCell(o.id, p.id);
-                    return (
-                      <td key={p.id} className="px-3 py-2 text-content-secondary leading-relaxed">
-                        <div className="text-xs font-semibold text-content-primary">{CELL_LABEL[c.status]}</div>
-                        <div className="text-xs">{c.text}</div>
-                        <div className="text-xs text-content-muted mt-1">
-                          路線：
-                          {c.routes.map((id, i) => (
-                            <span key={id}>
-                              {i > 0 && '、'}
-                              <a href={`#route-${id}`}>{routeById(id).name.split('（')[0]}</a>
-                            </span>
-                          ))}
-                        </div>
-                      </td>
-                    );
-                  })}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
       <section className="border border-border-subtle rounded-lg p-4 space-y-3 bg-surface-section max-w-xl">
-        <h2 className="text-base font-semibold text-content-primary">四、學分換算（台灣學分 → ECTS）</h2>
+        <h2 className="text-base font-semibold text-content-primary">三、學分換算（台灣學分 → ECTS）</h2>
         <div>
           <label className="label" htmlFor="cc-year">你的學校一個學年正常修習的學分數</label>
           <input id="cc-year" inputMode="decimal" className="input" value={perYear} onChange={(e) => setPerYear(e.target.value)} placeholder="查你系上的修業規定後填入" />

@@ -201,7 +201,7 @@ export const EVIDENCE: Record<string, Evidence> = {
 };
 
 /** Origins in the matrix: the five existing ones plus the three paths that only appear in this table. */
-export type MatrixOrigin = Origin | 'junior-college-2' | 'ib' | 'german-school';
+export type MatrixOrigin = Origin | 'junior-college-2' | 'ib' | 'german-school' | 'other-intl' | 'work-qualified';
 export const MATRIX_ORIGINS: { id: MatrixOrigin; label: string; hint?: string }[] = [
   { id: 'senior-high', label: '普通高中', hint: '含學測' },
   { id: 'vocational', label: '高職' },
@@ -211,6 +211,8 @@ export const MATRIX_ORIGINS: { id: MatrixOrigin; label: string; hint?: string }[
   { id: 'bachelor-done', label: '學士畢業' },
   { id: 'ib', label: '國際學校 IB' },
   { id: 'german-school', label: '德國學校 Abitur', hint: '台灣的德語部' },
+  { id: 'other-intl', label: 'AP、A-Level', hint: '美式或英式課程' },
+  { id: 'work-qualified', label: '職業資歷', hint: '無高中學歷、有職訓與工作年資' },
 ];
 
 export type Program = 'bachelor-uni' | 'bachelor-fh' | 'art' | 'master';
@@ -251,7 +253,28 @@ const ORIGIN_ROUTES: Record<MatrixOrigin, string[]> = {
   'bachelor-done': ['bachelor-master'],
   ib: ['ib'],
   'german-school': ['german-school'],
+  'other-intl': ['ap-alevel'],
+  'work-qualified': ['vocation-qualified'],
 };
+
+/** Follow-on routes revealed after a reader picks a route card: what to try next, or what to add on top. */
+const NEXT_ROUTES: Record<string, string[]> = {
+  gsat: ['uni-year', 'studienkolleg', 'testas'],
+  studienkolleg: ['external-fsp', 'testas', 'visa'],
+  'external-fsp': ['studienkolleg', 'visa'],
+  'uni-year': ['studienkolleg', 'visa'],
+  'vocational-two': ['uni-year', 'studienkolleg'],
+  'associate-plus': ['studienkolleg', 'visa'],
+  'bachelor-master': ['visa'],
+  ib: ['visa'],
+  'german-school': ['visa'],
+  'ap-alevel': ['studienkolleg', 'testas', 'visa'],
+  eignung: ['visa'],
+  'vocation-qualified': ['testas', 'visa'],
+  testas: ['studienkolleg', 'visa'],
+  visa: [],
+};
+export const nextRoutes = (id: string): Route[] => (NEXT_ROUTES[id] ?? []).map(routeById);
 
 function bachelorCell(o: MatrixOrigin, program: Program): Cell {
   const fh = program === 'bachelor-fh' ? NO_FH_DIFF : '';
@@ -261,6 +284,8 @@ function bachelorCell(o: MatrixOrigin, program: Program): Cell {
   }
   if (o === 'german-school') return { status: 'open', routes, text: `${fh}Abitur 的承認細節只有學校自述，查無官方核對。` };
   if (o === 'bachelor-done') return { status: 'open', routes, text: `${fh}來源只談畢業後讀碩士；改讀第二個學士，查無。` };
+  if (o === 'other-intl') return { status: 'open', routes, text: `${fh}A-Level 有 DAAD 規則（科目組合限定科系）；AP 與台灣出身者的規則查無。` };
+  if (o === 'work-qualified') return { status: 'open', routes, text: `${fh}德國國內有職業資歷入學；外國職訓資格是否同等，查無。` };
   const mapped: Origin = o === 'junior-college-2' ? 'junior-college' : o;
   const a = assess({ ...base, origin: mapped, uni: mapped === 'bachelor-ongoing' ? 'ongoing' : 'none' });
   return { status: a.verdict, routes, text: `${fh}${a.headline}${o === 'junior-college-2' ? '（二專比照五專，是推測）' : ''}` };
