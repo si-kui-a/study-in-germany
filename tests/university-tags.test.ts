@@ -80,6 +80,16 @@ describe('university categories', () => {
     expect(all.filter((u) => Object.keys(u.subjects ?? {}).length > 0).length).toBeGreaterThan(100);
   });
 
+  it('every shown area/subject link was verified by fetching its page (verify_university_links.py)', () => {
+    const cache = JSON.parse(readFileSync('scripts/data-build/university_fields_cache.json', 'utf-8'));
+    for (const u of all) {
+      const e = cache[u.id];
+      if (u.fields_status !== 'ok' || !e) continue;
+      // a re-crawl drops this mark, so unverified links can never reach the page unnoticed
+      expect(e.verified_on, `${u.id}: run verify_university_links.py`).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    }
+  });
+
   it('keeps signal ids identical between the build script and the labels', () => {
     const py = readFileSync('scripts/data-build/build_university_fields.py', 'utf-8');
     const ids = [...py.matchAll(/^ {4}"(\w+)": \(r"/gm)].map((m) => m[1]);
