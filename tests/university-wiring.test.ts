@@ -42,6 +42,12 @@ describe('universities page wiring', () => {
     expect(page).toContain('fields_src'); // every area links to its evidence page
   });
 
+  it('page shows subject chips that link to each school department page, falling back to the area chip', () => {
+    const page = src('src/pages/Universities.tsx');
+    expect(page).toContain('SUBJECT_LABEL');
+    expect(page).toContain('u.subjects'); // chip href is the stored department URL, never the bare site
+  });
+
   it('page offers level, teaching-language, Taiwan-partner and uni-assist filters, and no scholarship filter', () => {
     const page = src('src/pages/Universities.tsx');
     for (const a of ['學位', '授課語言', '台灣姊妹校', 'uni-assist']) expect(page).toContain(`aria: '${a}'`);

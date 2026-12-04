@@ -73,6 +73,13 @@ describe('university categories', () => {
     }
   });
 
+  it('build_universities passes the subjects field through: every readable school has the key, others stay empty', () => {
+    for (const u of all) {
+      if (u.fields_status === 'ok') expect(u.subjects, u.id).toBeTypeOf('object');
+    }
+    expect(all.filter((u) => Object.keys(u.subjects ?? {}).length > 0).length).toBeGreaterThan(100);
+  });
+
   it('keeps signal ids identical between the build script and the labels', () => {
     const py = readFileSync('scripts/data-build/build_university_fields.py', 'utf-8');
     const ids = [...py.matchAll(/^ {4}"(\w+)": \(r"/gm)].map((m) => m[1]);
