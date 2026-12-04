@@ -73,6 +73,7 @@ VITE_MOCK_MODE=1
 - [PAT 快速索引](docs/pat-index.md) — 50 條架構決策速查表
 - [視覺規範](docs/視覺規範.md) — 規則、檢查方法、對比實算與待修清單
 - [留德申請痛點調查](docs/留德申請痛點調查.md) — 社群上申請德國大學的困難，附證據等級與未涵蓋來源
+- [客群與競品研究](docs/客群與競品研究.md) — 市場上限、競品、紅隊修正、多語可行性
 - [Meta_Dev_Knowledge.md](Meta_Dev_Knowledge.md) — PAT 完整明細
 - [Meta_User_Feedback.md](Meta_User_Feedback.md) — 需求方回饋累積
 
