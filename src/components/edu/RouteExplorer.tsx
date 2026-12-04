@@ -1,19 +1,35 @@
 import { useState } from 'react';
 import { CELL_LABEL, EVIDENCE, LEVEL_LABEL, MATRIX_ORIGINS, PROGRAMS, matrixCell, nextRoutes, routeById, type MatrixOrigin, type Program, type Route } from '../../lib/admissionRoutes';
+import type { Origin } from '../../lib/admission';
+import EligibilityPanel from './EligibilityPanel';
+import PickCard from './PickCard';
 
-/** One selectable card. Collapsed it shows only the title and who it is for; the detail opens below the row. */
-function PickCard({ title, line, tag, on, onPick }: { title: string; line?: string; tag?: string; on: boolean; onPick: () => void }) {
+/** Taiwan origins the rule engine (assess) understands; 二專 is treated like 五專, as the matrix already does. */
+const TAIWAN_ORIGIN: Partial<Record<MatrixOrigin, Origin>> = {
+  'senior-high': 'senior-high',
+  vocational: 'vocational',
+  'junior-college': 'junior-college',
+  'junior-college-2': 'junior-college',
+  'bachelor-ongoing': 'bachelor-ongoing',
+  'bachelor-done': 'bachelor-done',
+};
+
+/** The personalised check applies to a Taiwan origin heading for a bachelor seat, or a finished bachelor heading for a master. */
+export function panelOrigin(origin: MatrixOrigin | null, program: Program | null): Origin | undefined {
+  const tw = origin ? TAIWAN_ORIGIN[origin] : undefined;
+  if (!tw) return undefined;
+  const ok = program === 'bachelor-uni' || program === 'bachelor-fh' || (program === 'master' && tw === 'bachelor-done');
+  return ok ? tw : undefined;
+}
+
+/** Progress row: each stage lights up once picked, so the user sees how far along they are. */
+function Progress({ stages }: { stages: [string, boolean][] }) {
   return (
-    <button
-      type="button"
-      aria-pressed={on}
-      onClick={onPick}
-      className={`text-left rounded-lg border p-2.5 text-sm ${on ? 'border-content-primary bg-surface-hover' : 'border-border-subtle bg-surface-section'}`}
-    >
-      {tag && <span className="block text-xs text-content-muted">{tag}</span>}
-      <span className="font-semibold text-content-primary">{title}</span>
-      {line && <span className="block text-xs text-content-muted">{line}</span>}
-    </button>
+    <ol className="flex flex-wrap gap-x-4 gap-y-1 list-none p-0 text-xs text-content-muted" aria-label="進度">
+      {stages.map(([k, ok]) => (
+        <li key={k} className={ok ? 'text-content-primary font-semibold' : ''}>{ok ? '●' : '○'} {k}</li>
+      ))}
+    </ol>
   );
 }
 
@@ -50,10 +66,18 @@ export default function RouteExplorer() {
   const [program, setProgram] = useState<Program | null>(null);
   // trail[i] is the route picked at depth i; picking at depth i drops everything deeper.
   const [trail, setTrail] = useState<string[]>([]);
+  // Routes the user has opened, marked 已看 and counted; cleared when the origin changes.
+  const [seen, setSeen] = useState<string[]>([]);
 
   const cell = origin && program ? matrixCell(origin, program) : null;
+  const twOrigin = panelOrigin(origin, program);
+  const showPanel = !!twOrigin;
+  const routeStep = showPanel ? 4 : 3;
 
-  const pickRoute = (depth: number, id: string) => setTrail((t) => (t[depth] === id ? t.slice(0, depth) : [...t.slice(0, depth), id]));
+  const pickRoute = (depth: number, id: string) => {
+    setTrail((t) => (t[depth] === id ? t.slice(0, depth) : [...t.slice(0, depth), id]));
+    setSeen((s) => (s.includes(id) ? s : [...s, id]));
+  };
 
   const levels: { cards: Route[]; depth: number }[] = [];
   if (cell) {
@@ -66,11 +90,12 @@ export default function RouteExplorer() {
 
   return (
     <div className="space-y-4">
+      <Progress stages={[['出身', !!origin], ['學程', !!program], ...(showPanel ? [['條件', true] as [string, boolean]] : []), ['路線', trail.length > 0]]} />
       <fieldset className="space-y-1.5">
         <legend className="label">第 1 步　你的出身</legend>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
           {MATRIX_ORIGINS.map((o) => (
-            <PickCard key={o.id} title={o.label} line={o.hint} on={origin === o.id} onPick={() => { setOrigin(o.id); setProgram(null); setTrail([]); }} />
+            <PickCard key={o.id} title={o.label} line={o.hint} on={origin === o.id} onPick={() => { setOrigin(o.id); setProgram(null); setTrail([]); setSeen([]); }} />
           ))}
         </div>
       </fieldset>
@@ -86,7 +111,13 @@ export default function RouteExplorer() {
         </fieldset>
       )}
 
-      {cell && (
+      {cell && showPanel && twOrigin && (
+        <section className="space-y-1.5">
+          <h3 className="label">第 3 步　你的條件（選填，結論會跟著變）</h3>
+          <EligibilityPanel key={twOrigin} origin={twOrigin} />
+        </section>
+      )}
+      {cell && !showPanel && (
         <div className="border border-border-subtle rounded-lg p-4 bg-surface-section space-y-1" aria-live="polite">
           <p className="text-xs text-content-muted">{CELL_LABEL[cell.status]}</p>
           <p className="text-sm text-content-secondary leading-relaxed">{cell.text}</p>
@@ -97,10 +128,10 @@ export default function RouteExplorer() {
         const picked = trail[depth];
         return (
           <fieldset key={depth} className="space-y-2">
-            <legend className="label">{depth === 0 ? '第 3 步　可走的路線（點選看細節）' : '接著可走或可疊加'}</legend>
+            <legend className="label">{depth === 0 ? `第 ${routeStep} 步　可走的路線（點選看細節，已翻開 ${seen.length} 張）` : '接著可走或可疊加'}</legend>
             <div className="grid sm:grid-cols-3 gap-2">
               {cards.map((r) => (
-                <PickCard key={r.id} title={r.name.split('（')[0]} line={r.who} tag={LEVEL_LABEL[r.level]} on={picked === r.id} onPick={() => pickRoute(depth, r.id)} />
+                <PickCard key={r.id} title={r.name.split('（')[0]} line={r.who} tag={LEVEL_LABEL[r.level]} on={picked === r.id} done={seen.includes(r.id)} onPick={() => pickRoute(depth, r.id)} />
               ))}
             </div>
             {picked && <Detail r={routeById(picked)} />}
