@@ -193,7 +193,7 @@ export function assess(s: Situation): Assessment {
 
 export const SOURCES = [
   { name: 'DAAD：台灣高等教育體系分析 2025（內含 anabin 對學測、職業類中學、副學士的說明）', url: 'https://www.daad.de/app/bsa/pdf/long/216/current/' },
-  { name: 'anabin：台灣學歷評等（KMK 2015 決議）', url: 'https://anabin.kmk.org/filter/news/newsdetails/artikel//taiwan.html' },
+  { name: 'anabin：各國學歷與入學資格評等（含台灣）', url: 'https://anabin.kmk.org/db/schulabschluesse-mit-hochschulzugang' },
   { name: '歌德學院台灣：德國留學條件須知（學歷、語言與申請重點）', url: 'https://www.goethe.de/ins/tw/cn/spr/blog/stinde.html' },
   { name: '大學入學考試中心（分科測驗、學測）', url: 'https://www.ceec.edu.tw/' },
 ];

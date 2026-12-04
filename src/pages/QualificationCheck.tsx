@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ECTS_PER_STUDY_YEAR, fmt, localToEcts, positive } from '../lib/creditConversion';
+import RouteExplorer from '../components/edu/RouteExplorer';
+import { MATRIX_SOURCES } from '../lib/admissionRoutes';
 import { AREAS, ORIGINS, SOURCES as ADMISSION_SOURCES, assess, parseGrade, scoreCheck, SUBJECTS, type Scores, UNI_OPTIONS, type UniStatus, type Area, type ExamEra, type Origin, type Verdict } from '../lib/admission';
 
 /** Common rule of thumb (NTNU regulation, several German partner lists); reference only, not binding. */
@@ -169,8 +171,16 @@ export default function QualificationCheck() {
         <p className="text-xs text-content-muted">規則整理自下方來源（2026-12-03 核對）；選好之後可到<Link to="/universities/">德國大學一覽</Link>依領域與學制篩選學校。</p>
       </section>
 
+      <section className="space-y-3">
+        <h2 className="text-base font-semibold text-content-primary">二、路線探索：一步步選，展開可走的路線</h2>
+        <p className="text-sm text-content-secondary max-w-2xl leading-relaxed">
+          先選出身，再選學程，會列出這個組合可走的路線卡；點開一張才看細節，並展開接著可走的路線。標「查無明確規定」的路線，卡內會寫原理、引用的學校或法規案例，找不到的也明說。
+        </p>
+        <RouteExplorer />
+      </section>
+
       <section className="border border-border-subtle rounded-lg p-4 space-y-3 bg-surface-section max-w-xl">
-        <h2 className="text-base font-semibold text-content-primary">二、學分換算（台灣學分 → ECTS）</h2>
+        <h2 className="text-base font-semibold text-content-primary">三、學分換算（台灣學分 → ECTS）</h2>
         <div>
           <label className="label" htmlFor="cc-year">你的學校一個學年正常修習的學分數</label>
           <input id="cc-year" inputMode="decimal" className="input" value={perYear} onChange={(e) => setPerYear(e.target.value)} placeholder="查你系上的修業規定後填入" />
@@ -222,7 +232,7 @@ export default function QualificationCheck() {
       <section className="space-y-2 max-w-2xl">
         <h2 className="text-base font-semibold text-content-primary">官方來源</h2>
         <ul className="list-disc pl-5 space-y-1 text-sm">
-          {[...ADMISSION_SOURCES, ...SOURCES].map((s) => (
+          {[...ADMISSION_SOURCES, ...MATRIX_SOURCES.filter((m) => !ADMISSION_SOURCES.some((a) => a.url === m.url)), ...SOURCES].map((s) => (
             <li key={s.url}>
               <a href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</a>
             </li>
