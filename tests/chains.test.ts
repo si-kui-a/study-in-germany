@@ -25,8 +25,8 @@ describe('chain pages', () => {
     }
   });
 
-  it('Goethe, inlingua and Humboldt branches fold into one chain page each', () => {
-    for (const [slug, id] of [['goethe', 'goethe-berlin'], ['inlingua', 'inlingua-berlin'], ['humboldt-institut', 'humboldt-institut-lindenberg']]) {
+  it('Goethe, inlingua, Humboldt and did branches fold into one chain page each', () => {
+    for (const [slug, id] of [['goethe', 'goethe-berlin'], ['inlingua', 'inlingua-berlin'], ['humboldt-institut', 'humboldt-institut-lindenberg'], ['did', 'did-frankfurt'], ['did', 'did-berlin']]) {
       expect(chainOfSchool(id)?.slug, id).toBe(slug);
       expect(meta.find((m) => m.path === `/schools/${id}`)?.canonicalPath, id).toBe(`/chains/${slug}`);
     }
