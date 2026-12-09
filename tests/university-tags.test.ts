@@ -117,6 +117,19 @@ describe('university categories', () => {
     }
   });
 
+  it('area/subject links are never event or news pages, which expire (issue #157: /termine/ and /veranstaltungen/ links went 404)', () => {
+    const urls = all.flatMap((u) => Object.values({ ...(u.fields_src ?? {}), ...(u.subjects ?? {}) }));
+    expect(urls.filter((x) => /\/(termine?|veranstaltung(en)?|news|events?)(\/|$)/i.test(new URL(x).pathname))).toEqual([]);
+  });
+
+  it('hand-checked website fixes reach the page and carry their check date', () => {
+    const fix = JSON.parse(readFileSync('scripts/data-build/website_overrides.json', 'utf-8')).schools;
+    for (const [id, f] of Object.entries(fix) as [string, { website: string; checked: string }][]) {
+      expect(all.find((u) => u.id === id)?.website, `${id}: run build_universities.py --offline`).toBe(f.website);
+      expect(f.checked, id).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    }
+  });
+
   it('area/subject links are department pages: at most a quarter of them may be a bare site root', () => {
     const urls = all.flatMap((u) => Object.values({ ...(u.fields_src ?? {}), ...(u.subjects ?? {}) }));
     const root = urls.filter((x) => new URL(x).pathname.replace(/\//g, '') === '');
