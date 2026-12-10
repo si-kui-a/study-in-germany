@@ -179,7 +179,7 @@ def allowed(rp, url):
 
 
 BAD_TARGET = re.compile(r"^(mailto:|tel:|javascript:)|\.(pdf|docx?|xlsx?|zip|jpe?g|png)(\?|$)|"
-                        r"/(news|presse|press|aktuelles|veranstaltung|events?|jobs?|stellen|login|search|suche|"
+                        r"/(news|presse|press|aktuelles|veranstaltung(en)?|termine?|events?|jobs?|stellen|login|search|suche|"
                         r"impressum|datenschutz|kontakt)(/|$)|"
                         r"//(ub|bib|library|bibliothek)\.|bibliothek|library|pruefung|prüfung|schlagwort|"
                         r"studienberatung|alumni|forschung|research|bewerb|apply|application|zulassung|verwaltung|aemter|ämter|dienste", re.I)
