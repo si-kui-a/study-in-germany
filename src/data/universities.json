@@ -489,17 +489,15 @@
       "nat"
     ],
     "fields_src": {
-      "cs": "https://www.hs-albsig.de/studieninfos/studieninteressierte/studieninformationstag/fakultaet-informatik/",
-      "nat": "https://www.hs-albsig.de/studieninfos/studieninteressierte/studieninformationstag/fakultaet-life-sciences/",
+      "cs": "https://www.hs-albsig.de/",
+      "nat": "https://www.hs-albsig.de/",
       "biz": "https://www.hs-albsig.de/studieninfos/vor-dem-studium/propaedeutikum-ppd/propaedeutikum-betriebswirtschaft/",
       "agri": "https://www.hs-albsig.de/studienangebot/bachelorstudiengaenge/angewandte-ernaehrungs-und-lebensmittelwissenschaften/",
       "eng": "https://www.hs-albsig.de/studieninfos/vor-dem-studium/propaedeutikum-ppd/propaedeutikum-maschinenbau/"
     },
     "subjects": {
-      "bio": "https://www.hs-albsig.de/studieninfos/studieninteressierte/studieninformationstag/fakultaet-life-sciences/",
       "food": "https://www.hs-albsig.de/studienangebot/bachelorstudiengaenge/angewandte-ernaehrungs-und-lebensmittelwissenschaften/",
       "mech": "https://www.hs-albsig.de/studieninfos/vor-dem-studium/propaedeutikum-ppd/propaedeutikum-maschinenbau/",
-      "inf": "https://www.hs-albsig.de/studieninfos/studieninteressierte/studieninformationstag/fakultaet-informatik/",
       "proc": "https://www.hs-albsig.de/studienangebot/bachelorstudiengaenge/maschinenbau/werkstoff-und-prozesstechnik/",
       "wing": "https://www.hs-albsig.de/studienangebot/bachelorstudiengaenge/wirtschaftsingenieurwesen/",
       "ds": "https://weiterbildung.hs-albsig.de/angebot/masterstudiengaenge/data-science/",
@@ -741,16 +739,13 @@
       "soc"
     ],
     "fields_src": {
-      "cs": "http://www.hs-heilbronn.de/de/sif-2026",
-      "biz": "http://www.hs-heilbronn.de/de/schnuppervorlesung-fuehrung-und-kommunikation-berufsbegleitender-bachelor-betriebswirtschaft-8ac364c8c054a379",
-      "eng": "http://www.hs-heilbronn.de/de/sif-2026",
-      "soc": "http://www.hs-heilbronn.de/de/Online-Info-Session_BM_BMK1",
+      "cs": "http://www.hs-heilbronn.de/",
+      "biz": "http://www.hs-heilbronn.de/",
+      "eng": "http://www.hs-heilbronn.de/",
+      "soc": "http://www.hs-heilbronn.de/",
       "nat": "http://www.hs-heilbronn.de/de/KI-in-Mathe-Lehre"
     },
     "subjects": {
-      "inf": "http://www.hs-heilbronn.de/de/sif-2026",
-      "bwl": "http://www.hs-heilbronn.de/de/schnuppervorlesung-fuehrung-und-kommunikation-berufsbegleitender-bachelor-betriebswirtschaft-8ac364c8c054a379",
-      "psy": "http://www.hs-heilbronn.de/de/Online-Info-Session_BM_BMK1",
       "math": "http://www.hs-heilbronn.de/de/KI-in-Mathe-Lehre"
     },
     "fields_status": "ok",
@@ -1303,7 +1298,7 @@
     "founded_year": 2013,
     "students": 157,
     "hrk_member": false,
-    "website": "http://www.hfk-bw.de/",
+    "website": "",
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
@@ -5906,11 +5901,10 @@
       "cs": "https://www.htw-berlin.de/studium/studiengaenge/studium-hoch-zwei-in-kooperation-mit-praxispartnerinnen/wirtschaftsinformatik",
       "eng": "https://www.htw-berlin.de/studium/studiengaenge/studium-hoch-zwei-in-kooperation-mit-praxispartnerinnen/elektrotechnik",
       "nat": "https://www.htw-berlin.de/studium/studiengaenge/studium-hoch-zwei-in-kooperation-mit-praxispartnerinnen/wirtschaftsmathematik",
-      "biz": "https://www.htw-berlin.de/studium/studiengaenge/unsere-bachelor-studiengaenge-fuer-wirtschaft-management",
+      "biz": "https://www.htw-berlin.de/",
       "art": "https://www.htw-berlin.de/studium/studiengaenge/unsere-bachelor-studiengaenge-fuer-design-kultur"
     },
     "subjects": {
-      "bwl": "https://www.htw-berlin.de/studium/studiengaenge/unsere-bachelor-studiengaenge-fuer-wirtschaft-management",
       "inf": "https://www.htw-berlin.de/studium/studiengaenge/studium-hoch-zwei-in-kooperation-mit-praxispartnerinnen/wirtschaftsinformatik",
       "design": "https://www.htw-berlin.de/studium/studiengaenge/unsere-bachelor-studiengaenge-fuer-design-kultur",
       "elec": "https://www.htw-berlin.de/studium/studiengaenge/studium-hoch-zwei-in-kooperation-mit-praxispartnerinnen/elektrotechnik",

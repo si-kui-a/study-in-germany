@@ -1,5 +1,8 @@
 {
-  "_why": "Wikidata P856 still lists a dead or moved address for these schools (issue #157). Each value was fetched on 'checked' and its final page title names the school. build_universities.py applies these over Wikidata; delete a row once Wikidata is fixed.",
+  "_why": "Wikidata P856 still lists a dead or moved address for these schools (issue #157). Each value was fetched on 'checked' and its final page title names the school. build_universities.py applies these over Wikidata; delete a row once Wikidata is fixed. An empty website means no working official site was found, so no link is shown.",
+  "dead_links": [
+    "https://www.htw-berlin.de/studium/studiengaenge/unsere-bachelor-studiengaenge-fuer-wirtschaft-management"
+  ],
   "schools": {
     "apollon-hochschule-der-gesundheitswirtschaft": {"website": "https://www.apollon-hochschule.de/", "checked": "2026-12-09"},
     "archivschule-marburg": {"website": "https://archivschule.de/", "checked": "2026-12-09"},
@@ -9,6 +12,7 @@
     "hochschule-fuer-angewandte-wissenschaften-hamburg": {"website": "https://www.haw-hamburg.de/", "checked": "2026-12-09"},
     "hochschule-fuer-bildende-kuenste-braunschweig": {"website": "https://www.hbk-bs.de/", "checked": "2026-12-09"},
     "hochschule-konstanz-technik-wirtschaft-und-gestaltung": {"website": "https://www.htwg-konstanz.de/", "checked": "2026-12-09"},
+    "hochschule-fuer-kommunikation-und-gestaltung": {"website": "", "checked": "2026-12-15"},
     "justus-liebig-universitaet-giessen": {"website": "https://www.uni-giessen.de/", "checked": "2026-12-09"},
     "katholische-hochschule-mainz-catholic-university-of-applied-": {"website": "https://www.kh-mz.de/", "checked": "2026-12-09"},
     "private-hochschule-fuer-wirtschaft-und-technik-vechta-diepho": {"website": "https://www.phwt.de/", "checked": "2026-12-09"},

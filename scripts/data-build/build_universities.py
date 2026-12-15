@@ -18,6 +18,8 @@ import unicodedata
 import urllib.request
 from pathlib import Path
 
+from build_university_fields import EVENT_PAGE
+
 # Wikidata often serves Simplified labels (zh falls through to zh-cn); this id -> Traditional map
 # was made once with OpenCC s2t and is applied over the Wikidata label so a rebuild keeps it.
 TRAD_ZH = json.loads((Path(__file__).with_name("universities_zh_trad.json")).read_text(encoding="utf-8"))
@@ -29,6 +31,8 @@ TW_PARTNERS = json.loads((_DIR / "taiwan_partners.json").read_text(encoding="utf
 EXTRA = json.loads((_DIR / "extra_universities.json").read_text(encoding="utf-8"))
 # Wikidata websites that are dead or moved, each re-checked by hand (id -> {website, checked}).
 SITE_FIX = json.loads((_DIR / "website_overrides.json").read_text(encoding="utf-8"))["schools"]
+# Department pages the content-health run found 404, confirmed by hand.
+DEAD_LINKS = set(json.loads((_DIR / "website_overrides.json").read_text(encoding="utf-8"))["dead_links"])
 UNI_ASSIST_URL ="https://www.uni-assist.de/tools/uni-assist-hochschulen/"
 # uni-assist names that differ from the Wikipedia names (member name -> our id); checked by hand 2026-12-03.
 UA_ALIAS = {
@@ -262,8 +266,11 @@ def apply_local(x):
     # Subject areas come from each school's own site (build_university_fields.py cache);
     # no cache entry or an unreadable site stays empty and the page shows "待補".
     f = FIELDS.get(x["id"], {})
-    x.update({"fields": sorted(f.get("areas", {})), "fields_src": f.get("areas", {}),
-              "subjects": f.get("subjects", {}),
+    live = lambda url: url not in DEAD_LINKS and not EVENT_PAGE.search(url)
+    areas = f.get("areas", {})
+    # The school still teaches the area when its page expired, so fall back to the school's homepage.
+    x.update({"fields": sorted(areas), "fields_src": {k: u if live(u) else x["website"] for k, u in areas.items()},
+              "subjects": {k: u for k, u in f.get("subjects", {}).items() if live(u)},
               "fields_status": f.get("status", "unchecked"), "signals": f.get("signals", {})})
 
 
