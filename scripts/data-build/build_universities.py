@@ -6,6 +6,8 @@ Sources (both free, no auth):
   2. Wikidata (matched through the dewiki article title) - official website, seat city, zh/en labels.
 HRK Hochschulkompass itself sits behind a bot challenge, so it is not scraped.
 Re-run to refresh: python scripts/data-build/build_universities.py
+After editing only local files (fields cache, website_overrides.json): add --offline to re-apply them
+to the existing universities.json without fetching Wikipedia/Wikidata again.
 """
 import json
 import re
@@ -25,6 +27,8 @@ FIELDS = json.loads(_FIELDS_CACHE.read_text(encoding="utf-8")) if _FIELDS_CACHE.
 _DIR = Path(__file__).parent
 TW_PARTNERS = json.loads((_DIR / "taiwan_partners.json").read_text(encoding="utf-8"))
 EXTRA = json.loads((_DIR / "extra_universities.json").read_text(encoding="utf-8"))
+# Wikidata websites that are dead or moved, each re-checked by hand (id -> {website, checked}).
+SITE_FIX = json.loads((_DIR / "website_overrides.json").read_text(encoding="utf-8"))["schools"]
 UNI_ASSIST_URL ="https://www.uni-assist.de/tools/uni-assist-hochschulen/"
 # uni-assist names that differ from the Wikipedia names (member name -> our id); checked by hand 2026-12-03.
 UA_ALIAS = {
@@ -203,6 +207,8 @@ def slug(s):
 
 
 def main():
+    if "--offline" in sys.argv[1:]:
+        return write(json.loads(OUT.read_text(encoding="utf-8")))
     rows = parse_list()
     info = enrich(rows)
     out, seen = [], set()
@@ -227,26 +233,16 @@ def main():
             "founded_year": r["founded_year"], "students": r["students"], "hrk_member": r["hrk_member"],
             "website": d.get("website"), "updated_at": time.strftime("%Y-%m"),
         })
-        # Subject areas come from each school's own site (build_university_fields.py cache);
-        # no cache entry or an unreadable site stays empty and the page shows "待補".
-        f = FIELDS.get(sid, {})
-        out[-1].update({"fields": sorted(f.get("areas", {})), "fields_src": f.get("areas", {}),
-                        "subjects": f.get("subjects", {}),
-                        "fields_status": f.get("status", "unchecked"), "signals": f.get("signals", {})})
     for e in EXTRA["schools"]:
         if e["id"] in seen:
             continue
         seen.add(e["id"])
-        f = FIELDS.get(e["id"], {})
         out.append({
             "id": e["id"], "name_zh": SELF_ZH.get(e["id"]), "name_zh_src": "self" if SELF_ZH.get(e["id"]) else None, "name_de": e["name_de"],
             "name_en": e["name_en"], "city": e["city"], "land": LAND[e["land_key"]], "land_key": e["land_key"],
             "type": e["type"], "carrier": e["carrier"], "doctorate": e["doctorate"],
             "founded_year": e["founded_year"], "students": e["students"], "hrk_member": e["hrk_member"],
             "website": e["website"], "updated_at": time.strftime("%Y-%m"),
-            "fields": sorted(f.get("areas", {})), "fields_src": f.get("areas", {}),
-            "subjects": f.get("subjects", {}),
-            "fields_status": f.get("status", "unchecked"), "signals": f.get("signals", {}),
         })
     ua_ids, ua_missing = uni_assist_ids({x["id"]: x["name_de"] for x in out})
     # Every uni-assist member must be a school on the site; add an alias or an extra_universities.json row.
@@ -255,6 +251,25 @@ def main():
     for x in out:
         x["uni_assist"] = x["id"] in ua_ids
         x["taiwan_partner"] = TW_PARTNERS.get(x["id"])
+    write(out)
+
+
+def apply_local(x):
+    """Overlay the hand-kept local data on one school row; both build paths go through here."""
+    fix = SITE_FIX.get(x["id"])
+    if fix:
+        x["website"] = fix["website"]
+    # Subject areas come from each school's own site (build_university_fields.py cache);
+    # no cache entry or an unreadable site stays empty and the page shows "待補".
+    f = FIELDS.get(x["id"], {})
+    x.update({"fields": sorted(f.get("areas", {})), "fields_src": f.get("areas", {}),
+              "subjects": f.get("subjects", {}),
+              "fields_status": f.get("status", "unchecked"), "signals": f.get("signals", {})})
+
+
+def write(out):
+    for x in out:
+        apply_local(x)
     out.sort(key=lambda x: (x["land"] or "", x["name_de"]))
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     miss = {k: sum(1 for x in out if not x[k]) for k in ("city", "website", "name_zh", "land", "students")}

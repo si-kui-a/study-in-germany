@@ -737,23 +737,26 @@
       "biz",
       "cs",
       "eng",
-      "nat"
+      "nat",
+      "soc"
     ],
     "fields_src": {
-      "cs": "http://www.hs-heilbronn.de/de/volles-haus-beim-schueler-innen-informatik-festival-auf-dem-techcampus-e9cecf997ee251e7",
+      "cs": "http://www.hs-heilbronn.de/de/sif-2026",
       "biz": "http://www.hs-heilbronn.de/de/schnuppervorlesung-fuehrung-und-kommunikation-berufsbegleitender-bachelor-betriebswirtschaft-8ac364c8c054a379",
-      "eng": "http://www.hs-heilbronn.de/de/volles-haus-beim-schueler-innen-informatik-festival-auf-dem-techcampus-e9cecf997ee251e7",
+      "eng": "http://www.hs-heilbronn.de/de/sif-2026",
+      "soc": "http://www.hs-heilbronn.de/de/Online-Info-Session_BM_BMK1",
       "nat": "http://www.hs-heilbronn.de/de/KI-in-Mathe-Lehre"
     },
     "subjects": {
-      "inf": "http://www.hs-heilbronn.de/de/volles-haus-beim-schueler-innen-informatik-festival-auf-dem-techcampus-e9cecf997ee251e7",
+      "inf": "http://www.hs-heilbronn.de/de/sif-2026",
       "bwl": "http://www.hs-heilbronn.de/de/schnuppervorlesung-fuehrung-und-kommunikation-berufsbegleitender-bachelor-betriebswirtschaft-8ac364c8c054a379",
+      "psy": "http://www.hs-heilbronn.de/de/Online-Info-Session_BM_BMK1",
       "math": "http://www.hs-heilbronn.de/de/KI-in-Mathe-Lehre"
     },
     "fields_status": "ok",
     "signals": {
       "bachelor": "http://www.hs-heilbronn.de/",
-      "master": "http://www.hs-heilbronn.de/de/weihnachtsvorlesung-tc-2026"
+      "master": "http://www.hs-heilbronn.de/de/feierliche-stipendienvergabe-am-techcampus-studierende-sind-froh-ueber-finanzspritze-55a7a7086a1b8af0"
     },
     "uni_assist": true,
     "taiwan_partner": null
@@ -816,7 +819,7 @@
     "founded_year": 1906,
     "students": 4670,
     "hrk_member": true,
-    "website": "http://www.htwg-konstanz.de/English.20.0.html",
+    "website": "https://www.htwg-konstanz.de/",
     "updated_at": "2026-12",
     "fields": [
       "art",
@@ -1275,8 +1278,7 @@
       "art": "https://www.hfk-heidelberg.de/studium/studiengaenge/bachelor-evangelische-kirchenmusik/"
     },
     "subjects": {
-      "music": "https://www.hfk-heidelberg.de/studium/studiengaenge/bachelor-evangelische-kirchenmusik/",
-      "design": "https://www.hfk-heidelberg.de/detail/termin/id/1136144-abschlusskonzert-des-seminars-fuer-lied-und-oratoriengestaltung/?vt=1&cb-id=155364"
+      "music": "https://www.hfk-heidelberg.de/studium/studiengaenge/bachelor-evangelische-kirchenmusik/"
     },
     "fields_status": "ok",
     "signals": {
@@ -1532,11 +1534,11 @@
       "soc"
     ],
     "fields_src": {
-      "soc": "https://www.hs-offenburg.de/hochschule/veranstaltungen/detail/online-info-master-wirtschaftsingenieurwesen-1-2-1",
       "eng": "https://www.hs-offenburg.de/studium/master/elektrotechnik/informationstechnik",
       "cs": "https://www.hs-offenburg.de/studium/bachelor/angewandte-informatik",
       "med": "https://www.hs-offenburg.de/studium/master/medizintechnik",
       "art": "https://www.hs-offenburg.de/studium/bachelor/mediengestaltung-und-produktion",
+      "soc": "https://www.hs-offenburg.de/studium/master/wirtschaftspsychologie",
       "biz": "https://www.hs-offenburg.de/studium/bachelor/betriebswirtschaft",
       "edu": "https://www.hs-offenburg.de/studium/bachelor/elektrotechnik/informationstechnik-plus-paedagogik",
       "nat": "https://www.hs-offenburg.de/studium/bachelor/biotechnologie"
@@ -1553,8 +1555,8 @@
       "mecha": "https://www.hs-offenburg.de/studium/bachelor/mechatronik-plus-paedagogik",
       "design": "https://www.hs-offenburg.de/studium/bachelor/mediengestaltung-und-produktion",
       "medi": "https://www.hs-offenburg.de/studium/master/medizintechnik",
-      "wing": "https://www.hs-offenburg.de/hochschule/veranstaltungen/detail/online-info-master-wirtschaftsingenieurwesen",
-      "psy": "https://www.hs-offenburg.de/hochschule/veranstaltungen/detail/online-info-master-wirtschaftsingenieurwesen-1-2-1",
+      "wing": "https://www.hs-offenburg.de/studium/master/wirtschaftsingenieurwesen",
+      "psy": "https://www.hs-offenburg.de/studium/master/wirtschaftspsychologie",
       "proc": "https://mv.hs-offenburg.de/fakultaet-maschinenbau-und-verfahrenstechnik/labore/labore-bachelorstudiengaenge/labore-maschinenbau-maschinenbau/werkstofftechnik"
     },
     "fields_status": "ok",
@@ -2210,20 +2212,20 @@
     ],
     "fields_src": {
       "eng": "https://www.uni-heidelberg.de/en/study/all-subjects/biomedical-engineering",
-      "nat": "https://www.uni-heidelberg.de/de/veranstaltungen/fusion-energy-status-and-perspectives-from-scientific-breakthroughs-to-industrial-reality-2026-12-04",
       "cs": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science",
       "theo": "https://www.uni-heidelberg.de/en/study/all-subjects/protestant-theology",
       "soc": "https://www.uni-heidelberg.de/en/study/all-subjects/psychology",
       "biz": "https://www.uni-heidelberg.de/en/study/all-subjects/economics",
       "med": "https://www.uni-heidelberg.de/en/study/all-subjects/medicine-study-location-heidelberg",
-      "hum": "https://www.uni-heidelberg.de/en/study/all-subjects/german-french-masters-degree-in-history-heidelberg-and-paris"
+      "hum": "https://www.uni-heidelberg.de/en/study/all-subjects/german-french-masters-degree-in-history-heidelberg-and-paris",
+      "nat": "https://www.uni-heidelberg.de/en/study/all-subjects/biochemistry"
     },
     "subjects": {
       "phil": "https://www.uni-heidelberg.de/en/study/all-subjects/german-french-masters-degree-in-history-heidelberg-and-paris",
-      "phys": "https://www.uni-heidelberg.de/en/study/all-subjects/physics",
       "chem": "https://www.uni-heidelberg.de/en/study/all-subjects/biochemistry",
       "inf": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science",
       "math": "https://www.uni-heidelberg.de/en/study/all-subjects/mathematics",
+      "phys": "https://www.uni-heidelberg.de/en/study/all-subjects/physics",
       "cult": "https://www.uni-heidelberg.de/en/study/all-subjects/french-transcultural-studies-literature-and-language-contact-within-the-francophone-area-heidelberg",
       "socio": "https://www.uni-heidelberg.de/en/study/all-subjects/political-science",
       "vwl": "https://www.uni-heidelberg.de/en/study/all-subjects/economics",
@@ -2601,6 +2603,7 @@
     "website": "https://www.hs-mannheim.de/",
     "updated_at": "2026-12",
     "fields": [
+      "art",
       "cs",
       "edu",
       "eng",
@@ -2614,15 +2617,16 @@
       "cs": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/informatik.html",
       "med": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/medizinische-informatik.html",
       "soc": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/soziale-arbeit.html",
-      "edu": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/elektro-und-informationstechnik.html"
+      "edu": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/elektro-und-informationstechnik.html",
+      "art": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/kommunikationsdesign.html"
     },
     "subjects": {
-      "phys": "https://www.hs-mannheim.de/die-hochschule/veranstaltungen/vortragsreihen/physikalisches-kolloquium.html",
       "care": "https://www.hs-mannheim.de/die-hochschule/technische-hochschule-mannheim/familienfreundliche-hochschule/pflegende-angehoerige.html",
       "mecha": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/automatisierungstechnik-und-industrie-40.html",
       "elec": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/electrical-engineering.html",
       "mech": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/maschinenbau.html",
       "inf": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/informatik.html",
+      "design": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/kommunikationsdesign.html",
       "ds": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/biologische-chemie.html",
       "chem": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/biologische-chemie.html",
       "bio": "https://www.hs-mannheim.de/studieninteressierte/unsere-studiengaenge/bachelorstudiengaenge/biotechnologie.html",
@@ -4138,8 +4142,7 @@
       "edu": "https://www.ksh-muenchen.de/doppelstudium-soziale-arbeit-religionspaedagogik-und-kirchliche-bildungsarbeit",
       "care": "https://www.ksh-muenchen.de/zertifikatskurse/weiterbildung-zur-familienhebamme-und-familien-gesundheits-und-kinderkrankenpfleger/-in-im-rahmen-der-bsfh",
       "psy": "https://www.ksh-muenchen.de/wirtschaftspsychologie-bsc",
-      "music": "https://www.ksh-muenchen.de/musikpaedagogisches-profil",
-      "film": "https://www.ksh-muenchen.de/veranstaltungen/wanderausstellung-haeusliche-gewalt-loswerden-mit-filmvorfuehrung"
+      "music": "https://www.ksh-muenchen.de/musikpaedagogisches-profil"
     },
     "fields_status": "ok",
     "signals": {
@@ -4326,22 +4329,9 @@
     "hrk_member": true,
     "website": "http://www.oth-regensburg.de/",
     "updated_at": "2026-12",
-    "fields": [
-      "art",
-      "biz",
-      "soc"
-    ],
-    "fields_src": {
-      "soc": "http://www.oth-regensburg.de/termine/detailansicht/hospitationstage-im-ba-musik-und-bewegungsorientierte-soziale-arbeit",
-      "art": "http://www.oth-regensburg.de/termine/detailansicht/hospitationstage-im-ba-musik-und-bewegungsorientierte-soziale-arbeit",
-      "biz": "http://www.oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-bachelor-betriebswirtschaft"
-    },
-    "subjects": {
-      "swork": "http://www.oth-regensburg.de/termine/detailansicht/hospitationstage-im-ba-musik-und-bewegungsorientierte-soziale-arbeit",
-      "music": "http://www.oth-regensburg.de/termine/detailansicht/hospitationstage-im-ba-musik-und-bewegungsorientierte-soziale-arbeit",
-      "bwl": "http://www.oth-regensburg.de/termine/detailansicht/online-infoabend-zum-berufsbegleitenden-bachelor-betriebswirtschaft",
-      "law": "http://www.oth-regensburg.de/termine/detailansicht-4/presentation-by-the-foreigners-registration-office-auslaenderbehoerde-law-and-regulations-for-non-eu-students"
-    },
+    "fields": [],
+    "fields_src": {},
+    "subjects": {},
     "fields_status": "ok",
     "signals": {
       "bachelor": "http://www.oth-regensburg.de/",
@@ -6351,7 +6341,7 @@
     "founded_year": 2002,
     "students": 2657,
     "hrk_member": false,
-    "website": "http://www.srh-hochschule-berlin.de/",
+    "website": "https://www.srh-university.de/",
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
@@ -7270,23 +7260,23 @@
     "fields_src": {
       "edu": "https://www.uni-potsdam.de/de/mnfakul/studium-und-lehre/lehramt",
       "soc": "https://www.uni-potsdam.de/de/wiso/",
-      "cs": "http://www.uni-potsdam.de/de/nachrichten/detail/2026-11-24-mit-josch-dem-frosch-in-erweiterte-realitaeten-studierende-entwickeln-ar-anwendungen",
+      "cs": "https://www.uni-potsdam.de/de/nachrichten/detail/2026-11-24-mit-josch-dem-frosch-in-erweiterte-realitaeten-studierende-entwickeln-ar-anwendungen",
       "eng": "https://www.uni-potsdam.de/de/digital-engineering/",
-      "art": "http://www.uni-potsdam.de/de/veranstaltungen/detail/2026-12-07-literarisch-musikalisches-weihnukka-2026",
       "med": "http://www.uni-potsdam.de/de/nachrichten/detail/2026-12-03-hallo-herr-mueller-wie-geht-es-ihnen-heute-studentische-tutorinnen-haben-studierende",
       "biz": "https://www.uni-potsdam.de/de/jura/studium/juraplus-newsletter",
-      "hum": "https://www.uni-potsdam.de/de/philfak/studiumlehre/studierende/berufsorientierungfuergeisteswissenschaftler"
+      "hum": "https://www.uni-potsdam.de/de/philfak/studiumlehre/studierende/berufsorientierungfuergeisteswissenschaftler",
+      "art": "http://www.uni-potsdam.de/ler/"
     },
     "subjects": {
       "law": "https://www.uni-potsdam.de/de/jura/studium/juraplus-newsletter",
       "socio": "https://www.uni-potsdam.de/de/wiso/",
       "care": "http://www.uni-potsdam.de/de/nachrichten/detail/2026-12-03-hallo-herr-mueller-wie-geht-es-ihnen-heute-studentische-tutorinnen-haben-studierende",
-      "music": "http://www.uni-potsdam.de/de/veranstaltungen/detail/2026-12-07-literarisch-musikalisches-weihnukka-2026",
-      "inf": "http://www.uni-potsdam.de/de/nachrichten/detail/2026-11-24-mit-josch-dem-frosch-in-erweiterte-realitaeten-studierende-entwickeln-ar-anwendungen",
       "cult": "https://www.uni-potsdam.de/de/philfak/studiumlehre/studierende/berufsorientierungfuergeisteswissenschaftler",
       "phil": "http://www.uni-potsdam.de/phi/",
+      "design": "http://www.uni-potsdam.de/ler/",
       "lang": "http://www.uni-potsdam.de/klassphil/",
-      "edu": "https://www.uni-potsdam.de/de/mnfakul/studium-und-lehre/lehramt"
+      "edu": "https://www.uni-potsdam.de/de/mnfakul/studium-und-lehre/lehramt",
+      "inf": "https://www.uni-potsdam.de/de/nachrichten/detail/2026-11-24-mit-josch-dem-frosch-in-erweiterte-realitaeten-studierende-entwickeln-ar-anwendungen"
     },
     "fields_status": "ok",
     "signals": {
@@ -7349,7 +7339,7 @@
     "founded_year": 2005,
     "students": 3530,
     "hrk_member": false,
-    "website": "https://www.apollon-hochschule.de/die-hochschule/die-hochschule/",
+    "website": "https://www.apollon-hochschule.de/",
     "updated_at": "2026-12",
     "fields": [
       "agri",
@@ -8045,7 +8035,7 @@
     "founded_year": 1970,
     "students": 16827,
     "hrk_member": true,
-    "website": "https://www.haw-hamburg.de/english.html",
+    "website": "https://www.haw-hamburg.de/",
     "updated_at": "2026-12",
     "fields": [
       "agri",
@@ -8405,7 +8395,7 @@
     "founded_year": 1949,
     "students": 65,
     "hrk_member": false,
-    "website": "https://www.archivschule.de/EN/",
+    "website": "https://archivschule.de/",
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
@@ -8696,7 +8686,7 @@
     "founded_year": 1974,
     "students": 196,
     "hrk_member": false,
-    "website": "http://www.fthgiessen.de/fth/english.html",
+    "website": "https://fth.de/",
     "updated_at": "2026-12",
     "fields": [
       "theo"
@@ -8949,15 +8939,13 @@
       "art",
       "cs",
       "eng",
-      "nat",
-      "soc"
+      "nat"
     ],
     "fields_src": {
       "eng": "https://www.hs-rm.de/ingenieurwissenschaften/studiengaenge/bachelor/angewandte-physik-angewandte-ingenieurwissenschaften",
       "cs": "https://www.hs-rm.de/design-informatik-medien/studiengaenge/bachelor/angewandte-informatik",
       "nat": "https://www.hs-rm.de/ingenieurwissenschaften/studiengaenge/bachelor/angewandte-physik",
-      "art": "https://www.hs-rm.de/architektur-und-bauingenieurwesen/studiengaenge/bachelor/architektur",
-      "soc": "https://www.hs-rm.de/studium/vor-dem-studium/termin/infoveranstaltung-master-soziale-arbeit-1"
+      "art": "https://www.hs-rm.de/architektur-und-bauingenieurwesen/studiengaenge/bachelor/architektur"
     },
     "subjects": {
       "civil": "https://www.hs-rm.de/architektur-und-bauingenieurwesen/studiengaenge/bachelor/bauingenieurwesen",
@@ -8965,14 +8953,13 @@
       "inf": "https://www.hs-rm.de/design-informatik-medien/studiengaenge/bachelor/angewandte-informatik",
       "phys": "https://www.hs-rm.de/ingenieurwissenschaften/studiengaenge/bachelor/angewandte-physik",
       "ds": "https://www.hs-rm.de/ingenieurwissenschaften/studiengaenge/bachelor/audiovisuelle-technologien-und-kuenstliche-intelligenz-angewandte-ingenieurwissenschaften",
-      "swork": "https://www.hs-rm.de/studium/vor-dem-studium/termin/infoveranstaltung-master-soziale-arbeit-1",
       "wing": "https://www.hs-rm.de/international/wege-an-die-hsrm/internationale-studierende/erfahrungsberichte-internationaler-studierender/cromwell-kebenei",
       "mech": "https://www.hs-rm.de/ingenieurwissenschaften/studiengaenge/bachelor/maschinenbau"
     },
     "fields_status": "ok",
     "signals": {
-      "bachelor": "https://www.hs-rm.de/",
-      "master": "https://www.hs-rm.de/"
+      "master": "https://www.hs-rm.de/",
+      "bachelor": "https://www.hs-rm.de/"
     },
     "uni_assist": true,
     "taiwan_partner": null
@@ -9107,11 +9094,9 @@
     "founded_year": 1607,
     "students": 27184,
     "hrk_member": true,
-    "website": "https://www.uni-giessen.de/welcome",
+    "website": "https://www.uni-giessen.de/",
     "updated_at": "2026-12",
     "fields": [
-      "agri",
-      "art",
       "biz",
       "cs",
       "edu",
@@ -9121,26 +9106,22 @@
       "soc"
     ],
     "fields_src": {
-      "art": "https://www.uni-giessen.de/de/ueber-uns/veranstaltungen/konzerte/ndk14",
       "edu": "https://www.uni-giessen.de/de/studium/studienangebot/lehramt",
       "med": "https://www.uni-giessen.de/de/fbz/bfs",
       "biz": "https://www.uni-giessen.de/de/fbz/fb02",
       "hum": "https://www.uni-giessen.de/de/fbz/ggkgcsc/graduierten-programme/ipp/copy_of_ipp",
       "soc": "https://www.uni-giessen.de/fbz/fb06",
-      "agri": "https://www.uni-giessen.de/fbz/fb09",
       "nat": "https://www.uni-giessen.de/fbz/fb07",
       "cs": "https://www.uni-giessen.de/de/fbz/zentren/zad"
     },
     "subjects": {
       "medi": "https://www.uni-giessen.de/de/fbz/bfs",
-      "music": "https://www.uni-giessen.de/de/ueber-uns/veranstaltungen/konzerte/ndk14",
       "bwl": "https://www.uni-giessen.de/de/fbz/fb02",
       "cult": "https://www.uni-giessen.de/de/fbz/ggkgcsc/graduierten-programme/ipp/copy_of_ipp",
       "psy": "https://www.uni-giessen.de/fbz/fb06",
       "phys": "https://www.uni-giessen.de/fbz/fb07",
       "geo": "https://www.uni-giessen.de/fbz/fb07",
       "bio": "https://www.uni-giessen.de/de/fbz/fb10/institute_klinikum/zentral/wildbiologie/Start",
-      "agri": "https://www.uni-giessen.de/fbz/fb09",
       "ds": "https://www.uni-giessen.de/de/fbz/zentren/zad",
       "care": "https://www.uni-giessen.de/de/fbz/fb06/psychologie/weitere-inst/vt-giessen/psychotherapieausbildung/aus-und-weiterbildungen/postgrad-ausbildung-jugendlichenpsychotherapie",
       "edu": "https://www.uni-giessen.de/de/studium/studienangebot/lehramt"
@@ -10532,8 +10513,7 @@
     "subjects": {
       "land": "https://www.hs-osnabrueck.de/studium/internationales/fuer-internationale-gaststudierende/landwirtschaft-ernaehrung-und-landschaftsarchitektur/",
       "inf": "https://www.hs-osnabrueck.de/studium/internationales/fuer-internationale-gaststudierende/ingenieurwesen-informatik-und-design/",
-      "music": "https://www.hs-osnabrueck.de/studium/internationales/fuer-internationale-gaststudierende/unser-studienangebot-fuer-musik/",
-      "mech": "https://www.hs-osnabrueck.de/veranstaltungen/2026/12/informationsveranstaltung-zum-masterstudiengang-maschinenbau-1/"
+      "music": "https://www.hs-osnabrueck.de/studium/internationales/fuer-internationale-gaststudierende/unser-studienangebot-fuer-musik/"
     },
     "fields_status": "ok",
     "signals": {
@@ -10602,7 +10582,7 @@
     "founded_year": 1963,
     "students": 976,
     "hrk_member": true,
-    "website": "http://www.hbk-bs.de/en/",
+    "website": "https://www.hbk-bs.de/",
     "updated_at": "2026-12",
     "fields": [
       "art",
@@ -10932,7 +10912,7 @@
     "founded_year": 1998,
     "students": 558,
     "hrk_member": false,
-    "website": "http://www.fhwt.de/home.html",
+    "website": "https://www.phwt.de/",
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
@@ -11093,21 +11073,17 @@
       "cs",
       "edu",
       "hum",
-      "med",
       "nat",
       "soc"
     ],
     "fields_src": {
-      "nat": "https://www.uni-hildesheim.de/veranstaltungen/artikel/weihnachtsvorlesung-2026/",
+      "nat": "https://www.uni-hildesheim.de/fb4/",
       "soc": "https://www.uni-hildesheim.de/fb1/",
       "hum": "https://www.uni-hildesheim.de/fb2/start/",
       "cs": "https://www.uni-hildesheim.de/fb4/",
-      "med": "https://www.uni-hildesheim.de/veranstaltungen/artikel/ringvorlesung-arbeit-interaktionsarbeit-new-leadership-in-der-pflege/",
       "edu": "https://www.uni-hildesheim.de/neuigkeiten/internationalisierung-im-lehramtsstudium-zuhause-und-in-sarajevo/"
     },
     "subjects": {
-      "phys": "https://www.uni-hildesheim.de/veranstaltungen/artikel/weihnachtsvorlesung-2026/",
-      "care": "https://www.uni-hildesheim.de/veranstaltungen/artikel/ringvorlesung-arbeit-interaktionsarbeit-new-leadership-in-der-pflege/",
       "socio": "https://www.uni-hildesheim.de/fb1/",
       "cult": "https://www.uni-hildesheim.de/fb2/start/",
       "inf": "https://www.uni-hildesheim.de/fb4/",
@@ -11352,11 +11328,11 @@
       "soc"
     ],
     "fields_src": {
-      "nat": "https://www.uni-wuppertal.de/de/universitaet/veranstaltungen-termine/termine/detail/physikalisches-kolloquium-physik-nobelpreis-fuer-icecube-pionier-francis-halzen-wuppertaler-forschende-seit-jahrzehnten-an-grossexperiment-beteiligt/",
       "eng": "https://www.archbau.uni-wuppertal.de/de",
       "edu": "https://www.isl.uni-wuppertal.de/de/lehramt-sonderpaedagogische-foerderung.html",
       "hum": "https://fk1.uni-wuppertal.de/de/",
       "soc": "https://fk2.uni-wuppertal.de/de",
+      "nat": "https://fk4.uni-wuppertal.de/de",
       "art": "https://www.archbau.uni-wuppertal.de/de"
     },
     "subjects": {
@@ -11366,7 +11342,6 @@
       "civil": "https://www.archbau.uni-wuppertal.de/de",
       "arch": "https://www.archbau.uni-wuppertal.de/de",
       "mech": "https://fk7.uni-wuppertal.de/de",
-      "phys": "https://www.uni-wuppertal.de/de/universitaet/veranstaltungen-termine/termine/detail/physikalisches-kolloquium-physik-nobelpreis-fuer-icecube-pionier-francis-halzen-wuppertaler-forschende-seit-jahrzehnten-an-grossexperiment-beteiligt/",
       "edu": "https://www.isl.uni-wuppertal.de/de/lehramt-sonderpaedagogische-foerderung.html"
     },
     "fields_status": "ok",
@@ -11486,7 +11461,7 @@
     "founded_year": 2008,
     "students": 1159,
     "hrk_member": false,
-    "website": "http://www.ebz-business-school.de/",
+    "website": "https://www.ebz-business-school.de/",
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
@@ -12087,7 +12062,6 @@
     "updated_at": "2026-12",
     "fields": [
       "art",
-      "biz",
       "cs",
       "edu",
       "eng",
@@ -12097,9 +12071,8 @@
       "soc"
     ],
     "fields_src": {
-      "eng": "https://www.hsbi.de/veranstaltungen/09-12-2026-infoveranstaltung-masterstudium-maschinenbau",
+      "eng": "https://www.hsbi.de/studiengaenge/bauingenieurwesen-bachelor",
       "art": "https://www.hsbi.de/sozialwesen/studium/qualifizierungsbereiche/musikalische-bildung",
-      "biz": "https://www.hsbi.de/veranstaltungen/09-12-2026-online-infoveranstaltung-berufsbegleitender-bachelor-studiengang-betriebswirtschaft-ba",
       "nat": "https://www.hsbi.de/wirtschaft/studium/mathematikberatung",
       "med": "https://www.hsbi.de/gesundheit/studium/labore/skills-lab",
       "cs": "https://www.hsbi.de/guetersloh/data-science",
@@ -12108,17 +12081,16 @@
       "hum": "https://www.hsbi.de/sozialwesen/studierende/schreibunterstuetzung-am-fachbereich-sozialwesen/literaturempfehlungen"
     },
     "subjects": {
-      "design": "https://www.hsbi.de/veranstaltungen/09-12-2026-beratungen-zum-master-gestaltung",
       "math": "https://www.hsbi.de/wirtschaft/studium/mathematikberatung",
-      "care": "https://www.hsbi.de/gesundheit/studium/labore/skills-lab",
       "inf": "https://www.hsbi.de/studiengaenge/informatik-bachelor",
-      "mech": "https://www.hsbi.de/veranstaltungen/09-12-2026-infoveranstaltung-masterstudium-maschinenbau",
       "film": "https://www.hsbi.de/davinci500/film",
       "ds": "https://www.hsbi.de/guetersloh/data-science",
       "swork": "https://www.hsbi.de/sozialwesen/studium/masterstudiengang-soziale-arbeit-transformation-gestalten",
+      "care": "https://www.hsbi.de/gesundheit/studium/labore/skills-lab",
       "edu": "https://www.hsbi.de/gesundheit/netzwerke-kooperationspartner/kooperationspartner-master-berufspaedagogik-pflege-therapie",
       "arch": "https://www.hsbi.de/studiengaenge/architektur-bachelor",
       "civil": "https://www.hsbi.de/studiengaenge/bauingenieurwesen-bachelor",
+      "mech": "https://www.hsbi.de/studiengaenge/maschinenbau-bachelor-praxisintegriert",
       "elec": "https://www.hsbi.de/studiengaenge/elektrotechnik-bachelor-praxisintegriert",
       "wing": "https://www.hsbi.de/studiengaenge/wirtschaftsingenieurwesen-bachelor-praxisintegriert-minden",
       "bio": "https://www.hsbi.de/ium/psp/apparative-biotechnologie",
@@ -12131,7 +12103,7 @@
     "signals": {
       "master": "https://www.hsbi.de/",
       "bachelor": "https://www.hsbi.de/",
-      "lang_en": "https://www.hsbi.de/internationales/internationale-bewerbende"
+      "lang_en": "https://www.hsbi.de/"
     },
     "uni_assist": true,
     "taiwan_partner": null
@@ -12777,7 +12749,9 @@
       "agri": "https://www.ist-hochschule.de/en/master-exercise-science-sports-nutrition"
     },
     "subjects": {
+      "bwl": "https://www.ist-hochschule.de/master-sportbusiness-management",
       "psy": "https://www.ist-hochschule.de/master-sportpsychologie",
+      "care": "https://www.ist-hochschule.de/master-praevention-sporttherapie-und-gesundheitsmanagement",
       "food": "https://www.ist-hochschule.de/en/master-exercise-science-sports-nutrition"
     },
     "fields_status": "ok",
@@ -13117,13 +13091,13 @@
     "website": "https://www.uni-bonn.de",
     "updated_at": "2026-12",
     "fields": [
-      "agri"
+      "nat"
     ],
     "fields_src": {
-      "agri": "https://www.uni-bonn.de/de/veranstaltungen/agrarkarrieretag"
+      "nat": "https://www.uni-bonn.de/de/neues/neue-bonner-ki-fellowships-fuer-mathematik-talente-aus-dem-aims-netzwerk"
     },
     "subjects": {
-      "agri": "https://www.uni-bonn.de/de/veranstaltungen/agrarkarrieretag"
+      "math": "https://www.uni-bonn.de/de/neues/neue-bonner-ki-fellowships-fuer-mathematik-talente-aus-dem-aims-netzwerk"
     },
     "fields_status": "ok",
     "signals": {
@@ -14438,7 +14412,7 @@
     "founded_year": 1972,
     "students": 1545,
     "hrk_member": true,
-    "website": "https://www.kh-mz.de/katholische-hochschule/",
+    "website": "https://www.kh-mz.de/",
     "updated_at": "2026-12",
     "fields": [
       "edu",
@@ -15222,7 +15196,7 @@
     "founded_year": 1994,
     "students": 618,
     "hrk_member": false,
-    "website": "https://www.polizei.sachsen.de/eng/index.htm",
+    "website": "https://www.polizei.sachsen.de/de/polfh.htm",
     "updated_at": "2026-12",
     "fields": [
       "nat"
@@ -15685,7 +15659,7 @@
     "founded_year": 1409,
     "students": 29579,
     "hrk_member": true,
-    "website": "https://www.uni-leipzig.de/en",
+    "website": "https://www.uni-leipzig.de/",
     "updated_at": "2026-12",
     "fields": [],
     "fields_src": {},
@@ -16213,16 +16187,16 @@
       "theo"
     ],
     "fields_src": {
+      "med": "https://www.uni-kiel.de/de/universitaet/einrichtungen-fakultaeten/fakultaeten-gemeinsame-einrichtungen/medizinische-fakultaet",
       "edu": "https://www.uni-kiel.de/de/studium/lehramt",
       "biz": "https://www.uni-kiel.de/de/wiso/institute-professuren/bwl",
-      "med": "https://www.uni-kiel.de/de/universitaet/einrichtungen-fakultaeten/fakultaeten-gemeinsame-einrichtungen/medizinische-fakultaet",
       "theo": "https://www.uni-kiel.de/de/theol/fakultaet/institute/systematische-theologie",
-      "hum": "https://www.uni-kiel.de/de/veranstaltungen/ringvorlesungen/wise26-rv-wirtschaftsphilosophie-umweltethik",
       "soc": "https://www.uni-kiel.de/de/universitaet/einrichtungen-fakultaeten/fakultaeten-gemeinsame-einrichtungen/wirtschafts-und-sozialwissenschaftliche-fakultaet",
       "eng": "https://www.uni-kiel.de/de/aef/fakultaet/institute/landwirtschaftliche-verfahrenstechnik",
       "agri": "https://www.uni-kiel.de/de/universitaet/einrichtungen-fakultaeten/fakultaeten-gemeinsame-einrichtungen/agrar-und-ernaehrungswissenschaftliche-fakultaet",
       "art": "https://www.uni-kiel.de/de/transfer/wissenschaft-bildung/musikensembles",
-      "nat": "https://www.uni-kiel.de/de/wiso/institute-professuren/isoe"
+      "nat": "https://www.uni-kiel.de/de/wiso/institute-professuren/isoe",
+      "hum": "https://www.grn.uni-kiel.de/de"
     },
     "subjects": {
       "law": "https://www.uni-kiel.de/de/universitaet/einrichtungen-fakultaeten/fakultaeten-gemeinsame-einrichtungen/rechtswissenschaftliche-fakultaet",
@@ -16232,16 +16206,15 @@
       "socio": "https://www.uni-kiel.de/de/universitaet/einrichtungen-fakultaeten/fakultaeten-gemeinsame-einrichtungen/wirtschafts-und-sozialwissenschaftliche-fakultaet",
       "edu": "https://www.uni-kiel.de/de/studium/lehramt",
       "music": "https://www.uni-kiel.de/de/transfer/wissenschaft-bildung/musikensembles",
-      "phil": "https://www.uni-kiel.de/de/veranstaltungen/ringvorlesungen/wise26-rv-wirtschaftsphilosophie-umweltethik",
-      "cult": "https://www.uni-kiel.de/de/veranstaltungen/ringvorlesungen/wise26-rv-humanities-in-der-krise",
-      "bwl": "https://www.uni-kiel.de/de/wiso/institute-professuren/bwl",
       "math": "https://www.uni-kiel.de/de/wiso/institute-professuren/isoe",
       "theo": "https://www.uni-kiel.de/de/theol/fakultaet/institute/systematische-theologie",
       "proc": "https://www.uni-kiel.de/de/aef/fakultaet/institute/landwirtschaftliche-verfahrenstechnik",
       "phys": "http://www.physik.uni-kiel.de/de/institute/ieap",
       "chem": "http://www.chemie.uni-kiel.de/de",
+      "bwl": "https://www.uni-kiel.de/de/wiso/institute-professuren/bwl",
       "vwl": "https://www.uni-kiel.de/de/wiso/institute-professuren/vwl",
-      "elec": "http://www.tf.uni-kiel.de/etit/instetit/"
+      "elec": "http://www.tf.uni-kiel.de/etit/instetit/",
+      "phil": "https://www.grn.uni-kiel.de/de"
     },
     "fields_status": "ok",
     "signals": {
@@ -16564,12 +16537,12 @@
       "edu"
     ],
     "fields_src": {
-      "art": "https://muthesius-kunsthochschule.de/kommunikationsdesign/schriftgestaltung/",
-      "edu": "https://muthesius-kunsthochschule.de/doppelfach-master-kunst-fuer-lehramt-an-gymnasien/"
+      "edu": "https://muthesius-kunsthochschule.de/doppelfach-master-kunst-fuer-lehramt-an-gymnasien/",
+      "art": "https://muthesius-kunsthochschule.de/kommunikationsdesign/schriftgestaltung/"
     },
     "subjects": {
-      "music": "https://muthesius-kunsthochschule.de/veranstaltungen/viola-klasse/",
       "edu": "https://muthesius-kunsthochschule.de/doppelfach-master-kunst-fuer-lehramt-an-gymnasien/",
+      "design": "https://muthesius-kunsthochschule.de/kommunikationsdesign/schriftgestaltung/",
       "film": "https://muthesius-kunsthochschule.de/ikdm/kultur-und-medienwissenschaften/"
     },
     "fields_status": "ok",
@@ -16894,7 +16867,6 @@
       "land": "http://www.fh-erfurt.de/fakultaeten-und-fachrichtungen/landschaftsarchitektur-gartenbau-und-forst/landschaftsarchitektur",
       "swork": "http://www.fh-erfurt.de/fakultaeten-und-fachrichtungen/angewandte-sozialwissenschaften/soziale-arbeit",
       "bwl": "http://www.fh-erfurt.de/fakultaeten-und-fachrichtungen/wirtschaft-logistik-verkehr/wirtschaftswissenschaften",
-      "film": "http://www.fh-erfurt.de/veranstaltungen/filmvorfuehrung-und-gespraech-mit-mo-asumang",
       "socio": "http://www.fh-erfurt.de/fakultaeten-und-fachrichtungen/angewandte-sozialwissenschaften"
     },
     "fields_status": "ok",
@@ -17190,7 +17162,7 @@
     "website": "https://www.tu-ilmenau.de",
     "updated_at": "2026-12",
     "fields": [
-      "art",
+      "biz",
       "cs",
       "eng",
       "med",
@@ -17200,18 +17172,17 @@
       "eng": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-informatik-und-automatisierung/studium/ingenieurinformatik-bsc/msc",
       "cs": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-informatik-und-automatisierung/studium/informatik-bsc/msc",
       "nat": "https://www.tu-ilmenau.de/studium/vor-dem-studium/studienangebot/bachelorstudiengaenge/biotechnische-chemie-b-sc",
-      "art": "https://www.tu-ilmenau.de/veranstaltungen/filmabend-feat-hfc-paprika",
-      "med": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-informatik-und-automatisierung/studium/biomedizinische-technik-bsc/msc"
+      "med": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-informatik-und-automatisierung/studium/biomedizinische-technik-bsc/msc",
+      "biz": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-wirtschaftswissenschaften-und-medien"
     },
     "subjects": {
       "inf": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-informatik-und-automatisierung/studium/informatik-bsc/msc",
       "mech": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-maschinenbau/profil/fachschaftsrat",
       "math": "https://www.tu-ilmenau.de/studium/vor-dem-studium/studienangebot/bachelorstudiengaenge/mathematik-b-sc",
-      "film": "https://www.tu-ilmenau.de/veranstaltungen/filmabend-feat-hfc-paprika",
-      "phys": "https://www.tu-ilmenau.de/studium/vor-dem-studium/studienangebot/bachelorstudiengaenge/technische-physik-b-sc",
-      "music": "https://www.tu-ilmenau.de/veranstaltungen/adventskonzert-der-musikschule",
+      "bwl": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-wirtschaftswissenschaften-und-medien",
       "medi": "https://www.tu-ilmenau.de/universitaet/fakultaeten/fakultaet-informatik-und-automatisierung/studium/biomedizinische-technik-bsc/msc",
       "chem": "https://www.tu-ilmenau.de/studium/vor-dem-studium/studienangebot/bachelorstudiengaenge/biotechnische-chemie-b-sc",
+      "phys": "https://www.tu-ilmenau.de/studium/vor-dem-studium/studienangebot/bachelorstudiengaenge/technische-physik-b-sc",
       "ds": "https://www.tu-ilmenau.de/studium/vor-dem-studium/studienangebot/bachelorstudiengaenge/data-science-b-sc"
     },
     "fields_status": "ok",

@@ -57,11 +57,12 @@ jobs:
         run: |
           TITLE='內容資料已到複查期限'
           EXISTING=$(gh issue list --state open --search "$TITLE in:title" --json number --jq '.[0].number // empty')
-          BODY=$(cat content-health.txt)
+          # printf, not "\n" inside a double-quoted string: bash keeps that as a literal backslash-n (issue #157 body).
+          fence() { printf '%s\n\n```\n%s\n```\n' "$1" "$(cat content-health.txt)"; }
           if [ -n "$EXISTING" ]; then
-            gh issue comment "$EXISTING" --body "本週檢查仍有待複查項目：\n\n\`\`\`\n${BODY}\n\`\`\`"
+            gh issue comment "$EXISTING" --body "$(fence '本週檢查仍有待複查項目：')"
           else
-            gh issue create --title "$TITLE" --body "排程檢查發現以下內容需要人工核對官方來源：\n\n\`\`\`\n${BODY}\n\`\`\`"
+            gh issue create --title "$TITLE" --body "$(fence '排程檢查發現以下內容需要人工核對官方來源：')"
           fi
       - name: Fail after issue is recorded
         if: steps.freshness.outcome == 'failure' || steps.links.outcome == 'failure' || steps.sources.outcome == 'failure'

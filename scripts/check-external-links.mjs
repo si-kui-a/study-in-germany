@@ -36,7 +36,9 @@ async function request(url, method) {
 async function inspect(url) {
   try {
     let response = await request(url, 'HEAD');
-    if ([403, 405].includes(response.status)) response = await request(url, 'GET');
+    // Some servers answer HEAD with 404 while GET serves the page (ist-hochschule.de, issue #157),
+    // so a "broken" verdict is only trusted after GET agrees.
+    if ([403, 404, 405, 410].includes(response.status)) response = await request(url, 'GET');
     if ([404, 410].includes(response.status)) return { kind: 'broken', message: `HTTP ${response.status}` };
     if (response.status >= 500) return { kind: 'warning', message: `HTTP ${response.status}` };
     return { kind: 'ok', message: `HTTP ${response.status}` };
