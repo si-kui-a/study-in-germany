@@ -38,7 +38,7 @@ export const exitWorkflow: WorkflowTopic = {
       step: 2,
       title_zh: '註銷戶籍',
       title_de: 'Abmeldung',
-      meta: { location: 'Bürgeramt', timing: '離境前 2 週內', priority: 'required' },
+      meta: { location: 'Bürgeramt', timing: '搬離前 7 天至搬離後 14 天內', priority: 'required' },
       outcome: ['正式移除德國戶籍 · 停止電視稅等自動計費'],
       detail: {
         documents: [
@@ -58,13 +58,13 @@ export const exitWorkflow: WorkflowTopic = {
           'Abmeldebescheinigung 遺失 · 未來查核困難',
         ],
         official_sources: [
-          { name: 'Berlin Abmeldung', url: 'https://service.berlin.de/dienstleistung/120335/' },
+          { name: 'Berlin Abmeldung', url: 'https://service.berlin.de/dienstleistung/356639/' },
         ],
       },
       references: [
         'Berlin Abmeldung 官方資訊',
       ],
-      updated_at: '2026-09-11',
+      updated_at: '2026-12-15',
     },
     {
       step: 3,
