@@ -3,7 +3,7 @@
   "staleDays": 45,
   "labelsByCategory": {
     "finance": ["月費", "一次性費用", "卡片與寄送費", "方案內容"],
-    "telecom": ["月費", "一次性費用", "方案內容"],
+    "telecom": ["月費", "週期費用", "一次性費用", "方案內容"],
     "expense": ["起價", "方案內容", "承保條件"]
   },
   "bannedPattern": "cashback|geld\\s*zur[uü]ck|aktion|rabatt|gutschein|promo|bonus|優惠|促銷|折扣|限時|最佳|最便宜|最划算|第一名|排名|評分|推薦第一"

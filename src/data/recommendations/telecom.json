@@ -7,9 +7,28 @@
     "points": [
       "可於 Aldi 超市直接購買"
     ],
-    "tags": ["SIM", "預付"],
+    "tags": [
+      "SIM",
+      "預付"
+    ],
     "url": "https://www.alditalk.de/",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "facts": [
+      {
+        "label": "週期費用",
+        "value": "Tarif S 9,99 歐元、M 14,99 歐元、L 19,99 歐元（每 4 週）",
+        "source_url": "https://www.alditalk.de/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "方案內容",
+        "value": "S 25 GB、M 50 GB、L 100 GB；通話與簡訊吃到飽、含歐盟漫遊",
+        "source_url": "https://www.alditalk.de/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      }
+    ]
   },
   {
     "id": "arr-lidl-connect",
@@ -19,9 +38,42 @@
     "points": [
       "定位與 Aldi Talk 類似"
     ],
-    "tags": ["SIM", "預付"],
+    "tags": [
+      "SIM",
+      "預付"
+    ],
     "url": "https://www.lidl-connect.de/",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "facts": [
+      {
+        "label": "週期費用",
+        "value": "Unlimited on Demand S 每 4 週 9,99 歐元（25 GB）",
+        "source_url": "https://www.lidl.de/c/lidl-connect-unlimited-on-demand-s/s10076417",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "週期費用",
+        "value": "Unlimited on Demand M 每 4 週 14,99 歐元（50 GB）",
+        "source_url": "https://www.lidl.de/c/lidl-connect-unlimited-on-demand-m/s10076491",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "週期費用",
+        "value": "Unlimited on Demand L 每 4 週 19,99 歐元（100 GB）",
+        "source_url": "https://www.lidl.de/c/lidl-connect-unlimited-on-demand-l/s10076493",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "一次性費用",
+        "value": "開通 9,99 歐元（含 10 歐元通話金）",
+        "source_url": "https://www.lidl.de/c/lidl-connect-unlimited-on-demand-s/s10076417",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      }
+    ]
   },
   {
     "id": "telecom-telekom-prepaid",
@@ -32,9 +84,28 @@
       "支援 5G",
       "無合約綁定"
     ],
-    "tags": ["SIM", "預付"],
+    "tags": [
+      "SIM",
+      "預付"
+    ],
     "url": "https://www.telekom.de/unterwegs/prepaid-tarife",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "facts": [
+      {
+        "label": "週期費用",
+        "value": "MagentaMobil Prepaid Jahrestarif 每年 99,95 歐元",
+        "source_url": "https://www.telekom.de/shop/tarife/prepaid-tarife",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "方案內容",
+        "value": "年度方案常態 240 GB（每月 20 GB），德國境內通話與簡訊吃到飽",
+        "source_url": "https://www.telekom.de/shop/tarife/prepaid-tarife",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      }
+    ]
   },
   {
     "id": "telecom-vodafone-callya",
@@ -44,9 +115,28 @@
     "points": [
       "無合約綁定的預付門號選擇"
     ],
-    "tags": ["SIM", "預付"],
+    "tags": [
+      "SIM",
+      "預付"
+    ],
     "url": "https://www.vodafone.de/privat/callya.html",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "facts": [
+      {
+        "label": "週期費用",
+        "value": "CallYa Allnet Flat S 9,99 歐元、M 14,99 歐元、L 19,99 歐元（每 4 週）",
+        "source_url": "https://www.vodafone.de/de/mobilfunk/prepaid",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "方案內容",
+        "value": "S／M／L 含德國境內通話與簡訊吃到飽、歐盟漫遊",
+        "source_url": "https://www.vodafone.de/de/mobilfunk/prepaid",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      }
+    ]
   },
   {
     "id": "telecom-o2-prepaid",
@@ -56,9 +146,28 @@
     "points": [
       "涵蓋手機與網路用途的預付選擇"
     ],
-    "tags": ["SIM", "預付"],
+    "tags": [
+      "SIM",
+      "預付"
+    ],
     "url": "https://www.o2online.de/prepaid/",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "facts": [
+      {
+        "label": "一次性費用",
+        "value": "基本資費卡 9,99 歐元（含 10 歐元通話金）",
+        "source_url": "https://www.o2online.de/mobilfunk/prepaid/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "方案內容",
+        "value": "基本資費無月租；通話每分鐘、簡訊每則 9 歐分",
+        "source_url": "https://www.o2online.de/mobilfunk/prepaid/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      }
+    ]
   },
   {
     "id": "telecom-congstar-prepaid",
@@ -69,9 +178,44 @@
       "支援 5G",
       "無合約綁定"
     ],
-    "tags": ["SIM", "預付"],
+    "tags": [
+      "SIM",
+      "預付"
+    ],
     "url": "https://www.congstar.de/prepaid/",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "facts": [
+      {
+        "label": "週期費用",
+        "value": "Prepaid Jahrespaket 每 12 個月 100 歐元",
+        "source_url": "https://www.congstar.de/prepaid/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "週期費用",
+        "value": "自組方案 Prepaid wie ich will 每 4 週 2 歐元",
+        "price_kind": "from",
+        "source_url": "https://www.congstar.de/prepaid/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "一次性費用",
+        "value": "Starter 套組 9,99 歐元",
+        "price_kind": "from",
+        "source_url": "https://www.congstar.de/prepaid/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "方案內容",
+        "value": "Jahrespaket：240 GB（5G，最高 25 Mbit/s），通話與簡訊吃到飽",
+        "source_url": "https://www.congstar.de/prepaid/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      }
+    ]
   },
   {
     "id": "telecom-ortel-mobile",
@@ -81,9 +225,29 @@
     "points": [
       "適合常需撥打國際電話者"
     ],
-    "tags": ["SIM", "預付", "國際通話"],
+    "tags": [
+      "SIM",
+      "預付",
+      "國際通話"
+    ],
     "url": "https://www.ortelmobile.de/",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "facts": [
+      {
+        "label": "週期費用",
+        "value": "Smart World XS 每 28 天 4,99 歐元",
+        "source_url": "https://www.ortelmobile.de/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "方案內容",
+        "value": "Smart World XS：3 GB、120 分鐘（德國與歐盟），含歐盟漫遊",
+        "source_url": "https://www.ortelmobile.de/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      }
+    ]
   },
   {
     "id": "telecom-lebara",
@@ -93,7 +257,11 @@
     "points": [
       "提供含國際通話分鐘數的資費選項"
     ],
-    "tags": ["SIM", "預付", "國際通話"],
+    "tags": [
+      "SIM",
+      "預付",
+      "國際通話"
+    ],
     "url": "https://www.lebara.de/",
     "updated_at": "2026-07"
   },
@@ -105,7 +273,11 @@
     "points": [
       "銜接台灣舊門號"
     ],
-    "tags": ["電信", "台灣", "漫遊"],
+    "tags": [
+      "電信",
+      "台灣",
+      "漫遊"
+    ],
     "url": "https://www.cht.com.tw/",
     "updated_at": "2026-07"
   },
@@ -114,7 +286,11 @@
     "category": "telecom",
     "title": "遠傳電信 · 海外方案",
     "summary": "遠傳電信國際漫遊與海外月租方案",
-    "tags": ["電信", "台灣", "漫遊"],
+    "tags": [
+      "電信",
+      "台灣",
+      "漫遊"
+    ],
     "url": "https://www.fetnet.net/",
     "updated_at": "2026-07"
   }
