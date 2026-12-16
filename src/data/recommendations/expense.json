@@ -7,7 +7,10 @@
     "points": [
       "涵蓋簽證申請所需的醫療保險證明"
     ],
-    "tags": ["保險", "醫療"],
+    "tags": [
+      "保險",
+      "醫療"
+    ],
     "url": "https://www.mawista.com/",
     "updated_at": "2026-07",
     "facts": [
@@ -36,9 +39,35 @@
     "points": [
       "多語言客服支援"
     ],
-    "tags": ["保險", "醫療"],
+    "tags": [
+      "保險",
+      "醫療"
+    ],
     "url": "https://www.care-concept.de/",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "facts": [
+      {
+        "label": "起價",
+        "value": "Care Student 健保＋長照每月合計 101,54 歐元起（12–29 歲；健保 69,62＋長照 31,92）",
+        "source_url": "https://www.care-concept.de/private_studentenversicherung.php",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "起價",
+        "value": "30–39 歲每月合計 127,60 歐元",
+        "source_url": "https://www.care-concept.de/private_studentenversicherung.php",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "承保條件",
+        "value": "Care Student 健保部分每曆年自負額 300 歐元",
+        "source_url": "https://www.care-concept.de/private_studentenversicherung.php",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      }
+    ]
   },
   {
     "id": "tw-moe-scholarship",
@@ -48,7 +77,11 @@
     "points": [
       "適合家庭經濟資源有限者"
     ],
-    "tags": ["貸款", "官方", "台灣"],
+    "tags": [
+      "貸款",
+      "官方",
+      "台灣"
+    ],
     "url": "https://depart.moe.edu.tw/ed2500/Content_List.aspx?n=E0E936B8395696D7",
     "updated_at": "2026-07"
   },
@@ -61,7 +94,10 @@
       "落地登記戶籍後需要註冊繳費",
       "一戶一份即可"
     ],
-    "tags": ["官方", "戶籍"],
+    "tags": [
+      "官方",
+      "戶籍"
+    ],
     "url": "https://www.rundfunkbeitrag.de/",
     "updated_at": "2026-07"
   }

@@ -141,7 +141,7 @@ function checkPlanFacts(item, label) {
     if (!['official', 'archive'].includes(f?.source_type)) errors.push(`${fl}.source_type 只能是 official 或 archive`);
     else if (f.source_type === 'archive' && !/^https?:\/\/web\.archive\.org\//.test(f.source_url ?? '')) errors.push(`${fl} 存檔來源網址必須是 web.archive.org`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(f?.verified_at ?? '')) errors.push(`${fl}.verified_at 必須為 YYYY-MM-DD（撰寫日期）`);
-    else if (new Date(`${f.verified_at}T00:00:00Z`) > new Date()) errors.push(`${fl}.verified_at 不可是未來日期`);
+    else if (new Date(`${f.verified_at}T00:00:00Z`) > new Date()) errors.push(`${fl}.verified_at 不可是未來日期（以 UTC 日期為準）`);
   }
 }
 

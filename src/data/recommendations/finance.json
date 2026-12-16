@@ -7,7 +7,10 @@
     "points": [
       "適合剛落地學生"
     ],
-    "tags": ["銀行", "App"],
+    "tags": [
+      "銀行",
+      "App"
+    ],
     "url": "https://n26.com/",
     "updated_at": "2026-07",
     "facts": [
@@ -30,7 +33,11 @@
       "匯率透明",
       "適合台德兩地金流需求"
     ],
-    "tags": ["銀行", "App", "多幣別"],
+    "tags": [
+      "銀行",
+      "App",
+      "多幣別"
+    ],
     "url": "https://www.revolut.com/",
     "updated_at": "2026-07"
   },
@@ -42,7 +49,10 @@
     "points": [
       "全程線上申請、App 管理帳戶"
     ],
-    "tags": ["限制提領帳戶", "Sperrkonto"],
+    "tags": [
+      "限制提領帳戶",
+      "Sperrkonto"
+    ],
     "url": "https://www.fintiba.com/",
     "updated_at": "2026-07"
   },
@@ -54,7 +64,10 @@
     "points": [
       "也提供保險與其他留學生服務套裝"
     ],
-    "tags": ["限制提領帳戶", "Sperrkonto"],
+    "tags": [
+      "限制提領帳戶",
+      "Sperrkonto"
+    ],
     "url": "https://www.expatrio.com/",
     "updated_at": "2026-07",
     "facts": [
@@ -85,7 +98,10 @@
       "找房、簽電信合約時可能會被要求",
       "剛到德國無紀錄可用其他證明替代"
     ],
-    "tags": ["信用", "官方"],
+    "tags": [
+      "信用",
+      "官方"
+    ],
     "url": "https://www.schufa.de/",
     "updated_at": "2026-07"
   },
@@ -99,9 +115,36 @@
       "匯率透明、手續費較傳統銀行低",
       "可申請當地帳戶資訊（IBAN），用於德國生活收付款"
     ],
-    "tags": ["銀行", "跨境匯款", "多幣別"],
+    "tags": [
+      "銀行",
+      "跨境匯款",
+      "多幣別"
+    ],
     "url": "https://wise.com/",
-    "updated_at": "2026-07"
+    "updated_at": "2026-07",
+    "facts": [
+      {
+        "label": "月費",
+        "value": "官網標示無訂閱費",
+        "source_url": "https://wise.com/de/pricing/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "卡片與寄送費",
+        "value": "Wise 簽帳卡一次性 7 歐元",
+        "source_url": "https://wise.com/de/pricing/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      },
+      {
+        "label": "方案內容",
+        "value": "每月提款 250 歐元以內免費，超過部分收 2,69%",
+        "source_url": "https://wise.com/de/pricing/",
+        "source_type": "official",
+        "verified_at": "2026-12-16"
+      }
+    ]
   },
   {
     "id": "tw-esunbank",
@@ -112,7 +155,11 @@
       "提供存款餘額財力證明",
       "外幣帳戶與海外匯款服務"
     ],
-    "tags": ["銀行", "財力證明", "台灣"],
+    "tags": [
+      "銀行",
+      "財力證明",
+      "台灣"
+    ],
     "url": "https://www.esunbank.com.tw/",
     "updated_at": "2026-07"
   },
@@ -124,7 +171,10 @@
     "points": [
       "外幣帳戶、海外匯款等服務"
     ],
-    "tags": ["銀行", "台灣"],
+    "tags": [
+      "銀行",
+      "台灣"
+    ],
     "url": "https://www.taishinbank.com.tw/",
     "updated_at": "2026-07"
   }
