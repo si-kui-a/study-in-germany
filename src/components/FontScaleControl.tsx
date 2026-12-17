@@ -9,7 +9,11 @@ export default function FontScaleControl() {
   const [scale, setScale] = useState(FONT_SCALE_DEFAULT);
   const box = useRef<HTMLDivElement>(null);
 
-  useEffect(() => setScale(readFontScale()), []);
+  useEffect(() => {
+    const saved = readFontScale();
+    setScale(saved);
+    applyFontScale(saved);
+  }, []);
 
   useEffect(() => {
     if (!open) return;

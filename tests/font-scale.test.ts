@@ -22,8 +22,14 @@ describe('font scale wiring', () => {
     expect(src('src/components/Header.tsx')).toContain('<FontScaleControl />');
   });
   it('index.html restores the saved size from the same key and range', () => {
-    const html = src('index.html');
-    expect(html).toContain(FONT_SCALE_KEY);
-    expect(html).toContain(`f>=${FONT_SCALE_MIN}&&f<=${FONT_SCALE_MAX}`);
+    const js = src('public/font-scale-init.js');
+    expect(js).toContain(FONT_SCALE_KEY);
+    expect(js).toContain(`f>=${FONT_SCALE_MIN}&&f<=${FONT_SCALE_MAX}`);
+  });
+  it('control applies the saved size on mount, not only on change', () => {
+    expect(src('src/components/FontScaleControl.tsx')).toMatch(/const saved = readFontScale\(\);[\s\S]*applyFontScale\(saved\)/);
+  });
+  it('index.html loads it as an external script (CSP script-src self blocks inline)', () => {
+    expect(src('index.html')).toMatch(/<script src="[^"]*font-scale-init\.js"><\/script>/);
   });
 });
