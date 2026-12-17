@@ -309,7 +309,7 @@ export const arrivalWorkflow: WorkflowTopic = {
         ],
         common_mistakes: [
           '只開手機銀行帳戶 · 遇到房東要求本地 IBAN 才發現不夠',
-          'SCHUFA 剛到德國無紀錄可能被拒 · 改用手機銀行繞過',
+          '以為手機銀行不看 SCHUFA · N26 開戶也會查，未通過者改提供月費制帳戶',
         ],
         official_sources: [
           { name: 'N26', url: 'https://n26.com/' },

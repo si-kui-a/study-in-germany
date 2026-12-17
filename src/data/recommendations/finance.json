@@ -3,7 +3,7 @@
     "id": "gen-n26",
     "category": "finance",
     "title": "N26 手機銀行",
-    "summary": "純網路銀行，手機 App 開戶，免除傳統銀行 SCHUFA 障礙",
+    "summary": "純網路銀行，手機 App 開戶；開戶時仍查 SCHUFA 信用紀錄，未通過者改提供月費制的 N26 Flex 帳戶",
     "points": [
       "適合剛落地學生"
     ],
@@ -12,7 +12,7 @@
       "App"
     ],
     "url": "https://n26.com/",
-    "updated_at": "2026-07",
+    "updated_at": "2026-12",
     "facts": [
       {
         "label": "卡片與寄送費",
