@@ -1,0 +1,55 @@
+name: Price pages
+
+on:
+  # Twice a week: the baseline lives in the Actions cache, which drops entries unused for 7 days.
+  schedule:
+    - cron: '41 2 * * 1,4'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: price-pages
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: .cache/price-page-state.json
+          key: price-pages-${{ github.run_id }}
+          restore-keys: price-pages-
+      - name: Compare price page hashes
+        id: watch
+        continue-on-error: true
+        shell: bash
+        run: npm run --silent check:prices 2>&1 | tee price-pages.txt
+      - uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        if: always()
+        with:
+          path: .cache/price-page-state.json
+          key: price-pages-${{ github.run_id }}
+      - name: Create or update the review issue
+        if: steps.watch.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE='價格頁有變動待複查'
+          EXISTING=$(gh issue list --state open --search "$TITLE in:title" --json number --jq '.[0].number // empty')
+          BODY=$(printf '重新核對下列官網；核對後在資料檔更新 verified_at（即使價格沒變），下次檢查會重建基準。\n\n```\n%s\n```\n' "$(cat price-pages.txt)")
+          # Edit in place: the same change is reported every run until re-checked.
+          if [ -n "$EXISTING" ]; then
+            gh issue edit "$EXISTING" --body "$BODY"
+          else
+            gh issue create --title "$TITLE" --body "$BODY"
+          fi
+      - name: Fail after issue is recorded
+        if: steps.watch.outcome == 'failure'
+        run: exit 1
