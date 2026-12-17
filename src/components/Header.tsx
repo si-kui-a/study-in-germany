@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useAuth } from '../lib/useAuth';
 import { useTheme } from '../lib/theme';
+import FontScaleControl from './FontScaleControl';
 import SearchIcon from '../assets/icons/SearchIcon';
 import SearchModal from './SearchModal';
 import Logo from '../assets/branding/Logo';
@@ -134,6 +135,7 @@ export default function Header() {
             >
               <SearchIcon className="w-4 h-4" />
             </button>
+            <FontScaleControl />
             <button
               onClick={cycleTheme}
               aria-label={`主題：${themeLabel}`}
