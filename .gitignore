@@ -25,6 +25,7 @@ dist-ssr
 .claude/*
 !.claude/settings.json
 !.claude/hooks/
+!.claude/skills/
 .claude/settings.local.json
 
 # source monitor failure counters (restored from the Actions cache)
